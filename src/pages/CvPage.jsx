@@ -1,6 +1,8 @@
 import { localized } from '../i18n/localizer.js';
 import Select from '../components/Select';
-import { useEffect, useMemo } from 'react';
+import TargetEditor from '../cv/TargetEditor';
+import { useTargets } from '../cv/useTargets';
+import { useEffect } from 'react';
 import Layout from '../components/Layout';
 import CvDocument from '../cv/CvDocument';
 import { STYLES, STYLE_NAMES, buildCv, pdfPath } from '../cv/buildCv';
@@ -27,7 +29,8 @@ export default function CvPage() {
   const [styleParam, setStyle] = useQueryParam('style', 'classic');
   const role = positions.some((p) => p.id === roleParam) ? roleParam : 'all';
   const style = STYLES.includes(styleParam) ? styleParam : 'classic';
-  const cv = useMemo(() => buildCv({ role, style, lang }), [role, style, lang]);
+  const { config, update, failed } = useTargets(role, style, lang);
+  const cv = buildCv({ role, style, lang, config });
 
   useEffect(() => {
     // The browser uses the title as the file name of “Save as PDF”.
@@ -61,9 +64,11 @@ export default function CvPage() {
               ))}
             </Select>
           </label>
-          <a className="button button--primary" href={pdfPath({ role, style, lang })} download>
-            {t(TEXT.pdf)}
-          </a>
+          {!config.targets.length && (
+            <a className="button button--primary" href={pdfPath({ role, style, lang })} download>
+              {t(TEXT.pdf)}
+            </a>
+          )}
           <button className="button" type="button" onClick={() => window.print()}>
             {t(TEXT.print)}
           </button>
@@ -71,6 +76,8 @@ export default function CvPage() {
             {t(TEXT.experience)}
           </a>
         </form>
+        <TargetEditor key={role + style + lang} lang={lang} config={config} update={update} />
+        {failed && <p role="alert">{lang === 'ru' ? 'Не удалось сохранить настройки' : 'Could not save settings'}</p>}
       </header>
       <div className="cv-paper">
         <CvDocument cv={cv} />

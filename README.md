@@ -11,6 +11,19 @@ The site is in English and Russian, and has light and dark themes.
 `/cv/?role=<position>&style=<classic|compact|technical|academic>&lang=<en|ru>` shows a CV for one of 15 positions, or the full record without `role`.
 Its "Download PDF" button links to the PDF printed at deploy time, `/cv/pdf/konstantin-diachenko-<position>-<style>-<lang>.pdf`.
 
+### Customize a CV
+
+On `/cv/`, choose the experience profile, style and language first. Use **Target position** to add one or more desired roles. The first is the headline. Other targets are listed separately. Removing all targets restores the standard download. Customization leaves all employment records intact.
+
+- Only verify names that genuinely describe the same work. Click **Suggested** to mark a name **Verified by me**, then **Include**. Clearing verification also clears inclusion. Each selected name appears once in the About me disclosure and once as a skills keyword. Prompt design is an optional skill.
+- Use **New synonym** to add a suggestion. The browser saves choices locally for each profile, style and language. Removing a target keeps its list for later use. The URL and the shared catalog contain no personal edits.
+- To merge harvested titles, open **Import from position-titles.lino** under the relevant target, enter the market or source and paste the harvested lines, for example `title 'Platform Engineer'` and `title SRE` on separate lines. Choose **Review**, then accept individual suggestions. The source and date added stay with each entry. Acceptance alone never publishes a title.
+- Use **Print / save as PDF** for a custom copy. Check pagination after adding text. The standard downloads retain their original page limits.
+
+The version 1 dictionary in `src/data/position-synonyms.lino` follows the [automation project’s position rules](https://github.com/konard/hh-job-application-automation/pull/154). Pair each English rule with a Russian rule, using the translation as the first synonym. Keep `include_in_about false` for opt-in review. The site adds provenance and seniority metadata in `src/cv/targets.js` so the shared file needs no extra fields.
+
+Run `npm test -- run src/cv/targets.test.jsx` for the focused checks. With the development server running on port 3000 and Playwright Chromium installed, `node experiments/cv-targets.mjs` checks both languages and saves screenshots and PDFs in `/tmp`.
+
 `/art/#symbols` opens the gallery of link networks. Click a card to open
 `/network/?code=<pairs>`: edit its notations and links, style the SVG, reduce
 overlaps experimentally, and download or share the picture. Its URL preserves

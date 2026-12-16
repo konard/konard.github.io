@@ -253,7 +253,7 @@ en:
   mca71e85c1f78 "Make all corners like this one"
   ma944d0c8c07b "Start from the corners of the outer panels"
   m4d522dda41b0 "CV"
-  mff6b58c555d8 "A CV for one position, or the full record without a position. One column of plain text in one font, black on white in the PDF, readable by ATS; a CV for a position fits 2 pages, the compact one fits 1 page."
+  mff6b58c555d8 "CV"
   m47f68dc3bac4 "Position"
   mc2e42c394377 "Style"
   m63158e068cce "Download PDF"

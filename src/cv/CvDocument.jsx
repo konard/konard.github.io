@@ -27,6 +27,15 @@ function Header({ cv }) {
     <header className="cv__header">
       <h1 className="cv__name">{caps ? cv.name.toUpperCase() : cv.name}</h1>
       <p className="cv__title">{cv.title}</p>
+      {cv.targets.length > 1 && (
+        <p>
+          {cv.lang === 'ru' ? 'Другие целевые должности' : 'Other target positions'}:{' '}
+          {cv.targets
+            .slice(1)
+            .map((target) => target.position)
+            .join(', ')}
+        </p>
+      )}
       <p className="cv__contacts">
         <span>{cv.location}</span>
         {cv.contacts.map((c) => (
@@ -154,8 +163,28 @@ export default function CvDocument({ cv }) {
   return (
     <article className={`cv cv--${style}`} lang={cv.lang} data-cv-style={style} data-cv-role={cv.role}>
       <Header cv={cv} />
-      <CvSection id="profile" title={cv.labels.profile}>
+      <CvSection
+        id="profile"
+        title={cv.targets.length ? (cv.lang === 'ru' ? 'О себе' : 'About me') : cv.labels.profile}
+      >
         <p>{cv.profile}</p>
+        {cv.targets.some((target) => target.names.length > 0) && (
+          <>
+            {cv.targets
+              .filter((target) => target.names.length)
+              .map((target) => (
+                <p key={target.position}>
+                  {cv.targets.length > 1 && <strong>{target.position} · </strong>}
+                  {cv.lang === 'ru' ? 'Также известна как' : 'Also known as'}: {target.names.join(', ')}.
+                </p>
+              ))}
+            <p>
+              {cv.lang === 'ru'
+                ? 'Для удобства поиска я намеренно перечисляю альтернативные названия одной и той же должности.'
+                : 'I deliberately list alternative names for the same position to make this CV easier to find in searches.'}
+            </p>
+          </>
+        )}
       </CvSection>
       <CvSection id="strengths" title={style === 'technical' ? cv.labels.stack : cv.labels.strengths}>
         <Strengths cv={cv} />
