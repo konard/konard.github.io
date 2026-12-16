@@ -3,7 +3,7 @@
 // links notation file, copies to the clipboard, the share sheet of the system
 // (Web Share API, with the image when the browser can share files) and links
 // that open the share dialogs of social networks.
-import { networkShareTargets } from '@link-foundation/ui-components/links-view';
+import { networkShareTargets, networkShareDestinations } from '@link-foundation/ui-components/links-view';
 
 /** "links-network-01-20.png". */
 export const fileName = (code, ext) => `links-network-${code.replace(/[ ;,]/g, '-').slice(0, 160)}.${ext}`;
@@ -62,13 +62,14 @@ export function canShare(files) {
 
 /** Links that open the share dialog of each network with `url` and `text`. */
 export function shareTargets(url, text) {
-  const targets = networkShareTargets(url, text);
-  const u = encodeURIComponent(url);
-  const t = encodeURIComponent(text);
-  // Keep the established endpoints, instance chooser and complete email body.
-  targets.X = `https://x.com/intent/tweet?text=${t}&url=${u}`;
-  targets.Mastodon = `https://mastodonshare.com/?text=${t}&url=${u}`;
-  targets['e-mail'] = `mailto:?subject=${t}&body=${encodeURIComponent(`${text} ${url}`)}`;
+  const targets = networkShareTargets(url, text, {
+    emailBody: '{title} {url}',
+    destinations: {
+      ...networkShareDestinations,
+      X: { template: 'https://x.com/intent/tweet?text={title}&url={url}' },
+      Mastodon: { template: 'https://mastodonshare.com/?text={title}&url={url}' },
+    },
+  });
   const labels = { X: 'X (Twitter)', 'e-mail': 'E-mail' };
   return Object.entries(targets).map(([key, href]) => ({
     id: key.toLowerCase().replace('-', ''),
