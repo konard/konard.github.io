@@ -65,7 +65,7 @@ export default function Layout({ page, sections = null, children, footer = null 
           <a className="nav__brand mono" href="/">
             konard<span className="nav__cursor">_</span>
           </a>
-          <nav className="pages" aria-label="Pages">
+          <nav className="pages" aria-label={t(localized('navPages'))}>
             <ul ref={pages}>
               {PAGES.map((p) => (
                 <li key={p.id}>
@@ -79,7 +79,7 @@ export default function Layout({ page, sections = null, children, footer = null 
           <PrefSwitches />
         </div>
         {sections && (
-          <nav className="nav" aria-label="Sections">
+          <nav className="nav" aria-label={t(localized('navSections'))}>
             <a className="nav__top mono" href="#top" aria-label={t(localized('mb77305b09310'))}>
               <ArrowUp {...iconProps} />
             </a>
