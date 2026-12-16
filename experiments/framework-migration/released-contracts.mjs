@@ -9,6 +9,28 @@ import { parseLinks, parseNumber, parseTheory } from '@link-foundation/ui-compon
 import { telegramProvider } from '@link-foundation/ui-components/embed/providers/telegram';
 import brands from '@link-foundation/ui-components/dist/icons/brand.js';
 import { JSDOM } from 'jsdom';
+import { readSchema } from '@link-foundation/ui-settings';
+import { planSectionColumns, estimateSection } from '@link-foundation/ui-components/settings';
+
+const { schema, diagnostics } = readSchema(`
+(settings-schema: schema (version 1))
+(a: section (label A) (extra-height 60))
+(b: section (label B))
+(c: section (label C))
+(a1: (type toggle) (default true) (section a))
+(b1: (type toggle) (default true) (section b))
+(b2: (type toggle) (default true) (section b))
+(c1: (type toggle) (default true) (section c))
+`);
+if (diagnostics.length) throw new Error(JSON.stringify(diagnostics));
+const columns = planSectionColumns(schema, {}, { columns: { count: 2, balance: 'estimate' } });
+const settings = columns.map((column) =>
+  column.map((section) => ({
+    id: section.id,
+    height: estimateSection(section, schema, {}),
+    siteHeight: 70 + 46 * section.fields.length + (section.extraHeight ?? 0),
+  })),
+);
 
 const accepted = [
   [0, 1],
@@ -61,6 +83,7 @@ window.close();
 console.log(
   JSON.stringify(
     {
+      settings,
       notation: notation.map(([parse, input, expected]) => ({
         parse: parse.name,
         input,

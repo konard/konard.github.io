@@ -1,4 +1,25 @@
 {
+  "settings": [
+    [
+      {
+        "id": "a",
+        "height": 212,
+        "siteHeight": 176
+      },
+      {
+        "id": "c",
+        "height": 152,
+        "siteHeight": 116
+      }
+    ],
+    [
+      {
+        "id": "b",
+        "height": 240,
+        "siteHeight": 162
+      }
+    ]
+  ],
   "notation": [
     {
       "parse": "parseLinks",

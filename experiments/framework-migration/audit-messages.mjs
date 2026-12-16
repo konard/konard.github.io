@@ -8,8 +8,12 @@ import { parse } from '@babel/parser';
 import catalogs from '../../src/i18n/catalogs.generated.js';
 
 const baseline = '089eb44';
-const releaseBaseline = '2f32d20ad92a60fea0720d9dda5d89a2e7c5c977';
-const networkShare = 'src/pages/NetworkShare.jsx';
+// These integrations changed the component trees after catalog extraction.
+const messageBaselines = new Map([
+  ['src/pages/NetworkShare.jsx', '2f32d20ad92a60fea0720d9dda5d89a2e7c5c977'],
+  ['src/components/SocialEmbed.jsx', 'c07c626'],
+  ['src/components/icons.jsx', 'c07c626'],
+]);
 const behavioral = new Set([
   'src/cv/CvDocument.jsx',
   'src/cv/TargetEditor.jsx',
@@ -22,7 +26,9 @@ const behavioral = new Set([
   'src/components/Layout.jsx',
   'src/settings/schema.js',
 ]);
-const files = execFileSync('git', ['diff', '--name-only', baseline, '--', 'src'], { encoding: 'utf8' })
+const files = execFileSync('git', ['diff', '--name-only', '--diff-filter=AMR', baseline, '--', 'src'], {
+  encoding: 'utf8',
+})
   .trim()
   .split('\n');
 const fromRevision = (revision, file) => execFileSync('git', ['show', `${revision}:${file}`], { encoding: 'utf8' });
@@ -71,11 +77,9 @@ for (const file of files) {
   if (!/\.[jt]sx?$/.test(file) || behavioral.has(file)) continue;
   const source = await readFile(file, 'utf8');
   if (!source.includes('import { localized } from')) continue;
-  if (file === networkShare) {
-    // Export now delegates raster encoding. Compare its message keys with
-    // the previous draft, which passed the full syntax-tree check.
+  if (messageBaselines.has(file)) {
     const keys = messageKeys(source);
-    assert.deepEqual(keys, messageKeys(fromRevision(releaseBaseline, file)), file);
+    assert.deepEqual(keys, messageKeys(fromRevision(messageBaselines.get(file), file)), file);
     for (const key of keys) assert.ok(Object.hasOwn(catalogs.en, key) && Object.hasOwn(catalogs.ru, key), key);
     continue;
   }
@@ -84,9 +88,17 @@ for (const file of files) {
     (node) =>
       !(node.type === 'ImportDeclaration' && node.specifiers.some((specifier) => specifier.local.name === 'localized')),
   );
-  const original = tree(fromRevision(baseline, file));
+  // The sound listener now identifies chart surfaces with an explicit attribute.
+  const original = tree(
+    fromRevision(baseline, file).replace(
+      /(<div className="chart(?: ecosystem| timeline__chart)?" data-tooltip-root)>/g,
+      '$1 data-sound-scan>',
+    ),
+  );
   assert.deepEqual(clean(expand(current)), clean(original), file);
   checked++;
 }
-console.log(`${checked} catalog-only files match their original syntax trees and exact English/Russian text.`);
-console.log('NetworkShare retains the previous draft’s localized message keys.');
+console.log(
+  `${checked} files match the base syntax trees and bilingual text after accounting for chart sound attributes.`,
+);
+console.log('NetworkShare, SocialEmbed and icons retain their localized message keys.');
