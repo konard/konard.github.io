@@ -47,10 +47,10 @@ try {
   );
   await page.goto('http://localhost:4197/blog/?lang=en&network=x');
   const post = page.locator('.post').first();
-  await post.locator('[data-loaded="true"]').waitFor();
+  await post.locator('[data-loaded]').waitFor();
   for (const theme of ['dark', 'light']) {
     await page.evaluate(async (theme) => (await import('/src/i18n/prefs.js')).setTheme(theme), theme);
-    await post.locator('[data-loaded="true"]').waitFor();
+    await post.locator('[data-loaded]').waitFor();
     const frame = post.locator('iframe');
     await frame.contentFrame().getByText('Transparent canvas at rounded edges').waitFor();
     await post.scrollIntoViewIfNeeded();

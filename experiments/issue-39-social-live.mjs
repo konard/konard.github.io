@@ -29,9 +29,9 @@ try {
     await page.evaluate(async (theme) => (await import('/src/i18n/prefs.js')).setTheme(theme), theme);
     const post = page.locator('.post').first();
     await post.scrollIntoViewIfNeeded();
-    await post.locator('[data-loaded="true"], .post__body:visible').first().waitFor({ timeout: 16000 });
+    await post.locator('[data-loaded], .post__body:visible').first().waitFor({ timeout: 16000 });
     const frame = post.locator('iframe').first();
-    const loaded = (await post.locator('[data-loaded="true"]').count()) > 0;
+    const loaded = (await post.locator('[data-loaded]').count()) > 0;
     themes.push({
       theme,
       loaded,

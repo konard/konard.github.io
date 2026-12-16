@@ -9,20 +9,15 @@ import { localized } from '../i18n/localizer.js';
 // Brand marks come from Simple Icons (CC0, https://simpleicons.org), interface
 // icons from Lucide (ISC, https://lucide.dev). Both are imported by name, so
 // only the icons used here end up in the bundle.
-import {
-  siCodersrank,
-  siDiscord,
-  siGithub,
-  siHabr,
-  siNpm,
-  siNuget,
-  siRust,
-  siStackoverflow,
-  siTelegram,
-  siVk,
-  siX,
-  siYoutube,
-} from 'simple-icons';
+import { siCodersrank, siNpm, siNuget, siRust } from 'simple-icons';
+import github from '@link-foundation/ui-components/icons/brand/github';
+import vk from '@link-foundation/ui-components/icons/brand/vk';
+import x from '@link-foundation/ui-components/icons/brand/x';
+import telegram from '@link-foundation/ui-components/icons/brand/telegram';
+import youtube from '@link-foundation/ui-components/icons/brand/youtube';
+import discord from '@link-foundation/ui-components/icons/brand/discord';
+import stackoverflow from '@link-foundation/ui-components/icons/brand/stackoverflow';
+import habr from '@link-foundation/ui-components/icons/brand/habr';
 import {
   Atom,
   BriefcaseBusiness,
@@ -52,16 +47,20 @@ const LINKEDIN = {
 };
 
 /** The brand mark of every contact (`socials[].id` of src/data/profile.js). */
+// Keep decorative SVGs text-free. Only the path of each static mark is
+// needed here, since the visible contact label already gives its title.
+const marks = Object.assign(
+  {},
+  ...[github, vk, x, telegram, youtube, discord, stackoverflow, habr].map((module) => module.icons),
+);
 export const BRANDS = {
-  github: siGithub,
-  telegram: siTelegram,
-  x: siX,
-  youtube: siYoutube,
-  vk: siVk,
-  discord: siDiscord,
-  stackoverflow: siStackoverflow,
+  ...Object.fromEntries(
+    Object.entries(marks).map(([id, mark]) => [
+      id,
+      { title: mark.title, path: mark.body.match(/<path d="([^"]+)"/)[1] },
+    ]),
+  ),
   codersrank: siCodersrank,
-  habr: siHabr,
   linkedin: LINKEDIN,
   npm: siNpm,
   nuget: siNuget,

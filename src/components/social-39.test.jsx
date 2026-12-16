@@ -2,7 +2,9 @@ import { act, fireEvent, render, screen, waitFor } from '@testing-library/react'
 import { expect, it, vi } from 'vitest';
 import { Story } from '../pages/BlogPage';
 import SocialEmbed from './SocialEmbed';
-import { loadWidget } from './socialWidgets';
+import { loadEmbedScript } from '@link-foundation/ui-components/embed';
+const loadWidget = (src) => loadEmbedScript(document, src);
+const loadX = () => fireEvent.load(document.querySelector('script[src="https://platform.twitter.com/widgets.js"]'));
 
 const post = {
   id: 'x:123',
@@ -28,6 +30,7 @@ it('uses the official X widget factory to size the iframe and offers the archive
     },
   };
   const { container, unmount } = render(<Story story={{ posts: [post] }} lang="en" />);
+  loadX();
   await waitFor(() => expect(window.twttr.widgets.createTweet).toHaveBeenCalled());
   expect(window.twttr.widgets.createTweet).toHaveBeenCalledWith(
     '123',
@@ -63,6 +66,7 @@ it('isolates late widget results from the current theme generation', async () =>
   window.twttr = { widgets: { createTweet } };
   const onError = vi.fn();
   const { container, rerender, unmount } = render(<SocialEmbed embed={post.embed} theme="light" onError={onError} />);
+  loadX();
   await waitFor(() => expect(createTweet).toHaveBeenCalledOnce());
   rerender(<SocialEmbed embed={post.embed} theme="dark" onError={onError} />);
   await waitFor(() => expect(container.querySelector('[data-loaded]')).not.toBeNull());
@@ -79,24 +83,46 @@ it('configures the official Telegram and VK responsive widgets', async () => {
   const { container, rerender, unmount } = render(
     <SocialEmbed embed={{ type: 'telegram', id: 'public_channel/42' }} theme="dark" onError={onError} />,
   );
-  const script = container.querySelector('script');
-  expect(script.src).toBe('https://telegram.org/js/telegram-widget.js?22');
-  expect(script).toHaveAttribute('data-telegram-post', 'public_channel/42');
-  expect(script).toHaveAttribute('data-width', '100%');
-  expect(script).toHaveAttribute('data-dark', '1');
+  await waitFor(() => expect(container.querySelector('iframe')).toBeTruthy());
+  const shell = container.querySelector('iframe');
+  const doc = shell.contentDocument;
+  const script = doc.querySelector('script');
+  const block = doc.querySelector('blockquote');
+  expect(script.src).toBe('https://telegram.org/js/telegram-widget.js?24');
+  expect(block).toHaveAttribute('data-telegram-post', 'public_channel/42');
+  expect(block).toHaveAttribute('data-width', '100%');
+  expect(block).toHaveAttribute('data-dark', '1');
+  const frame = doc.createElement('iframe');
+  doc.body.append(frame);
+  frame.style.height = '214px';
+  fireEvent.load(script);
+  await waitFor(() => expect(shell.style.height).toBe('214px'));
+  frame.style.height = '531px';
+  await waitFor(() => expect(shell.style.height).toBe('531px'));
   window.VK = {
     Widgets: {
-      Post: vi.fn((id) => {
+      Post: vi.fn((id, _owner, _post, _hash, options) => {
         const frame = document.createElement('iframe');
         frame.height = '220';
         document.getElementById(id).append(frame);
+        options.onReady();
       }),
     },
   };
   rerender(<SocialEmbed embed={{ type: 'vk', id: '-123_45', hash: 'export_hash' }} theme="dark" onError={onError} />);
+  expect(shell.isConnected).toBe(false);
+  fireEvent.load(document.querySelector('script[src*="vk.com"]'));
   await waitFor(() => expect(container.querySelector('[data-loaded]')).not.toBeNull());
-  expect(window.VK.Widgets.Post).toHaveBeenCalledWith(expect.any(String), -123, 45, 'export_hash', { width: '100%' });
-  expect(container.querySelector('iframe')).toHaveAttribute('title', 'vk post');
+  expect(window.VK.Widgets.Post).toHaveBeenCalledWith(
+    expect.any(String),
+    '-123',
+    '45',
+    'export_hash',
+    expect.objectContaining({ width: '100%', dark: 1 }),
+  );
+  expect(container.querySelector('iframe').title).toBe(
+    container.querySelector('[data-social-embed]').getAttribute('aria-label'),
+  );
   unmount();
   delete window.VK;
 });
@@ -126,6 +152,7 @@ it('shows the readable archive when a provider blocks or never finishes loading'
   try {
     window.twttr = { widgets: { createTweet: vi.fn(() => new Promise(() => {})) } };
     render(<Story story={{ posts: [post] }} lang="en" />);
+    loadX();
     await act(async () => {
       await vi.advanceTimersByTimeAsync(13000);
     });

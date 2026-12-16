@@ -20,7 +20,7 @@ const server = await createServer({ server: { port: 4199, strictPort: true } });
 await server.listen();
 let browser;
 try {
-  browser = await { chromium, firefox, webkit }[engine].launch();
+  browser = await { chromium, firefox, webkit }[engine].launch({ executablePath: process.env.BROWSER_PATH });
   const page = await browser.newPage({ viewport: { width: 1440, height: 1050 }, reducedMotion: 'reduce' });
   page.setDefaultTimeout(15000);
   const errors = [];
@@ -258,7 +258,7 @@ try {
     await go('/blog/?lang=en&network=x');
     const first = page.locator('.post').first();
     await first.scrollIntoViewIfNeeded();
-    await first.locator('[data-loaded="true"]').waitFor();
+    await first.locator('[data-loaded]').waitFor();
     const box = await first.locator('iframe').boundingBox();
     assert.ok(box.height < 300 && box.width <= 550);
     await screenshot('after-blog-widget');
