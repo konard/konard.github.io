@@ -4,11 +4,10 @@ import { chooseSelect } from './support/select.mjs';
 /* global document, window, getComputedStyle, Image */
 import { waitForNetwork } from './wait-for-network.mjs';
 import assert from 'node:assert/strict';
-import { mkdir, readFile } from 'node:fs/promises';
+import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { chromium, firefox, webkit } from 'playwright';
 import { preview } from 'vite';
-import { verifyWebpFallback } from './network-export-support.mjs';
+import { exportBrowser, verifyWebpFallback } from './network-export-support.mjs';
 
 const engine = process.env.ENGINE || 'chromium';
 const output = process.env.CAPTURE_DIR;
@@ -17,7 +16,7 @@ await mkdir(downloads, { recursive: true });
 if (output) await mkdir(output, { recursive: true });
 const server = process.env.BASE ? null : await preview({ preview: { port: 4175, strictPort: true } });
 const base = process.env.BASE || 'http://localhost:4175';
-let browser;
+let session;
 const errors = [];
 const shot = async (page, name, locator = null) => {
   if (output) await (locator || page).screenshot({ path: join(output, `${name}.png`) });
@@ -37,7 +36,8 @@ const noOverflow = async (page) => {
 };
 
 try {
-  browser = await { chromium, firefox, webkit }[engine].launch();
+  session = await exportBrowser(engine);
+  const { browser } = session;
   const context = await browser.newContext({
     viewport: { width: 1440, height: 1000 },
     colorScheme: 'dark',
@@ -149,25 +149,26 @@ try {
   await page.getByRole('button', { name: 'Transparent', exact: true }).click();
   await page.locator('#share').scrollIntoViewIfNeeded();
   await shot(page, 'sharing');
+  for (const name of ['telegram', 'x', 'vk', 'facebook']) {
+    const href = await page.locator(`[data-share="${name}"]`).getAttribute('href');
+    assert(decodeURIComponent(href).includes(await page.getByLabel('Link to this picture').inputValue()));
+  }
+
   for (const [label, ext] of [
     ['SVG', 'svg'],
     ['PNG', 'png'],
     ['JPEG', 'jpg'],
-    ['WebP', 'webp'],
     ['.lino', 'lino'],
+    // Firefox may keep a native download navigation pending until the next goto.
+    ['WebP', 'webp'],
   ]) {
     if (ext === 'webp' && (await verifyWebpFallback(page))) {
       console.log(`${engine}: unsupported WebP encoder exposes PNG fallback`);
       continue;
     }
-    const waiting = page.waitForEvent('download');
-    await page.getByRole('button', { name: label, exact: true }).click();
-    const download = await waiting;
-    assert.equal(await download.failure(), null);
-    assert.equal(download.suggestedFilename(), `links-network-22-13-31.${ext}`);
-    const path = join(downloads, `${engine}-${download.suggestedFilename()}`);
-    await download.saveAs(path);
-    const bytes = await readFile(path);
+    const name = `links-network-22-13-31.${ext}`;
+    const bytes = await session.download(page, label, name);
+    await writeFile(join(downloads, `${engine}-${name}`), bytes);
     if (ext === 'svg') {
       const serialized = await page.evaluate((svg) => {
         const container = document.createElement('div');
@@ -199,11 +200,6 @@ try {
     }
     console.log(`${engine}: verified ${ext} download (${bytes.length} bytes)`);
   }
-  for (const name of ['telegram', 'x', 'vk', 'facebook']) {
-    const href = await page.locator(`[data-share="${name}"]`).getAttribute('href');
-    assert(decodeURIComponent(href).includes(await page.getByLabel('Link to this picture').inputValue()));
-  }
-
   for (const width of [360, 390, 768, 1280, 1920]) {
     await page.setViewportSize({ width, height: 900 });
     for (const lang of ['en', 'ru']) {
@@ -229,7 +225,7 @@ try {
   assert.deepEqual(errors, [], 'no uncaught browser errors');
   console.log(`${engine}: network editor browser checks passed`);
 } finally {
-  await browser?.close();
+  await session?.close();
   if (server)
     await new Promise((resolve, reject) => server.httpServer.close((error) => (error ? reject(error) : resolve())));
 }

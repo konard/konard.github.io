@@ -4,10 +4,9 @@ import { chooseSelect } from './support/select.mjs';
 import assert from 'node:assert/strict';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { chromium, firefox, webkit } from 'playwright';
 import { preview } from 'vite';
 import { networkExampleUrls } from './network-example-urls.mjs';
-import { verifyWebpFallback } from './network-export-support.mjs';
+import { exportBrowser, verifyWebpFallback } from './network-export-support.mjs';
 
 const engine = process.env.ENGINE || 'chromium';
 const output = process.env.CAPTURE_DIR || 'docs/case-studies/issue-19/screenshots';
@@ -16,7 +15,7 @@ await mkdir(output, { recursive: true });
 await mkdir(resultDir, { recursive: true });
 const server = process.env.BASE ? null : await preview({ preview: { port: 4177, strictPort: true } });
 const base = process.env.BASE || 'http://localhost:4177';
-let browser;
+let session;
 const errors = [];
 const results = { engine, date: new Date().toISOString(), checks: [] };
 const passed = (name) => {
@@ -45,7 +44,8 @@ const change = async (page, key, value) => {
   }, value);
 };
 try {
-  browser = await { chromium, firefox, webkit }[engine].launch({ executablePath: process.env.BROWSER_PATH });
+  session = await exportBrowser(engine);
+  const { browser } = session;
   const context = await browser.newContext({
     viewport: { width: 1440, height: 1000 },
     reducedMotion: 'reduce',
@@ -162,10 +162,10 @@ try {
       passed('unsupported WebP encoder exposes PNG fallback');
       continue;
     }
-    const pending = page.waitForEvent('download');
-    await page.getByRole('button', { name: format, exact: true }).click();
-    const downloaded = await pending;
-    assert.equal(await downloaded.failure(), null);
+    const ext = format === 'JPEG' ? 'jpg' : format.toLowerCase();
+    const bytes = await session.download(page, format, `links-network-11.${ext}`);
+    assert(bytes.length > 0);
+    if (ext === 'webp') assert.equal(bytes.subarray(8, 12).toString(), 'WEBP');
   }
   passed('PNG/JPEG downloads and WebP download or explicit PNG fallback');
   await context.close();
@@ -215,6 +215,6 @@ try {
   results.errors = errors;
 } finally {
   await writeFile(join(resultDir, `${engine}-browser.json`), JSON.stringify(results, null, 2) + '\n');
-  await browser?.close();
+  await session?.close();
   if (server) await new Promise((resolve) => server.httpServer.close(resolve));
 }
