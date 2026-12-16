@@ -1,5 +1,7 @@
 import Select from '../components/Select';
-import { useEffect, useMemo } from 'react';
+import TargetEditor from '../cv/TargetEditor';
+import { useTargets } from '../cv/useTargets';
+import { useEffect } from 'react';
 import Layout from '../components/Layout';
 import CvDocument from '../cv/CvDocument';
 import { STYLES, STYLE_NAMES, buildCv, pdfPath } from '../cv/buildCv';
@@ -12,8 +14,8 @@ const TEXT = {
   kicker: { en: 'CV', ru: 'Резюме' },
   title: { en: 'Download CV', ru: 'Скачать резюме' },
   lead: {
-    en: 'A CV for one position, or the full record without a position. One column of plain text in one font, black on white in the PDF, readable by ATS; a CV for a position fits 2 pages, the compact one fits 1 page.',
-    ru: 'Резюме для одной должности или полный список опыта без должности. Одна колонка простого текста одним шрифтом, в PDF — чёрным по белому, читаемая ATS; резюме для должности занимает до 2 страниц, компактное — 1 страницу.',
+    en: 'Choose an experience profile or keep the full record. Standard position PDFs fit two pages, or one in compact style. Adding target titles and synonyms can change the page count.',
+    ru: 'Выберите профиль опыта или оставьте весь опыт. Стандартное резюме для должности занимает до двух страниц, компактное — одну. Добавление целевых должностей и синонимов может изменить число страниц.',
   },
   position: { en: 'Position', ru: 'Должность' },
   style: { en: 'Style', ru: 'Стиль' },
@@ -29,7 +31,8 @@ export default function CvPage() {
   const [styleParam, setStyle] = useQueryParam('style', 'classic');
   const role = positions.some((p) => p.id === roleParam) ? roleParam : 'all';
   const style = STYLES.includes(styleParam) ? styleParam : 'classic';
-  const cv = useMemo(() => buildCv({ role, style, lang }), [role, style, lang]);
+  const { config, update, failed } = useTargets(role, style, lang);
+  const cv = buildCv({ role, style, lang, config });
 
   useEffect(() => {
     // The browser uses the title as the file name of “Save as PDF”.
@@ -63,9 +66,11 @@ export default function CvPage() {
               ))}
             </Select>
           </label>
-          <a className="button button--primary" href={pdfPath({ role, style, lang })} download>
-            {t(TEXT.pdf)}
-          </a>
+          {!config.targets.length && (
+            <a className="button button--primary" href={pdfPath({ role, style, lang })} download>
+              {t(TEXT.pdf)}
+            </a>
+          )}
           <button className="button" type="button" onClick={() => window.print()}>
             {t(TEXT.print)}
           </button>
@@ -73,6 +78,8 @@ export default function CvPage() {
             {t(TEXT.experience)}
           </a>
         </form>
+        <TargetEditor key={role + style + lang} lang={lang} config={config} update={update} />
+        {failed && <p role="alert">{lang === 'ru' ? 'Не удалось сохранить настройки' : 'Could not save settings'}</p>}
       </header>
       <div className="cv-paper">
         <CvDocument cv={cv} />

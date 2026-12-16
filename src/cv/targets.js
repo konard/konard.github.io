@@ -22,7 +22,11 @@ export const catalog = groups(dictionary).map((group) => {
     fields(children.include_in_about)[1] !== 'false'
   )
     throw new Error('Invalid position dictionary');
-  return { ...seed, position, language, synonyms, seniority: ['Junior', 'Middle', 'Senior'] };
+  const title = { [language]: position, [language === 'en' ? 'ru' : 'en']: synonyms[0] };
+  const seniority = /Developer|Engineer|Administrator/.test(title.en)
+    ? ['Junior', 'Middle', 'Senior'].map((level) => level + ' ' + position)
+    : [];
+  return { ...seed, position, language, title, synonyms, seniority };
 });
 
 export function harvest(text) {
@@ -49,7 +53,10 @@ export function additions(position, entries, names, source, date) {
 
 export function aliases(rule, entries) {
   const saved = entries.filter((item) => item.position === rule.position);
-  return [...saved, ...additions(rule.position, saved, rule.synonyms, rule.source, rule.date)];
+  const defaults = additions(rule.position, [], rule.synonyms, rule.source, rule.date);
+  const rows = new Map(defaults.map((item) => [key(item.name), item]));
+  for (const item of saved) rows.set(key(item.name), item);
+  return [...rows.values()];
 }
 
 export function targetGroups(targets, entries) {
