@@ -77,7 +77,7 @@ export default function CvPage() {
           </a>
         </form>
         <TargetEditor key={role + style + lang} lang={lang} config={config} update={update} />
-        {failed && <p role="alert">{lang === 'ru' ? 'Не удалось сохранить настройки' : 'Could not save settings'}</p>}
+        {failed && <p role="alert">{localized('cvSaveError')[lang]}</p>}
       </header>
       <div className="cv-paper">
         <CvDocument cv={cv} />

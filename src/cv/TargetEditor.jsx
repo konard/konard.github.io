@@ -1,8 +1,9 @@
+import { localized } from '../i18n/localizer.js';
 import { useState } from 'react';
 import Select from '../components/Select';
 import { additions, aliases, catalog, clean, harvest } from './targets';
 
-function Synonyms({ rule, entries, update, ru }) {
+function Synonyms({ rule, entries, update, lang }) {
   const [name, setName] = useState('');
   const [source, setSource] = useState('');
   const [text, setText] = useState('');
@@ -14,9 +15,9 @@ function Synonyms({ rule, entries, update, ru }) {
     try {
       const next = add(harvest(text), clean(source));
       setPending(next);
-      setMessage(next.length ? '' : ru ? 'Нет новых названий' : 'No new names');
+      setMessage(next.length ? '' : localized('cvNoNewNames')[lang]);
     } catch {
-      setMessage(ru ? 'Проверьте формат title в .lino' : 'Check the .lino title format');
+      setMessage(localized('cvCheckTitles')[lang]);
     }
   }
   function edit(item, patch) {
@@ -44,7 +45,7 @@ function Synonyms({ rule, entries, update, ru }) {
               checked={item.verified}
               onChange={() => edit(item, { verified: !item.verified, included: false })}
             />
-            {item.verified ? (ru ? 'Проверено мной' : 'Verified by me') : ru ? 'Предложено' : 'Suggested'}
+            {item.verified ? localized('cvVerified')[lang] : localized('cvSuggested')[lang]}
           </label>
           <label>
             <input
@@ -53,7 +54,7 @@ function Synonyms({ rule, entries, update, ru }) {
               checked={item.included}
               onChange={() => edit(item, { included: !item.included })}
             />
-            {ru ? 'Включить' : 'Include'}
+            {localized('cvInclude')[lang]}
           </label>
         </div>
       ))}
@@ -65,19 +66,19 @@ function Synonyms({ rule, entries, update, ru }) {
             update({ entries: [...entries, ...next] });
             setName('');
             setMessage('');
-          } else setMessage(ru ? 'Укажите новый синоним должности' : 'Enter a new position synonym');
+          } else setMessage(localized('cvNewNameRequired')[lang]);
         }}
       >
         <label>
-          {ru ? 'Новый синоним' : 'New synonym'}{' '}
+          {localized('cvNewSynonym')[lang]}{' '}
           <input value={name} onChange={(event) => setName(event.target.value)} required />
         </label>
-        <button className="button">{ru ? 'Добавить' : 'Add'}</button>
+        <button className="button">{localized('cvAdd')[lang]}</button>
       </form>
       <details>
-        <summary>{ru ? 'Импорт из position-titles.lino' : 'Import from position-titles.lino'}</summary>
+        <summary>{localized('cvImport')[lang]}</summary>
         <label>
-          {ru ? 'Источник' : 'Source'}{' '}
+          {localized('cvSource')[lang]}{' '}
           <input
             value={source}
             placeholder="hh.ru"
@@ -97,7 +98,7 @@ function Synonyms({ rule, entries, update, ru }) {
           }}
         />
         <button className="button" disabled={!clean(source) || !text.trim()} onClick={review}>
-          {ru ? 'Проверить' : 'Review'}
+          {localized('cvReview')[lang]}
         </button>
         {pending.map((item) => (
           <div key={item.name}>
@@ -109,7 +110,7 @@ function Synonyms({ rule, entries, update, ru }) {
                 setPending(pending.filter((value) => value !== item));
               }}
             >
-              {ru ? 'Принять предложение' : 'Accept suggestion'} · {item.name}
+              {localized('cvAccept')[lang]} · {item.name}
             </button>
           </div>
         ))}
@@ -120,16 +121,15 @@ function Synonyms({ rule, entries, update, ru }) {
 }
 
 export default function TargetEditor({ lang, config, update }) {
-  const ru = lang === 'ru';
   const { targets, entries } = config;
   const rules = catalog.filter((rule) => rule.language === lang);
   return (
     <div className="cv-targets">
       <label>
-        {ru ? 'Целевая должность' : 'Target position'}
+        {localized('cvPosition')[lang]}
         <Select value="" onChange={(event) => update({ targets: [...targets, event.target.value] })}>
           <option value="" disabled>
-            {ru ? 'Добавить должность' : 'Add a target'}
+            {localized('cvAddPosition')[lang]}
           </option>
           {rules
             .filter((rule) => !targets.includes(rule.position))
@@ -142,24 +142,20 @@ export default function TargetEditor({ lang, config, update }) {
       </label>
       {targets.length > 0 && (
         <>
-          <p>
-            {ru
-              ? 'Первая должность станет заголовком. Отметьте только точные синонимы вашей работы. Сохраните результат через печать.'
-              : 'The first target becomes the headline. Verify only names that describe the same work. Use Print to save this version.'}
-          </p>
+          <p>{localized('cvInstructions')[lang]}</p>
           {targets.map((position) => (
             <div key={position}>
               <button
                 className="button"
                 onClick={() => update({ targets: targets.filter((name) => name !== position) })}
               >
-                {ru ? 'Убрать' : 'Remove'} · {position}
+                {localized('cvRemove')[lang]} · {position}
               </button>
               <Synonyms
                 rule={rules.find((rule) => rule.position === position)}
                 entries={entries}
                 update={update}
-                ru={ru}
+                lang={lang}
               />
             </div>
           ))}
@@ -169,7 +165,7 @@ export default function TargetEditor({ lang, config, update }) {
               checked={!!config.promptDesign}
               onChange={() => update({ promptDesign: !config.promptDesign })}
             />
-            {ru ? 'Навык «Промпт-дизайн»' : 'Prompt design skill'}
+            {localized('cvPromptDesign')[lang]}
           </label>
         </>
       )}

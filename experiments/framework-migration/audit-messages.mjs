@@ -7,10 +7,13 @@ import { readFile } from 'node:fs/promises';
 import { parse } from '@babel/parser';
 import catalogs from '../../src/i18n/catalogs.generated.js';
 
-const baseline = 'f169665';
+const baseline = '089eb44';
 const releaseBaseline = '2f32d20ad92a60fea0720d9dda5d89a2e7c5c977';
 const networkShare = 'src/pages/NetworkShare.jsx';
 const behavioral = new Set([
+  'src/cv/CvDocument.jsx',
+  'src/cv/TargetEditor.jsx',
+  'src/pages/CvPage.jsx',
   'src/components/Select.jsx',
   'src/components/ColorInput.jsx',
   // Number parsing now uses the upstream continuous clamp policy, verified by
