@@ -236,3 +236,63 @@
     border-radius: 0;
   }
 }
+
+.cv-targets {
+  margin: 1rem 0;
+  display: grid;
+  gap: 0.75rem;
+  overflow-wrap: anywhere;
+}
+.cv-targets > label,
+.cv-aliases form,
+.cv-alias {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+.cv-aliases {
+  min-width: 0;
+  margin: 0.5rem 0;
+  padding: 1rem;
+  border: 1px solid var(--border-strong);
+}
+.cv-aliases legend {
+  font-weight: bold;
+}
+.cv-alias {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.cv-alias span {
+  flex: 1 1 16rem;
+}
+.cv-alias small {
+  display: block;
+  color: var(--muted);
+}
+.cv-aliases form,
+.cv-aliases details {
+  margin-top: 0.75rem;
+}
+.cv-aliases summary {
+  cursor: pointer;
+}
+.cv-aliases input:not([type='checkbox']),
+.cv-aliases textarea {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  font: inherit;
+  max-width: 100%;
+  padding: 0.45rem;
+}
+.cv-aliases textarea {
+  display: block;
+  width: 100%;
+  margin: 0.5rem 0;
+}
+.cv__section--profile,
+.cv__strengths {
+  overflow-wrap: anywhere;
+}

@@ -1,3 +1,4 @@
+import { targetGroups } from './targets';
 // The CV as plain data (issue #11): one function turns the site data into the
 // texts of a CV for a position, a style and a language, so the /cv/ page, the
 // PDF script and the tests all print the same thing.
@@ -142,10 +143,20 @@ function registries(lang) {
  * The CV of a position (`role`, `all` or unknown = all experience) in a style
  * and a language. `asOf` fixes the date for the years of experience.
  */
-export function buildCv({ role = 'all', style = 'classic', lang = 'en', asOf = new Date() } = {}) {
-  const position = positionById(role);
-  const kind = STYLES.includes(style) ? style : 'classic';
+export function buildCv({ role = 'all', style = 'classic', lang = 'en', config, asOf = new Date() } = {}) {
   const t = (text) => tr(text, lang);
+  const position = positionById(role);
+  const targets = config ? targetGroups(config.targets, config.entries) : [];
+  const strengths = position.strengths.map((s) => ({ label: t(s.label), items: s.items }));
+  if (targets.length && config.promptDesign)
+    strengths.push({
+      label: t({ en: 'Additional skill', ru: 'Дополнительный навык' }),
+      items: [t({ en: 'Prompt design', ru: 'Промпт-дизайн' })],
+    });
+  const names = targets.flatMap((target) => target.names);
+  if (names.length)
+    strengths.push({ label: t({ en: 'Position keywords', ru: 'Ключевые слова должности' }), items: names });
+  const kind = STYLES.includes(style) ? style : 'classic';
   const ids = new Set(position.jobs);
   const jobs = experience
     .filter((e) => ids.has(e.id))
@@ -183,13 +194,14 @@ export function buildCv({ role = 'all', style = 'classic', lang = 'en', asOf = n
     role: position.id,
     tailored: position.id !== 'all',
     name: t(profile.name),
-    title: t(position.title),
+    title: targets[0]?.position ?? t(position.title),
+    targets,
     location: t(profile.cvLocation),
     contacts: cvContacts(lang),
     years: yearsText(asOf)[lang],
     labels: Object.fromEntries(Object.entries(LABELS).map(([key, text]) => [key, t(text)])),
     profile: t(position.profile),
-    strengths: position.strengths.map((s) => ({ label: t(s.label), items: s.items })),
+    strengths,
     jobs: shown,
     earlier,
     products: chosenProducts,
