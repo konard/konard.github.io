@@ -32,10 +32,21 @@ for (const sample of after) {
   const expected = new Uint32Array(first.data.buffer, first.data.byteOffset, total);
   const actual = new Uint32Array(second.data.buffer, second.data.byteOffset, total);
   let exact = 0;
-  for (let i = 0; i < total; i++) if (expected[i] === actual[i]) exact++;
+  let firstRow = first.height;
+  let lastRow = -1;
+  for (let i = 0; i < total; i++) {
+    if (expected[i] === actual[i]) {
+      exact++;
+    } else {
+      const row = Math.floor(i / first.width);
+      firstRow = Math.min(row, firstRow);
+      lastRow = row;
+    }
+  }
   results.push({
     id: sample.id,
     changedPixels: pixels,
+    changedRows: lastRow < 0 ? null : [firstRow, lastRow],
     percent: (100 * pixels) / total,
     exact,
     total,

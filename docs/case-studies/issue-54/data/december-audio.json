@@ -1,0 +1,162 @@
+{
+  "quartz": {
+    "peak": 0.0076,
+    "rmsDb": -70.5,
+    "tail": 0.67
+  },
+  "cobalt": {
+    "peak": 0.0161,
+    "rmsDb": -61.5,
+    "tail": 0.88
+  },
+  "comet": {
+    "peak": 0.0177,
+    "rmsDb": -58,
+    "tail": 0.97
+  },
+  "ion": {
+    "peak": 0.0058,
+    "rmsDb": -74.2,
+    "tail": 0.6
+  },
+  "halo": {
+    "peak": 0.0094,
+    "rmsDb": -65.3,
+    "tail": 0.79
+  },
+  "tide": {
+    "peak": 0.0135,
+    "rmsDb": -59.2,
+    "tail": 0.86
+  },
+  "mica": {
+    "peak": 0.022,
+    "rmsDb": -63.7,
+    "tail": 0.72
+  },
+  "nova": {
+    "peak": 0.034,
+    "rmsDb": -52.8,
+    "tail": 1.01
+  },
+  "zephyr": {
+    "peak": 0.0244,
+    "rmsDb": -58.5,
+    "tail": 0.87
+  },
+  "ember": {
+    "peak": 0.0149,
+    "rmsDb": -66.3,
+    "tail": 0.77
+  },
+  "prism": {
+    "peak": 0.0175,
+    "rmsDb": -52.3,
+    "tail": 1.03
+  },
+  "glacier": {
+    "peak": 0.0263,
+    "rmsDb": -53.1,
+    "tail": 0.88
+  },
+  "pulsar": {
+    "peak": 0.0333,
+    "rmsDb": -48.9,
+    "tail": 0.99
+  },
+  "orbit": {
+    "peak": 0.0176,
+    "rmsDb": -63.3,
+    "tail": 0.75
+  },
+  "vapor": {
+    "peak": 0.0162,
+    "rmsDb": -62.2,
+    "tail": 0.79
+  },
+  "cinder": {
+    "peak": 0.0161,
+    "rmsDb": -69.2,
+    "tail": 0.54
+  },
+  "tungsten": {
+    "peak": 0.0139,
+    "rmsDb": -57.6,
+    "tail": 0.89
+  },
+  "helix": {
+    "peak": 0.0216,
+    "rmsDb": -55.6,
+    "tail": 0.93
+  },
+  "drift": {
+    "peak": 0.0091,
+    "rmsDb": -63.1,
+    "tail": 0.79
+  },
+  "basalt": {
+    "peak": 0.0237,
+    "rmsDb": -56.8,
+    "tail": 0.94
+  },
+  "flint": {
+    "peak": 0.0202,
+    "rmsDb": -72.8,
+    "tail": 0.54
+  },
+  "opal": {
+    "peak": 0.0214,
+    "rmsDb": -51.2,
+    "tail": 0.95
+  },
+  "lumen": {
+    "peak": 0.0307,
+    "rmsDb": -49.9,
+    "tail": 1
+  },
+  "sonar": {
+    "peak": 0.016,
+    "rmsDb": -52.1,
+    "tail": 1.12
+  },
+  "vesper": {
+    "peak": 0.0269,
+    "rmsDb": -52.1,
+    "tail": 1.16
+  },
+  "relay": {
+    "peak": 0.0078,
+    "rmsDb": -74,
+    "tail": 0.55
+  },
+  "raindrop": {
+    "peak": 0.0114,
+    "rmsDb": -63.1,
+    "tail": 0.82
+  },
+  "link": {
+    "peak": 0.0197,
+    "rmsDb": -57.5,
+    "tail": 0.87
+  },
+  "glass": {
+    "peak": 0.0087,
+    "rmsDb": -64.1,
+    "tail": 0.72
+  },
+  "warp": {
+    "peak": 0.0133,
+    "rmsDb": -60.4,
+    "tail": 0.85
+  },
+  "byte": {
+    "peak": 0.0063,
+    "rmsDb": -69.3,
+    "tail": 0.63
+  },
+  "(all together ×4)": {
+    "peak": 0.3155,
+    "rmsDb": -31.6,
+    "tail": 1.35
+  }
+}

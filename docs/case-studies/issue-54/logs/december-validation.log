@@ -1,0 +1,61 @@
+49 files match the base syntax trees and bilingual text after accounting for chart sound attributes.
+NetworkShare, SocialEmbed and icons retain their localized message keys.
+ RUN  v5.1.2 /tmp/gh-issue-solver-1797453883432
+ Test Files  22 passed (22)
+      Tests  346 passed (346)
+   Duration  30.90s (tests 71%, environment 15%, setup 9%, import 4%, transform 1%)
+ RUN  v5.1.2 /tmp/gh-issue-solver-1797453883432
+ Test Files  3 passed (3)
+      Tests  23 passed (23)
+   Duration  2.40s (tests 42%, environment 27%, setup 17%, import 8%, transform 6%)
+chromium: gallery hover, focus and navigation passed
+chromium: notation editing and invalid input passed
+chromium: live preview and SVG styling passed
+chromium: overlap reduction and applied turns/gaps passed
+chromium: shared URL renders the same SVG in a fresh browser
+chromium: verified svg download (1294 bytes)
+chromium: verified png download (57894 bytes)
+chromium: verified jpg download (36577 bytes)
+chromium: verified lino download (27 bytes)
+chromium: verified webp download (24350 bytes)
+chromium: network editor browser checks passed
+firefox: gallery hover, focus and navigation passed
+firefox: notation editing and invalid input passed
+firefox: live preview and SVG styling passed
+firefox: overlap reduction and applied turns/gaps passed
+firefox: shared URL renders the same SVG in a fresh browser
+firefox: verified svg download (1294 bytes)
+firefox: verified png download (43778 bytes)
+firefox: verified jpg download (61414 bytes)
+firefox: verified lino download (27 bytes)
+firefox: verified webp download (24032 bytes)
+firefox: network editor browser checks passed
+firefox: self-loop leaving/entering angles, curvature and bend
+firefox: 120-event drag, repeated releases, history SecurityError and retry
+firefox: independent marker offsets and ring cuts survive URL round trip
+firefox: 17 links, seven distinct placements and large-notation reload
+firefox: both complete issue example URLs
+firefox: actual PNG clipboard write completed from a trusted click
+firefox: PNG/JPEG downloads and WebP download or explicit PNG fallback
+firefox: touch gesture debounce, 100-link mobile editor and no horizontal overflow
+Issue 39: chromium controls, corners, opacity, glass, embeds and mobile layouts passed.
+{"code":"2211","overlaps":"· overlaps 11.9 → 0.0","turns":"-91 91","gaps":null,"svgBytes":997,"solvedMs":644}
+{"code":"1221","overlaps":"· overlaps 2.7 → 0.0","turns":"0 0","gaps":"~ 0.14","svgBytes":1054,"solvedMs":468}
+{"code":"1210","overlaps":"· overlaps 0.0 → 0.0","turns":"0 0","gaps":null,"svgBytes":1054,"solvedMs":367}
+{"code":"2010","overlaps":"· overlaps 0.0 → 0.0","turns":"0 0","gaps":null,"svgBytes":1011,"solvedMs":366}
+{"code":"2011","overlaps":"· overlaps 3.4 → 0.0","turns":",9 -9","gaps":null,"svgBytes":1003,"solvedMs":379}
+{"code":"0210","overlaps":"· overlaps 0.0 → 0.0","turns":"0 0","gaps":null,"svgBytes":1008,"solvedMs":387}
+{"code":"2001","overlaps":"· overlaps 0.0 → 0.0","turns":"0 0","gaps":null,"svgBytes":1007,"solvedMs":355}
+{"code":"111212","overlaps":"· overlaps 18.3 → 0.0","turns":",,-26 0","gaps":",0.2,0.247","svgBytes":1397,"solvedMs":509}
+{
+  ext: 'png',
+  events: [ 'probe.png' ],
+  file: '<download-id>',
+  header: <Buffer 89 50 4e 47 0d 0a 1a 0a 00 00 00 0d>
+}
+{
+  ext: 'webp',
+  events: [],
+  file: 'probe.webp',
+  header: <Buffer 52 49 46 46 b8 00 00 00 57 45 42 50>
+}
