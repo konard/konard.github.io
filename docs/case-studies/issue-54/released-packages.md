@@ -1,5 +1,7 @@
 # November 20 published-package migration
 
+Historical snapshot. See the [December follow-up](december.md) for adoption of the six upstream releases, new evidence and outstanding contracts.
+
 [Issue 54](https://github.com/konard/konard.github.io/issues/54) and the [November 20 owner feedback](https://github.com/konard/konard.github.io/pull/55#issuecomment-7048299794) require a site-wide draft using the published framework, preservation of the experience, at least 90% exact visual agreement, and full upstream support for reusable UI. Issue 54 has no linked child issues. The [work plan](PLAN.md) tracks both the draft and the upstream requirement. The [earlier case study](README.md) preserves the first migration, regression investigations, and upstream requests.
 
 ## Requirements and evidence

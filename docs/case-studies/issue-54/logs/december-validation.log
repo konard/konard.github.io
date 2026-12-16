@@ -1,10 +1,10 @@
 49 files match the base syntax trees and bilingual text after accounting for chart sound attributes.
 NetworkShare, SocialEmbed and icons retain their localized message keys.
- RUN  v5.1.2 /tmp/gh-issue-solver-1797453883432
+ RUN  v5.1.2
  Test Files  22 passed (22)
       Tests  346 passed (346)
    Duration  30.90s (tests 71%, environment 15%, setup 9%, import 4%, transform 1%)
- RUN  v5.1.2 /tmp/gh-issue-solver-1797453883432
+ RUN  v5.1.2
  Test Files  3 passed (3)
       Tests  23 passed (23)
    Duration  2.40s (tests 42%, environment 27%, setup 17%, import 8%, transform 6%)

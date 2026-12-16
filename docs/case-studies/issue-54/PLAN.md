@@ -4,7 +4,28 @@ Objective: migrate the site's reusable UI to link-foundation/ui in PR #55,
 preserve every existing feature, compare rendering, report framework gaps with
 working adapters, and collect the research and verification here.
 
-## Requirements and verification
+## December 16 requirements and verification
+
+The [December audit](december.md) maps the issue, all three owner requests and the
+published framework releases to evidence. The sections below this checklist are
+dated records of previous runs.
+
+- [x] Review all issue and PR discussion, inline comments and reviews. Check for
+      linked children and compare the latest upstream changes with each gap.
+- [x] Merge the six new main commits. Preserve the CV target editor, page count
+      help, routing, print styles, default preferences and historical URLs.
+- [x] Check all direct dependencies against the registry, remove obsolete
+      workarounds and test the released controls, notation, sharing, navigation,
+      embeds, audio, materials, network editor and painted solver.
+- [x] Compare all routes in Chromium and Firefox against the new main. Check
+      the 90% floor for each capture and the delayed-font regression in EN/RU.
+- [x] Record reproduction steps, automated checks, browser evidence and
+      upstream reports 314–317 with working consumer adapters.
+- [ ] Replace the remaining compatibility implementations once the four
+      upstream contracts are available in a release. This is a separate
+      acceptance criterion even when the site and CI pass.
+
+## November 5 requirements and verification
 
 - [x] Read issue 54, comments, PR conversations, inline comments and reviews;
       inspect related upstream migration issue 66 and its dependencies.

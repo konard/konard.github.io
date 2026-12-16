@@ -1,13 +1,12 @@
 # Issue 54 — Link Foundation UI migration and parity study
 
 [Issue 54](https://github.com/konard/konard.github.io/issues/54) tracks the migration in
-[PR 55](https://github.com/konard/konard.github.io/pull/55). The November 20
-[published-package audit](released-packages.md) records the current requirements,
-implementation, screenshots and remaining upstream contracts. The site installs
-the framework from npm. It uses the published network configuration, edit,
-worker-transport, raster-encoding and embed-script APIs alongside the settings,
-control, localization, palette and inspector APIs adopted earlier. The
-full upstream support requirement remains open.
+[PR 55](https://github.com/konard/konard.github.io/pull/55). See the
+[December 16 migration audit](december.md) for the current package versions,
+requirements, visual comparison against main, Firefox investigation and
+outstanding upstream contracts. The [work plan](PLAN.md) tracks acceptance.
+The [November 20 published-package audit](released-packages.md) records
+the previous release and the six requests subsequently implemented upstream.
 
 ## November 5–9 research archive
 
