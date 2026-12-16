@@ -221,7 +221,7 @@ try {
       assert.equal(style.backgroundImage, 'none');
       assert.equal(style.backgroundColor, 'rgba(0, 0, 0, 0)');
       assert.equal(style.backdropFilter, 'none');
-      assert.equal(await page.locator('#liquid-refraction').count(), 0);
+      assert.equal(await page.locator('#ui-material-refraction').count(), 0);
     }
     for (const material of ['Frosted', 'Glossy', 'Liquid']) {
       await page.getByRole('button', { name: material, exact: true }).last().click();
@@ -239,7 +239,7 @@ try {
     assert.equal(opaque.backdropFilter, 'none');
     assert.equal(opaque.backgroundImage, 'none');
     assert.notEqual(opaque.backgroundColor, 'rgba(0, 0, 0, 0)');
-    assert.equal(await page.locator('#liquid-refraction').count(), 0);
+    assert.equal(await page.locator('#ui-material-refraction').count(), 0);
     await patch({ 'ui.transparency': 'auto', 'skin.name': 'glass', 'glass.level': 0.4 });
     await chooseSelect(skin, 'futuristic');
     await patch({ 'future.frame': 'corners', 'future.surface': 'gradient', 'future.opacity': 0.82 });

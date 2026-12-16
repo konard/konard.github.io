@@ -18,7 +18,6 @@ import '../App.media.css';
 import '../ui.css';
 import '../ui.borders.css';
 import '../skins.materials.css';
-import '../panels.css';
 import '../ui.samples.css';
 import { useEffect, useRef } from 'react';
 import { motto } from '../data/motto';
