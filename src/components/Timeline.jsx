@@ -56,7 +56,7 @@ export default function Timeline({ items, endYear }) {
 
   return (
     <div className="timeline">
-      <div className="chart timeline__chart" data-tooltip-root>
+      <div className="chart timeline__chart" data-tooltip-root data-sound-scan>
         <ul className="legend" aria-label={t(TEXT.legend)}>
           {Object.entries(TYPES).map(([type, label]) => (
             <li key={type}>

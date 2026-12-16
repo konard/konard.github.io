@@ -52,7 +52,7 @@ export default function EcosystemMap({ owners, avatarUrl }) {
   );
 
   return (
-    <div className="chart ecosystem" data-tooltip-root>
+    <div className="chart ecosystem" data-tooltip-root data-sound-scan>
       <svg
         className="ecosystem__svg"
         viewBox={`0 0 ${SIZE} ${SIZE}`}

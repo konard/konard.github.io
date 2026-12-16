@@ -13,7 +13,7 @@ import { createServer } from 'vite';
 const out = process.argv[2];
 const server = await createServer({ server: { port: 5199, strictPort: true }, logLevel: 'error' });
 await server.listen();
-const browser = await chromium.launch();
+const browser = await chromium.launch({ executablePath: process.env.BROWSER_PATH });
 const page = await browser.newPage();
 await page.goto('http://localhost:5199/');
 const results = await page.evaluate(async () => {

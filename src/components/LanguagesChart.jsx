@@ -50,7 +50,7 @@ export default function LanguagesChart({ languages, favorites }) {
   );
 
   return (
-    <div className="chart" data-tooltip-root>
+    <div className="chart" data-tooltip-root data-sound-scan>
       <p className="chart__caption">
         {t({
           en: `Repositories that use each of the ${number(languages.length)} ${plural(languages.length, 'en', OF_LANGUAGES)} GitHub detected in original public repositories (personal + organizations); a repository counts once for every language in it.`,

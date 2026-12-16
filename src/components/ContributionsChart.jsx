@@ -81,7 +81,7 @@ export default function ContributionsChart({ data: years }) {
   );
 
   return (
-    <div className="chart" data-tooltip-root>
+    <div className="chart" data-tooltip-root data-sound-scan>
       <div className="chart__toolbar">
         <p className="chart__caption">
           {t(localized('m0568b8856589'))} <strong>{number(peak.total)}</strong>{' '}
