@@ -6,7 +6,7 @@ import { localized } from '../i18n/localizer.js';
 // everywhere, take the colour of the text and are hidden from assistive
 // technology (the label next to them is read instead).
 //
-// Brand marks come from Simple Icons (CC0, https://simpleicons.org), interface
+// Brand marks come from Link Foundation UI and Simple Icons (CC0), interface
 // icons from Lucide (ISC, https://lucide.dev). Both are imported by name, so
 // only the icons used here end up in the bundle.
 import { siCodersrank, siNpm, siNuget, siRust } from 'simple-icons';

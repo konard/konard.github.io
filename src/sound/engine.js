@@ -70,7 +70,9 @@ export function createPlayer(options, { Audio = globalThis.AudioContext, random 
   const configure = (next) => player.configure(preferences(next));
   configure(options);
   return {
-    ...player,
+    play: player.play,
+    preview: player.preview,
+    dispose: player.dispose,
     get hoverGap() {
       return player.hoverGap;
     },
