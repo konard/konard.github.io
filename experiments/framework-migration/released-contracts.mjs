@@ -36,14 +36,24 @@ const { window } = new JSDOM('<div id="post"></div>');
 const post = window.document.getElementById('post');
 let ready = 0;
 let unavailable = 0;
-const cleanup = telegramProvider.render(post, {
+const rendering = telegramProvider.render(post, {
+  window,
+  signal: new window.AbortController().signal,
+  id: 'public_channel/42',
+  locale: 'en',
+  theme: 'dark',
   url: 'https://t.me/public_channel/42?embed=1',
   labels: { title: 'Telegram post' },
   ready: () => ready++,
   unavailable: () => unavailable++,
 });
 const iframe = post.querySelector('iframe');
-iframe.dispatchEvent(new window.Event('load'));
+const doc = iframe.contentDocument;
+const widget = doc.createElement('iframe');
+widget.style.height = '214px';
+doc.body.append(widget);
+doc.querySelector('script').dispatchEvent(new doc.defaultView.Event('load'));
+const cleanup = await rendering;
 const telegram = { height: iframe.style.height, ready, unavailable };
 cleanup();
 window.close();
