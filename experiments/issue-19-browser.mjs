@@ -45,7 +45,7 @@ const change = async (page, key, value) => {
   }, value);
 };
 try {
-  browser = await { chromium, firefox, webkit }[engine].launch();
+  browser = await { chromium, firefox, webkit }[engine].launch({ executablePath: process.env.BROWSER_PATH });
   const context = await browser.newContext({
     viewport: { width: 1440, height: 1000 },
     reducedMotion: 'reduce',
@@ -183,11 +183,18 @@ try {
   touch.setDefaultTimeout(15000);
   touch.on('pageerror', (error) => errors.push(error.message));
   await touch.goto(`${base}/network/?code=112212`);
-  await touch.locator('#style-targetAngle').dispatchEvent('touchstart');
+  // A real touch has an identifier shared by its start and end events.
+  const touchSlider = (type) =>
+    touch.locator('#style-targetAngle').evaluate((input, name) => {
+      const event = new Event(name, { bubbles: true });
+      Object.defineProperty(event, 'changedTouches', { value: [{ identifier: 1 }] });
+      input.dispatchEvent(event);
+    }, type);
+  await touchSlider('touchstart');
   await change(touch, 'targetAngle', 66);
   await touch.waitForTimeout(600);
   assert.equal(await touch.evaluate(() => window.__historyWrites.length), 0);
-  await touch.locator('#style-targetAngle').dispatchEvent('touchend');
+  await touchSlider('touchend');
   await touch.waitForURL((url) => url.searchParams.get('targetAngle') === '66');
   await touch
     .getByLabel('Links notation', { exact: true })

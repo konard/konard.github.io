@@ -23,7 +23,7 @@ it('suspends an already-due history callback before React commits a pointer pres
   const replace = vi.spyOn(window.history, 'replaceState');
   tick(390);
   act(() => {
-    screen.getByLabelText('Probe').dispatchEvent(new Event('pointerdown', { bubbles: true }));
+    screen.getByLabelText('Probe').dispatchEvent(new PointerEvent('pointerdown', { bubbles: true }));
     // A due task can run before React has committed the native listener's update.
     vi.advanceTimersByTime(20);
   });
@@ -80,7 +80,9 @@ it('defers held keyboard input until keyup and recovers from a history SecurityE
 it('captures a touch as soon as controls mount, before passive effects run', () => {
   function EarlyTouch() {
     useLayoutEffect(() => {
-      document.querySelector('#style-targetAngle').dispatchEvent(new Event('touchstart', { bubbles: true }));
+      document
+        .querySelector('#style-targetAngle')
+        .dispatchEvent(new TouchEvent('touchstart', { bubbles: true, changedTouches: [{ identifier: 7 }] }));
     }, []);
     return <NetworkPage />;
   }
@@ -89,7 +91,7 @@ it('captures a touch as soon as controls mount, before passive effects run', () 
   fireEvent.change(screen.getByLabelText('Entering angle'), { target: { value: 66 } });
   tick(1000);
   expect(replace).not.toHaveBeenCalled();
-  fireEvent.touchEnd(document);
+  fireEvent.touchEnd(document, { changedTouches: [{ identifier: 7 }] });
   tick();
   expect(window.location.search).toContain('targetAngle=66');
 });
@@ -108,4 +110,19 @@ it('does not release a pointer drag on an unrelated keyup or focus change', () =
   fireEvent.pointerCancel(document);
   tick();
   expect(window.location.search).toContain('targetAngle=66');
+});
+
+it('releases a held slider when a conditional field disappears before keyup', async () => {
+  function Probe({ visible }) {
+    useNetworkHistory('?code=11');
+    return visible ? <input type="range" aria-label="Probe" /> : null;
+  }
+  const { rerender } = render(<Probe visible />);
+  fireEvent.keyDown(screen.getByLabelText('Probe'), { key: 'ArrowRight' });
+  tick();
+  expect(window.location.search).toContain('1221');
+  rerender(<Probe visible={false} />);
+  await Promise.resolve();
+  tick();
+  expect(window.location.search).toBe('?code=11');
 });
