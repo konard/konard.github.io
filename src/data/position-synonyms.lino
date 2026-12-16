@@ -1,0 +1,526 @@
+position 'Software Engineer'
+  language en
+  include_in_about false
+  synonyms
+    'Разработчик'
+    'Developer'
+    'Программист'
+    'Инженер-программист'
+    'Software Developer'
+position 'Разработчик'
+  language ru
+  include_in_about false
+  synonyms
+    'Software Engineer'
+    'Developer'
+    'Программист'
+    'Инженер-программист'
+    'Software Developer'
+position 'Backend Developer'
+  language en
+  include_in_about false
+  synonyms
+    'Бэкенд-разработчик'
+    'Backend Engineer'
+    'Backend-разработчик'
+position 'Бэкенд-разработчик'
+  language ru
+  include_in_about false
+  synonyms
+    'Backend Developer'
+    'Backend Engineer'
+    'Backend-разработчик'
+position 'Frontend Developer'
+  language en
+  include_in_about false
+  synonyms
+    'Фронтенд-разработчик'
+    'Frontend Engineer'
+    'Frontend-разработчик'
+position 'Фронтенд-разработчик'
+  language ru
+  include_in_about false
+  synonyms
+    'Frontend Developer'
+    'Frontend Engineer'
+    'Frontend-разработчик'
+position 'Fullstack Developer'
+  language en
+  include_in_about false
+  synonyms
+    'Фулстек-разработчик'
+    'Full-stack Developer'
+    'Fullstack-разработчик'
+position 'Фулстек-разработчик'
+  language ru
+  include_in_about false
+  synonyms
+    'Fullstack Developer'
+    'Full-stack Developer'
+    'Fullstack-разработчик'
+position 'Mobile Developer'
+  language en
+  include_in_about false
+  synonyms
+    'Мобильный разработчик'
+    'Mobile Engineer'
+    'Разработчик мобильных приложений'
+position 'Мобильный разработчик'
+  language ru
+  include_in_about false
+  synonyms
+    'Mobile Developer'
+    'Mobile Engineer'
+    'Разработчик мобильных приложений'
+position 'Game Developer'
+  language en
+  include_in_about false
+  synonyms
+    'Разработчик игр'
+    'Gamedev Developer'
+    'Gamedev-разработчик'
+position 'Разработчик игр'
+  language ru
+  include_in_about false
+  synonyms
+    'Game Developer'
+    'Gamedev Developer'
+    'Gamedev-разработчик'
+position 'Software Architect'
+  language en
+  include_in_about false
+  synonyms
+    'Архитектор ПО'
+    'Архитектор программного обеспечения'
+position 'Архитектор ПО'
+  language ru
+  include_in_about false
+  synonyms
+    'Software Architect'
+    'Архитектор программного обеспечения'
+position 'DevOps Engineer'
+  language en
+  include_in_about false
+  synonyms
+    'DevOps-инженер'
+    'Infrastructure Engineer'
+    'Инженер инфраструктуры'
+    'Инженер по автоматизации CI/CD'
+    'Delivery Engineer'
+    'SRE'
+position 'DevOps-инженер'
+  language ru
+  include_in_about false
+  synonyms
+    'DevOps Engineer'
+    'Infrastructure Engineer'
+    'Инженер инфраструктуры'
+    'Инженер по автоматизации CI/CD'
+    'Delivery Engineer'
+    'SRE'
+position 'Infrastructure Engineer'
+  language en
+  include_in_about false
+  synonyms
+    'Инженер инфраструктуры'
+    'DevOps Engineer'
+    'DevOps-инженер'
+position 'Инженер инфраструктуры'
+  language ru
+  include_in_about false
+  synonyms
+    'Infrastructure Engineer'
+    'DevOps Engineer'
+    'DevOps-инженер'
+position 'CI/CD Engineer'
+  language en
+  include_in_about false
+  synonyms
+    'Инженер по автоматизации CI/CD'
+    'Delivery Engineer'
+position 'Инженер по автоматизации CI/CD'
+  language ru
+  include_in_about false
+  synonyms
+    'CI/CD Engineer'
+    'Delivery Engineer'
+position 'Delivery Engineer'
+  language en
+  include_in_about false
+  synonyms
+    'Инженер по доставке ПО'
+    'CI/CD Engineer'
+position 'Инженер по доставке ПО'
+  language ru
+  include_in_about false
+  synonyms
+    'Delivery Engineer'
+    'CI/CD Engineer'
+position 'Site Reliability Engineer'
+  language en
+  include_in_about false
+  synonyms
+    'Инженер по надёжности сервисов'
+    'SRE'
+position 'Инженер по надёжности сервисов'
+  language ru
+  include_in_about false
+  synonyms
+    'Site Reliability Engineer'
+    'SRE'
+position 'System Administrator'
+  language en
+  include_in_about false
+  synonyms
+    'Системный администратор'
+    'Sysadmin'
+    'Инженер ИТ-инфраструктуры'
+    'IT Infrastructure Engineer'
+    'Администратор серверов и сетей'
+    'Специалист по поддержке ИТ-инфраструктуры'
+    'Инженер по эксплуатации ИТ-систем'
+    'NOC'
+    'DBA'
+position 'Системный администратор'
+  language ru
+  include_in_about false
+  synonyms
+    'System Administrator'
+    'Sysadmin'
+    'Инженер ИТ-инфраструктуры'
+    'IT Infrastructure Engineer'
+    'Администратор серверов и сетей'
+    'Специалист по поддержке ИТ-инфраструктуры'
+    'Инженер по эксплуатации ИТ-систем'
+    'NOC'
+    'DBA'
+position 'IT Infrastructure Engineer'
+  language en
+  include_in_about false
+  synonyms
+    'Инженер ИТ-инфраструктуры'
+    'System Administrator'
+position 'Инженер ИТ-инфраструктуры'
+  language ru
+  include_in_about false
+  synonyms
+    'IT Infrastructure Engineer'
+    'System Administrator'
+position 'Server and Network Administrator'
+  language en
+  include_in_about false
+  synonyms
+    'Администратор серверов и сетей'
+    'Системный администратор'
+position 'Администратор серверов и сетей'
+  language ru
+  include_in_about false
+  synonyms
+    'Server and Network Administrator'
+    'Системный администратор'
+position 'IT Infrastructure Support Specialist'
+  language en
+  include_in_about false
+  synonyms
+    'Специалист по поддержке ИТ-инфраструктуры'
+    'IT Support Engineer'
+position 'Специалист по поддержке ИТ-инфраструктуры'
+  language ru
+  include_in_about false
+  synonyms
+    'IT Infrastructure Support Specialist'
+    'IT Support Engineer'
+position 'IT Operations Engineer'
+  language en
+  include_in_about false
+  synonyms
+    'Инженер по эксплуатации ИТ-систем'
+    'IT Ops Engineer'
+position 'Инженер по эксплуатации ИТ-систем'
+  language ru
+  include_in_about false
+  synonyms
+    'IT Operations Engineer'
+    'IT Ops Engineer'
+position 'Network Operations Center Engineer'
+  language en
+  include_in_about false
+  synonyms
+    'Инженер центра мониторинга сети'
+    'NOC'
+    'NOC Engineer'
+position 'Инженер центра мониторинга сети'
+  language ru
+  include_in_about false
+  synonyms
+    'Network Operations Center Engineer'
+    'NOC'
+    'NOC Engineer'
+position 'Database Administrator'
+  language en
+  include_in_about false
+  synonyms
+    'Администратор баз данных'
+    'DBA'
+position 'Администратор баз данных'
+  language ru
+  include_in_about false
+  synonyms
+    'Database Administrator'
+    'DBA'
+position 'Tech Lead'
+  language en
+  include_in_about false
+  synonyms
+    'Техлид'
+    'Technical Lead'
+    'Тимлид'
+    'Team Lead'
+    'Руководитель отдела разработки'
+    'Руководитель ИТ-проекта'
+    'Руководитель направления ИТ'
+    'CTO'
+    'Технический директор'
+    'CIO'
+    'Директор по информационным технологиям'
+position 'Техлид'
+  language ru
+  include_in_about false
+  synonyms
+    'Tech Lead'
+    'Technical Lead'
+    'Тимлид'
+    'Team Lead'
+    'Руководитель отдела разработки'
+    'Руководитель ИТ-проекта'
+    'Руководитель направления ИТ'
+    'CTO'
+    'Технический директор'
+    'CIO'
+    'Директор по информационным технологиям'
+position 'Team Lead'
+  language en
+  include_in_about false
+  synonyms
+    'Тимлид'
+    'Руководитель команды'
+    'Team Leader'
+position 'Тимлид'
+  language ru
+  include_in_about false
+  synonyms
+    'Team Lead'
+    'Руководитель команды'
+    'Team Leader'
+position 'Head of Development'
+  language en
+  include_in_about false
+  synonyms
+    'Руководитель отдела разработки'
+    'Development Manager'
+position 'Руководитель отдела разработки'
+  language ru
+  include_in_about false
+  synonyms
+    'Head of Development'
+    'Development Manager'
+position 'IT Project Manager'
+  language en
+  include_in_about false
+  synonyms
+    'Руководитель ИТ-проекта'
+    'Менеджер ИТ-проектов'
+position 'Руководитель ИТ-проекта'
+  language ru
+  include_in_about false
+  synonyms
+    'IT Project Manager'
+    'Менеджер ИТ-проектов'
+position 'Head of IT'
+  language en
+  include_in_about false
+  synonyms
+    'Руководитель направления ИТ'
+    'IT Director'
+position 'Руководитель направления ИТ'
+  language ru
+  include_in_about false
+  synonyms
+    'Head of IT'
+    'IT Director'
+position 'CTO'
+  language en
+  include_in_about false
+  synonyms
+    'Технический директор'
+    'Chief Technology Officer'
+position 'Технический директор'
+  language ru
+  include_in_about false
+  synonyms
+    'CTO'
+    'Chief Technology Officer'
+position 'CIO'
+  language en
+  include_in_about false
+  synonyms
+    'Директор по информационным технологиям'
+    'Chief Information Officer'
+position 'Директор по информационным технологиям'
+  language ru
+  include_in_about false
+  synonyms
+    'CIO'
+    'Chief Information Officer'
+position 'AI Engineer'
+  language en
+  include_in_about false
+  synonyms
+    'AI-инженер'
+    'ИИ-инженер'
+    'LLM-инженер'
+    'LLM Engineer'
+position 'AI-инженер'
+  language ru
+  include_in_about false
+  synonyms
+    'AI Engineer'
+    'ИИ-инженер'
+    'LLM-инженер'
+    'LLM Engineer'
+position 'LLM Engineer'
+  language en
+  include_in_about false
+  synonyms
+    'LLM-инженер'
+    'Large Language Model Engineer'
+position 'LLM-инженер'
+  language ru
+  include_in_about false
+  synonyms
+    'LLM Engineer'
+    'Large Language Model Engineer'
+position 'MLOps Engineer'
+  language en
+  include_in_about false
+  synonyms
+    'MLOps-инженер'
+    'Machine Learning Operations Engineer'
+position 'MLOps-инженер'
+  language ru
+  include_in_about false
+  synonyms
+    'MLOps Engineer'
+    'Machine Learning Operations Engineer'
+position 'Fine-tuning Engineer'
+  language en
+  include_in_about false
+  synonyms
+    'Fine-tuning инженер'
+    'Инженер по дообучению моделей'
+position 'Fine-tuning инженер'
+  language ru
+  include_in_about false
+  synonyms
+    'Fine-tuning Engineer'
+    'Инженер по дообучению моделей'
+position 'AI Agent Orchestrator'
+  language en
+  include_in_about false
+  synonyms
+    'Оркестратор ИИ-агентов'
+    'Оркестратор AI-агентов'
+position 'Оркестратор ИИ-агентов'
+  language ru
+  include_in_about false
+  synonyms
+    'AI Agent Orchestrator'
+    'Оркестратор AI-агентов'
+position 'AI Agent Engineer'
+  language en
+  include_in_about false
+  synonyms
+    'Инженер AI-агентов'
+    'Инженер ИИ-агентов'
+position 'Инженер AI-агентов'
+  language ru
+  include_in_about false
+  synonyms
+    'AI Agent Engineer'
+    'Инженер ИИ-агентов'
+position 'AI Implementation Specialist'
+  language en
+  include_in_about false
+  synonyms
+    'Специалист по внедрению ИИ'
+    'ИИ-фасилитатор'
+    'AI Facilitator'
+position 'Специалист по внедрению ИИ'
+  language ru
+  include_in_about false
+  synonyms
+    'AI Implementation Specialist'
+    'ИИ-фасилитатор'
+    'AI Facilitator'
+position 'Forward Deployed Engineer'
+  language en
+  include_in_about false
+  synonyms
+    'Инженер внедрения у заказчика'
+    'FDE'
+position 'Инженер внедрения у заказчика'
+  language ru
+  include_in_about false
+  synonyms
+    'Forward Deployed Engineer'
+    'FDE'
+position 'AI Trainer'
+  language en
+  include_in_about false
+  synonyms
+    'AI-тренер'
+    'Тренер ИИ'
+position 'AI-тренер'
+  language ru
+  include_in_about false
+  synonyms
+    'AI Trainer'
+    'Тренер ИИ'
+position 'AI Copywriter'
+  language en
+  include_in_about false
+  synonyms
+    'Нейрокопирайтер'
+    'AI-копирайтер'
+position 'Нейрокопирайтер'
+  language ru
+  include_in_about false
+  synonyms
+    'AI Copywriter'
+    'AI-копирайтер'
+position 'AI Business Process Architect'
+  language en
+  include_in_about false
+  synonyms
+    'AI-архитектор бизнес-процессов'
+    'ИИ-архитектор бизнес-процессов'
+position 'AI-архитектор бизнес-процессов'
+  language ru
+  include_in_about false
+  synonyms
+    'AI Business Process Architect'
+    'ИИ-архитектор бизнес-процессов'
+position 'Database Migration DBA'
+  language en
+  include_in_about false
+  synonyms
+    'DBA по миграции на отечественные СУБД'
+    'Postgres Pro Migration DBA'
+    'DBA по миграции на Postgres Pro'
+position 'DBA по миграции на отечественные СУБД'
+  language ru
+  include_in_about false
+  synonyms
+    'Database Migration DBA'
+    'Postgres Pro Migration DBA'
+    'DBA по миграции на Postgres Pro'

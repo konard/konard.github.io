@@ -1,0 +1,67 @@
+import { Parser } from 'links-notation';
+import dictionary from '../data/position-synonyms.lino?raw';
+
+export const clean = (text) => text.normalize('NFC').trim().replace(/\s+/gu, ' ');
+const key = (text) => clean(text).toLowerCase();
+const groups = (text) => new Parser().parseGroups(text);
+const fields = (group) => group.element.values.map(({ id }) => clean(id));
+
+// Keep metadata outside the shared dictionary. The automation parser rejects
+// extra fields. Each language rule lists its translation as the first alias.
+export const seed = { version: 1, source: 'konard/konard.github.io#56', date: '2026-12-16' };
+export const catalog = groups(dictionary).map((group) => {
+  const [tag, position] = fields(group);
+  const children = Object.fromEntries(group.children.map((child) => [fields(child)[0], child]));
+  const language = fields(children.language)[1];
+  const synonyms = children.synonyms.children.map((item) => fields(item)[0]);
+  if (
+    tag !== 'position' ||
+    !position ||
+    !['en', 'ru'].includes(language) ||
+    !synonyms.length ||
+    fields(children.include_in_about)[1] !== 'false'
+  )
+    throw new Error('Invalid position dictionary');
+  return { ...seed, position, language, synonyms, seniority: ['Junior', 'Middle', 'Senior'] };
+});
+
+export function harvest(text) {
+  const names = groups(text).map((group) => {
+    const [tag, title, ...extra] = fields(group);
+    if (tag !== 'title' || !title || extra.length || group.children.length) throw new Error('Invalid title');
+    return title;
+  });
+  if (!names.length) throw new Error('Empty harvest');
+  return names;
+}
+
+export function additions(position, entries, names, source, date) {
+  const seen = new Set([position, ...entries.map((entry) => entry.name), 'Prompt design', 'Промпт-дизайн'].map(key));
+  return names
+    .map(clean)
+    .filter((name) => {
+      if (!name || seen.has(key(name))) return false;
+      seen.add(key(name));
+      return true;
+    })
+    .map((name) => ({ position, name, source, date, verified: false, included: false }));
+}
+
+export function aliases(rule, entries) {
+  const saved = entries.filter((item) => item.position === rule.position);
+  return [...saved, ...additions(rule.position, saved, rule.synonyms, rule.source, rule.date)];
+}
+
+export function targetGroups(targets, entries) {
+  const seen = new Set(targets.map(key));
+  return targets.map((position) => ({
+    position,
+    names: entries
+      .filter((item) => {
+        if (item.position !== position || !item.verified || !item.included || seen.has(key(item.name))) return false;
+        seen.add(key(item.name));
+        return true;
+      })
+      .map((item) => item.name),
+  }));
+}
