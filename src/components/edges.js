@@ -21,11 +21,23 @@ export function centreCurrent(list) {
 /** Keeps the edges of the lists marked while they scroll and the window resizes; returns the cleanup. */
 export function watchEdges(lists) {
   const update = () => lists.forEach(markEdges);
-  update();
+  // Font loading and translations can change link widths without resizing
+  // the window. Recenter on layout changes only, never on a user's scroll.
+  const layout = () => {
+    lists.forEach(centreCurrent);
+    update();
+  };
+  layout();
+  const observer = typeof ResizeObserver === 'function' ? new ResizeObserver(layout) : null;
+  for (const list of lists) {
+    observer?.observe(list);
+    for (const item of list.children) observer?.observe(item);
+  }
   lists.forEach((list) => list.addEventListener('scroll', update, { passive: true }));
-  window.addEventListener('resize', update);
+  window.addEventListener('resize', layout);
   return () => {
+    observer?.disconnect();
     lists.forEach((list) => list.removeEventListener('scroll', update));
-    window.removeEventListener('resize', update);
+    window.removeEventListener('resize', layout);
   };
 }

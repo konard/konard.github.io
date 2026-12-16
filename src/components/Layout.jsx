@@ -22,7 +22,7 @@ import '../panels.css';
 import '../ui.samples.css';
 import { useEffect, useRef } from 'react';
 import { motto } from '../data/motto';
-import { centreCurrent, watchEdges } from './edges';
+import { watchEdges } from './edges';
 import { PAGES } from '../pages/pages';
 import { useLang } from '../i18n/prefs';
 import { useNotation } from '../links/notation';
@@ -53,7 +53,6 @@ export default function Layout({ page, sections = null, children, footer = null 
   // On a narrow screen the lists of pages and sections scroll sideways: show the current
   // page and fade the edges that have more links behind them.
   useEffect(() => {
-    if (pages.current) centreCurrent(pages.current);
     return watchEdges([pages.current, sectionList.current].filter(Boolean));
   }, [page, hasSections]);
   return (
