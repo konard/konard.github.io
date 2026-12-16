@@ -13,6 +13,7 @@ try {
     ['ru', 'DevOps-инженер', 'Также известна как'],
   ]) {
     await page.goto('http://localhost:3000/cv/?role=devops&lang=' + lang);
+    await page.locator('.cv-hero').screenshot({ path: '/tmp/default-' + lang + '.png' });
     await page.locator('.cv-targets [role=combobox]').click();
     await page.locator('[role=option][data-value="' + title + '"]').click();
     const row = page.locator('.cv-alias').filter({ hasText: 'SRE' });
