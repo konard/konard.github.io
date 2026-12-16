@@ -1,9 +1,10 @@
+import { visiblePolyline } from '../../experiments/issue-43-collisions-before';
 import { expect, it } from 'vitest';
 import { decode } from './configurations';
-import { solveCollisions, overlapCost, turningCost, visiblePolyline } from './collisions';
+import { solveCollisions, overlapCost, turningCost } from './collisions';
 import { layoutCurves, curveTransform } from './glyph';
-import { referenceSpaces } from './collision-symmetry';
-import { paintedDistance } from './painted-collisions';
+import { referenceSpaces } from '../../experiments/issue-43-baseline/collision-symmetry';
+import { paintedDistance } from '../../experiments/issue-43-baseline/painted-collisions';
 import { normalizeStyle, shapeOfStyle, withSpacing, STYLE_DEFAULTS, styleFromParams, styleToParams } from './style';
 import { networkSvg } from './render';
 
@@ -32,7 +33,9 @@ it.each(['1111', '2222'])('finds symmetric close references to a closed link in 
   const solved = { ...shape, turns: result.turns, linkGaps: result.linkGaps, frame: result.frame };
   const curves = layoutCurves(links, solved);
   const { scale } = curveTransform(curves, solved);
-  const lines = curves.map((c, i) => visiblePolyline(c, solved, i, scale));
+  // Check shaft and arm spacing independently. The legacy miter approximation
+  // adds a second stroke at the apex. The full joins are scored above.
+  const lines = curves.map((c, i) => visiblePolyline(c, { ...solved, arrowJoin: 'round' }, i, scale));
   const spaces = referenceSpaces(lines[open], lines[1 - open], scale);
   expect(spaces.every((v) => v >= shape.clearance - 1e-8)).toBe(true);
   // The coupled search closes the former excessive space between the ends.

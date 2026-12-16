@@ -3,10 +3,13 @@ import { mkdir, writeFile } from 'node:fs/promises';
 const server = await createServer({ server: { middlewareMode: true } });
 const phase = process.env.PHASE || 'after';
 try {
-  const { solveCollisions, overlapCost, visiblePolyline } = await server.ssrLoadModule('/src/links/collisions.js');
+  const { solveCollisions, overlapCost } = await server.ssrLoadModule('/src/links/collisions.js');
+  const { visiblePolyline } = await server.ssrLoadModule('/experiments/issue-43-collisions-before.js');
   const { layoutCurves, curveTransform } = await server.ssrLoadModule('/src/links/glyph.js');
   const referenceSpaces =
-    phase === 'before' ? null : (await server.ssrLoadModule('/src/links/collision-symmetry.js')).referenceSpaces;
+    phase === 'before'
+      ? null
+      : (await server.ssrLoadModule('/experiments/issue-43-baseline/collision-symmetry.js')).referenceSpaces;
   const { normalizeStyle, shapeOfStyle } = await server.ssrLoadModule('/src/links/style.js');
   const links = [
     [1, 1],

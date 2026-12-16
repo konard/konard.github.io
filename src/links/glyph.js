@@ -496,7 +496,7 @@ export function marker(kind, at, dir, size, angle) {
     outline = Array.from({ length: values.length / 2 }, (_, i) => values.slice(i * 2, i * 2 + 2));
     if (result.fill) outline.push(outline[0]);
   }
-  return { ...result, outline };
+  return { ...result, outline, at };
 }
 
 /** Shared placement for rendering and scoring, including curve-following offsets. */

@@ -17,7 +17,7 @@ const server = await preview({ preview: { port: 4195, strictPort: true } });
 const result = { engine, date: new Date().toISOString(), checks: [], errors: [] };
 let browser;
 try {
-  browser = await { chromium, firefox, webkit }[engine].launch();
+  browser = await { chromium, firefox, webkit }[engine].launch({ executablePath: process.env.BROWSER_PATH });
   result.version = browser.version();
   const page = await browser.newPage({ viewport: { width: 1440, height: 1100 }, reducedMotion: 'reduce' });
   page.setDefaultTimeout(15000);
@@ -27,8 +27,8 @@ try {
     localStorage.setItem('theme', 'dark');
     localStorage.setItem('settings', JSON.stringify({ 'motion.mode': 'off' }));
   });
-  const go = async (extra = '') => {
-    await page.goto(`http://localhost:4195/network/?code=003002&solve=true&lang=en&${extra}`);
+  const go = async (extra = '', code = '003002') => {
+    await page.goto(`http://localhost:4195/network/?code=${code}&solve=true&lang=en&${extra}`);
     await waitForNetwork(page);
   };
   const picture = async () => {
@@ -102,9 +102,11 @@ try {
   result.checks.push('Apply, share/reload and actual SVG download preserve the same continuous drawing');
 
   await go('solveMiddleRange=4');
+  assert.deepEqual(await moveCounts(), [1, 1, 1]);
+  await go('solveRange=0&solveGapRange=0&solveMiddleRange=15', '221331');
   assert((await moveCounts()).some((count) => count > 1));
   const optIn = await page.getByLabel('Link to this picture', { exact: true }).inputValue();
-  assert.equal(new URL(optIn).searchParams.get('solveMiddleRange'), '4');
+  assert.equal(new URL(optIn).searchParams.get('solveMiddleRange'), '15');
   const cut = await picture();
   await page.goto(optIn);
   assert.equal(await picture(), cut);

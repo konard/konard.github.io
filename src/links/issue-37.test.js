@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { overlapCost, solveCollisions, turningCost } from './collisions';
+import { collisionScore, overlapCost, solveCollisions, turningCost } from './collisions';
 import { decode } from './configurations';
 import { bezier, glyphCurves, paintedCurve, layoutCurves, layout } from './glyph';
 import { randomNetworks } from '../../experiments/issue-37-networks.mjs';
@@ -47,12 +47,12 @@ it('improves the four-link drawing at its original positions, widening turns onl
   // must never be worse than them.
   const small = solve(30);
   small.delta.flat().forEach((angle) => expect(Math.abs(angle)).toBeLessThanOrEqual(30));
-  expect(small.after - turningCost(small.turns)).toBeLessThan(14);
+  expect(collisionScore(links, { ...shape, ...small }).count).toBeLessThan(14);
   const result = solve(style.solveRange);
   expect(style.solveRange).toBe(180);
   expect(result.after).toBeLessThan(result.before);
   expect(result.after - turningCost(result.turns)).toBeLessThanOrEqual(small.after - turningCost(small.turns));
-  expect(result.after - turningCost(result.turns)).toBeLessThan(10);
+  expect(collisionScore(links, { ...shape, ...result }).count).toBeLessThan(10);
   expect(result.layout).toBeUndefined();
   result.delta.flat().forEach((angle) => expect(Math.abs(angle)).toBeLessThanOrEqual(180));
   expect(
@@ -63,9 +63,8 @@ it('improves the four-link drawing at its original positions, widening turns onl
 // Existing crossings and frozen closed-half marker clearances cannot always
 // vanish under the owner's stronger requirement to preserve the drawing.
 // Keep explicit regression ceilings; never turn those residuals into zero.
+// Use actual collision counts. The framework weights each crossing by severity.
 const FIXED_RESIDUAL = {
-  2012: 0.102,
-  '032113': 0.178,
   43434143: 7,
   33044224: 8,
   31324042: 3,
@@ -75,7 +74,7 @@ it.each(randomNetworks())('locally spaces discovered random network %s without c
   const shape = shapeOfStyle(normalizeStyle(), links);
   const snapshot = JSON.stringify(shape);
   const result = solveCollisions(links, shape, { adjustGaps: true });
-  expect(result.after - turningCost(result.turns)).toBeLessThanOrEqual(FIXED_RESIDUAL[code] ?? 1e-8);
+  expect(collisionScore(links, { ...shape, ...result }).count).toBeLessThanOrEqual(FIXED_RESIDUAL[code] ?? 0);
   expect(result.after).toBeLessThanOrEqual(result.before);
   expect(JSON.stringify(shape)).toBe(snapshot);
   const applied = normalizeStyle({

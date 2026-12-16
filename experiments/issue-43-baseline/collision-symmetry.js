@@ -1,8 +1,8 @@
 // Search both reference ends together. Independent descent can obtain zero
 // collisions by opening only one gap, then has no incentive to restore symmetry.
-import { layout, layoutCurves, linkCurve } from './glyph';
+import { layout, layoutCurves, linkCurve } from '../../src/links/glyph';
 import { GapScoreCache } from './collision-gap-cache';
-import { overlapCost } from './collisions';
+import { overlapCost } from '../issue-43-collisions-before';
 import { paintedDistance } from './painted-collisions';
 
 /** Painted spaces at the two reference ends and between them, in SVG units. */

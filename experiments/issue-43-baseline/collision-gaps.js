@@ -1,10 +1,10 @@
 // A second coordinate-descent stage: try modest gaps after turning the ends.
 // Score the exact visible curves and penalize extra cuts so the solver cannot
 // "solve" a diagram by erasing it. Manual gaps remain the starting point.
-import { overlapCost } from './collisions';
+import { overlapCost } from '../issue-43-collisions-before';
 import { GapScoreCache } from './collision-gap-cache';
-import { GAP_FIELDS } from './gaps';
-import { bezier, layout, layoutCurves, linkCurve, curveTransform } from './glyph';
+import { GAP_FIELDS } from '../../src/links/gaps';
+import { bezier, layout, layoutCurves, linkCurve, curveTransform } from '../../src/links/glyph';
 
 export function adjustCollisionGaps(links, base, result, { gapRange, middleRange, passes }) {
   gapRange = Math.min(1, Math.max(0, Number(gapRange) || 0));

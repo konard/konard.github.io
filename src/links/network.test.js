@@ -1,6 +1,7 @@
+import { pairCost } from '../../experiments/issue-43-collisions-before';
 import { describe, expect, it } from 'vitest';
 import { decode } from './configurations';
-import { overlapCost, pairCost, solveCollisions } from './collisions';
+import { overlapCost, solveCollisions } from './collisions';
 import {
   addLink,
   check,

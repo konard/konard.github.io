@@ -1,9 +1,9 @@
 // Changing one gap normally affects only that link's pair scores. A reference
 // gap can also change the fitted scale: then every existing image-unit middle
 // cut must be rescored. Keep that uncommon case exact as well.
-import { pairCost, visiblePolyline } from './collisions';
+import { pairCost, visiblePolyline } from '../issue-43-collisions-before';
 import { selfCost } from './painted-collisions';
-import { curveTransform } from './glyph';
+import { curveTransform } from '../../src/links/glyph';
 
 export class GapScoreCache {
   constructor(curves, shape) {
