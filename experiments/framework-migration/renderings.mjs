@@ -28,7 +28,7 @@ try {
   // Frozen before the migration, so these also exercise old saved looks.
   const looks = JSON.parse(await readFile('docs/case-studies/issue-54/data/presets-before.json', 'utf8'));
   if (Object.values(looks).some((look) => !look)) throw new Error('Missing baseline preset');
-  browser = await { chromium, firefox, webkit }[engine].launch();
+  browser = await { chromium, firefox, webkit }[engine].launch({ executablePath: process.env.BROWSER_PATH });
   for (const [preset, look] of Object.entries(looks)) {
     for (const theme of ['dark', 'light']) {
       for (const [size, viewport] of [

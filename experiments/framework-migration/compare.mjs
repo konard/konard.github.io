@@ -8,6 +8,7 @@ import pixelmatch from 'pixelmatch';
 const engine = process.env.ENGINE || 'chromium';
 const root = process.env.CAPTURES || '/tmp/issue54-renderings/release';
 const directory = 'docs/case-studies/issue-54/data';
+const series = process.env.SERIES || 'release';
 const screenshots = 'docs/case-studies/issue-54/screenshots';
 const before = JSON.parse(await readFile(`${root}/baseline/${engine}.json`, 'utf8'));
 const after = JSON.parse(await readFile(`${root}/after/${engine}.json`, 'utf8'));
@@ -47,8 +48,8 @@ for (const sample of after) {
     (sample.id === 'chromium-default-dark-desktop-settings' || sample.id === 'chromium-default-dark-mobile-network')
   ) {
     const name = sample.id.split('-').slice(-2).join('-');
-    await writeFile(`${screenshots}/release-before-${name}.png`, await readFile(`${root}/baseline/${sample.id}.png`));
-    await writeFile(`${screenshots}/release-after-${name}.png`, await readFile(`${root}/after/${sample.id}.png`));
+    await writeFile(`${screenshots}/${series}-before-${name}.png`, await readFile(`${root}/baseline/${sample.id}.png`));
+    await writeFile(`${screenshots}/${series}-after-${name}.png`, await readFile(`${root}/after/${sample.id}.png`));
   }
 }
 const exactMatches = results.filter((sample) => sample.exact === sample.total).length;
@@ -58,17 +59,17 @@ const exactPercent =
 const leastExact = results.reduce((least, sample) => (sample.exactPercent < least.exactPercent ? sample : least));
 if (leastExact.exactPercent < 99.5) {
   await writeFile(
-    `${screenshots}/release-before-${engine}-largest-change.png`,
+    `${screenshots}/${series}-before-${engine}-largest-change.png`,
     await readFile(`${root}/baseline/${leastExact.id}.png`),
   );
   await writeFile(
-    `${screenshots}/release-after-${engine}-largest-change.png`,
+    `${screenshots}/${series}-after-${engine}-largest-change.png`,
     await readFile(`${root}/after/${leastExact.id}.png`),
   );
 }
 const summary = { engine, samples: results.length, exactMatches, exactPercent, leastExact };
 await writeFile(
-  `${directory}/release-${engine}-comparison.json`,
+  `${directory}/${series}-${engine}-comparison.json`,
   JSON.stringify({ threshold: 0.1, includeAntiAlias: false, summary, samples: results }, null, 2) + '\n',
 );
 console.log(JSON.stringify(summary));

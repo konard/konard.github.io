@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { chromium, firefox, webkit } from 'playwright';
 import { preview } from 'vite';
+import { checkNavigation } from './navigation-fonts.mjs';
 
 const engine = process.env.ENGINE || 'chromium';
 const directory = process.env.CAPTURE_DIR || 'browser-results/screenshots/migration';
@@ -15,7 +16,11 @@ const errors = [];
 await mkdir(directory, { recursive: true });
 let browser;
 try {
-  browser = await { chromium, firefox, webkit }[engine].launch();
+  browser = await { chromium, firefox, webkit }[engine].launch({ executablePath: process.env.BROWSER_PATH });
+  if (engine === 'chromium') {
+    await checkNavigation(browser, base, directory);
+    results.push('Mobile navigation centers the current link after font loading and language changes');
+  }
   const context = await browser.newContext({
     viewport: { width: 1280, height: 800 },
     reducedMotion: 'reduce',
