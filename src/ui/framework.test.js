@@ -14,6 +14,11 @@ it('keeps every one of the 608 field defaults and validation rules', () => {
   expect(DEFAULTS).toEqual(Object.fromEntries(Object.entries(rules).map(([key, rule]) => [key, rule.d])));
 });
 
+it('explains the effect of target titles on CV page count in both languages', () => {
+  expect(catalogs.en.mff6b58c555d8).toContain('Adding target titles and synonyms can change the page count');
+  expect(catalogs.ru.mff6b58c555d8).toContain('Добавление целевых должностей и синонимов может изменить число страниц');
+});
+
 it('ships matching framework catalogs and reproducible generated data', () => {
   const compiled = readCatalogs(['en', 'ru'].map((lang) => read(`src/i18n/catalogs/${lang}.lino`)).join('\n'));
   expect(compiled).toEqual(catalogs);
