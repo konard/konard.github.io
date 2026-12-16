@@ -56,6 +56,7 @@ To reproduce the original defect, open `/research/?lang=en` at 390px, hold web f
 
 ## CI investigation
 
+- The registry published `links-notation@0.34.0` during validation. The CV target editor now uses it for the bilingual position dictionary and imported job titles. The lockfile keeps `lino-objects-codec@1.3.2` on its declared `^0.33.0` parser range. All 16 focused tests for CV targets and stored notation passed together. A fresh `npm outdated --include=dev --json` returned `{}` and `npm audit` found zero vulnerabilities.
 - [49905374786](https://github.com/konard/konard.github.io/actions/runs/49905374786) lines 340–342 show the Docker registry rejecting the actionlint pull. The workflow now checks the pinned release archive's SHA-256. Lines 6232–6234 show Prettier rejecting the generated catalog. The generator now formats its output.
 - [49906546516](https://github.com/konard/konard.github.io/actions/runs/49906546516) lines 11747 and 11783 and [49908430520](https://github.com/konard/konard.github.io/actions/runs/49908430520) lines 13200 and 13236 show the Firefox download event timeout in both browser scripts. In a blank page Firefox 162 wrote a complete WebP directly, while PNG emitted the Playwright event. [Minimal probe](../../../experiments/framework-migration/firefox-downloads.mjs) and [logged signatures](logs/december-validation.log).
 - Both suites verify the downloaded file in an isolated directory. The native fallback is limited to Firefox WebP and checks the requested filename and RIFF length. The editor suite also checks the signature, decoded dimensions and transparency. WebP is last because Playwright can leave that navigation pending. Browsers without a WebP encoder still exercise the explicit PNG suggestion, consistent with [canvas encoding behavior](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toBlob).
@@ -79,6 +80,7 @@ node experiments/framework-migration/star-layers.mjs
 node experiments/framework-migration/firefox-downloads.mjs
 npx vitest run --maxWorkers=1 src/links src/sound src/components/Sound src/ui
 npx vitest run --maxWorkers=1 src/lino-47.test.js src/pages/network.test.jsx src/skins.frames.test.jsx src/pages/network-21.test.jsx src/settings/settings.test.js
+npx vitest run --maxWorkers=1 src/cv/targets.test.jsx src/lino-47.test.js
 BASE=http://127.0.0.1:4173 npm run test:ui:migration
 for engine in chromium firefox; do
   ENGINE="$engine" BASE=http://127.0.0.1:4174 PHASE=baseline node experiments/framework-migration/renderings.mjs

@@ -66,3 +66,7 @@ After fixes, including settings and light/dark theme checks
  Test Files  5 passed (5)
       Tests  54 passed (54)
    Duration  6.28s (tests 57%, environment 17%, setup 11%, transform 8%, import 7%)
+links-notation 0.34.0 for CV targets and 0.33.0 for lino-objects-codec
+ Test Files  2 passed (2)
+      Tests  16 passed (16)
+   Duration  1.75s (tests 27%, environment 24%, transform 22%, setup 16%, import 11%)
