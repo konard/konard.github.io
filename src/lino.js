@@ -19,13 +19,7 @@
 //               rain.on false
 // Both keep numbers, booleans and strings apart ('45' stays a string).
 // What was saved or copied as JSON before still loads.
-import { decode, encode, formatIndented, parseIndented, setDebugEnabled } from 'lino-objects-codec';
-
-// lino-objects-codec 0.9.4 reads `process.env.LINO_CODEC_DEBUG` without a guard
-// on every parse, which throws "process is not defined" in a browser; turning
-// its tracing off from code skips that read. Upstream:
-// https://github.com/link-foundation/lino-objects-codec/issues/79
-setDebugEnabled(false);
+import { decode, encode, formatIndented, parseIndented } from 'lino-objects-codec';
 
 /** A flat object as indented Links Notation under the root `id`. */
 export const toIndented = (id, obj) => formatIndented({ id, obj });
