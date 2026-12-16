@@ -141,7 +141,7 @@ describe('custom frames: corner tiles (issue #15)', () => {
     const section = showCorners();
     fireEvent.click(within(section).getByRole('tab', { name: 'Bottom right' }));
     const svg = within(section).getByRole('radio', { name: 'Square' }).querySelector('svg');
-    expect(svg.style.transform).toBe('scale(-1, -1)');
+    expect(svg).toHaveStyle({ transform: 'scale(-1, -1)' });
     // The bottom right corner is a cut by default, so the line tiles show a cut with a diagonal.
     const bright = within(section).getByRole('radio', { name: 'Bright line' });
     expect(bright.querySelector('.corner-tile__accent').getAttribute('points')).toBe('5,15 15,5');
