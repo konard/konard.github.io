@@ -61,7 +61,7 @@ export const linoData = () => ({
   name: 'lino-data',
   transform(code, id) {
     // Framework schemas use their own dialect and Vite's ?url/?raw handling.
-    if (id.includes('/node_modules/') || id.endsWith('?raw') || !/\.lino(?:$|\?)/.test(id)) return null;
+    if (!/\.lino(?:$|\?)/.test(id) || id.includes('/node_modules/') || /[?&](?:url|raw)(?:&|$)/.test(id)) return null;
     const { value } = readNotation(code);
     const names = isObject(value) ? Object.keys(value).filter(isName) : [];
     return {
