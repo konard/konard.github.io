@@ -59,6 +59,8 @@ jobs:
     concurrency:
       group: check-${{ github.workflow }}-${{ github.ref }}-lint-workflows
       cancel-in-progress: true
+    needs: prepare
+    if: needs.prepare.outputs.code == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
 
@@ -79,6 +81,7 @@ jobs:
       group: check-${{ github.workflow }}-${{ github.ref }}-checks
       cancel-in-progress: true
     needs: prepare
+    if: needs.prepare.outputs.code == 'true' || needs.prepare.outputs.docs == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
 
@@ -398,6 +401,7 @@ jobs:
       group: check-${{ github.workflow }}-${{ github.ref }}-tooling
       cancel-in-progress: true
     needs: prepare
+    if: needs.prepare.outputs.code == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -484,6 +488,7 @@ jobs:
       group: check-${{ github.workflow }}-${{ github.ref }}-codeql-${{ matrix.language }}
       cancel-in-progress: true
     needs: prepare
+    if: needs.prepare.outputs.code == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     permissions:

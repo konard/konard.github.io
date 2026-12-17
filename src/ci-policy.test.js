@@ -1,3 +1,6 @@
+import { readFileSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import * as yaml from 'js-yaml';
 import { classifyChanges, checksForEvent } from '../scripts/ci-changes.mjs';
 import { pipelineFailures, supersededJobs, headSha } from '../scripts/check-pipeline-status.mjs';
 import { pagesReady } from '../scripts/check-pages.mjs';
@@ -117,4 +120,32 @@ test('Pages preflight requires a real Actions site', () => {
   expect(pagesReady({ build_type: 'workflow', html_url: 'https://example.test' })).toBe(true);
   for (const data of [null, {}, { build_type: 'legacy', html_url: 'https://example.test' }, { build_type: 'workflow' }])
     expect(pagesReady(data)).toBe(false);
+});
+
+test('housekeeping-only changes skip expensive jobs and pass the required gate (issue #59)', () => {
+  expect(classifyChanges(['.gitkeep', 'assets/.gitkeep'])).toEqual({ code: false, docs: false });
+  const workflow = yaml.load(readFileSync('.github/workflows/github-pages.yml', 'utf8'));
+  for (const job of ['lint-workflows', 'tooling', 'codeql', 'network-browsers', 'test']) {
+    expect(workflow.jobs[job].if).toBe("needs.prepare.outputs.code == 'true'");
+    expect([workflow.jobs[job].needs].flat()).toContain('prepare');
+  }
+  expect(workflow.jobs.checks.if).toBe("needs.prepare.outputs.code == 'true' || needs.prepare.outputs.docs == 'true'");
+  const needs = Object.fromEntries(
+    Object.keys(workflow.jobs)
+      .filter((id) => id !== 'pipeline-status')
+      .map((id) => [id, { result: id === 'prepare' ? 'success' : 'skipped' }]),
+  );
+  const run = (values) =>
+    spawnSync(process.execPath, ['scripts/check-pipeline-status.mjs'], {
+      encoding: 'utf8',
+      env: {
+        ...process.env,
+        CODE_CHANGED: 'false',
+        DOCS_CHANGED: 'false',
+        SHOULD_DEPLOY: 'false',
+        NEEDS_JSON: JSON.stringify(values),
+      },
+    });
+  expect(run(needs).status).toBe(0);
+  expect(run({ ...needs, checks: { result: 'failure' } }).status).toBe(1);
 });

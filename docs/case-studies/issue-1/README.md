@@ -50,7 +50,7 @@ The raw data is turned into the site's data by these scripts:
 |---|---|
 | Identity | Konstantin Diachenko (Константин Дьяченко, also spelled Dyachenko); handles `konard` and `drakonard`. GitHub account since 2012. Writing code since 2000, professionally since 2006. |
 | Companies | ArtBridge (2006–07), AsgardRo (2007–08), AlpOnline (2008–09), Pegas (2009–11), Termika (2013–14), ELAR (2014), Abracar / ShakeApp (2020–22), Kaiten (2024–present). |
-| Founded / led | LinksPlatform (2015–present), Deep.Foundation (co-founder and CTO, 2020–2024), Link.Foundation (2024–present), Link.Assistant (2025–present). |
+| Owned / co-founded | LinksPlatform (2015–present), Deep.Foundation (co-founder and CTO, 2020–2024), Link.Foundation (2024–present), Link.Assistant (2025–present). |
 | GitHub | 1,460 public repositories (672 original non-fork repositories across the personal account and the 4 organizations), about 945 stars on the original repositories, about 132K contributions (2012–2026), 21 primary languages. |
 | Packages | npm: 213 packages, about 204K downloads per month. crates.io: 34 crates, about 549K downloads. NuGet (LinksPlatform): 58 packages, about 1.9M downloads. |
 | Community | Stack Overflow: 3,134 reputation, 38 silver and 28 bronze badges, since 2011. 4 Habr articles on the Links Theory and Deep.Foundation (2023–2026). A YouTube channel. CodersRank top 1%. |

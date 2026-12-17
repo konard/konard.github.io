@@ -28,8 +28,8 @@ export const profile = {
       ru: 'Я {passion} open-source. Я {love} Rust, JavaScript, C#, C++ и Python.',
     },
     {
-      en: `Writing code since 2000, professionally since 2006 (${YEARS.en} of professional experience). Tech Lead at Evirma. Founder of LinksPlatform, Link.Foundation and Link.Assistant; co-founder and former CTO of Deep.Foundation; co-author of the Links Theory.`,
-      ru: `Пишу код с 2000 года, профессионально — с 2006 года (${YEARS.ru} профессионального опыта). Tech Lead в Evirma. Основатель LinksPlatform, Link.Foundation и Link.Assistant; сооснователь и бывший CTO Deep.Foundation; соавтор теории связей.`,
+      en: `Writing code since 2000, professionally since 2006 (${YEARS.en} of professional experience). Tech Lead at Evirma. Owner of LinksPlatform, Link.Foundation and Link.Assistant; co-founder and former CTO of Deep.Foundation; co-author of the Links Theory.`,
+      ru: `Пишу код с 2000 года, профессионально — с 2006 года (${YEARS.ru} профессионального опыта). Tech Lead в Evirma. Владелец LinksPlatform, Link.Foundation и Link.Assistant; сооснователь и бывший CTO Deep.Foundation; соавтор теории связей.`,
     },
   ],
   location: { en: 'Planet Earth · remote', ru: 'Планета Земля · удалённо' },
