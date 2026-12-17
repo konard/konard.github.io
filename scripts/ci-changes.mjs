@@ -3,7 +3,7 @@ import { appendFileSync, readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
 export function classifyChanges(files, force = false) {
-  const code = force || files.some((file) => !/^(docs\/|dev\/)|\.md$|^\.gitkeep$/.test(file));
+  const code = force || files.some((file) => !/^(docs\/|dev\/)|\.md$|(^|\/)\.gitkeep$/.test(file));
   return { code, docs: force || files.some((file) => /\.md$|\.html$|^docs\//.test(file)) };
 }
 
