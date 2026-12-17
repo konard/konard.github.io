@@ -1,5 +1,6 @@
 // Acceptance tests of issue #11 for the career data: every job is complete,
 // every text has both languages and every position points to existing data.
+import { readFileSync } from 'node:fs';
 import { TOPICS, experience, experienceMonths, experienceYears, missingFields, yearsText } from './experience';
 import { positions, practices, products } from './positions';
 import { achievements, education, featuredProjects, languages, profile, skillGroups } from './profile';
@@ -176,4 +177,27 @@ describe('every text has English and Russian (issue #11)', () => {
     expect(education.map((e) => e.id)).toEqual(expect.arrayContaining(['mephi', 'mirea', 'digital-office']));
     expect(education.find((e) => e.id === 'digital-office').detail.ru).toMatch(/1С:Документооборот/);
   });
+});
+
+describe('project ownership and branding (issue #59)', () => {
+  test.each(['linksplatform', 'link-foundation', 'link-assistant'])('%s uses Owner in both languages', (id) => {
+    expect(job(id).role).toEqual({ en: 'Owner', ru: 'Владелец' });
+  });
+
+  test('the biography and CV profiles describe ownership and preserve Deep.Foundation co-founder', () => {
+    const texts = [profile.bio, ...positions.map((p) => p.profile)];
+    const content = JSON.stringify(texts);
+    expect(content).not.toMatch(/Founder of LinksPlatform|Основатель LinksPlatform/);
+    expect(content).toContain('Owner of LinksPlatform, Link.Foundation and Link.Assistant');
+    expect(content).toContain('Владелец LinksPlatform, Link.Foundation и Link.Assistant');
+    expect(job('deep-foundation').role).toEqual({ en: 'Co-founder, CTO', ru: 'Сооснователь, CTO' });
+    expect(job('link-foundation').title).toEqual({ en: 'Link.Foundation', ru: 'Link.Foundation' });
+    expect(job('link-assistant').title).toEqual({ en: 'Link.Assistant', ru: 'Link.Assistant' });
+  });
+});
+
+test('home metadata uses ownership and canonical organization branding (issue #59)', () => {
+  const html = readFileSync('index.html', 'utf8');
+  expect(html).toContain('owner of LinksPlatform, Link.Foundation and Link.Assistant');
+  expect(html).not.toContain('founder of LinksPlatform');
 });

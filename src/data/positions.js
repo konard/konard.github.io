@@ -322,8 +322,8 @@ export const positions = [
       ru: 'Выберите должность, чтобы увидеть только нужные для неё места работы, примеры репозиториев и навыки.',
     },
     profile: {
-      en: `Software architect and tech lead with ${YEARS.en} of professional experience (coding since 2000). Builds products end to end, from data models and backends to web and mobile apps, and leads teams that develop them with AI agents. Founder of LinksPlatform, Link.Foundation and Link.Assistant, co-founder and former CTO of Deep.Foundation, co-author of the Links Theory.`,
-      ru: `Архитектор ПО и технический лидер с профессиональным опытом ${YEARS.ru} (программирую с 2000 года). Создаю продукты целиком — от моделей данных и бэкенда до веб- и мобильных приложений — и руковожу командами, которые разрабатывают их с помощью ИИ-агентов. Основатель LinksPlatform, Link.Foundation и Link.Assistant, сооснователь и бывший CTO Deep.Foundation, соавтор теории связей.`,
+      en: `Software architect and tech lead with ${YEARS.en} of professional experience (coding since 2000). Builds products end to end, from data models and backends to web and mobile apps, and leads teams that develop them with AI agents. Owner of LinksPlatform, Link.Foundation and Link.Assistant, co-founder and former CTO of Deep.Foundation, co-author of the Links Theory.`,
+      ru: `Архитектор ПО и технический лидер с профессиональным опытом ${YEARS.ru} (программирую с 2000 года). Создаю продукты целиком — от моделей данных и бэкенда до веб- и мобильных приложений — и руковожу командами, которые разрабатывают их с помощью ИИ-агентов. Владелец LinksPlatform, Link.Foundation и Link.Assistant, сооснователь и бывший CTO Deep.Foundation, соавтор теории связей.`,
     },
     jobs: experience.map((job) => job.id),
     topics: ['lead', 'architecture', 'ai', 'backend', 'frontend', 'devops', 'data', 'trading', 'research'],
@@ -403,8 +403,8 @@ export const positions = [
       ru: 'Создание организаций, руководство распределёнными командами и планами развития.',
     },
     profile: {
-      en: `Founder of LinksPlatform, Link.Foundation and Link.Assistant, co-founder and former CTO of Deep.Foundation. Led international open-source teams and a team of 5 senior developers at Kaiten; now Tech Lead at Evirma, introducing AI-driven development. ${YEARS.en} of professional experience.`,
-      ru: `Основатель LinksPlatform, Link.Foundation и Link.Assistant, сооснователь и бывший CTO Deep.Foundation. Руководил международными open-source-командами и группой из 5 senior-разработчиков в Kaiten; сейчас Tech Lead в Evirma, внедряю разработку с ИИ. Профессиональный опыт — ${YEARS.ru}.`,
+      en: `Owner of LinksPlatform, Link.Foundation and Link.Assistant, co-founder and former CTO of Deep.Foundation. Led international open-source teams and a team of 5 senior developers at Kaiten; now Tech Lead at Evirma, introducing AI-driven development. ${YEARS.en} of professional experience.`,
+      ru: `Владелец LinksPlatform, Link.Foundation и Link.Assistant, сооснователь и бывший CTO Deep.Foundation. Руководил международными open-source-командами и группой из 5 senior-разработчиков в Kaiten; сейчас Tech Lead в Evirma, внедряю разработку с ИИ. Профессиональный опыт — ${YEARS.ru}.`,
     },
     jobs: jobsWithRole('lead'),
     topics: ['lead', 'architecture', 'product', 'ai'],
