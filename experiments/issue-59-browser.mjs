@@ -21,7 +21,7 @@ try {
     await page.screenshot({
       animations: 'disabled',
       timeout: 15000,
-      path: `docs/screenshots/issue-59/${process.env.BEFORE ? 'before' : 'after'}-${lang}.png`,
+      path: `docs/case-studies/issue-59/screenshots/${process.env.BEFORE ? 'before' : 'after'}-${lang}.png`,
     });
   }
 } finally {
