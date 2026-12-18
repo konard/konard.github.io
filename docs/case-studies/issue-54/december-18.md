@@ -42,6 +42,16 @@ An initial unguarded check of the merged sources found 298 mismatches among 12,8
 
 The [0.9.1 raw provider measurements](data/dec18-network-091.jsonl) match the first eleven cases within 3e−14. The last six show the differences in report 330. The [expanded integration check](data/dec18-curves-091.json) compares all control points **and** the start, middle and end directions within 1e−8. It covers every one- and two-link input for small-graph profiles, plus deterministic samples spread over the full code range for larger graphs. It caps force layouts at five inputs per size. Of 24,885 cases, 19,284 ran through the provider and 5,601 through the compatibility path. The count of exclusions includes conservative guards. Applying this same adapter to 0.9.0 produced 5,390 mismatches. The released 0.9.1 produced zero. All 32 geometry tests passed, including repeated spaces and every placement option. Playwright MCP returned equal SVGs for the two URLs. The [browser test](../../../experiments/framework-migration/smoke.mjs) also requires a different result for `order=1+2`.
 
+## Testing the proposed APIs
+
+The [isolated check](../../../experiments/framework-migration/proposed-contracts.mjs) exercised the JavaScript changes of [327 at c20e0e8](https://github.com/link-foundation/ui/pull/327), [328 at ceb61a8](https://github.com/link-foundation/ui/pull/328) and [329 at f9dbb67](https://github.com/link-foundation/ui/pull/329) in a temporary copy of the packages. To repeat it, provide the absolute path of a UI packages directory containing those changes and installed dependencies in `UI_PACKAGES`, then run `node experiments/framework-migration/proposed-contracts.mjs`. The experiment loads the candidate sources independently of the lockfile.
+
+- Both 869-entry catalogs parsed identically and all 1,738 lookups agreed with the site's runtime.
+- A 10px sprite drawn with horizontal scales of 1 and 2.5 had left offsets of −5 and −12.5. The proposed scale is a multiplier, so the existing trail extension must be added to 1.
+- The compact preview followed edits across a collapse and reopen. Leaving the stacked viewport removed it and returned keyboard focus to the original. The tab helper wrapped focus and left Tab alone. Search resolved `stars3.count` and `corner.buttonTlSize` by key and translated label in both languages.
+
+These checks establish candidate behavior only. Production uses registry releases.
+
 ## Editor checks and research
 
 At 390 × 844 open `/network/?code=112212&lang=en` and scroll to Line width. On main the bottom of the preview was over 7,000 pixels above the viewport. The compact copy appears after the figure leaves view, uses the export SVG as an image to avoid duplicate IDs, and disappears when the two-column layout returns. The test changes the slider, verifies the decoded preview changed, checks visibility in portrait and landscape, then collapses and reopens it.
