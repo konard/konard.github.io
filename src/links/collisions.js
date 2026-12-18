@@ -21,13 +21,6 @@ export function solveCollisions(links, shape = {}, options = {}) {
   const cache = frameCache(links, base);
   const initial = paintedFrame(links, base, cache);
   const step = Math.max(1, options.step ?? 1);
-  // github.com/link-foundation/ui/issues/314: range endpoints and mirrored
-  // angles can be off-grid. Score and persist the same whole steps.
-  const snap = (pair, i) =>
-    pair.map((angle, k) => {
-      const start = base.turns[i]?.[k] ?? 0;
-      return start + Math.trunc((angle - start) / step) * step;
-    });
   const input = {
     ...base,
     frame: initial.transform,
@@ -47,7 +40,7 @@ export function solveCollisions(links, shape = {}, options = {}) {
       pairs,
       {
         ...base,
-        turns: pairs.map((_, i) => snap(candidate.links[i + 1]?.turns ?? [0, 0], i)),
+        turns: pairs.map((_, i) => candidate.links[i + 1]?.turns ?? [0, 0]),
         linkGaps: pairs.map((_, i) => candidate.links[i + 1]?.gaps ?? [null, null, null, null]),
         frame: initial.transform.join(' '),
       },
@@ -55,8 +48,6 @@ export function solveCollisions(links, shape = {}, options = {}) {
     );
   const result = solve(links, input, { geometry, gapPrecision: 3 });
   result.frame = initial.transform.join(' ');
-  result.turns = result.turns.map(snap);
-  result.delta = result.turns.map((pair, i) => pair.map((angle, k) => angle - (base.turns[i]?.[k] ?? 0)));
   result.before = overlapCost(links, base);
   result.after = overlapCost(links, { ...base, ...result });
   if (options.debug)

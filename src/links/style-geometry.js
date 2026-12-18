@@ -227,20 +227,20 @@ export function geometryAvailable(key, style, links) {
   const other = (ref, i) => ref !== 0 && ref !== i + 1;
   const any = (predicate) => links.some(predicate);
   switch (key) {
-    case 'angles':
     case 'tension':
       return any(([s, t]) => s || t);
-    case 'sourceAngle':
     case 'startGap':
       return any(([s]) => s !== 0);
-    case 'targetAngle':
     case 'endGap':
       return any(([, t]) => t !== 0);
+    case 'angles':
+    case 'sourceAngle':
+    case 'targetAngle':
     case 'lens':
     case 'free':
     case 'loop':
     case 'loopBend':
-      return networkOptionAvailable(schema.get(key), links, style);
+      return networkOptionAvailable(schema.get(key), links, { ...style, geometryProfile: defaults.geometryProfile });
     case 'bendMode':
     case 'bulge':
       return any(([s, t], i) => !(other(s, i) && other(t, i)));

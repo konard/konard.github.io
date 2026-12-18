@@ -74,3 +74,11 @@ it('never returns off-step endpoint or mirrored turns when the range is smaller 
   expect(result.delta.flat()).toEqual([0, 0, 0, 0]);
   expect(result.after).toBe(result.before);
 });
+
+it('keeps mirrored candidates on the grid relative to each starting turn', () => {
+  const { result } = solve('22 11', { turns: '4 8, -9 3', solveRange: 30, solveStep: 13, solveGaps: false });
+  for (const delta of result.delta.flat()) {
+    expect(Math.abs(delta) % 13).toBe(0);
+    expect(Math.abs(delta)).toBeLessThanOrEqual(26);
+  }
+});

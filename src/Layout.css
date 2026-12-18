@@ -45,21 +45,22 @@
   opacity: calc(0.25 * var(--nebula-level, 0.5));
 }
 
+/* Keep the saved intensity and theme above the shared canvas defaults. */
 .cosmos__stars {
-  opacity: var(--stars-level, 1);
+  opacity: var(--stars-level, 1) !important;
 }
 
 .cosmos__beams {
   opacity: calc(0.8 * var(--beams-level, 1));
 }
 
-:root[data-theme='light'] .cosmos__stars,
-:root[data-theme='light'] .cosmos__beams {
+:root[data-theme='light'] .cosmos__stars {
   filter: invert(1) hue-rotate(180deg);
-  opacity: calc(0.45 * var(--stars-level, 1));
+  opacity: calc(0.45 * var(--stars-level, 1)) !important;
 }
 
 :root[data-theme='light'] .cosmos__beams {
+  filter: invert(1) hue-rotate(180deg);
   opacity: calc(0.45 * var(--beams-level, 1));
 }
 

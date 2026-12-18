@@ -12,9 +12,10 @@ import { drawShape, LAYER, MAX_STARS, seeded, starsFor, startStars, turnHue } fr
 
 /** A 2D context that accepts every call and records some of them. */
 const recorder = () => {
-  const calls = { images: 0, ops: new Set(), shadows: [], paths: 0 };
+  const calls = { clears: 0, images: 0, ops: new Set(), shadows: [], paths: 0 };
   const ctx = new Proxy(
     {
+      clearRect: () => calls.clears++,
       drawImage: () => calls.images++,
       beginPath: () => calls.paths++,
       createRadialGradient: () => ({ addColorStop() {} }),
@@ -34,6 +35,9 @@ const recorder = () => {
 };
 const canvasOf = (ctx, width = 1920, height = 1080) => ({
   getContext: () => ctx,
+  style: {},
+  setAttribute() {},
+  getBoundingClientRect: () => ({ width, height }),
   clientWidth: width,
   clientHeight: height,
 });
@@ -103,6 +107,10 @@ describe('star layers (issue #15)', () => {
     expect(calls.images).toBe(100);
     expect(calls.ops.has('screen')).toBe(true);
     expect(made).toHaveLength(1);
+    stop.update({ layers: [layers[0], { ...layers[1], on: true }] });
+    expect(calls.clears).toBe(2);
+    expect(calls.images).toBe(500);
+    expect(made).toHaveLength(2);
     stop();
   });
 
