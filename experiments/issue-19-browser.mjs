@@ -9,6 +9,7 @@ import { networkExampleUrls } from './network-example-urls.mjs';
 import { exportBrowser, verifyWebpFallback } from './network-export-support.mjs';
 
 const engine = process.env.ENGINE || 'chromium';
+const slowHistory = process.env.SLOW_HISTORY === '1';
 const output = process.env.CAPTURE_DIR || 'docs/case-studies/issue-19/screenshots';
 const resultDir = process.env.RESULT_DIR || 'docs/case-studies/issue-19/data';
 await mkdir(output, { recursive: true });
@@ -55,6 +56,23 @@ try {
   const page = await context.newPage();
   page.setDefaultTimeout(15000);
   page.on('pageerror', (error) => errors.push(error.message));
+  // Reproduce a late setup write between clearing the counter and pressing
+  // the slider. Leave the actual gesture and all later debounces unchanged.
+  if (slowHistory) {
+    await page.addInitScript(() => {
+      if (window.location.search !== '?code=1122') return;
+      const timer = window.setTimeout.bind(window);
+      let setup = true;
+      window.setTimeout = (fn, delay, ...args) => timer(fn, setup && delay === 400 ? 750 : delay, ...args);
+      window.addEventListener(
+        'pointerdown',
+        () => {
+          setup = false;
+        },
+        { capture: true, once: true },
+      );
+    });
+  }
   await page.goto(`${base}/network/?code=1122`);
   await page.locator('.network__preview svg').waitFor();
   await shot(page, 'after-loops');
@@ -70,17 +88,21 @@ try {
   }
   passed('self-loop leaving/entering angles, curvature and bend');
 
-  await page.waitForTimeout(500);
+  // Wait for the final self-loop edit to commit before measuring the drag.
+  // A busy browser can run its debounce after a fixed wait, just before
+  // Playwright dispatches pointerdown, counting a write from the wrong edit.
+  await page.waitForURL((url) => url.searchParams.get('bulge') === '65');
   await page.evaluate(() => {
     window.__historyWrites = [];
   });
   const slider = page.locator('#style-targetAngle');
+  if (slowHistory) await page.waitForTimeout(420); // Simulate a delayed Playwright command.
   await slider.dispatchEvent('pointerdown');
   for (let i = 1; i <= 120; i++) {
     await change(page, 'targetAngle', i % 80);
   }
   await page.waitForTimeout(600);
-  assert.equal(await page.evaluate(() => window.__historyWrites.length), 0, 'no URL writes during a held slider');
+  assert.deepEqual(await page.evaluate(() => window.__historyWrites), [], 'no URL writes during a held slider');
   await slider.dispatchEvent('pointerup');
   await page.waitForTimeout(100);
   await slider.dispatchEvent('pointerdown');
@@ -92,7 +114,8 @@ try {
     window.__rejectHistory = true;
   });
   await change(page, 'targetAngle', 68);
-  await page.waitForTimeout(500);
+  // Confirm the injected SecurityError occurred before allowing the retry.
+  await page.waitForFunction(() => window.__historyWrites.length > 1);
   assert.equal(await page.locator('.network__preview svg').count(), 1, 'history failure must leave editor alive');
   await shot(page, 'after-history-error');
   await page.evaluate(() => {
@@ -193,7 +216,7 @@ try {
   await touchSlider('touchstart');
   await change(touch, 'targetAngle', 66);
   await touch.waitForTimeout(600);
-  assert.equal(await touch.evaluate(() => window.__historyWrites.length), 0);
+  assert.deepEqual(await touch.evaluate(() => window.__historyWrites), [], 'no URL writes during a held touch');
   await touchSlider('touchend');
   await touch.waitForURL((url) => url.searchParams.get('targetAngle') === '66');
   await touch

@@ -61,6 +61,14 @@ The largest remaining Firefox change was in the mobile Art navigation strip, row
 
 The local Firefox 159 binary timed out waiting for the Motion select on the PR and the footer on unchanged main when launched by Playwright 1.66.1, which expects Firefox revision 1589. Pairing installed revision 1572 with its matching cached Playwright 1.65.2 for both sides restored rendering without changing the app or test timeouts. CI uses the locked Playwright and its own matching browsers. The local headless Chromium captures logged a WebGL driver readback performance warning on both builds. npm also reported that the local script policy gives precedence to the project's `allowScripts` field. Neither environmental warning called for weakening project checks.
 
+## CI history measurement
+
+The [macOS WebKit editor job](https://github.com/konard/konard.github.io/actions/runs/50312635705/job/155195199905) at `0083bda` counted one history write during a drag. The full run log at lines 13528–13542 points to `experiments/issue-19-browser.mjs:83`. Line 14231 records the consequent skipped test job. The two superseded runs explicitly identify cancellation by a newer commit at lines 13717–13718 of [50310234931](https://github.com/konard/konard.github.io/actions/runs/50310234931) and 12860–12861 of [50311933180](https://github.com/konard/konard.github.io/actions/runs/50311933180).
+
+The failed assertion logged only a count. The local reproduction traced the URL and the pointer state. Delaying the 400ms setup debounce to 750ms and dispatching pointerdown 420ms after clearing the counter reproduced the same failure. The write contained `sourceAngle=55&targetAngle=65&tension=0.7&bulge=65` and preceded pointerdown. The test had assumed 500ms was sufficient to flush the previous edit. It now waits for `bulge=65` in the URL, then measures all 120 slider changes and the hold period. On failure it prints the actual writes. The retry check also waits for the injected failed write before releasing the quota. The debounce and all test timeouts are unchanged in ordinary runs.
+
+Use `SLOW_HISTORY=1` with the command below to repeat the delayed case. Replacing the first URL wait with the old 500ms sleep demonstrates the previous false positive. The [history unit tests](../../../src/pages/network-history.test.jsx) separately cover callbacks due at press time, held inputs, release coalescing and retry.
+
 ## Reproduction
 
 Build both checkouts with their respective lockfiles and serve main on port 4174 and this branch on 4173. Use a matching installed browser for each Playwright release. The MCP capture script uses an installed `playwright-mcp` executable.
@@ -68,6 +76,7 @@ Build both checkouts with their respective lockfiles and serve main on port 4174
 ```sh
 npm outdated --include=dev --json
 npm audit --json
+SLOW_HISTORY=1 CAPTURE_DIR=browser-results/screenshots/issue19 RESULT_DIR=browser-results/data/issue19 npm run test:network:issue19
 node experiments/framework-migration/audit-messages.mjs
 node experiments/framework-migration/network-contracts.mjs
 node experiments/framework-migration/check-curves.mjs
