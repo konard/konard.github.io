@@ -38,6 +38,10 @@ At 390 × 844 open `/network/?code=112212&lang=en` and scroll to Line width. On 
 
 On `/settings/`, type `stars3.count` and press Enter. The third layer opens and the slider receives focus. Left and Right wrap, Home and End reach the extremes. In the background preview, the hidden settings become inert and Escape returns focus to the opener. The checks include Russian at 320px and editing at 390, 640, 768 and 1280px.
 
+A separate check of the actual search position found that sticky previews obscured two labels in landscape. At 640 × 320 on `1ea9650`, searching for `corner.buttonTlSize` placed Size at y=152 behind a sample ending at y=202. Line width landed at y=163 behind a preview ending at y=191. The initial test manually centered the slider, masking the defect. The new assertion checks both label and control immediately after Enter, before any manual scrolling. It failed on the old build. Reserving scroll space on the whole row moved the labels to y=224 and y=228 in Chromium. A short screen also limits the height of the corner sample and allows it to scroll. Chromium, Firefox and WebKit passed the updated checks.
+
+[Network before](screenshots/landscape-network-before.png) · [Network after](screenshots/landscape-network-after.png) · [Settings before](screenshots/landscape-settings-before.png) · [Settings after](screenshots/landscape-settings-after.png)
+
 - The [WAI-ARIA tabs pattern](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/) describes a single tab stop with directional movement. Automatic selection fits the already-loaded local controls.
 - [WCAG guidance on obscured focus](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html) identifies sticky content as a risk. Scroll margins and a collapsible preview keep space for the active row. A second full-height preview would cover controls in landscape.
 - [WCAG target sizing](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html) describes 24 CSS pixels with exceptions. The new search input and preview action have a 44px minimum at the default font size. Touch sliders and tabs use at least 40px, checkboxes approximately 25px and reset buttons 36px. These focused checks do not certify every device or WCAG criterion.
@@ -71,6 +75,7 @@ node experiments/framework-migration/star-layers.mjs
 node_modules/.bin/vitest run --maxWorkers=1 src/links/editor-geometry.test.js src/links/solver-43.test.js src/ui src/visuals/layers.test.jsx src/pages/settings.test.jsx
 BASE=http://127.0.0.1:4174 PHASE=before node experiments/framework-migration/editor-review.mjs
 BASE=http://127.0.0.1:4173 PHASE=after node experiments/framework-migration/editor-review.mjs
+BASE=http://127.0.0.1:4173 PHASE=landscape-after node experiments/framework-migration/editor-review.mjs
 for engine in chromium firefox; do
   ENGINE="$engine" BASE=http://127.0.0.1:4173 npm run test:ui:migration
   ENGINE="$engine" BASE=http://127.0.0.1:4174 PHASE=baseline node experiments/framework-migration/renderings.mjs

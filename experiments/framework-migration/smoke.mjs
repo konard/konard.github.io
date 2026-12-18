@@ -122,6 +122,24 @@ try {
   results.push('Framework catalogs resolve English and Russian through the existing language switch');
 
   await fits();
+  // Check the actual search landing position before Playwright scrolls a
+  // control on our behalf. A sticky preview can hide just the row label.
+  async function checkLandscape(term, selector, preview) {
+    await page.setViewportSize({ width: 640, height: 320 });
+    await find.fill(term);
+    await find.press('Enter');
+    const control = page.locator(selector + ':focus');
+    await control.waitFor();
+    await page.locator(preview).waitFor();
+    await page.evaluate(() => document.fonts.ready);
+    const label = await control.evaluate((node) => node.labels[0].getBoundingClientRect().top);
+    const box = await control.boundingBox();
+    const dock = await page.locator(preview).boundingBox();
+    assert.ok(label >= dock.y + dock.height, term + ' label under preview: ' + label + ' < ' + (dock.y + dock.height));
+    assert.ok(box.y + box.height <= 320, term + ' control below viewport');
+  }
+  await checkLandscape('corner.buttonTlSize', '#setting-corner-buttonTlSize', '.level-preview');
+  await page.setViewportSize({ width: 320, height: 640 });
   await find.fill('stars3.count');
   await find.press('Enter');
   await page.locator('#setting-stars3-count:focus').waitFor();
@@ -163,6 +181,8 @@ try {
     'Official parser accepts indented and historical notation, rejects malformed nested records; mobile layout fits',
   );
 
+  await checkLandscape('Line width', '#style-strokeWidth', '.network__live');
+  await page.setViewportSize({ width: 390, height: 844 });
   await find.fill('Line width');
   await find.press('Enter');
   const width = page.locator('#style-strokeWidth:focus');

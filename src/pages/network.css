@@ -448,7 +448,7 @@
     min-height: 2.75rem;
     color: var(--accent);
   }
-  .network__panels :is(input, textarea, button, section) {
+  .network__panels :is(input, textarea, button, section, .setting) {
     scroll-margin-top: calc(5rem + var(--preview-height));
   }
 }

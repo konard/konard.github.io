@@ -34,8 +34,34 @@ try {
   const code = `async page=>{
     await page.context().clearPermissions();
     await page.route('**/*',route=>new URL(route.request().url()).origin==='${base}'?route.continue():route.abort());
-    await page.setViewportSize({width:390,height:844});
     await page.emulateMedia({reducedMotion:'reduce',colorScheme:'dark'});
+    if ('${phase}'.startsWith('landscape-')) {
+      const results=[];
+      for(const [route,term,control,preview] of [
+        ['network','Line width','#style-strokeWidth','.network__live'],
+        ['settings','corner.buttonTlSize','#setting-corner-buttonTlSize','.level-preview'],
+      ]) {
+        await page.goto('${base}/'+route+'/?code=112212&lang=en');
+        const search=page.locator('.editor-find input');
+        await search.waitFor();
+        await page.evaluate(()=>document.fonts.ready);
+        for (const [width,height] of [[640,320],[568,320],[800,360],[320,568],[768,1024]]) {
+          await page.setViewportSize({width,height});
+          await search.fill(term);
+          await search.press('Enter');
+          await page.locator(control+':focus').waitFor();
+          await page.locator(preview).waitFor();
+          await page.waitForTimeout(300);
+          results.push(await page.evaluate(selector=>{
+            const rect=document.activeElement.getBoundingClientRect();
+            return [innerWidth,innerHeight,document.activeElement.id,document.activeElement.labels[0].getBoundingClientRect().top, rect.bottom,document.querySelector(selector).getBoundingClientRect().bottom];
+          },preview));
+          if (width===640) await page.screenshot({path:'${out}/landscape-'+route+'-${phase.slice(10)}.png'});
+        }
+      }
+      return results;
+    }
+    await page.setViewportSize({width:390,height:844});
     await page.goto('${base}/network/?code=112212&lang=en');
     await page.locator('#style-strokeWidth').waitFor();
     await page.evaluate(()=>document.fonts.ready);
