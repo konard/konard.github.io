@@ -137,6 +137,27 @@ describe('star layers (issue #15)', () => {
     expect(made).toHaveLength(2);
   });
 
+  it('centres each trail and uses its own parallax when switching streaks on and off', () => {
+    const { ctx } = recorder();
+    const { makeCanvas } = sprites();
+    ctx.drawImage = vi.fn();
+    const layer = { ...LAYER, count: 3, motion: 'drift', speed: 60 };
+    const stop = startStars(canvasOf(ctx), { animate: false, layers: [layer], makeCanvas });
+    ctx.drawImage.mockClear();
+    stop.update({ layers: [{ ...layer, streak: 2 }] });
+    expect(ctx.drawImage).toHaveBeenCalledTimes(3);
+    const stars = stop.layers()[0].stars;
+    ctx.drawImage.mock.calls.forEach(([, x, y, width, height], i) => {
+      expect(x).toBeCloseTo(-width / 2);
+      expect(y).toBeCloseTo(-height / 2);
+      expect(width / height).toBeCloseTo(1 + 2 * (0.4 + 0.6 * stars[i].size));
+    });
+    ctx.drawImage.mockClear();
+    stop.update({ layers: [layer] });
+    expect(ctx.drawImage).toHaveBeenCalledTimes(3);
+    stop();
+  });
+
   it('moves drifting and warping stars from frame to frame', () => {
     let tick = null;
     vi.stubGlobal('requestAnimationFrame', (callback) => ((tick = callback), 1));

@@ -1,5 +1,6 @@
 // Record whether two static star layers can share one backing store.
-import { mount } from '@link-foundation/ui-animation/backgrounds/starfield';
+import assert from 'node:assert/strict';
+import { mountGroup } from '@link-foundation/ui-animation/backgrounds/starfield';
 const events = [];
 const noop = () => {};
 const context = {
@@ -17,15 +18,16 @@ const canvas = {
   setAttribute: noop,
   getBoundingClientRect: () => ({ width: 144, height: 80 }),
 };
-const layers = ['one', 'two'].map((image) =>
-  mount(canvas, {
-    animate: false,
-    layout: () => [{ x: 0.5, y: 0.5 }],
-    createSprites: () => [{ image, size: 1 }],
-    onError: (error) => {
-      throw error;
-    },
-  }),
-);
-for (const layer of layers) layer.dispose();
+const layers = ['one', 'two'].map((image) => ({
+  layout: () => [{ x: 0.5, y: 0.5 }],
+  createSprites: () => [{ image, size: 1 }],
+}));
+const group = mountGroup(canvas, layers, {
+  animate: false,
+  onError: (error) => {
+    throw error;
+  },
+});
+group.dispose();
+assert.deepEqual(events, ['clear', 'one', 'two']);
 console.log(JSON.stringify(events));
