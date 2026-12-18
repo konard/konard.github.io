@@ -513,9 +513,9 @@ export function curveMarkers(curve, o) {
 }
 
 /** The parts of every link: its line and the shapes of its start, end and middle (`{ d, fill }`). */
-export function glyphParts(links, shape = {}) {
+export function glyphParts(links, shape = {}, fitted = null) {
   const o = shapeOf(shape);
-  return glyphCurves(links, o).map((raw, i) => {
+  return (fitted ?? glyphCurves(links, o)).map((raw, i) => {
     const curve = paintedCurve(raw, o);
     const { segments } = curve;
     const marks = curveMarkers(curve, o);
