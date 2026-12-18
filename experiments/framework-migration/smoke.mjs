@@ -160,6 +160,17 @@ try {
   await page.locator('.settings .page-hero [aria-pressed]:focus').waitFor();
   results.push('Settings search reveals hidden tabs, arrow keys wrap and Escape restores preview focus at 320px');
 
+  async function orderedPreview(order) {
+    await page.goto(base + '/network/?code=1100&order=' + order);
+    const preview = page.locator('.network__preview svg');
+    await preview.waitFor();
+    return preview.innerHTML();
+  }
+  const reversed = await orderedPreview('2+1');
+  assert.equal(await orderedPreview('+2++1+'), reversed);
+  assert.notEqual(await orderedPreview('1+2'), reversed);
+  results.push('Saved circular order accepts repeated whitespace and changes the rendered positions');
+
   await page.goto(base + '/network/?code=112212');
   const notation = page.getByLabel('Links notation', { exact: true });
   await notation.fill('1: 0 1\n2: 2 0');

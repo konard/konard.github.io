@@ -35,6 +35,18 @@ try {
     await page.context().clearPermissions();
     await page.route('**/*',route=>new URL(route.request().url()).origin==='${base}'?route.continue():route.abort());
     await page.emulateMedia({reducedMotion:'reduce',colorScheme:'dark'});
+    if ('${phase}'.startsWith('order-')) {
+      await page.setViewportSize({width:390,height:844});
+      await page.goto('${base}/network/?code=1100&order=+2++1+&lang=en');
+      await page.locator('.network__preview svg').waitFor();
+      await page.evaluate(()=>document.fonts.ready);
+      const preview=page.locator('.network__preview');
+      await preview.screenshot({path:'${out}/${phase}.png'});
+      const actual=await preview.innerHTML();
+      await page.goto('${base}/network/?code=1100&order=2+1&lang=en');
+      await page.locator('.network__preview svg').waitFor();
+      return {sameOrder:actual===await preview.innerHTML()};
+    }
     if ('${phase}'.startsWith('landscape-')) {
       const results=[];
       for(const [route,term,control,preview] of [
