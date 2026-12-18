@@ -63,8 +63,12 @@
 
 .network__panels {
   display: grid;
-  gap: 1rem;
   min-width: 0;
+}
+
+/* Space only the panels. The zero-height preview must not add a grid gap. */
+.network__panel + .network__panel {
+  margin-top: 1rem;
 }
 
 .network__panel {
@@ -416,7 +420,6 @@
   .network__dock {
     display: block;
     height: 0;
-    margin-bottom: -1rem;
     position: sticky;
     top: 6rem;
     z-index: 3;

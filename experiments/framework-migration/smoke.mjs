@@ -152,6 +152,12 @@ try {
   await page.waitForURL((url) => url.searchParams.get('code') === '112212');
   await page.setViewportSize({ width: 390, height: 844 });
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+  const panelOffset = await page
+    .locator('.network__panels')
+    .evaluate(
+      (panels) => panels.querySelector('#notations').getBoundingClientRect().top - panels.getBoundingClientRect().top,
+    );
+  assert.ok(Math.abs(panelOffset) < 1, 'Hidden preview leaves no gap above notations: ' + panelOffset);
   await page.screenshot({ path: `${directory}/${engine}-mobile-network.png` });
   results.push(
     'Official parser accepts indented and historical notation, rejects malformed nested records; mobile layout fits',
