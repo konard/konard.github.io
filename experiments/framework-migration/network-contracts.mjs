@@ -19,6 +19,12 @@ try {
     'code=11',
     'code=11&sourceAngle=90',
     'code=2211&spread=1.05&free=0.05&layoutAspect=1.05',
+    'code=0201',
+    'code=0201&turns=0+1,0+1',
+    'code=0201&turns=0+-45,0+-45',
+    'code=0012&rotation=77',
+    'code=00&padding=6.11',
+    'code=1122334455',
     'code=1122334455&placement=square',
   ]) {
     const params = new URLSearchParams(query);
@@ -39,13 +45,13 @@ try {
           centers: axis(frame),
           values: values(options),
           angle: networkOptionAvailable(field, links, options),
-          first: frame.curves[0].path[0],
+          paths: frame.curves.map((c) => c.path),
         },
         site: {
           centers: axis(host),
           values: values(style),
           angle: geometryAvailable('sourceAngle', style, links),
-          first: host.curves[0].path[0],
+          paths: host.curves.map((c) => c.path),
         },
       }),
     );

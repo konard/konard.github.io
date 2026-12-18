@@ -17,6 +17,17 @@ export function editorCurves(links, shape) {
   // Other placements still differ. The provider also recomputes overlap
   // bends after manual turns, whereas this editor edits relative to them.
   if (!circle || !shape.tension || shape.bendMode !== 'curve' || shape.angles !== 'fixed') return null;
+  // Legacy saves accept fractional angles and padding. The shared editor
+  // rounds those to whole steps. Opposite points in rotated, large and
+  // rescaled circles can also choose the other side of a diameter.
+  if (!['bulge', 'loopBend', 'sourceAngle', 'targetAngle', 'padding'].every((key) => Number.isInteger(shape[key])))
+    return null;
+  if (
+    shape.rotation ||
+    links.length > 4 ||
+    (links.length % 2 === 0 && (shape.spread !== 1 || shape.layoutAspect !== 1))
+  )
+    return null;
   const references = links.some((pair, i) => pair.some((ref) => ref && ref !== i + 1));
   if (
     references &&
