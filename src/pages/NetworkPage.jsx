@@ -9,6 +9,7 @@ import { linkGaps, withGaps } from '../links/gaps';
 import { parseCode, removeLink, theoryNotation } from '../links/edit';
 import { networkSvg } from '../links/render';
 import {
+  STYLE_SECTIONS,
   linkColors,
   linkTurns,
   normalizeStyle,
@@ -21,6 +22,8 @@ import {
 } from '../links/style';
 import { LANGS, useLang } from '../i18n/prefs';
 import { LinksTable, Notations, randomLinks, stepped } from './NetworkEditor';
+import { MobilePreview, FindControl } from './EditorTools';
+import { geometryAvailable } from '../links/style-geometry';
 import NetworkShare from './NetworkShare';
 import { Looks, StyleSections } from './NetworkStyle';
 import { solverJob } from '../links/solver-job';
@@ -88,6 +91,7 @@ export default function NetworkPage() {
   };
   const shapeKey = JSON.stringify([links, shape, solverOptions]);
   const { result: solved, busy, error } = useCollisionSolver(shapeKey, style.solve);
+  const figure = useRef(null);
   const pendingApply = useRef(null);
   const [applying, setApplying] = useState(false);
   const [applyError, setApplyError] = useState(null);
@@ -158,7 +162,7 @@ export default function NetworkPage() {
           {t(localized('m2df3c027ef45'))} <a href="/art/#symbols">{t(localized('m9a8545bc791f'))}</a>
         </p>
         <div className="network__layout">
-          <figure className="network__view">
+          <figure ref={figure} className="network__view">
             <div
               aria-busy={busy || applying}
               className={`network__preview${style.background === 'transparent' ? ' is-transparent' : ''}`}
@@ -190,6 +194,7 @@ export default function NetworkPage() {
             </figcaption>
           </figure>
           <div className="network__panels">
+            <MobilePreview svg={svg} figure={figure} />
             <section id="notations" className="network__panel" aria-labelledby="notations-title">
               <h2 id="notations-title">{t(localized('m9826604ea85d'))}</h2>
               <Notations links={links} notation={notation} onLinks={changeLinks} />
@@ -224,6 +229,12 @@ export default function NetworkPage() {
               <h2 id="style-title">{t(localized('ma25d7d9ee1b4'))}</h2>
               <p className="network__lead">{t(localized('m4775ba33d697'))}</p>
               <Looks style={style} onStyle={setStyle} />
+              <FindControl
+                sections={STYLE_SECTIONS}
+                values={style}
+                prefix="style"
+                available={(field) => geometryAvailable(field.key, style, links)}
+              />
               <div className="network__styles">
                 <StyleSections links={links} style={style} onStyle={setStyle}>
                   <div className="network__actions">

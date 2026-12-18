@@ -109,9 +109,38 @@ try {
   assert.equal(await page.locator('html').getAttribute('lang'), 'ru');
   assert.equal(await page.locator('h1').textContent(), 'Фон, оформление, звук и нотация');
   await select.and(page.getByRole('combobox', { name: 'Движение', exact: true })).waitFor();
+  const find = page.locator('.editor-find input');
+  const fits = async () =>
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), page.url());
+  await page.setViewportSize({ width: 320, height: 640 });
+  await fits();
+  await find.fill('motion.mode');
+  await find.press('Enter');
+  await page.locator('#setting-motion-mode:focus').waitFor();
   await page.getByRole('button', { name: 'EN', exact: true }).click({ force: true });
   assert.equal(await page.locator('h1').textContent(), 'Background, skin, sound and notation');
   results.push('Framework catalogs resolve English and Russian through the existing language switch');
+
+  await fits();
+  await find.fill('stars3.count');
+  await find.press('Enter');
+  await page.locator('#setting-stars3-count:focus').waitFor();
+  assert.equal(await page.locator('#tab-stars3').getAttribute('aria-selected'), 'true');
+  await page.locator('#tab-stars3').press('End');
+  for (const [key, index] of [
+    ['ArrowRight', 1],
+    ['ArrowLeft', 4],
+    ['Home', 1],
+  ]) {
+    await page.keyboard.press(key);
+    await page.locator('#tab-stars' + index + ':focus[aria-selected="true"]').waitFor();
+  }
+  await fits();
+  await page.locator('.settings .page-hero [aria-pressed]').press('Enter');
+  await page.locator('.settings[inert]').waitFor({ state: 'attached' });
+  await page.locator('.settings__back:focus').press('Escape');
+  await page.locator('.settings .page-hero [aria-pressed]:focus').waitFor();
+  results.push('Settings search reveals hidden tabs, arrow keys wrap and Escape restores preview focus at 320px');
 
   await page.goto(base + '/network/?code=112212');
   const notation = page.getByLabel('Links notation', { exact: true });
@@ -128,7 +157,44 @@ try {
     'Official parser accepts indented and historical notation, rejects malformed nested records; mobile layout fits',
   );
 
+  await find.fill('Line width');
+  await find.press('Enter');
+  const width = page.locator('#style-strokeWidth:focus');
+  await width.waitFor();
+  const live = page.locator('.network__live img');
+  await live.waitFor();
+  const original = await live.getAttribute('src');
+  await width.press('ArrowRight');
+  await page.waitForFunction((previous) => {
+    const image = document.querySelector('.network__live img');
+    return image?.naturalWidth && image.getAttribute('src') !== previous;
+  }, original);
+  for (const [w, h] of [
+    [320, 640],
+    [640, 320],
+    [768, 1024],
+  ]) {
+    await page.setViewportSize({ width: w, height: h });
+    await width.evaluate((node) => node.scrollIntoView({ block: 'center', behavior: 'instant' }));
+    await fits();
+    const box = await width.boundingBox();
+    const preview = await live.boundingBox();
+    assert.ok(
+      box.y + box.height > preview.y + preview.height && box.y < h,
+      'Control is visible below the preview at ' + w,
+    );
+  }
+  const toggle = page.locator('.network__live button');
+  await toggle.click();
+  await live.waitFor({ state: 'detached' });
+  await toggle.click();
+  await live.waitFor();
   await page.setViewportSize({ width: 1280, height: 800 });
+  await live.waitFor({ state: 'detached' });
+  results.push(
+    'Network search, live slider edits, collapsible preview and desktop handoff at phone, landscape and tablet sizes',
+  );
+
   await page.goto(base + '/?ui-dev');
   await page.getByRole('button', { name: 'Pick element', exact: true }).waitFor();
   assert.ok(await page.locator('ui-foreign-devmode').count());

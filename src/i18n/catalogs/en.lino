@@ -865,3 +865,6 @@ en:
   m25aa6a095530 "12 · Links"
   m128a4ff67626 "Contacts & social media"
   navSections "Sections"
+  findControl "Find a setting"
+  matchCount "Matches"
+  livePreview "Live preview"

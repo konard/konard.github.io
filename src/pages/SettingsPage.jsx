@@ -3,7 +3,8 @@ import InterfacePreview, { MaterialPresets } from './InterfacePreview';
 import UiSamples from './UiSamples';
 import ColorInput from '../components/ColorInput';
 import Select from '../components/Select';
-import { useState } from 'react';
+import { useState, useRef } from 'react';
+import { FindControl } from './EditorTools';
 import './settings.css';
 import Layout from '../components/Layout';
 import { previewSound } from '../components/Sound';
@@ -162,6 +163,20 @@ function Tabs({ section, settings, tab, onChange, items = section.tabs, prefix =
           type="button"
           role="tab"
           id={`${prefix}-${item.id}`}
+          tabIndex={tab === item.id ? 0 : -1}
+          onKeyDown={(event) => {
+            const i = items.indexOf(item);
+            const next = {
+              Home: 0,
+              End: items.length - 1,
+              ArrowRight: (i + 1) % items.length,
+              ArrowLeft: (i + items.length - 1) % items.length,
+            }[event.key];
+            if (next === undefined) return;
+            event.preventDefault();
+            onChange(items[next].id);
+            event.currentTarget.parentElement.children[next].focus();
+          }}
           aria-selected={tab === item.id}
           aria-controls={controls ?? `${section.id}-fields`}
           className={`settings__tab${(isOn ? isOn(item.id) : settings[item.on]) ? ' is-on' : ''}`}
@@ -252,6 +267,11 @@ export default function SettingsPage() {
   const { lang, t } = useLang();
   const settings = useSettings();
   const [peek, setPeek] = useState(false);
+  const previewButton = useRef(null);
+  function closePreview() {
+    setPeek(false);
+    requestAnimationFrame(() => previewButton.current?.focus({ preventScroll: true }));
+  }
   const [status, setState] = useState('');
   const setStatus = (message) => {
     setState(message);
@@ -294,7 +314,7 @@ export default function SettingsPage() {
       page="settings"
       sections={[['presets', localized('mc14b9e9ec1af')], ...sections.map((section) => [section.id, section.title])]}
     >
-      <div className={`settings${peek ? ' settings--peek' : ''}`}>
+      <div inert={peek} className={`settings${peek ? ' settings--peek' : ''}`}>
         <header className="page-hero" id="top">
           <p className="section__kicker">{t(localized('m36a930702b39'))}</p>
           <h1 className="page-hero__title">{t(localized('mbca00302147f'))}</h1>
@@ -308,6 +328,7 @@ export default function SettingsPage() {
             <button
               type="button"
               className="button button--primary"
+              ref={previewButton}
               aria-pressed={peek}
               data-sound={peek ? 'close' : 'open'}
               onClick={() => setPeek(!peek)}
@@ -321,6 +342,7 @@ export default function SettingsPage() {
         </header>
 
         <Presets settings={settings} />
+        <FindControl sections={sections} values={settings} prefix="setting" />
 
         <div className="settings__groups">
           {placeSections(sections).map((column, index) => (
@@ -364,7 +386,11 @@ export default function SettingsPage() {
           type="button"
           className="button button--primary settings__back"
           data-sound="close"
-          onClick={() => setPeek(false)}
+          ref={(node) => node?.focus({ preventScroll: true })}
+          onKeyDown={(event) => {
+            if (event.key === 'Escape') closePreview();
+          }}
+          onClick={closePreview}
         >
           {t(localized('m3774e2d8c501'))}
         </button>

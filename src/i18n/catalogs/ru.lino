@@ -865,3 +865,6 @@ ru:
   m25aa6a095530 "12 · Ссылки"
   m128a4ff67626 "Контакты и соцсети"
   navSections "Разделы"
+  findControl "Найти настройку"
+  matchCount "Совпадений"
+  livePreview "Предпросмотр"

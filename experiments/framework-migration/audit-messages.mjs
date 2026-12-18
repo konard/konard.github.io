@@ -7,14 +7,17 @@ import { readFile } from 'node:fs/promises';
 import { parse } from '@babel/parser';
 import catalogs from '../../src/i18n/catalogs.generated.js';
 
-const baseline = '089eb44';
+const baseline = '793dff9';
 // These integrations changed the component trees after catalog extraction.
 const messageBaselines = new Map([
+  ['src/pages/NetworkPage.jsx', '1041efc'],
+  ['src/pages/SettingsPage.jsx', '1041efc'],
   ['src/pages/NetworkShare.jsx', '2f32d20ad92a60fea0720d9dda5d89a2e7c5c977'],
   ['src/components/SocialEmbed.jsx', 'c07c626'],
   ['src/components/icons.jsx', 'c07c626'],
 ]);
 const behavioral = new Set([
+  'src/pages/EditorTools.jsx',
   'src/cv/CvDocument.jsx',
   'src/cv/TargetEditor.jsx',
   'src/pages/CvPage.jsx',
@@ -101,4 +104,4 @@ for (const file of files) {
 console.log(
   `${checked} files match the base syntax trees and bilingual text after accounting for chart sound attributes.`,
 );
-console.log('NetworkShare, SocialEmbed and icons retain their localized message keys.');
+console.log([...messageBaselines.keys()].join(', ') + ' retain their localized message keys.');

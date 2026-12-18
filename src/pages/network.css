@@ -403,3 +403,54 @@
 .link-setting__value .setting__reset {
   flex: none;
 }
+
+/* The desktop figure stays in the left column. A compact copy follows the
+   controls once that figure has scrolled out of a single-column viewport. */
+.network__dock {
+  display: none;
+}
+@media screen and (max-width: 900px) {
+  .network__panels {
+    --preview-height: clamp(2.75rem, 16dvh, 9rem);
+  }
+  .network__dock {
+    display: block;
+    height: 0;
+    margin-bottom: -1rem;
+    position: sticky;
+    top: 6rem;
+    z-index: 3;
+  }
+  .network__live {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 0.3rem;
+    background: rgb(var(--deep-rgb) / 0.98);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .network__live img {
+    width: 45%;
+    height: var(--preview-height);
+    object-fit: contain;
+    min-width: 0;
+  }
+  .network__live button {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.45rem;
+    min-height: 2.75rem;
+    color: var(--accent);
+  }
+  .network__panels :is(input, textarea, button, section) {
+    scroll-margin-top: calc(5rem + var(--preview-height));
+  }
+}
+@media screen and (max-width: 720px) {
+  .network__dock {
+    top: 8rem;
+  }
+}
