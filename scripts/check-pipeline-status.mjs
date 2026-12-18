@@ -68,8 +68,12 @@ function main() {
   const expected = Object.keys(workflow.jobs).filter((name) => name !== 'pipeline-status');
   const needs = JSON.parse(process.env.NEEDS_JSON || 'null');
   const allowed = [];
-  if (process.env.CODE_CHANGED === 'false') allowed.push('network-browsers', 'test');
-  if (process.env.DOCS_CHANGED === 'false') allowed.push('docs');
+  if (process.env.CODE_CHANGED === 'false')
+    allowed.push('lint-workflows', 'tooling', 'codeql', 'network-browsers', 'test');
+  if (process.env.DOCS_CHANGED === 'false') {
+    allowed.push('docs');
+    if (process.env.CODE_CHANGED === 'false') allowed.push('checks');
+  }
   if (process.env.SHOULD_DEPLOY !== 'true') allowed.push('deploy');
   const head =
     needs && Object.values(needs).some((job) => job?.result === 'cancelled') && headSha(process.env.HEAD_REF);
