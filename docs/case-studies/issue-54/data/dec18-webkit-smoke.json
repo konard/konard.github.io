@@ -1,0 +1,14 @@
+{
+  "engine": "webkit",
+  "results": [
+    "Legacy JSON loads; framework select commits with Tab, respects menu bounds and persists as historical LiNo",
+    "Open select menus remain inside the viewport when scrolling hides the anchor",
+    "Long select menus fit a short landscape viewport and resize while open",
+    "Framework catalogs resolve English and Russian through the existing language switch",
+    "Settings search reveals hidden tabs, arrow keys wrap and Escape restores preview focus at 320px",
+    "Official parser accepts indented and historical notation, rejects malformed nested records; mobile layout fits",
+    "Network search, live slider edits, collapsible preview and desktop handoff at phone, landscape and tablet sizes",
+    "Lazy framework inspector loads production assets, closes and reopens with Alt+Shift+D"
+  ],
+  "errors": []
+}

@@ -2,9 +2,10 @@
 
 [Issue 54](https://github.com/konard/konard.github.io/issues/54) tracks the migration in
 [PR 55](https://github.com/konard/konard.github.io/pull/55). See the
-[December 16 migration audit](december.md) for the current package versions,
+[December 18 migration audit](december-18.md) for the current package versions,
 requirements, visual comparison against main, Firefox investigation and
 outstanding upstream contracts. The [work plan](PLAN.md) tracks acceptance.
+The [December 16 audit](december.md) documents the preceding integrations.
 The [November 20 published-package audit](released-packages.md) records
 the previous release and the six requests subsequently implemented upstream.
 

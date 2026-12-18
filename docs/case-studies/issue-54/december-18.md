@@ -1,0 +1,80 @@
+# December 18 migration audit
+
+[PR 55](https://github.com/konard/konard.github.io/pull/55) now includes the six commits through [main at 793dff9](https://github.com/konard/konard.github.io/commit/793dff9525a335ab1f27cda561528fe49a367c9d). The four December 16 reports shipped. **Full upstream coverage remains blocked.** The site still supplies parts of the geometry, trail drawing and editor interactions described below. Keep the PR unmerged.
+
+## Requirements, decisions and evidence
+
+[Issue 54](data/issue-54.json) had no child issues or comments. The [December 16 inventory](december.md) maps the [reuse](https://github.com/konard/konard.github.io/pull/55#issuecomment-6741627503), [visual parity](https://github.com/konard/konard.github.io/pull/55#issuecomment-7048299794) and [repository-wide verification](https://github.com/konard/konard.github.io/pull/55#issuecomment-7764138875) requests. The [new request](https://github.com/konard/konard.github.io/pull/55#issuecomment-7842010324) adds ergonomics, live previews and mobile support. [Feedback and upstream reports](data/dec18-feedback.json) preserve the texts. Review and inline comment lists were empty.
+
+| Requirement | Solution and verification |
+| --- | --- |
+| Move common features to published UI packages and minimize host code | Retain the [published integrations](december.md#what-moved-to-the-framework). Replace local step correction, column allocation, the star clock and compatible fitted geometry with the new releases below. Against main, `src/links` including tests has 531 added and 1,288 removed lines. |
+| Keep all features, defaults, old links, visuals and both languages | Merge `ad5c2e4` preserves main's ownership wording and CI change detection. Resolve the package conflicts with the updated Vite and UI dependency set. Tests compare all 608 defaults and rules, all 24 palette variants and the two 869-entry catalogs. The syntax audit checks 47 unchanged component trees and localized keys in five changed integrations. The [earlier editor schema and export audit](december.md) remains applicable. |
+| Improve rough edges and make configuration easier on phones and larger devices | Search localized controls by name or stored key, jump into the correct tab, preview edits, collapse the phone preview, restore focus and enlarge touch targets. [Chromium](data/dec18-chromium-smoke.json), [Firefox](data/dec18-firefox-smoke.json) and [WebKit](data/dec18-webkit-smoke.json) exercise the production build. |
+| Compare renderings and meet the 90% floor | Use the same frozen inputs on both revisions. Check each sample separately, then inspect the largest differences. See the [results](#rendering-comparison). |
+| Report all observed failures, warnings and incorrect results while keeping a working migration draft | Preserve the exact solver curves where shared results differ. Record the dependency warning paths, local tooling mismatch and new reports below. The [earlier false collision and download investigations](december.md#ci-investigation) include regression tests and log lines. |
+| Check every direct dependency, run automated checks and keep the work in this PR | Updated UI Components to 0.9.0, UI Animation to 0.3.0, Lucide React to 1.94.0 and Playwright to 1.66.1. The registry check returned no outdated direct dependencies, including development tools. npm audit reported zero known vulnerabilities. The [current CI checks](https://github.com/konard/konard.github.io/pull/55/checks) cover production, unit tests, real browsers and PDF exports. |
+| Analyze alternatives and ensure all reusable features have upstream support | The [research archive](README.md) compares alternatives for each subsystem. The following sections explain the new decisions and give the tests that would allow removing each adapter. Reports alone leave the upstream requirement open. |
+
+## Newly published behavior
+
+- [Solver step bounds](https://github.com/link-foundation/ui/issues/314) shipped in [318](https://github.com/link-foundation/ui/pull/318). The solver respects each turn's origin and step. The regression in `solver-43.test.js` covers the narrow range that used to admit an off-grid endpoint. A second consumer snap could change the drawing after scoring, so it was removed.
+- [Legacy geometry](https://github.com/link-foundation/ui/issues/315) shipped in [320](https://github.com/link-foundation/ui/pull/320). Shared legacy control availability and fitted circular paths now cover 2211, independent loop angles and the compatible cases below. Preview and exports share one SVG. The host still paints its captions and compensates for marker joins.
+- [Column measurements](https://github.com/link-foundation/ui/issues/316) shipped in [321](https://github.com/link-foundation/ui/pull/321). Pass the site's measured heights to the shared column planner. Live DOM rebalancing would move a group to another column during an edit.
+- [One backing store](https://github.com/link-foundation/ui/issues/317) shipped in [319](https://github.com/link-foundation/ui/pull/319). The two-layer probe now records one clear followed by both sprites. The shared clock, canvas sizing, blending and sprite drawing replace the former site loop. Switching a disabled layer on must build its sprites. Tests also cover keeping the same sprites during changes to brightness and motion.
+
+## Remaining contracts and workarounds
+
+1. [Legacy layout and manual edits](https://github.com/link-foundation/ui/issues/322). At `0201`, a one-degree manual turn removed the automatic 45° overlap bend. At −45°, the expected line is straight. At `0012&rotation=77`, the shared and historical renderers place the second loop on opposite sides. Five self-references use rows instead of the original centre-out hexagon. The provider also rounds fractional padding and angles. The [path log](data/dec18-network.jsonl) includes painted site endpoints, so small marker compensation differences are expected. The [separate unpainted comparison](data/dec18-curves.json) compares all control points against the geometry used by the solver before compensation. The probe enumerates every one- and two-link input and takes deterministic samples for larger inputs. Across 7,955 cases, 5,069 delegated paths agreed to within 1e-8 and 2,886 used the historical renderer. The latter count includes conservative exclusions, not just known mismatches. Require agreement on the excluded profiles before removing the guard.
+2. [Per-star stretch](https://github.com/link-foundation/ui/issues/323). A single layer-wide factor shifts the centre and gives every star the same trail. For layers with trails the transform paints a centred rectangle scaled by depth, speed and heading on the shared canvas. A single per-star horizontal scale with a centred anchor would remove the special pass. The test switches the effect on and off and inspects three different sprites.
+3. [Host editor controls](https://github.com/link-foundation/ui/issues/324). The published panel offers filtering and internal keyboard tabs. A jump list keeps the site previews, saved looks, and independent section resets visible while exposing fields from inactive tabs. Exposing these targets and a compact preview slot would let both React editors share the behavior with other UI consumers.
+4. [Install dependencies](https://github.com/link-foundation/ui/issues/325). The [checks job](https://github.com/konard/konard.github.io/actions/runs/50310234931/job/155186554995) logged 35 OpenSSF project scores below 3 at lines 609–643. Annotations alone exposed only ten. The [full list](data/dec18-scorecard.json) records one short dependency path per warning. Four appear only under jsdom. Of the 31 in the production install tree, 20 paths go through localization tooling, ten through components and one through the inspector. Installation does not establish inclusion in a browser bundle. Separate runtime localization from extraction and lint tooling upstream. Keep the review threshold enabled and respect parent dependency ranges.
+
+## Editor checks and research
+
+At 390 × 844 open `/network/?code=112212&lang=en` and scroll to Line width. On main the bottom of the preview was over 7,000 pixels above the viewport. The compact copy appears after the figure leaves view, uses the export SVG as an image to avoid duplicate IDs, and disappears when the two-column layout returns. The test changes the slider, verifies the decoded preview changed, checks visibility in portrait and landscape, then collapses and reopens it.
+
+[Before](screenshots/editor-before.png) · [After](screenshots/editor-after.png) · [Settings search](screenshots/settings-search.png)
+
+On `/settings/`, type `stars3.count` and press Enter. The third layer opens and the slider receives focus. Left and Right wrap, Home and End reach the extremes. In the background preview, the hidden settings become inert and Escape returns focus to the opener. The checks include Russian at 320px and editing at 390, 640, 768 and 1280px.
+
+- The [WAI-ARIA tabs pattern](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/) describes a single tab stop with directional movement. Automatic selection fits the already-loaded local controls.
+- [WCAG guidance on obscured focus](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html) identifies sticky content as a risk. Scroll margins and a collapsible preview keep space for the active row. A second full-height preview would cover controls in landscape.
+- [WCAG target sizing](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html) describes 24 CSS pixels with exceptions. The new search input and preview action have a 44px minimum at the default font size. Touch sliders and tabs use at least 40px, checkboxes approximately 25px and reset buttons 36px. These focused checks do not certify every device or WCAG criterion.
+
+## Rendering comparison
+
+Compare the lockfile builds at `793dff9` and `9d436b8`. Each engine covers ten routes, three saved presets, light and dark themes and desktop and phone sizes. The captures freeze the clock, randomness, motion and external requests. The exact metric counts identical RGBA pixels including antialiasing. A separate pixelmatch count uses threshold 0.1. Titles and headings must agree and no new page errors or horizontal overflow are allowed.
+
+| Engine | Identical frames | Overall exact | Lowest exact | Evidence |
+| --- | ---: | ---: | ---: | --- |
+| Chromium | 56/120 | 99.8832% | 95.0948% | [All samples](data/dec18-chromium-comparison.json) · [Before](screenshots/dec18-before-chromium-largest-change.png) · [After](screenshots/dec18-after-chromium-largest-change.png) |
+| Firefox | 72/120 | 99.9239% | 97.8287% | [All samples](data/dec18-firefox-comparison.json) · [Before](screenshots/dec18-before-firefox-largest-change.png) · [After](screenshots/dec18-after-firefox-largest-change.png) |
+
+The first Firefox pass revealed an unintended 16px gap above Notations. The empty sticky row was receiving the same grid gap as a full panel. The new smoke assertion failed with an offset of 16px at `9d436b8`. Apply spacing only between panels. All three engines passed the assertion and all 12 network captures each for Chromium and Firefox were refreshed at `a328ac1`. [Extra gap](screenshots/dock-gap-before.png) · [After correction](screenshots/dock-gap-after.png)
+
+The largest remaining Firefox change was in the mobile Art navigation strip, rows 50–80. The largest Chromium change was confined to rows 577–843 of mobile settings. The tighter space between the preset heading and actions shifts the cards by a fraction of a pixel. The title, introduction and buttons remain visible. [Desktop settings before](screenshots/dec18-before-desktop-settings.png) and [after](screenshots/dec18-after-desktop-settings.png) accompany the [phone network before](screenshots/dec18-before-mobile-network.png) and [after](screenshots/dec18-after-mobile-network.png).
+
+The local Firefox 159 binary timed out waiting for the Motion select on the PR and the footer on unchanged main when launched by Playwright 1.66.1, which expects Firefox revision 1589. Pairing installed revision 1572 with its matching cached Playwright 1.65.2 for both sides restored rendering without changing the app or test timeouts. CI uses the locked Playwright and its own matching browsers. The local headless Chromium captures logged a WebGL driver readback performance warning on both builds. npm also reported that the local script policy gives precedence to the project's `allowScripts` field. Neither environmental warning called for weakening project checks.
+
+## Reproduction
+
+Build both checkouts with their respective lockfiles and serve main on port 4174 and this branch on 4173. Use a matching installed browser for each Playwright release. The MCP capture script uses an installed `playwright-mcp` executable.
+
+```sh
+npm outdated --include=dev --json
+npm audit --json
+node experiments/framework-migration/audit-messages.mjs
+node experiments/framework-migration/network-contracts.mjs
+node experiments/framework-migration/check-curves.mjs
+node experiments/framework-migration/star-layers.mjs
+node_modules/.bin/vitest run --maxWorkers=1 src/links/editor-geometry.test.js src/links/solver-43.test.js src/ui src/visuals/layers.test.jsx src/pages/settings.test.jsx
+BASE=http://127.0.0.1:4174 PHASE=before node experiments/framework-migration/editor-review.mjs
+BASE=http://127.0.0.1:4173 PHASE=after node experiments/framework-migration/editor-review.mjs
+for engine in chromium firefox; do
+  ENGINE="$engine" BASE=http://127.0.0.1:4173 npm run test:ui:migration
+  ENGINE="$engine" BASE=http://127.0.0.1:4174 PHASE=baseline node experiments/framework-migration/renderings.mjs
+  ENGINE="$engine" BASE=http://127.0.0.1:4173 PHASE=after node experiments/framework-migration/renderings.mjs
+  ENGINE="$engine" SERIES=dec18 node experiments/framework-migration/compare.mjs
+done
+```

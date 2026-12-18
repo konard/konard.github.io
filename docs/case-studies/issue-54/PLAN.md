@@ -4,6 +4,18 @@ Objective: migrate the site's reusable UI to link-foundation/ui in PR #55,
 preserve every existing feature, compare rendering, report framework gaps with
 working adapters, and collect the research and verification here.
 
+## December 18 requirements and verification
+
+The [current audit](december-18.md) adds the fourth owner request and supersedes the earlier checklists.
+
+- [x] Read issue, child issue list and all feedback channels. Merge main through `793dff9` and preserve the ownership and automation updates.
+- [x] Check direct versions and integrate the releases covering 314–317. Test settings, layer updates, steps and fitted paths.
+- [x] Improve mobile live previews, editor search, touch controls and keyboard focus. Add production smoke coverage and before/after screenshots.
+- [x] Compare both production builds across routes, presets, viewports and themes. Record the worst differences and tooling failures.
+- [x] Trace warnings and report the remaining reproducible gaps upstream. Preserve feature behavior with consumer adapters.
+- [ ] Obtain published support for the outstanding contracts in 322–324, remove the corresponding consumer implementations and verify the full paths again.
+- [ ] Resolve the dependency tree warnings tracked in 325 and in the test-only dependency graph.
+
 ## December 16 requirements and verification
 
 The [December audit](december.md) maps the issue, all three owner requests and the

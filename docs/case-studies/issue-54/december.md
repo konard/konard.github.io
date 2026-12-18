@@ -1,5 +1,7 @@
 # December 16 migration audit
 
+Historical record. The four reports below shipped by [December 18](december-18.md).
+
 [Issue 54](https://github.com/konard/konard.github.io/issues/54) asks for a full migration draft, working alternatives for missing features, similar or improved rendering and upstream support for all reusable UI. [PR 55](https://github.com/konard/konard.github.io/pull/55) contains the site changes. Four contracts still need published upstream support. The site continues to work through the adapters below. The [plan](PLAN.md), [November research](README.md) and [first published-package comparison](released-packages.md) preserve earlier decisions and alternatives.
 
 ## Acceptance and evidence
