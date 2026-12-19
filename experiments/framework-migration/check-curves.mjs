@@ -3,7 +3,6 @@ import { createServer } from 'vite';
 // Include every one- and two-link input, then bounded deterministic samples.
 import assert from 'node:assert/strict';
 let compared = 0,
-  skipped = 0,
   differences = 0;
 const server = await createServer({ server: { middlewareMode: true }, logLevel: 'error' });
 try {
@@ -92,10 +91,7 @@ try {
         const links = digits.match(/../g).map((s) => Array.from(s, Number));
         const shape = shapeOfStyle(normalizeStyle(settings), links);
         const actual = editorCurves(links, shape);
-        if (!actual) {
-          skipped++;
-          continue;
-        }
+        assert.equal(actual.length, links.length);
         count++;
         const expected = glyphCurves(links, shape);
         for (const [i, c] of actual.entries()) {
@@ -112,7 +108,7 @@ try {
       if (bad) console.log(JSON.stringify({ settings, n, count, bad, example }));
     }
   }
-  console.log(JSON.stringify({ compared, skipped, differences }));
+  console.log(JSON.stringify({ compared, differences }));
   assert.ok(compared > 0);
   assert.equal(differences, 0);
 } finally {

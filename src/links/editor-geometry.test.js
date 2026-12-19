@@ -48,13 +48,13 @@ it.each(['square', 'hex', 'dice', 'cards', 'spiral', 'force'])('uses the solver 
 });
 
 it.each([
+  ['02 30 02 55 62 06', { placement: 'circle', order: '2 1 4 3 6 5', angles: 'mirror', bendMode: 'rotate' }],
+  ['21 44 24 31', { rotation: 77, bulge: 42, angles: 'mirror', bendMode: 'rotate' }],
   ['00 11', { tension: 0 }],
   ['00 11', { layoutAspect: 0.45 }],
   ['14 44 11 21', { rotation: 77 }],
   ['00 01', { bulge: 180 }],
   ['00 01', { bulge: 0.0001 }],
   ['00 00 01', { rotation: 77, sourceAngle: 20, targetAngle: 45 }],
-])('preserves the solver geometry for incompatible %s edits %j', (code, settings) => {
-  const links = decode(code);
-  expect(editorCurves(links, shapeOfStyle(normalizeStyle(settings), links))).toBeNull();
-});
+  ['00 11', { tension: 1e-12, frame: '1e-9 48 52' }],
+])('shares the solver endpoint directions for %s edits %j', compare);
