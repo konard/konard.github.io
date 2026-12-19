@@ -305,14 +305,15 @@ function project(layer, s, { width, height, time, dt: seconds }) {
     x: x / width,
     y: y / height,
     scale,
-    stretch,
+    stretch: 1 + stretch,
+    centerStretch: true,
     sprite: Math.floor(s.variant * layer.sprites.length),
     rotation: stretch ? (heading * 180) / Math.PI : layer.rotation + layer.spin * time * (0.5 + s.spin),
     opacity: layer.brightness * (1 - twinkle) * fade,
   };
 }
 
-function starLayer(index, makeCanvas, ctx) {
+function starLayer(index, makeCanvas) {
   const layer = { stars: [], sprites: [] };
   const layout = ({ width, height }) => {
     const area = layer.motion === 'orbit' ? width ** 2 + height ** 2 : width * height;
@@ -322,28 +323,11 @@ function starLayer(index, makeCanvas, ctx) {
   };
   const createSprites = ({ dpr }) => {
     layer.sprites = layer.on ? spritesFor(layer, dpr, makeCanvas) : [];
-    // A streak has its own length and centre at each depth. Leave the
-    // compositor's sprite list empty for this custom pass only.
-    if (layer.streak) return [];
     return layer.sprites.map((image) => ({ image, size: image.width / dpr }));
   };
-  function transform({ star }, frame) {
-    const p = project(layer, star, frame);
-    if (!layer.streak || !p.opacity) return p;
-    const image = layer.sprites[p.sprite];
-    const height = (image.width * p.scale) / frame.dpr;
-    const width = height * (1 + p.stretch);
-    ctx.save();
-    ctx.globalAlpha = p.opacity;
-    ctx.translate(p.x * frame.width, p.y * frame.height);
-    ctx.rotate((p.rotation * Math.PI) / 180);
-    ctx.drawImage(image, -width / 2, -height / 2, width, height);
-    ctx.restore();
-    return p;
-  }
   function options(next) {
     const relayout = !layer.layout || layer.on !== next.on || layer.motion !== next.motion;
-    const toggle = !layer.createSprites || layer.on !== next.on || Boolean(layer.streak) !== Boolean(next.streak);
+    const toggle = !layer.createSprites || layer.on !== next.on;
     Object.assign(layer, LAYER, next);
     // Keep sprite creation stable so brightness and speed edits reuse sprites.
     // Refresh the transform even for edits to host-only motion parameters.
@@ -352,7 +336,7 @@ function starLayer(index, makeCanvas, ctx) {
     return {
       ...layer,
       motion: 'still',
-      transform: (point, frame) => transform(point, frame),
+      transform: ({ star }, frame) => project(layer, star, frame),
       spin: 0,
       streak: 0,
     };
@@ -363,7 +347,7 @@ function starLayer(index, makeCanvas, ctx) {
 export function startStars(canvas, { layers = [], animate = true, fps = 30, makeCanvas = defaultCanvas } = {}) {
   const ctx = canvas.getContext('2d');
   if (!ctx) return Object.assign(() => {}, { update: () => {} });
-  const rows = layers.map((_, i) => starLayer(i, makeCanvas, ctx));
+  const rows = layers.map((_, i) => starLayer(i, makeCanvas));
   const group = mountGroup(
     canvas,
     rows.map((row, i) => row.options(layers[i])),
