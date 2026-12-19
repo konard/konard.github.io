@@ -1,3 +1,4 @@
+import { placeSections as balance } from '@link-foundation/ui-components/settings';
 import { DEFAULTS } from '../settings/schema';
 
 // Issue #49: "in settings we have big gap to the left, so we may need to
@@ -50,11 +51,5 @@ export function estimateHeight(section) {
 
 /** The sections in `count` columns, in order, each in the column that is the shortest so far. */
 export function placeSections(sections, count = 2, height = estimateHeight) {
-  const columns = Array.from({ length: count }, () => ({ height: 0, sections: [] }));
-  for (const section of sections) {
-    const shortest = columns.reduce((best, column) => (column.height < best.height ? column : best));
-    shortest.sections.push(section);
-    shortest.height += height(section);
-  }
-  return columns.map((column) => column.sections);
+  return balance(sections, count, height);
 }

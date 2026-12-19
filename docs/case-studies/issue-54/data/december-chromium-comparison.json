@@ -1,0 +1,1442 @@
+{
+  "threshold": 0.1,
+  "includeAntiAlias": false,
+  "summary": {
+    "engine": "chromium",
+    "samples": 120,
+    "exactMatches": 88,
+    "exactPercent": 99.93076329973297,
+    "leastExact": {
+      "id": "chromium-default-light-mobile-art",
+      "changedPixels": 2130,
+      "changedRows": [
+        49,
+        79
+      ],
+      "percent": 0.6471017134524244,
+      "exact": 321967,
+      "total": 329160,
+      "exactPercent": 97.81474055170737,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    }
+  },
+  "samples": [
+    {
+      "id": "chromium-default-dark-desktop-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "chromium-default-dark-desktop-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 473,
+      "controlsAfter": 512
+    },
+    {
+      "id": "chromium-default-dark-desktop-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 282
+    },
+    {
+      "id": "chromium-default-dark-desktop-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "chromium-default-dark-desktop-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "chromium-default-dark-desktop-blog",
+      "changedPixels": 119,
+      "changedRows": [
+        558,
+        589
+      ],
+      "percent": 0.01162109375,
+      "exact": 1023768,
+      "total": 1024000,
+      "exactPercent": 99.97734375,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-default-dark-desktop-cv",
+      "changedPixels": 35,
+      "changedRows": [
+        338,
+        390
+      ],
+      "percent": 0.00341796875,
+      "exact": 1023905,
+      "total": 1024000,
+      "exactPercent": 99.99072265625,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "chromium-default-dark-desktop-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "chromium-default-dark-desktop-repositories",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-default-dark-desktop-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "chromium-default-dark-mobile-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "chromium-default-dark-mobile-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 473,
+      "controlsAfter": 512
+    },
+    {
+      "id": "chromium-default-dark-mobile-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 282
+    },
+    {
+      "id": "chromium-default-dark-mobile-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "chromium-default-dark-mobile-associative",
+      "changedPixels": 5917,
+      "changedRows": [
+        49,
+        79
+      ],
+      "percent": 1.7976060274638475,
+      "exact": 321988,
+      "total": 329160,
+      "exactPercent": 97.8211204277555,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "chromium-default-dark-mobile-blog",
+      "changedPixels": 3889,
+      "changedRows": [
+        49,
+        684
+      ],
+      "percent": 1.181492283388018,
+      "exact": 324535,
+      "total": 329160,
+      "exactPercent": 98.59490825130635,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-default-dark-mobile-cv",
+      "changedPixels": 44,
+      "changedRows": [
+        391,
+        496
+      ],
+      "percent": 0.01336735933892332,
+      "exact": 329065,
+      "total": 329160,
+      "exactPercent": 99.97113865597278,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "chromium-default-dark-mobile-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "chromium-default-dark-mobile-repositories",
+      "changedPixels": 4355,
+      "changedRows": [
+        49,
+        79
+      ],
+      "percent": 1.3230647709320695,
+      "exact": 324070,
+      "total": 329160,
+      "exactPercent": 98.45363956738365,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-default-dark-mobile-research",
+      "changedPixels": 5452,
+      "changedRows": [
+        49,
+        79
+      ],
+      "percent": 1.656337343541135,
+      "exact": 322991,
+      "total": 329160,
+      "exactPercent": 98.12583545995868,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "chromium-default-light-desktop-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "chromium-default-light-desktop-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 473,
+      "controlsAfter": 512
+    },
+    {
+      "id": "chromium-default-light-desktop-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 282
+    },
+    {
+      "id": "chromium-default-light-desktop-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "chromium-default-light-desktop-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "chromium-default-light-desktop-blog",
+      "changedPixels": 66,
+      "changedRows": [
+        558,
+        589
+      ],
+      "percent": 0.0064453125,
+      "exact": 1023747,
+      "total": 1024000,
+      "exactPercent": 99.97529296875,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-default-light-desktop-cv",
+      "changedPixels": 31,
+      "changedRows": [
+        338,
+        390
+      ],
+      "percent": 0.00302734375,
+      "exact": 1023905,
+      "total": 1024000,
+      "exactPercent": 99.99072265625,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "chromium-default-light-desktop-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "chromium-default-light-desktop-repositories",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-default-light-desktop-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "chromium-default-light-mobile-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "chromium-default-light-mobile-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 473,
+      "controlsAfter": 512
+    },
+    {
+      "id": "chromium-default-light-mobile-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 282
+    },
+    {
+      "id": "chromium-default-light-mobile-art",
+      "changedPixels": 2130,
+      "changedRows": [
+        49,
+        79
+      ],
+      "percent": 0.6471017134524244,
+      "exact": 321967,
+      "total": 329160,
+      "exactPercent": 97.81474055170737,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "chromium-default-light-mobile-associative",
+      "changedPixels": 2022,
+      "changedRows": [
+        49,
+        79
+      ],
+      "percent": 0.6142909223477944,
+      "exact": 321986,
+      "total": 329160,
+      "exactPercent": 97.82051282051282,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "chromium-default-light-mobile-blog",
+      "changedPixels": 2027,
+      "changedRows": [
+        49,
+        684
+      ],
+      "percent": 0.6158099404544902,
+      "exact": 324537,
+      "total": 329160,
+      "exactPercent": 98.59551585854904,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-default-light-mobile-cv",
+      "changedPixels": 38,
+      "changedRows": [
+        391,
+        496
+      ],
+      "percent": 0.011544537610888321,
+      "exact": 329065,
+      "total": 329160,
+      "exactPercent": 99.97113865597278,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "chromium-default-light-mobile-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "chromium-default-light-mobile-repositories",
+      "changedPixels": 2080,
+      "changedRows": [
+        49,
+        79
+      ],
+      "percent": 0.631911532385466,
+      "exact": 324068,
+      "total": 329160,
+      "exactPercent": 98.45303196014096,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-default-light-mobile-research",
+      "changedPixels": 2187,
+      "changedRows": [
+        49,
+        79
+      ],
+      "percent": 0.6644185198687569,
+      "exact": 322992,
+      "total": 329160,
+      "exactPercent": 98.12613926358001,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "chromium-calm-dark-desktop-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "chromium-calm-dark-desktop-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 376,
+      "controlsAfter": 405
+    },
+    {
+      "id": "chromium-calm-dark-desktop-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 282
+    },
+    {
+      "id": "chromium-calm-dark-desktop-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "chromium-calm-dark-desktop-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "chromium-calm-dark-desktop-blog",
+      "changedPixels": 40,
+      "changedRows": [
+        591,
+        609
+      ],
+      "percent": 0.00390625,
+      "exact": 1023781,
+      "total": 1024000,
+      "exactPercent": 99.97861328125,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-calm-dark-desktop-cv",
+      "changedPixels": 22,
+      "changedRows": [
+        349,
+        402
+      ],
+      "percent": 0.0021484375,
+      "exact": 1023901,
+      "total": 1024000,
+      "exactPercent": 99.99033203125,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "chromium-calm-dark-desktop-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "chromium-calm-dark-desktop-repositories",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-calm-dark-desktop-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "chromium-calm-dark-mobile-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "chromium-calm-dark-mobile-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 376,
+      "controlsAfter": 405
+    },
+    {
+      "id": "chromium-calm-dark-mobile-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 282
+    },
+    {
+      "id": "chromium-calm-dark-mobile-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "chromium-calm-dark-mobile-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "chromium-calm-dark-mobile-blog",
+      "changedPixels": 8,
+      "changedRows": [
+        630,
+        705
+      ],
+      "percent": 0.002430428970713331,
+      "exact": 329071,
+      "total": 329160,
+      "exactPercent": 99.97296147770082,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-calm-dark-mobile-cv",
+      "changedPixels": 12,
+      "changedRows": [
+        404,
+        512
+      ],
+      "percent": 0.0036456434560699965,
+      "exact": 329064,
+      "total": 329160,
+      "exactPercent": 99.97083485235144,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "chromium-calm-dark-mobile-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "chromium-calm-dark-mobile-repositories",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-calm-dark-mobile-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "chromium-calm-light-desktop-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "chromium-calm-light-desktop-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 376,
+      "controlsAfter": 405
+    },
+    {
+      "id": "chromium-calm-light-desktop-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 282
+    },
+    {
+      "id": "chromium-calm-light-desktop-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "chromium-calm-light-desktop-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "chromium-calm-light-desktop-blog",
+      "changedPixels": 50,
+      "changedRows": [
+        591,
+        609
+      ],
+      "percent": 0.0048828125,
+      "exact": 1023779,
+      "total": 1024000,
+      "exactPercent": 99.97841796875,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-calm-light-desktop-cv",
+      "changedPixels": 19,
+      "changedRows": [
+        349,
+        402
+      ],
+      "percent": 0.00185546875,
+      "exact": 1023898,
+      "total": 1024000,
+      "exactPercent": 99.9900390625,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "chromium-calm-light-desktop-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "chromium-calm-light-desktop-repositories",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-calm-light-desktop-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "chromium-calm-light-mobile-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "chromium-calm-light-mobile-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 376,
+      "controlsAfter": 405
+    },
+    {
+      "id": "chromium-calm-light-mobile-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 282
+    },
+    {
+      "id": "chromium-calm-light-mobile-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "chromium-calm-light-mobile-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "chromium-calm-light-mobile-blog",
+      "changedPixels": 8,
+      "changedRows": [
+        630,
+        705
+      ],
+      "percent": 0.002430428970713331,
+      "exact": 329071,
+      "total": 329160,
+      "exactPercent": 99.97296147770082,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-calm-light-mobile-cv",
+      "changedPixels": 12,
+      "changedRows": [
+        404,
+        512
+      ],
+      "percent": 0.0036456434560699965,
+      "exact": 329063,
+      "total": 329160,
+      "exactPercent": 99.9705310487301,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "chromium-calm-light-mobile-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "chromium-calm-light-mobile-repositories",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-calm-light-mobile-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "chromium-fast-dark-desktop-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "chromium-fast-dark-desktop-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 376,
+      "controlsAfter": 405
+    },
+    {
+      "id": "chromium-fast-dark-desktop-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 282
+    },
+    {
+      "id": "chromium-fast-dark-desktop-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "chromium-fast-dark-desktop-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "chromium-fast-dark-desktop-blog",
+      "changedPixels": 43,
+      "changedRows": [
+        591,
+        609
+      ],
+      "percent": 0.00419921875,
+      "exact": 1023781,
+      "total": 1024000,
+      "exactPercent": 99.97861328125,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-fast-dark-desktop-cv",
+      "changedPixels": 19,
+      "changedRows": [
+        349,
+        402
+      ],
+      "percent": 0.00185546875,
+      "exact": 1023901,
+      "total": 1024000,
+      "exactPercent": 99.99033203125,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "chromium-fast-dark-desktop-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "chromium-fast-dark-desktop-repositories",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-fast-dark-desktop-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "chromium-fast-dark-mobile-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "chromium-fast-dark-mobile-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 376,
+      "controlsAfter": 405
+    },
+    {
+      "id": "chromium-fast-dark-mobile-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 282
+    },
+    {
+      "id": "chromium-fast-dark-mobile-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "chromium-fast-dark-mobile-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "chromium-fast-dark-mobile-blog",
+      "changedPixels": 10,
+      "changedRows": [
+        630,
+        705
+      ],
+      "percent": 0.0030380362133916637,
+      "exact": 329071,
+      "total": 329160,
+      "exactPercent": 99.97296147770082,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-fast-dark-mobile-cv",
+      "changedPixels": 12,
+      "changedRows": [
+        404,
+        512
+      ],
+      "percent": 0.0036456434560699965,
+      "exact": 329064,
+      "total": 329160,
+      "exactPercent": 99.97083485235144,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "chromium-fast-dark-mobile-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "chromium-fast-dark-mobile-repositories",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-fast-dark-mobile-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "chromium-fast-light-desktop-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "chromium-fast-light-desktop-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 376,
+      "controlsAfter": 405
+    },
+    {
+      "id": "chromium-fast-light-desktop-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 282
+    },
+    {
+      "id": "chromium-fast-light-desktop-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "chromium-fast-light-desktop-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "chromium-fast-light-desktop-blog",
+      "changedPixels": 57,
+      "changedRows": [
+        591,
+        609
+      ],
+      "percent": 0.00556640625,
+      "exact": 1023779,
+      "total": 1024000,
+      "exactPercent": 99.97841796875,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-fast-light-desktop-cv",
+      "changedPixels": 19,
+      "changedRows": [
+        349,
+        402
+      ],
+      "percent": 0.00185546875,
+      "exact": 1023898,
+      "total": 1024000,
+      "exactPercent": 99.9900390625,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "chromium-fast-light-desktop-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "chromium-fast-light-desktop-repositories",
+      "changedPixels": 0,
+      "changedRows": [
+        790,
+        796
+      ],
+      "percent": 0,
+      "exact": 1023982,
+      "total": 1024000,
+      "exactPercent": 99.9982421875,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-fast-light-desktop-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "chromium-fast-light-mobile-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "chromium-fast-light-mobile-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 376,
+      "controlsAfter": 405
+    },
+    {
+      "id": "chromium-fast-light-mobile-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 282
+    },
+    {
+      "id": "chromium-fast-light-mobile-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "chromium-fast-light-mobile-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "chromium-fast-light-mobile-blog",
+      "changedPixels": 8,
+      "changedRows": [
+        630,
+        705
+      ],
+      "percent": 0.002430428970713331,
+      "exact": 329071,
+      "total": 329160,
+      "exactPercent": 99.97296147770082,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-fast-light-mobile-cv",
+      "changedPixels": 23,
+      "changedRows": [
+        404,
+        512
+      ],
+      "percent": 0.006987483290800826,
+      "exact": 329063,
+      "total": 329160,
+      "exactPercent": 99.9705310487301,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "chromium-fast-light-mobile-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "chromium-fast-light-mobile-repositories",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "chromium-fast-light-mobile-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    }
+  ]
+}

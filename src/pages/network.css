@@ -63,8 +63,12 @@
 
 .network__panels {
   display: grid;
-  gap: 1rem;
   min-width: 0;
+}
+
+/* Space only the panels. The zero-height preview must not add a grid gap. */
+.network__panel + .network__panel {
+  margin-top: 1rem;
 }
 
 .network__panel {
@@ -402,4 +406,58 @@
 }
 .link-setting__value .setting__reset {
   flex: none;
+}
+
+/* The desktop figure stays in the left column. A compact copy follows the
+   controls once that figure has scrolled out of a single-column viewport. */
+.network-compact-preview {
+  display: none;
+}
+@media screen and (max-width: 900px) {
+  .network__panels {
+    --preview-height: clamp(2.75rem, 16dvh, 9rem);
+  }
+  .network-compact-preview {
+    display: block;
+    /* Override the framework's inline fallback sizes for our sticky menus. */
+    top: 6rem !important;
+    z-index: 3 !important;
+  }
+  .network-compact-preview > div {
+    padding: 0.3rem;
+    background: rgb(var(--deep-rgb) / 0.98) !important;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .network-compact-preview > div img {
+    width: 45%;
+    height: var(--preview-height) !important;
+  }
+  .network-compact-preview > div button {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.45rem;
+    min-height: 2.75rem !important;
+    color: var(--accent);
+  }
+  .network-compact-preview button::after {
+    content: '';
+    width: 0.45rem;
+    height: 0.45rem;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+  }
+  .network-compact-preview button[aria-expanded='true']::after {
+    transform: rotate(225deg);
+  }
+  .network__panels :is(input, textarea, button, section, .setting) {
+    scroll-margin-top: calc(5rem + var(--preview-height));
+  }
+}
+@media screen and (max-width: 720px) {
+  .network-compact-preview {
+    top: 8rem !important;
+  }
 }

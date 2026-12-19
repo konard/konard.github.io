@@ -11,7 +11,7 @@ export const previewSound = (id) => session?.preview(id) ?? false;
 
 /**
  * The sounds of the interface (issue #15). Their code is loaded only when
- * sound is switched on. Issue #39 enables it by default; browser audio starts
+ * sound is switched on. Sound is off by default and browser audio starts
  * only after an interaction. Switching it on plays `intro`; off stops it.
  */
 export default function Sound({ load = loadSound }) {

@@ -1,3 +1,5 @@
+import { createQualityWatcher } from '@link-foundation/ui-themes/classic/materials';
+
 // Keeps a background layer from making the page stutter on a slow device
 // (issue #15: "make sure our site loads fast on mobile devices with these
 // default settings"). The settings give the best quality a layer may use; the
@@ -22,34 +24,6 @@ export const MIN_FPS = 0.25;
  * sprites pass `{ resolution: false }` and only lower their frames per second.
  */
 export function governor({ resolution = true } = {}) {
-  const state = { scale: 1, fps: 1 };
-  let seen = 0;
-  let slow = 0;
-  let spent = 0;
-  // The first window is the start of the page (scripts, fonts, layout): not judged.
-  let warm = false;
-  const watch = (gap) => {
-    // A long gap is a hidden tab or a pause of the debugger, not a slow frame.
-    if (!(gap > 0) || gap > 1000) return false;
-    seen++;
-    spent += gap;
-    if (gap > SLOW_GAP) slow++;
-    if (seen < WINDOW && spent < WINDOW_MS) return false;
-    const struggling = slow > seen / 2;
-    seen = 0;
-    slow = 0;
-    spent = 0;
-    if (!warm) {
-      warm = true;
-      return false;
-    }
-    if (!struggling) return false;
-    if (resolution && state.scale > MIN_SCALE)
-      state.scale = Math.max(MIN_SCALE, Number((state.scale * 0.7).toFixed(3)));
-    else if (state.fps > MIN_FPS) state.fps = Math.max(MIN_FPS, state.fps / 2);
-    else return false;
-    return true;
-  };
-  watch.state = state;
-  return watch;
+  const quality = createQualityWatcher({ resolution, minScale: MIN_SCALE, minFps: MIN_FPS });
+  return Object.defineProperty(quality.feed, 'state', { get: quality.snapshot });
 }

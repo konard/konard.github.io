@@ -4,8 +4,8 @@
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { SOUND_SPECS } from './library';
-import { chooseSounds, createPlayer, playSpec, TONE_SHELF } from './engine';
-import { clickEvent, startSound } from './interactions';
+import { createPlayer, playSpec, TONE_SHELF } from './engine';
+import { startSound } from './interactions';
 import { cue, soundOptions } from './options';
 import PrefSwitches from '../components/PrefSwitches';
 import SettingsPage from '../pages/SettingsPage';
@@ -52,6 +52,7 @@ class FakeAudio {
         node.outputs.push(target);
         return target;
       },
+      disconnect: vi.fn(),
       start: vi.fn(),
       stop: vi.fn(),
       ...extra,
@@ -81,7 +82,7 @@ class FakeAudio {
     return this.node('oscillator', { frequency: param(), detune: param() });
   }
   createBufferSource() {
-    return this.node('buffer');
+    return this.node('buffer', { detune: param() });
   }
   createStereoPanner() {
     return this.node('panner', { pan: param() });
@@ -155,14 +156,22 @@ describe('the sounds (issue #15)', () => {
 
 describe('the engine', () => {
   it('plays one of the sounds at random but never the same twice in a row, each in turn, or all together', () => {
-    const list = ['a', 'b', 'c'];
-    expect(chooseSounds([], 'random', 0)).toEqual([]);
-    expect(chooseSounds(list, 'layer', 0)).toEqual(list);
-    expect([0, 1, 2, 3].map((turn) => chooseSounds(list, 'cycle', turn)[0])).toEqual(['a', 'b', 'c', 'a']);
-    expect(chooseSounds(list, 'random', 0, () => 0)).toEqual(['a']);
-    expect(chooseSounds(list, 'random', 0, () => 0, 'a')).toEqual(['b']);
-    expect(chooseSounds(list, 'random', 0, () => 0.99, 'c')).toEqual(['b']);
-    expect(chooseSounds(['a'], 'random', 0, () => 0, 'a')).toEqual(['a']);
+    const list = ['ion', 'byte', 'relay'];
+    const player = createPlayer(
+      { ...OPTIONS, mode: 'cycle', effects: { hover: list } },
+      { Audio: FakeAudio, random: () => 0 },
+    );
+    const next = () => player.play('hover');
+    expect([next(), next(), next(), next()]).toEqual([['ion'], ['byte'], ['relay'], ['ion']]);
+    player.configure({ ...OPTIONS, mode: 'layer', effects: { hover: list } });
+    expect(next()).toEqual(list);
+    player.configure({ ...OPTIONS, mode: 'random', effects: { hover: list } });
+    expect([next(), next()]).toEqual([['ion'], ['byte']]);
+    player.configure({ ...OPTIONS, mode: 'random', effects: { hover: ['byte'] } });
+    expect(next()).toEqual(['byte']);
+    player.configure({ ...OPTIONS, effects: { hover: [] } });
+    expect(next()).toEqual([]);
+    void player.dispose();
   });
 
   it('schedules a patch with envelopes that end in silence, filters, FM and panning', () => {
@@ -186,7 +195,7 @@ describe('the engine', () => {
     };
     const end = playSpec(spec, audio, output, { gain: 1, detune: 12, pan: 0.5, at: 2 });
     expect(end).toBeCloseTo(2 + 0.1 + 0.2 + 0.02);
-    const amps = audio.nodes.filter((node) => node.kind === 'gain' && node !== output && node.gain.calls.length === 4);
+    const amps = audio.nodes.filter((node) => node.kind === 'gain' && node !== output && node.gain.calls.length === 5);
     expect(amps).toHaveLength(4);
     for (const amp of amps) {
       // Silent before its first event too: a gain is 1 until then, and a source starting a
@@ -197,7 +206,7 @@ describe('the engine', () => {
       expect(amp.gain.calls.at(-1)[1]).toBe(0);
     }
     // The second repeat is half as loud.
-    expect(amps[2].gain.calls[1][1]).toBeCloseTo(amps[0].gain.calls[1][1] / 2);
+    expect(amps[2].gain.calls[2][1]).toBeCloseTo(amps[0].gain.calls[2][1] / 2);
     const oscillators = audio.nodes.filter((node) => node.kind === 'oscillator');
     expect(oscillators).toHaveLength(4); // two carriers and two modulators
     const carrier = oscillators.find((node) => node.frequency.calls.length && node.frequency.calls[0][1] === 400);
@@ -228,20 +237,20 @@ describe('the engine', () => {
       },
       { Audio: FakeAudio, random: () => 0.5 },
     );
-    expect(player.trigger('activate')).toEqual(['cobalt', 'relay']);
+    expect(player.play('activate')).toEqual(['cobalt', 'relay']);
     const [audio] = FakeAudio.made;
     expect(audio).toBeTruthy();
     const first = SOUND_SPECS.cobalt.voices[0];
     const peaks = audio.nodes
-      .filter((node) => node.kind === 'gain' && node.gain.calls.length === 4)
-      .map((node) => node.gain.calls[1][1]);
+      .filter((node) => node.kind === 'gain' && node.gain.calls.length === 5)
+      .map((node) => node.gain.calls[2][1]);
     expect(peaks[0]).toBeCloseTo((first.gain * 0.5) / Math.SQRT2);
-    expect(player.trigger('type')).toEqual([]);
+    expect(player.play('type')).toEqual([]);
   });
 
   it('sets the volume, the tone and the echo on the bus and rebuilds the room when its size changes', () => {
     const player = createPlayer(OPTIONS, { Audio: FakeAudio });
-    player.play('ion');
+    player.preview('ion');
     const [audio] = FakeAudio.made;
     const convolver = audio.nodes.find((node) => node.kind === 'convolver');
     const room = convolver.buffer;
@@ -257,25 +266,27 @@ describe('the engine', () => {
   });
 
   it('is silent without Web Audio, at zero volume, before the first gesture, and closes its context', () => {
-    expect(createPlayer(OPTIONS, { Audio: undefined }).trigger('hover')).toEqual([]);
-    expect(createPlayer({ ...OPTIONS, volume: 0 }, { Audio: FakeAudio }).trigger('hover')).toEqual([]);
+    expect(createPlayer(OPTIONS, { Audio: undefined }).play('hover')).toEqual([]);
+    expect(createPlayer({ ...OPTIONS, volume: 0 }, { Audio: FakeAudio }).play('hover')).toEqual([]);
     expect(FakeAudio.made).toHaveLength(0);
     const activation = Object.getOwnPropertyDescriptor(navigator, 'userActivation');
     Object.defineProperty(navigator, 'userActivation', { value: { hasBeenActive: false }, configurable: true });
     try {
-      expect(createPlayer(OPTIONS, { Audio: FakeAudio }).trigger('hover')).toEqual([]);
+      expect(createPlayer(OPTIONS, { Audio: FakeAudio }).play('hover')).toEqual([]);
       expect(FakeAudio.made).toHaveLength(0);
     } finally {
       if (activation) Object.defineProperty(navigator, 'userActivation', activation);
       else delete navigator.userActivation;
     }
     const player = createPlayer(OPTIONS, { Audio: FakeAudio });
-    expect(player.trigger('hover')).toEqual(['byte']);
-    player.suspend();
+    expect(player.play('hover')).toEqual(['byte']);
+    const hidden = vi.spyOn(document, 'hidden', 'get').mockReturnValue(true);
+    document.dispatchEvent(new Event('visibilitychange'));
+    hidden.mockRestore();
     expect(FakeAudio.made[0].state).toBe('suspended');
-    player.trigger('hover');
+    player.play('hover');
     expect(FakeAudio.made[0].state).toBe('running');
-    player.close();
+    void player.dispose();
     expect(FakeAudio.made[0].closed).toBe(true);
   });
 
@@ -283,12 +294,11 @@ describe('the engine', () => {
     const pans = (options) => {
       FakeAudio.made = [];
       const player = createPlayer({ ...options, pitch: 0 }, { Audio: FakeAudio });
-      player.setPan(2);
-      player.play('ion');
+      player.preview('ion', { x: 2 });
       return FakeAudio.made[0].nodes.filter((node) => node.kind === 'panner').map((node) => node.pan.value);
     };
     expect(pans(OPTIONS)).toEqual([OPTIONS.width]);
-    expect(pans({ ...OPTIONS, stereo: false })).toEqual([]);
+    expect(pans({ ...OPTIONS, stereo: false })).toEqual([0]);
   });
 });
 
@@ -299,6 +309,13 @@ describe('the interactions', () => {
   };
 
   it('knows the sound of a click on each kind of control', () => {
+    const player = { play: vi.fn(), dispose: vi.fn() };
+    const session = startSound(OPTIONS, { player });
+    const clickEvent = (target) => {
+      player.play.mockClear();
+      if (target) fireEvent.click(target);
+      return player.play.mock.calls[0]?.[0] ?? null;
+    };
     expect(clickEvent(element('<a href="/">x</a>'))).toBe('activate');
     expect(clickEvent(element('<button><span>x</span></button>').firstElementChild)).toBe('activate');
     expect(clickEvent(element('<button aria-pressed="false">x</button>'))).toBe('toggle');
@@ -311,25 +328,25 @@ describe('the interactions', () => {
     expect(clickEvent(element('<details><summary>x</summary></details>').firstElementChild)).toBe(null);
     expect(clickEvent(element('<p>x</p>'))).toBe(null);
     expect(clickEvent(null)).toBe(null);
+    session.stop();
   });
 
   it('sounds pointing, clicks, sliders, typing, choices, details and cues, and stops listening when stopped', () => {
     let time = 0;
     const player = {
-      trigger: vi.fn(),
-      setPan: vi.fn(),
+      hoverGap: OPTIONS.gap,
       configure: vi.fn(),
       play: vi.fn(),
-      suspend: vi.fn(),
-      close: vi.fn(),
+      preview: vi.fn(() => []),
+      dispose: vi.fn(),
     };
     const session = startSound(OPTIONS, { player, now: () => time });
     document.body.innerHTML = `
       <button id="b">b</button><a id="a" href="/">a</a>
       <input id="r" type="range"><input id="t" type="text"><select id="s"><option>1</option></select>
-      <details id="d"><summary>d</summary></details><div data-tooltip-root id="c"></div>`;
+      <details id="d"><summary>d</summary></details><div data-tooltip-root data-sound-scan id="c"></div>`;
     const $ = (id) => document.getElementById(id);
-    const events = () => player.trigger.mock.calls.map(([event]) => event);
+    const events = () => player.play.mock.calls.map(([event]) => event);
 
     fireEvent.pointerOver($('b'), { pointerType: 'mouse' });
     fireEvent.pointerOver($('b'), { pointerType: 'mouse' }); // still on it
@@ -340,9 +357,9 @@ describe('the interactions', () => {
     fireEvent.pointerOver($('a'), { pointerType: 'touch' });
     expect(events()).toEqual(['hover', 'hover']);
 
-    player.trigger.mockClear();
+    player.play.mockClear();
     fireEvent.click($('a'), { clientX: 0 });
-    expect(player.setPan).toHaveBeenLastCalledWith(-1);
+    expect(player.play).toHaveBeenLastCalledWith('activate', { x: 0 });
     fireEvent.input($('r'));
     fireEvent.input($('r')); // a slider sounds at most every 70 ms
     fireEvent.input($('t'));
@@ -359,15 +376,15 @@ describe('the interactions', () => {
     session.update({ ...OPTIONS, volume: 0.5 });
     expect(player.configure).toHaveBeenCalledWith({ ...OPTIONS, volume: 0.5 });
     session.preview('prism');
-    expect(player.play).toHaveBeenCalledWith('prism');
+    expect(player.preview).toHaveBeenCalledWith('prism');
 
     session.stop();
-    expect(player.close).toHaveBeenCalled();
-    player.trigger.mockClear();
+    expect(player.dispose).toHaveBeenCalled();
+    player.play.mockClear();
     time += 1000;
     fireEvent.click($('b'));
     act(() => cue('notify'));
-    expect(player.trigger).not.toHaveBeenCalled();
+    expect(player.play).not.toHaveBeenCalled();
   });
 });
 

@@ -1,0 +1,472 @@
+[
+  {
+    "code": "22 11",
+    "turns": "-90 90",
+    "range": 180,
+    "solve": {
+      "turns": [
+        [
+          -91,
+          91
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "linkGaps": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "frame": "60 48.16162109375 50",
+      "delta": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "before": 1.0693206558774844,
+      "after": 0.00018199999999999998
+    },
+    "before": {
+      "none": {
+        "count": 1,
+        "cost": 1.0691406558774843
+      },
+      "start": {
+        "count": 0,
+        "cost": 0
+      },
+      "end": {
+        "count": 1,
+        "cost": 1.0691406558774843
+      },
+      "middle": {
+        "count": 1,
+        "cost": 1.0691406558774843
+      },
+      "all": {
+        "count": 0,
+        "cost": 0
+      },
+      "barGap": 0.9084667100982016
+    },
+    "after": {
+      "none": {
+        "count": 0,
+        "cost": 0
+      },
+      "start": {
+        "count": 0,
+        "cost": 0
+      },
+      "end": {
+        "count": 0,
+        "cost": 0
+      },
+      "middle": {
+        "count": 0,
+        "cost": 0
+      },
+      "all": {
+        "count": 0,
+        "cost": 0
+      },
+      "barGap": 1.0135061696264709
+    }
+  },
+  {
+    "code": "22 11",
+    "turns": "",
+    "range": 30,
+    "solve": {
+      "turns": [
+        [
+          -12,
+          -16
+        ],
+        [
+          -18,
+          -9
+        ]
+      ],
+      "linkGaps": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "frame": "60 50 50",
+      "delta": [
+        [
+          -12,
+          -16
+        ],
+        [
+          -18,
+          -9
+        ]
+      ],
+      "before": 11.910737451633064,
+      "after": 11.852409592770947
+    },
+    "before": {
+      "none": {
+        "count": 2,
+        "cost": 11.910737451633064
+      },
+      "start": {
+        "count": 2,
+        "cost": 11.910737451633064
+      },
+      "end": {
+        "count": 2,
+        "cost": 11.910737451633064
+      },
+      "middle": {
+        "count": 2,
+        "cost": 11.910737451633064
+      },
+      "all": {
+        "count": 2,
+        "cost": 11.910737451633064
+      }
+    },
+    "after": {
+      "none": {
+        "count": 2,
+        "cost": 11.852354592770947
+      },
+      "start": {
+        "count": 2,
+        "cost": 11.852354592770947
+      },
+      "end": {
+        "count": 2,
+        "cost": 11.852354592770947
+      },
+      "middle": {
+        "count": 2,
+        "cost": 11.852354592770947
+      },
+      "all": {
+        "count": 2,
+        "cost": 11.852354592770947
+      }
+    }
+  },
+  {
+    "code": "22 22",
+    "turns": "",
+    "range": 30,
+    "solve": {
+      "turns": [
+        [
+          13,
+          -13
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "linkGaps": [
+        [
+          0.16,
+          0.16,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "frame": "60 44.31872992322549 50.00000000000001",
+      "delta": [
+        [
+          13,
+          -13
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "before": 14.502534068496091,
+      "after": 0.000026
+    },
+    "before": {
+      "none": {
+        "count": 6,
+        "cost": 14.502534068496091
+      },
+      "start": {
+        "count": 3,
+        "cost": 6.6487544222942585
+      },
+      "end": {
+        "count": 4,
+        "cost": 9.611133936314188
+      },
+      "middle": {
+        "count": 6,
+        "cost": 14.502534068496091
+      },
+      "all": {
+        "count": 2,
+        "cost": 4.120700708220014
+      }
+    },
+    "after": {
+      "none": {
+        "count": 0,
+        "cost": 0
+      },
+      "start": {
+        "count": 0,
+        "cost": 0
+      },
+      "end": {
+        "count": 0,
+        "cost": 0
+      },
+      "middle": {
+        "count": 0,
+        "cost": 0
+      },
+      "all": {
+        "count": 0,
+        "cost": 0
+      }
+    }
+  },
+  {
+    "code": "00 30 02",
+    "turns": "",
+    "range": 30,
+    "solve": {
+      "turns": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "linkGaps": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "frame": "44.565217391304344 49.99999999999999 52.67156941717602",
+      "delta": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "before": 0,
+      "after": 0
+    },
+    "before": {
+      "none": {
+        "count": 0,
+        "cost": 0
+      },
+      "start": {
+        "count": 0,
+        "cost": 0
+      },
+      "end": {
+        "count": 0,
+        "cost": 0
+      },
+      "middle": {
+        "count": 0,
+        "cost": 0
+      },
+      "all": {
+        "count": 0,
+        "cost": 0
+      }
+    },
+    "after": {
+      "none": {
+        "count": 0,
+        "cost": 0
+      },
+      "start": {
+        "count": 0,
+        "cost": 0
+      },
+      "end": {
+        "count": 0,
+        "cost": 0
+      },
+      "middle": {
+        "count": 0,
+        "cost": 0
+      },
+      "all": {
+        "count": 0,
+        "cost": 0
+      }
+    }
+  },
+  {
+    "code": "22 13 31",
+    "turns": "",
+    "range": 0,
+    "solve": {
+      "turns": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "linkGaps": [
+        [
+          null,
+          null,
+          15,
+          4.5
+        ],
+        [
+          null,
+          null,
+          15,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "frame": "54.59984445238642 60.107995147711236 52.12766887231716",
+      "delta": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "before": 17.48288568200107,
+      "after": 8.787342371120419
+    },
+    "before": {
+      "none": {
+        "count": 4,
+        "cost": 17.48288568200107
+      },
+      "start": {
+        "count": 4,
+        "cost": 17.48288568200107
+      },
+      "end": {
+        "count": 2,
+        "cost": 11.824520804777386
+      },
+      "middle": {
+        "count": 4,
+        "cost": 17.48288568200107
+      },
+      "all": {
+        "count": 2,
+        "cost": 11.824520804777386
+      }
+    },
+    "after": {
+      "none": {
+        "count": 2,
+        "cost": 8.787342371120419
+      },
+      "start": {
+        "count": 2,
+        "cost": 8.787342371120419
+      },
+      "end": {
+        "count": 2,
+        "cost": 8.787342371120419
+      },
+      "middle": {
+        "count": 2,
+        "cost": 8.787342371120419
+      },
+      "all": {
+        "count": 2,
+        "cost": 8.787342371120419
+      }
+    }
+  }
+]

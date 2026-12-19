@@ -1,0 +1,1490 @@
+{
+  "threshold": 0.1,
+  "includeAntiAlias": false,
+  "summary": {
+    "engine": "firefox",
+    "samples": 120,
+    "exactMatches": 72,
+    "exactPercent": 99.92393114389036,
+    "leastExact": {
+      "id": "firefox-default-dark-mobile-art",
+      "changedPixels": 6417,
+      "changedRows": [
+        50,
+        80
+      ],
+      "percent": 1.9495078381334305,
+      "exact": 322013,
+      "total": 329160,
+      "exactPercent": 97.82871551828897,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    }
+  },
+  "samples": [
+    {
+      "id": "firefox-default-dark-desktop-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "firefox-default-dark-desktop-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 473,
+      "controlsAfter": 513
+    },
+    {
+      "id": "firefox-default-dark-desktop-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 283
+    },
+    {
+      "id": "firefox-default-dark-desktop-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "firefox-default-dark-desktop-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "firefox-default-dark-desktop-blog",
+      "changedPixels": 26,
+      "changedRows": [
+        571,
+        575
+      ],
+      "percent": 0.0025390625,
+      "exact": 1023942,
+      "total": 1024000,
+      "exactPercent": 99.9943359375,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-default-dark-desktop-cv",
+      "changedPixels": 30,
+      "changedRows": [
+        338,
+        390
+      ],
+      "percent": 0.0029296875,
+      "exact": 1023910,
+      "total": 1024000,
+      "exactPercent": 99.9912109375,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "firefox-default-dark-desktop-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "firefox-default-dark-desktop-repositories",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-default-dark-desktop-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "firefox-default-dark-mobile-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "firefox-default-dark-mobile-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 473,
+      "controlsAfter": 513
+    },
+    {
+      "id": "firefox-default-dark-mobile-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 283
+    },
+    {
+      "id": "firefox-default-dark-mobile-art",
+      "changedPixels": 6417,
+      "changedRows": [
+        50,
+        80
+      ],
+      "percent": 1.9495078381334305,
+      "exact": 322013,
+      "total": 329160,
+      "exactPercent": 97.82871551828897,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "firefox-default-dark-mobile-associative",
+      "changedPixels": 5828,
+      "changedRows": [
+        49,
+        79
+      ],
+      "percent": 1.7705675051646617,
+      "exact": 322068,
+      "total": 329160,
+      "exactPercent": 97.84542471746263,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "firefox-default-dark-mobile-blog",
+      "changedPixels": 3888,
+      "changedRows": [
+        49,
+        683
+      ],
+      "percent": 1.1811884797666787,
+      "exact": 324588,
+      "total": 329160,
+      "exactPercent": 98.61100984323733,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-default-dark-mobile-cv",
+      "changedPixels": 44,
+      "changedRows": [
+        391,
+        496
+      ],
+      "percent": 0.01336735933892332,
+      "exact": 329066,
+      "total": 329160,
+      "exactPercent": 99.97144245959412,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "firefox-default-dark-mobile-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "firefox-default-dark-mobile-repositories",
+      "changedPixels": 4370,
+      "changedRows": [
+        49,
+        79
+      ],
+      "percent": 1.327621825252157,
+      "exact": 324077,
+      "total": 329160,
+      "exactPercent": 98.45576619273302,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-default-dark-mobile-research",
+      "changedPixels": 5401,
+      "changedRows": [
+        49,
+        79
+      ],
+      "percent": 1.6408433588528375,
+      "exact": 323049,
+      "total": 329160,
+      "exactPercent": 98.14345606999636,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "firefox-default-light-desktop-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "firefox-default-light-desktop-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 473,
+      "controlsAfter": 513
+    },
+    {
+      "id": "firefox-default-light-desktop-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 283
+    },
+    {
+      "id": "firefox-default-light-desktop-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "firefox-default-light-desktop-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "firefox-default-light-desktop-blog",
+      "changedPixels": 21,
+      "changedRows": [
+        571,
+        575
+      ],
+      "percent": 0.00205078125,
+      "exact": 1023942,
+      "total": 1024000,
+      "exactPercent": 99.9943359375,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-default-light-desktop-cv",
+      "changedPixels": 27,
+      "changedRows": [
+        338,
+        390
+      ],
+      "percent": 0.00263671875,
+      "exact": 1023910,
+      "total": 1024000,
+      "exactPercent": 99.9912109375,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "firefox-default-light-desktop-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "firefox-default-light-desktop-repositories",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-default-light-desktop-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "firefox-default-light-mobile-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "firefox-default-light-mobile-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 473,
+      "controlsAfter": 513
+    },
+    {
+      "id": "firefox-default-light-mobile-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 283
+    },
+    {
+      "id": "firefox-default-light-mobile-art",
+      "changedPixels": 2152,
+      "changedRows": [
+        50,
+        80
+      ],
+      "percent": 0.653785393121886,
+      "exact": 322014,
+      "total": 329160,
+      "exactPercent": 97.82901932191032,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "firefox-default-light-mobile-associative",
+      "changedPixels": 2113,
+      "changedRows": [
+        49,
+        79
+      ],
+      "percent": 0.6419370518896585,
+      "exact": 322067,
+      "total": 329160,
+      "exactPercent": 97.8451209138413,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "firefox-default-light-mobile-blog",
+      "changedPixels": 2167,
+      "changedRows": [
+        49,
+        683
+      ],
+      "percent": 0.6583424474419735,
+      "exact": 324593,
+      "total": 329160,
+      "exactPercent": 98.61252886134403,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-default-light-mobile-cv",
+      "changedPixels": 32,
+      "changedRows": [
+        391,
+        496
+      ],
+      "percent": 0.009721715882853324,
+      "exact": 329064,
+      "total": 329160,
+      "exactPercent": 99.97083485235144,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "firefox-default-light-mobile-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "firefox-default-light-mobile-repositories",
+      "changedPixels": 2236,
+      "changedRows": [
+        49,
+        79
+      ],
+      "percent": 0.6793048973143759,
+      "exact": 324081,
+      "total": 329160,
+      "exactPercent": 98.45698140721838,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-default-light-mobile-research",
+      "changedPixels": 2249,
+      "changedRows": [
+        49,
+        79
+      ],
+      "percent": 0.6832543443917851,
+      "exact": 323048,
+      "total": 329160,
+      "exactPercent": 98.14315226637501,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "firefox-calm-dark-desktop-home",
+      "changedPixels": 0,
+      "changedRows": [
+        232,
+        389
+      ],
+      "percent": 0,
+      "exact": 1023997,
+      "total": 1024000,
+      "exactPercent": 99.99970703125,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "firefox-calm-dark-desktop-settings",
+      "changedPixels": 0,
+      "changedRows": [
+        232,
+        389
+      ],
+      "percent": 0,
+      "exact": 1023997,
+      "total": 1024000,
+      "exactPercent": 99.99970703125,
+      "controlsBefore": 376,
+      "controlsAfter": 406
+    },
+    {
+      "id": "firefox-calm-dark-desktop-network",
+      "changedPixels": 0,
+      "changedRows": [
+        232,
+        389
+      ],
+      "percent": 0,
+      "exact": 1023997,
+      "total": 1024000,
+      "exactPercent": 99.99970703125,
+      "controlsBefore": 261,
+      "controlsAfter": 283
+    },
+    {
+      "id": "firefox-calm-dark-desktop-art",
+      "changedPixels": 0,
+      "changedRows": [
+        232,
+        389
+      ],
+      "percent": 0,
+      "exact": 1023997,
+      "total": 1024000,
+      "exactPercent": 99.99970703125,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "firefox-calm-dark-desktop-associative",
+      "changedPixels": 0,
+      "changedRows": [
+        232,
+        389
+      ],
+      "percent": 0,
+      "exact": 1023997,
+      "total": 1024000,
+      "exactPercent": 99.99970703125,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "firefox-calm-dark-desktop-blog",
+      "changedPixels": 5,
+      "changedRows": [
+        232,
+        598
+      ],
+      "percent": 0.00048828125,
+      "exact": 1023938,
+      "total": 1024000,
+      "exactPercent": 99.9939453125,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-calm-dark-desktop-cv",
+      "changedPixels": 14,
+      "changedRows": [
+        67,
+        402
+      ],
+      "percent": 0.0013671875,
+      "exact": 1023900,
+      "total": 1024000,
+      "exactPercent": 99.990234375,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "firefox-calm-dark-desktop-experience",
+      "changedPixels": 0,
+      "changedRows": [
+        232,
+        389
+      ],
+      "percent": 0,
+      "exact": 1023997,
+      "total": 1024000,
+      "exactPercent": 99.99970703125,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "firefox-calm-dark-desktop-repositories",
+      "changedPixels": 0,
+      "changedRows": [
+        232,
+        759
+      ],
+      "percent": 0,
+      "exact": 1023996,
+      "total": 1024000,
+      "exactPercent": 99.999609375,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-calm-dark-desktop-research",
+      "changedPixels": 0,
+      "changedRows": [
+        232,
+        389
+      ],
+      "percent": 0,
+      "exact": 1023997,
+      "total": 1024000,
+      "exactPercent": 99.99970703125,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "firefox-calm-dark-mobile-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "firefox-calm-dark-mobile-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 376,
+      "controlsAfter": 406
+    },
+    {
+      "id": "firefox-calm-dark-mobile-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 283
+    },
+    {
+      "id": "firefox-calm-dark-mobile-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "firefox-calm-dark-mobile-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "firefox-calm-dark-mobile-blog",
+      "changedPixels": 3,
+      "changedRows": [
+        633,
+        705
+      ],
+      "percent": 0.0009114108640174991,
+      "exact": 329105,
+      "total": 329160,
+      "exactPercent": 99.98329080082634,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-calm-dark-mobile-cv",
+      "changedPixels": 3,
+      "changedRows": [
+        404,
+        512
+      ],
+      "percent": 0.0009114108640174991,
+      "exact": 329070,
+      "total": 329160,
+      "exactPercent": 99.97265767407947,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "firefox-calm-dark-mobile-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "firefox-calm-dark-mobile-repositories",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-calm-dark-mobile-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "firefox-calm-light-desktop-home",
+      "changedPixels": 0,
+      "changedRows": [
+        245,
+        389
+      ],
+      "percent": 0,
+      "exact": 1023998,
+      "total": 1024000,
+      "exactPercent": 99.9998046875,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "firefox-calm-light-desktop-settings",
+      "changedPixels": 0,
+      "changedRows": [
+        245,
+        389
+      ],
+      "percent": 0,
+      "exact": 1023998,
+      "total": 1024000,
+      "exactPercent": 99.9998046875,
+      "controlsBefore": 376,
+      "controlsAfter": 406
+    },
+    {
+      "id": "firefox-calm-light-desktop-network",
+      "changedPixels": 0,
+      "changedRows": [
+        245,
+        245
+      ],
+      "percent": 0,
+      "exact": 1023999,
+      "total": 1024000,
+      "exactPercent": 99.99990234375,
+      "controlsBefore": 261,
+      "controlsAfter": 283
+    },
+    {
+      "id": "firefox-calm-light-desktop-art",
+      "changedPixels": 0,
+      "changedRows": [
+        232,
+        245
+      ],
+      "percent": 0,
+      "exact": 1023998,
+      "total": 1024000,
+      "exactPercent": 99.9998046875,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "firefox-calm-light-desktop-associative",
+      "changedPixels": 0,
+      "changedRows": [
+        245,
+        389
+      ],
+      "percent": 0,
+      "exact": 1023998,
+      "total": 1024000,
+      "exactPercent": 99.9998046875,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "firefox-calm-light-desktop-blog",
+      "changedPixels": 6,
+      "changedRows": [
+        245,
+        598
+      ],
+      "percent": 0.0005859375,
+      "exact": 1023935,
+      "total": 1024000,
+      "exactPercent": 99.99365234375,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-calm-light-desktop-cv",
+      "changedPixels": 15,
+      "changedRows": [
+        245,
+        402
+      ],
+      "percent": 0.00146484375,
+      "exact": 1023899,
+      "total": 1024000,
+      "exactPercent": 99.99013671875,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "firefox-calm-light-desktop-experience",
+      "changedPixels": 0,
+      "changedRows": [
+        245,
+        389
+      ],
+      "percent": 0,
+      "exact": 1023998,
+      "total": 1024000,
+      "exactPercent": 99.9998046875,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "firefox-calm-light-desktop-repositories",
+      "changedPixels": 0,
+      "changedRows": [
+        245,
+        245
+      ],
+      "percent": 0,
+      "exact": 1023999,
+      "total": 1024000,
+      "exactPercent": 99.99990234375,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-calm-light-desktop-research",
+      "changedPixels": 0,
+      "changedRows": [
+        245,
+        389
+      ],
+      "percent": 0,
+      "exact": 1023998,
+      "total": 1024000,
+      "exactPercent": 99.9998046875,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "firefox-calm-light-mobile-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "firefox-calm-light-mobile-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 376,
+      "controlsAfter": 406
+    },
+    {
+      "id": "firefox-calm-light-mobile-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 283
+    },
+    {
+      "id": "firefox-calm-light-mobile-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "firefox-calm-light-mobile-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "firefox-calm-light-mobile-blog",
+      "changedPixels": 4,
+      "changedRows": [
+        633,
+        705
+      ],
+      "percent": 0.0012152144853566655,
+      "exact": 329101,
+      "total": 329160,
+      "exactPercent": 99.98207558634098,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-calm-light-mobile-cv",
+      "changedPixels": 3,
+      "changedRows": [
+        404,
+        512
+      ],
+      "percent": 0.0009114108640174991,
+      "exact": 329070,
+      "total": 329160,
+      "exactPercent": 99.97265767407947,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "firefox-calm-light-mobile-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "firefox-calm-light-mobile-repositories",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-calm-light-mobile-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "firefox-fast-dark-desktop-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "firefox-fast-dark-desktop-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 376,
+      "controlsAfter": 406
+    },
+    {
+      "id": "firefox-fast-dark-desktop-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 283
+    },
+    {
+      "id": "firefox-fast-dark-desktop-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "firefox-fast-dark-desktop-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "firefox-fast-dark-desktop-blog",
+      "changedPixels": 5,
+      "changedRows": [
+        593,
+        598
+      ],
+      "percent": 0.00048828125,
+      "exact": 1023941,
+      "total": 1024000,
+      "exactPercent": 99.99423828125,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-fast-dark-desktop-cv",
+      "changedPixels": 15,
+      "changedRows": [
+        349,
+        402
+      ],
+      "percent": 0.00146484375,
+      "exact": 1023904,
+      "total": 1024000,
+      "exactPercent": 99.990625,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "firefox-fast-dark-desktop-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "firefox-fast-dark-desktop-repositories",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-fast-dark-desktop-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "firefox-fast-dark-mobile-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "firefox-fast-dark-mobile-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 376,
+      "controlsAfter": 406
+    },
+    {
+      "id": "firefox-fast-dark-mobile-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 283
+    },
+    {
+      "id": "firefox-fast-dark-mobile-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "firefox-fast-dark-mobile-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "firefox-fast-dark-mobile-blog",
+      "changedPixels": 3,
+      "changedRows": [
+        633,
+        705
+      ],
+      "percent": 0.0009114108640174991,
+      "exact": 329105,
+      "total": 329160,
+      "exactPercent": 99.98329080082634,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-fast-dark-mobile-cv",
+      "changedPixels": 3,
+      "changedRows": [
+        404,
+        512
+      ],
+      "percent": 0.0009114108640174991,
+      "exact": 329070,
+      "total": 329160,
+      "exactPercent": 99.97265767407947,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "firefox-fast-dark-mobile-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "firefox-fast-dark-mobile-repositories",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-fast-dark-mobile-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "firefox-fast-light-desktop-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "firefox-fast-light-desktop-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 376,
+      "controlsAfter": 406
+    },
+    {
+      "id": "firefox-fast-light-desktop-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 283
+    },
+    {
+      "id": "firefox-fast-light-desktop-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "firefox-fast-light-desktop-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "firefox-fast-light-desktop-blog",
+      "changedPixels": 6,
+      "changedRows": [
+        593,
+        598
+      ],
+      "percent": 0.0005859375,
+      "exact": 1023937,
+      "total": 1024000,
+      "exactPercent": 99.99384765625,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-fast-light-desktop-cv",
+      "changedPixels": 15,
+      "changedRows": [
+        349,
+        402
+      ],
+      "percent": 0.00146484375,
+      "exact": 1023901,
+      "total": 1024000,
+      "exactPercent": 99.99033203125,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "firefox-fast-light-desktop-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "firefox-fast-light-desktop-repositories",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-fast-light-desktop-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 1024000,
+      "total": 1024000,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    },
+    {
+      "id": "firefox-fast-light-mobile-home",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 14
+    },
+    {
+      "id": "firefox-fast-light-mobile-settings",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 376,
+      "controlsAfter": 406
+    },
+    {
+      "id": "firefox-fast-light-mobile-network",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 261,
+      "controlsAfter": 283
+    },
+    {
+      "id": "firefox-fast-light-mobile-art",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 14,
+      "controlsAfter": 16
+    },
+    {
+      "id": "firefox-fast-light-mobile-associative",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 9,
+      "controlsAfter": 11
+    },
+    {
+      "id": "firefox-fast-light-mobile-blog",
+      "changedPixels": 4,
+      "changedRows": [
+        633,
+        705
+      ],
+      "percent": 0.0012152144853566655,
+      "exact": 329101,
+      "total": 329160,
+      "exactPercent": 99.98207558634098,
+      "controlsBefore": 11,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-fast-light-mobile-cv",
+      "changedPixels": 3,
+      "changedRows": [
+        404,
+        512
+      ],
+      "percent": 0.0009114108640174991,
+      "exact": 329070,
+      "total": 329160,
+      "exactPercent": 99.97265767407947,
+      "controlsBefore": 9,
+      "controlsAfter": 12
+    },
+    {
+      "id": "firefox-fast-light-mobile-experience",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 5,
+      "controlsAfter": 5
+    },
+    {
+      "id": "firefox-fast-light-mobile-repositories",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 10,
+      "controlsAfter": 13
+    },
+    {
+      "id": "firefox-fast-light-mobile-research",
+      "changedPixels": 0,
+      "changedRows": null,
+      "percent": 0,
+      "exact": 329160,
+      "total": 329160,
+      "exactPercent": 100,
+      "controlsBefore": 16,
+      "controlsAfter": 18
+    }
+  ]
+}

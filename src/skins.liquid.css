@@ -276,9 +276,8 @@
    the filter is used only after the component has marked <html> with
    data-refracts. */
 :root[data-skin-name='liquid'][data-liquid-refraction='true'][data-refracts] {
-  --lq-filter: url(#liquid-refraction) blur(var(--liquid-blur, 18px))
-    saturate(calc(var(--liquid-saturation, 180) / 100)) brightness(calc(var(--liquid-brightness, 108) / 100))
-    contrast(calc(var(--liquid-contrast, 100) / 100));
+  --lq-filter: var(--lq-refraction) blur(var(--liquid-blur, 18px)) saturate(calc(var(--liquid-saturation, 180) / 100))
+    brightness(calc(var(--liquid-brightness, 108) / 100)) contrast(calc(var(--liquid-contrast, 100) / 100));
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -289,10 +288,4 @@
 
 :root[data-skin-name='liquid'][data-motion-mode='off'] {
   --lq-sheen-img: none;
-}
-
-/* The filter itself takes no space. */
-.liquid-refraction {
-  position: absolute;
-  overflow: hidden;
 }

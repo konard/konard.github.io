@@ -100,6 +100,8 @@ describe('App', () => {
   test('is translated to Russian without untranslated objects', async () => {
     await renderApp();
     act(() => setLang('ru', { save: false }));
+    expect(screen.getByRole('navigation', { name: 'Страницы' })).toBeInTheDocument();
+    expect(screen.getByRole('navigation', { name: 'Разделы' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { level: 1, name: /Константин Дьяченко/ })).toBeInTheDocument();
     ['Компании и проекты', 'Технологии', 'Сообщество, публикации и образование', 'Контакты и соцсети'].forEach(
       (title) => expect(screen.getByRole('heading', { level: 2, name: title })).toBeInTheDocument(),

@@ -496,7 +496,7 @@ export function marker(kind, at, dir, size, angle) {
     outline = Array.from({ length: values.length / 2 }, (_, i) => values.slice(i * 2, i * 2 + 2));
     if (result.fill) outline.push(outline[0]);
   }
-  return { ...result, outline };
+  return { ...result, outline, at };
 }
 
 /** Shared placement for rendering and scoring, including curve-following offsets. */
@@ -513,9 +513,9 @@ export function curveMarkers(curve, o) {
 }
 
 /** The parts of every link: its line and the shapes of its start, end and middle (`{ d, fill }`). */
-export function glyphParts(links, shape = {}) {
+export function glyphParts(links, shape = {}, fitted = null) {
   const o = shapeOf(shape);
-  return glyphCurves(links, o).map((raw, i) => {
+  return (fitted ?? glyphCurves(links, o)).map((raw, i) => {
     const curve = paintedCurve(raw, o);
     const { segments } = curve;
     const marks = curveMarkers(curve, o);

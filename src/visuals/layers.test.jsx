@@ -12,9 +12,10 @@ import { drawShape, LAYER, MAX_STARS, seeded, starsFor, startStars, turnHue } fr
 
 /** A 2D context that accepts every call and records some of them. */
 const recorder = () => {
-  const calls = { images: 0, ops: new Set(), shadows: [], paths: 0 };
+  const calls = { clears: 0, images: 0, ops: new Set(), shadows: [], paths: 0 };
   const ctx = new Proxy(
     {
+      clearRect: () => calls.clears++,
       drawImage: () => calls.images++,
       beginPath: () => calls.paths++,
       createRadialGradient: () => ({ addColorStop() {} }),
@@ -34,6 +35,9 @@ const recorder = () => {
 };
 const canvasOf = (ctx, width = 1920, height = 1080) => ({
   getContext: () => ctx,
+  style: {},
+  setAttribute() {},
+  getBoundingClientRect: () => ({ width, height }),
   clientWidth: width,
   clientHeight: height,
 });
@@ -103,6 +107,10 @@ describe('star layers (issue #15)', () => {
     expect(calls.images).toBe(100);
     expect(calls.ops.has('screen')).toBe(true);
     expect(made).toHaveLength(1);
+    stop.update({ layers: [layers[0], { ...layers[1], on: true }] });
+    expect(calls.clears).toBe(2);
+    expect(calls.images).toBe(500);
+    expect(made).toHaveLength(2);
     stop();
   });
 
@@ -127,6 +135,27 @@ describe('star layers (issue #15)', () => {
     expect(stop.layers()[0].sprites).not.toBe(before.sprites);
     expect(stop.layers()[0].stars).toHaveLength(600);
     expect(made).toHaveLength(2);
+  });
+
+  it('centres each trail and uses its own parallax when switching streaks on and off', () => {
+    const { ctx } = recorder();
+    const { makeCanvas } = sprites();
+    ctx.drawImage = vi.fn();
+    const layer = { ...LAYER, count: 3, motion: 'drift', speed: 60 };
+    const stop = startStars(canvasOf(ctx), { animate: false, layers: [layer], makeCanvas });
+    ctx.drawImage.mockClear();
+    stop.update({ layers: [{ ...layer, streak: 2 }] });
+    expect(ctx.drawImage).toHaveBeenCalledTimes(3);
+    const stars = stop.layers()[0].stars;
+    ctx.drawImage.mock.calls.forEach(([, x, y, width, height], i) => {
+      expect(x).toBeCloseTo(-width / 2);
+      expect(y).toBeCloseTo(-height / 2);
+      expect(width / height).toBeCloseTo(1 + 2 * (0.4 + 0.6 * stars[i].size));
+    });
+    ctx.drawImage.mockClear();
+    stop.update({ layers: [layer] });
+    expect(ctx.drawImage).toHaveBeenCalledTimes(3);
+    stop();
   });
 
   it('moves drifting and warping stars from frame to frame', () => {

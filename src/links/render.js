@@ -5,6 +5,7 @@
 // caption is escaped, so a shared link cannot put markup into the picture.
 import { mathNotation, encode } from './configurations';
 import { linksText, numberNotation, decimalOf, theoryNotation } from './edit';
+import { editorCurves } from './editor-geometry';
 import { SIZE, glyphParts, arrowMiterLimit } from './glyph';
 import { linkColors, normalizeStyle, shapeOfStyle } from './style';
 
@@ -119,10 +120,8 @@ export function networkSvg(
   const [x, y] = [(w - side) / 2, edge + (h - 2 * edge - room - side) / 2];
 
   const colors = linkColors(style, n);
-  const parts = glyphParts(
-    links,
-    shapeOfStyle({ ...style, frame: extraFrame ?? style.frame }, links, extraTurns, extraGaps),
-  );
+  const shape = shapeOfStyle({ ...style, frame: extraFrame ?? style.frame }, links, extraTurns, extraGaps);
+  const parts = glyphParts(links, shape, editorCurves(links, shape));
   const dash = dashArray(style.dash, style.strokeWidth, style.linecap);
   const lines = parts
     .map(({ line, start, end, middle }, i) => {

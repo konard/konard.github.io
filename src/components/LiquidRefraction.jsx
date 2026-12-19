@@ -1,13 +1,7 @@
+import { createRefractionProvider } from '@link-foundation/ui-themes/classic/materials';
 import { useEffect, useSyncExternalStore } from 'react';
 import { useSettings } from '../settings/store';
 
-/**
- * The SVG filter that bends what is behind the liquid glass (issue #13):
- * turbulence noise displaces the backdrop, as thick glass would. Only
- * Chromium applies SVG filters in backdrop-filter, so the filter is rendered,
- * and <html> marked with data-refracts for skins.liquid.css, there only.
- */
-export const supportsRefraction = () => typeof navigator !== 'undefined' && 'userAgentData' in navigator;
 const reduced = () => window.matchMedia?.('(prefers-reduced-transparency: reduce)');
 const subscribe = (listener) => {
   const media = reduced();
@@ -24,36 +18,30 @@ export default function LiquidRefraction() {
     settings['liquid.refraction'] &&
     settings['liquid.opacity'] > 0 &&
     settings['ui.transparency'] !== 'reduce' &&
-    !(settings['ui.transparency'] === 'auto' && reduce) &&
-    supportsRefraction();
+    !(settings['ui.transparency'] === 'auto' && reduce);
 
+  const scale = settings['liquid.refractionScale'];
+  const detail = settings['liquid.refractionDetail'];
+  const smoothing = settings['liquid.refractionSmoothing'];
+  const seed = Math.round(settings['liquid.refractionSeed']);
+  const octaves = Math.round(settings['liquid.refractionOctaves']);
   useEffect(() => {
     if (!on) return undefined;
+    const provider = createRefractionProvider(document, { scale, detail, smoothing, seed, octaves });
+    // The host has already resolved the explicit and system transparency settings.
+    const reference = provider.reference(1, { transparency: 'on' });
+    if (!reference) {
+      provider.dispose();
+      return undefined;
+    }
     const root = document.documentElement;
+    root.style.setProperty('--lq-refraction', reference);
     root.dataset.refracts = '';
-    return () => delete root.dataset.refracts;
-  }, [on]);
-
-  if (!on) return null;
-  return (
-    <svg className="liquid-refraction" width="0" height="0" aria-hidden="true" focusable="false">
-      <filter id="liquid-refraction" x="0" y="0" width="100%" height="100%" colorInterpolationFilters="sRGB">
-        <feTurbulence
-          type="fractalNoise"
-          baseFrequency={settings['liquid.refractionDetail'] / 1000}
-          numOctaves={settings['liquid.refractionOctaves']}
-          seed={settings['liquid.refractionSeed']}
-          result="noise"
-        />
-        <feGaussianBlur in="noise" stdDeviation={settings['liquid.refractionSmoothing']} result="soft" />
-        <feDisplacementMap
-          in="SourceGraphic"
-          in2="soft"
-          scale={settings['liquid.refractionScale']}
-          xChannelSelector="R"
-          yChannelSelector="G"
-        />
-      </filter>
-    </svg>
-  );
+    return () => {
+      delete root.dataset.refracts;
+      root.style.removeProperty('--lq-refraction');
+      provider.dispose();
+    };
+  }, [on, scale, detail, smoothing, seed, octaves]);
+  return null;
 }

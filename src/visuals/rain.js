@@ -9,6 +9,7 @@
 // columns and two rows. The rain also drives the slow downward drift of the
 // grid (`onDrift`), and the canvas drifts with it, so symbols and their
 // trails never slide off the grid lines.
+import { createCadence } from '@link-foundation/ui-animation/backgrounds/rain';
 import { decode, randomCode } from '../links/configurations';
 import { glyphPaths, SIZE } from '../links/glyph';
 import { pixelRatio, watchSize } from './size';
@@ -29,9 +30,6 @@ export const FLOOR = 0.035;
  * the rain then falls unevenly and flickers.
  */
 export const framesPerStep = (step, frameMs = FRAME_MS) => Math.max(1, Math.round(step / frameMs));
-
-/** The median of the measured frame gaps: one slow frame does not change the cadence. */
-const median = (values) => [...values].sort((a, b) => a - b)[values.length >> 1];
 
 /**
  * The SVG filter (added to the page once) that lowers every alpha by `FLOOR`.
@@ -279,24 +277,20 @@ export function startRain(canvas, options = {}) {
   // two in one frame (issue #47). Hidden tabs get no frames, so the rain rests there by itself.
   let raf = 0;
   let last = 0;
-  let frames = 0;
-  let frameMs = FRAME_MS;
-  const gaps = [];
+  const cadence = createCadence('batched');
   const trace = tracing() ? { since: 0, steps: 0, frames: 0 } : null;
   const loop = (now) => {
     raf = requestAnimationFrame(loop);
     const gap = last ? now - last : 0;
     last = now;
-    // Gaps over 100 ms are a busy or hidden page, not the refresh rate of the screen.
-    if (gap > 0 && gap < 100 && gaps.push(gap) >= 30) frameMs = median(gaps.splice(0));
+    cadence.frame(gap);
     if (trace) trace.frames++;
-    if (++frames < framesPerStep(o.step, frameMs)) return;
-    frames = 0;
+    if (!cadence.ready(o.step, Infinity)) return;
     frame();
     if (!trace) return;
     trace.steps++;
     if (now - trace.since < 1000) return;
-    console.debug('[rain]', { frameMs: +frameMs.toFixed(2), framesPerStep: framesPerStep(o.step, frameMs), ...trace });
+    console.debug('[rain]', { framesPerStep: trace.frames / trace.steps, step: o.step, ...trace });
     Object.assign(trace, { since: now, steps: 0, frames: 0 });
   };
   let timer = null;
@@ -340,7 +334,7 @@ export function startRain(canvas, options = {}) {
     if (o.animate === Boolean(on)) return;
     o.animate = Boolean(on);
     last = 0;
-    frames = 0;
+    cadence.reset();
     run();
   };
   return stop;
