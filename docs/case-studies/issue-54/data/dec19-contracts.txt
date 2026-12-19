@@ -1,0 +1,8 @@
+en 869
+ru 869
+star sprites [ [ -5, -5, 10, 10 ], [ -12.5, -5, 25, 10 ] ]
+preview OK
+en Star layers · Layer 3 · Number of stars
+en Corners of the frame · Buttons · Top left · Size
+ru Слои звёзд · Слой 3 · Количество звёзд
+ru Углы рамки · Кнопки · Левый верхний · Размер

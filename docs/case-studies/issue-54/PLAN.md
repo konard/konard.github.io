@@ -4,9 +4,20 @@ Objective: migrate the site's reusable UI to link-foundation/ui in PR #55,
 preserve every existing feature, compare rendering, report framework gaps with
 working adapters, and collect the research and verification here.
 
+## December 19 requirements and verification
+
+The [latest audit](december-19.md) includes the fifth owner request and links the earlier requirement inventories.
+
+- [x] Recheck the issue, required children, all PR feedback channels, main and the latest published dependency versions.
+- [x] Integrate the releases covering 323, 324, the localization part of 325 and 330. Remove geometry exclusions and custom trail drawing.
+- [x] Exercise keyboard navigation, all applicable search results, focus handoff, live previews and component placement at five viewport sizes.
+- [x] Verify catalogs, defaults, palettes, fitted geometry and production screenshots against main. Record the checks and report newly reproduced framework gaps.
+- [ ] Obtain upstream support for the two compatibility cases in [332](https://github.com/link-foundation/ui/issues/332) without consumer adjustments.
+- [ ] Remove the residual optional install paths in [333](https://github.com/link-foundation/ui/issues/333) and clear the remaining third-party project warnings.
+
 ## December 18 requirements and verification
 
-The [current audit](december-18.md) adds the fourth owner request and supersedes the earlier checklists.
+The [December 18 audit](december-18.md) adds the fourth owner request and supersedes the earlier checklists.
 
 - [x] Read issue, child issue list and all feedback channels. Merge main through `793dff9` and preserve the ownership and automation updates.
 - [x] Check direct versions and integrate the releases covering 314–317. Test settings, layer updates, steps and fitted paths.
