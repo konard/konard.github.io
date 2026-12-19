@@ -15,6 +15,9 @@ export function editorCurves(links, shape) {
     frame: shape.frame ? shape.frame.split(' ').map(Number) : null,
     order: null,
   };
+  // The site's minimum is inclusive. Use the next representable scale
+  // at the provider's exclusive lower bound instead of losing the frame.
+  if (options.frame?.[0] === 1e-9) options.frame[0] *= 1 + Number.EPSILON;
   for (const end of ['start', 'end', 'middle']) {
     options[end + '.shape'] = shape[end];
     for (const key of ['size', 'offset', 'across'])
