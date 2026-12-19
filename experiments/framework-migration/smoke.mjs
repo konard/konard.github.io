@@ -192,18 +192,18 @@ try {
     'Official parser accepts indented and historical notation, rejects malformed nested records; mobile layout fits',
   );
 
-  await checkLandscape('Line width', '#style-strokeWidth', '.network__live');
+  await checkLandscape('Line width', '#style-strokeWidth', '.network-compact-preview > div');
   await page.setViewportSize({ width: 390, height: 844 });
   await find.fill('Line width');
   await find.press('Enter');
   const width = page.locator('#style-strokeWidth:focus');
   await width.waitFor();
-  const live = page.locator('.network__live img');
+  const live = page.locator('.network-compact-preview > div img');
   await live.waitFor();
   const original = await live.getAttribute('src');
   await width.press('ArrowRight');
   await page.waitForFunction((previous) => {
-    const image = document.querySelector('.network__live img');
+    const image = document.querySelector('.network-compact-preview > div img');
     return image?.naturalWidth && image.getAttribute('src') !== previous;
   }, original);
   for (const [w, h] of [
@@ -221,13 +221,15 @@ try {
       'Control is visible below the preview at ' + w,
     );
   }
-  const toggle = page.locator('.network__live button');
+  const toggle = page.locator('.network-compact-preview > div button');
   await toggle.click();
   await live.waitFor({ state: 'detached' });
   await toggle.click();
   await live.waitFor();
+  await toggle.focus();
   await page.setViewportSize({ width: 1280, height: 800 });
   await live.waitFor({ state: 'detached' });
+  await page.locator('.network__view:focus').waitFor();
   results.push(
     'Network search, live slider edits, collapsible preview and desktop handoff at phone, landscape and tablet sizes',
   );

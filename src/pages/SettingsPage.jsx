@@ -1,3 +1,4 @@
+import { nextTabIndex } from '@link-foundation/ui-components/settings';
 import { localized } from '../i18n/localizer.js';
 import InterfacePreview, { MaterialPresets } from './InterfacePreview';
 import UiSamples from './UiSamples';
@@ -165,13 +166,7 @@ function Tabs({ section, settings, tab, onChange, items = section.tabs, prefix =
           id={`${prefix}-${item.id}`}
           tabIndex={tab === item.id ? 0 : -1}
           onKeyDown={(event) => {
-            const i = items.indexOf(item);
-            const next = {
-              Home: 0,
-              End: items.length - 1,
-              ArrowRight: (i + 1) % items.length,
-              ArrowLeft: (i + items.length - 1) % items.length,
-            }[event.key];
+            const next = nextTabIndex(event.key, items.indexOf(item), items.length);
             if (next === undefined) return;
             event.preventDefault();
             onChange(items[next].id);

@@ -1,3 +1,4 @@
+import { mountCompactPreview } from '@link-foundation/ui-components/links-view';
 import { localized } from '../i18n/localizer.js';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import './settings.css';
@@ -22,7 +23,7 @@ import {
 } from '../links/style';
 import { LANGS, useLang } from '../i18n/prefs';
 import { LinksTable, Notations, randomLinks, stepped } from './NetworkEditor';
-import { MobilePreview, FindControl } from './EditorTools';
+import { FindControl } from './EditorTools';
 import { geometryAvailable } from '../links/style-geometry';
 import NetworkShare from './NetworkShare';
 import { Looks, StyleSections } from './NetworkStyle';
@@ -91,7 +92,6 @@ export default function NetworkPage() {
   };
   const shapeKey = JSON.stringify([links, shape, solverOptions]);
   const { result: solved, busy, error } = useCollisionSolver(shapeKey, style.solve);
-  const figure = useRef(null);
   const pendingApply = useRef(null);
   const [applying, setApplying] = useState(false);
   const [applyError, setApplyError] = useState(null);
@@ -106,6 +106,22 @@ export default function NetworkPage() {
       }),
     [links, style, notation, solved],
   );
+  const figure = useRef(null);
+  const controls = useRef(null);
+  const preview = useRef(null);
+  const previewLabel = t(localized('livePreview'));
+  useEffect(() => {
+    if (!window.matchMedia) return;
+    const handle = mountCompactPreview(controls.current, { original: figure.current, label: previewLabel, svg: '' });
+    preview.current = handle;
+    return () => {
+      handle.dispose();
+      preview.current = null;
+    };
+  }, [previewLabel]);
+  useEffect(() => {
+    preview.current?.update(svg);
+  }, [svg, previewLabel]);
   const colors = linkColors(style, n);
   const turns = linkTurns(style, links);
   const gaps = linkGaps(style, n);
@@ -162,7 +178,7 @@ export default function NetworkPage() {
           {t(localized('m2df3c027ef45'))} <a href="/art/#symbols">{t(localized('m9a8545bc791f'))}</a>
         </p>
         <div className="network__layout">
-          <figure ref={figure} className="network__view">
+          <figure tabIndex={-1} ref={figure} className="network__view">
             <div
               aria-busy={busy || applying}
               className={`network__preview${style.background === 'transparent' ? ' is-transparent' : ''}`}
@@ -194,8 +210,7 @@ export default function NetworkPage() {
             </figcaption>
           </figure>
           <div className="network__panels">
-            <MobilePreview svg={svg} figure={figure} />
-            <section id="notations" className="network__panel" aria-labelledby="notations-title">
+            <section ref={controls} id="notations" className="network__panel" aria-labelledby="notations-title">
               <h2 id="notations-title">{t(localized('m9826604ea85d'))}</h2>
               <Notations links={links} notation={notation} onLinks={changeLinks} />
             </section>

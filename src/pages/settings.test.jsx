@@ -35,6 +35,18 @@ describe('settings page (issue #13)', () => {
     expect(root.dataset.rainReal).toBe('true');
   });
 
+  it('finds every applicable corner level once and omits unavailable levels', () => {
+    render(<SettingsPage />);
+    const search = within(document.querySelector('.editor-find'));
+    fireEvent.change(search.getByRole('searchbox'), { target: { value: 'corner.controlScale' } });
+    const results = search.getAllByRole('button').map((button) => button.textContent);
+    expect(results).toHaveLength(6);
+    for (const id of ['button', 'field', 'tab', 'chip', 'menu', 'nav']) {
+      const label = document.getElementById('level-' + id).textContent;
+      expect(results.filter((text) => text.includes(' · ' + label + ' · '))).toHaveLength(1);
+    }
+  });
+
   it('shows the options of the chosen skin only', () => {
     setSettings({ 'skin.name': 'glass' });
     render(<SettingsPage />);

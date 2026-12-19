@@ -82,7 +82,10 @@ for (const file of files) {
   if (!source.includes('import { localized } from')) continue;
   if (messageBaselines.has(file)) {
     const keys = messageKeys(source);
-    assert.deepEqual(keys, messageKeys(fromRevision(messageBaselines.get(file), file)), file);
+    const expected = messageKeys(fromRevision(messageBaselines.get(file), file));
+    // The compact preview label moved from EditorTools into the network page.
+    if (file === 'src/pages/NetworkPage.jsx') expected.splice(expected.indexOf('mfad91e211832'), 0, 'livePreview');
+    assert.deepEqual(keys, expected, file);
     for (const key of keys) assert.ok(Object.hasOwn(catalogs.en, key) && Object.hasOwn(catalogs.ru, key), key);
     continue;
   }

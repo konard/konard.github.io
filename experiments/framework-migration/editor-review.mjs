@@ -50,7 +50,7 @@ try {
     if ('${phase}'.startsWith('landscape-')) {
       const results=[];
       for(const [route,term,control,preview] of [
-        ['network','Line width','#style-strokeWidth','.network__live'],
+        ['network','Line width','#style-strokeWidth','.network-compact-preview > div'],
         ['settings','corner.buttonTlSize','#setting-corner-buttonTlSize','.level-preview'],
       ]) {
         await page.goto('${base}/'+route+'/?code=112212&lang=en');
