@@ -2,6 +2,7 @@
 // WASM must actually load from their shipped URLs.
 import assert from 'node:assert/strict';
 import { mkdir } from 'node:fs/promises';
+import { countPages, hasTextLayer } from '../scripts/build-cv-pdf.mjs';
 import { chromium } from 'playwright';
 import { zipSync, strToU8 } from 'fflate';
 
@@ -29,6 +30,28 @@ try {
       ),
     }),
   );
+  for (const lang of ['en', 'ru']) {
+    await page.goto(base + '/cv/?lang=' + lang);
+    assert.equal(await page.locator('select,datalist').count(), 0);
+    for (const market of ['ru', 'usResume']) {
+      await page.getByRole('combobox', { name: /Market preset|Формат резюме/ }).click();
+      await page.locator(`[role=option][data-value="${market}"]:visible`).click();
+      const sheet = page.locator(`.studio-paper[data-market="${market}"]`);
+      await sheet.waitFor();
+      assert.equal(await sheet.locator('.sheet-job').count(), 12);
+      if (market === 'ru') await sheet.locator('.sheet-portrait').evaluate((image) => image.decode());
+      const name = market + '-' + lang;
+      const printed = await page.pdf({
+        preferCSSPageSize: true,
+        printBackground: true,
+        path: out + '/' + name + '.pdf',
+      });
+      console.log(name, countPages(printed), 'pages');
+      assert.equal(countPages(printed), market === 'ru' ? 8 : 2, name);
+      assert.ok(hasTextLayer(printed), name);
+    }
+    await page.evaluate(() => localStorage.clear());
+  }
   await page.goto(base + '/cv/?role=backend&lang=en');
   const click = (name) => page.getByText(name, { exact: true }).click();
   await page.getByRole('combobox', { name: 'Market preset' }).click();

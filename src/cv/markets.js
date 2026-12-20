@@ -39,7 +39,7 @@ export const markets = {
   sg: market('Singapore · concise', 'Сингапур · кратко', 'skills', '#244360', 9.5, 13, { gap: 5, lineHeight: 1.25 }),
   ru: market('Russia · HH experience', 'Россия · опыт HH', 'hh', '#666666', 11, 15, {
     column: 32,
-    lineHeight: 1.25,
+    lineHeight: 1.2,
     gap: 16,
   }),
   academic: market('Academic · publications', 'Академический · публикации', 'research', '#49365d', 11, 20, {

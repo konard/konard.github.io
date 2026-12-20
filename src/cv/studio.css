@@ -397,7 +397,7 @@
   break-after: avoid;
 }
 .studio-paper[data-market='ru'] :is(.sheet-role, .sheet-stack, .sheet-bullet) {
-  margin-top: 0.8em;
+  margin-top: 0.7em;
   font-size: inherit;
   font-style: normal;
 }
