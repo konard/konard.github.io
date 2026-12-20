@@ -4,15 +4,26 @@ Objective: migrate the site's reusable UI to link-foundation/ui in PR #55,
 preserve every existing feature, compare rendering, report framework gaps with
 working adapters, and collect the research and verification here.
 
+## December 20 requirements and verification
+
+The [December 20 audit](december-20.md) covers the sixth owner request. Earlier checklists document prior releases.
+
+- [x] Inventory the issue, required children, all three PR feedback channels and the published package versions.
+- [x] Remove both geometry adjustments with UI Components 0.10.2. Verify all 24,885 geometry cases and the minimum saved scale.
+- [x] Check both mobile editors for small controls and premature navigation during text composition. Add regressions and before and after captures.
+- [x] Check catalogs, versions, advisories, production editor behavior and the 90% pixel threshold on every Chromium comparison.
+- [ ] Obtain published lightweight packages and the remaining 14 exports. See [336](https://github.com/link-foundation/ui/issues/336) and [337](https://github.com/link-foundation/ui/issues/337).
+- [ ] Clear the remaining third-party Scorecard warnings without weakening Dependency Review.
+
 ## December 19 requirements and verification
 
-The [latest audit](december-19.md) includes the fifth owner request and links the earlier requirement inventories.
+The [December 19 audit](december-19.md) includes the fifth owner request and links the earlier requirement inventories.
 
 - [x] Recheck the issue, required children, all PR feedback channels, main and the latest published dependency versions.
 - [x] Integrate the releases covering 323, 324, the localization part of 325 and 330. Remove geometry exclusions and custom trail drawing.
 - [x] Exercise keyboard navigation, all applicable search results, focus handoff, live previews and component placement at five viewport sizes.
 - [x] Verify catalogs, defaults, palettes, fitted geometry and production screenshots against main. Record the checks and report newly reproduced framework gaps.
-- [ ] Obtain upstream support for the two compatibility cases in [332](https://github.com/link-foundation/ui/issues/332) without consumer adjustments.
+- [x] Obtain upstream support for the two compatibility cases in [332](https://github.com/link-foundation/ui/issues/332) without consumer adjustments.
 - [ ] Remove the residual optional install paths in [333](https://github.com/link-foundation/ui/issues/333) and clear the remaining third-party project warnings.
 
 ## December 18 requirements and verification

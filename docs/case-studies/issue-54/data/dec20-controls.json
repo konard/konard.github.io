@@ -1,0 +1,26 @@
+{
+  "upstream": "60371a809392399e660980d9ff817cc474a5b5be",
+  "package": "@link-foundation/ui-controls",
+  "exported": [
+    "./controls",
+    "./links-view",
+    "./links-view/configurations",
+    "./settings"
+  ],
+  "missing": [
+    "./embed",
+    "./embed/providers/telegram",
+    "./embed/providers/vk",
+    "./embed/providers/x",
+    "./icons/brand/discord",
+    "./icons/brand/github",
+    "./icons/brand/habr",
+    "./icons/brand/stackoverflow",
+    "./icons/brand/telegram",
+    "./icons/brand/vk",
+    "./icons/brand/x",
+    "./icons/brand/youtube",
+    "./layout",
+    "./overlays"
+  ]
+}

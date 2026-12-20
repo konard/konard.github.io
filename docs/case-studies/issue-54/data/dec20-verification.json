@@ -1,0 +1,58 @@
+{
+  "baseline": "793dff9",
+  "revision": "bcb437e",
+  "geometry": {
+    "compared": 24885,
+    "differences": 0
+  },
+  "directOutdated": {},
+  "npmAudit": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "dependencies": {
+      "prod": 89,
+      "dev": 465,
+      "optional": 30,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 553
+    }
+  },
+  "previousScorecard": {
+    "production": [
+      "@codemirror/lang-javascript",
+      "@codemirror/lang-json",
+      "@lezer/json",
+      "d3-color",
+      "d3-dispatch",
+      "d3-interpolate",
+      "d3-path",
+      "d3-quadtree",
+      "d3-time",
+      "d3-timer",
+      "estree-walker",
+      "internmap",
+      "w3c-keyname"
+    ],
+    "developmentOnly": [
+      "@jridgewell/resolve-uri",
+      "character-entities",
+      "is-alphabetical",
+      "is-alphanumerical",
+      "is-decimal",
+      "unzip-stream"
+    ],
+    "browser": [
+      "d3-dispatch",
+      "d3-quadtree",
+      "d3-timer"
+    ],
+    "sourceMaps": 43
+  }
+}
