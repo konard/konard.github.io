@@ -20,7 +20,11 @@ fs.writeFileSync(
       collectedAt: new Date().toISOString(),
       source: 'https://github.com/link-assistant/formal-ai/blob/main/docs/associative-tech-stack.md',
       inventory,
-      runtimeOmissions: ['link-foundation/command-stream', 'link-assistant/web-capture', 'link-assistant/web-search'],
+      runtimeOmissions: [
+        'link-foundation/command-stream',
+        'link-assistant/web-capture',
+        'link-assistant/web-search',
+      ].filter((name) => !guide.includes(name)),
       report: 'https://github.com/link-assistant/formal-ai/issues/1455',
     },
     null,

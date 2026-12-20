@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-10-28T17:47:28.047Z",
+  "collectedAt": "2026-12-20T09:18:30.861Z",
   "source": "https://github.com/link-assistant/formal-ai/blob/main/docs/associative-tech-stack.md",
   "inventory": [
     {
@@ -906,6 +906,13 @@
       "mentioned": false
     },
     {
+      "fullName": "konard/Advanced-Digital-Agency-tg_clients_parser",
+      "fork": true,
+      "generatedNoise": false,
+      "associative": false,
+      "mentioned": false
+    },
+    {
       "fullName": "konard/aframe-sightless-playground",
       "fork": true,
       "generatedNoise": false,
@@ -1579,7 +1586,7 @@
     },
     {
       "fullName": "konard/CEHR2005-python-yellka",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
@@ -1628,7 +1635,7 @@
     },
     {
       "fullName": "konard/codec",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
@@ -2482,7 +2489,7 @@
     },
     {
       "fullName": "konard/deepcore",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": true,
       "mentioned": false
@@ -2824,34 +2831,6 @@
       "mentioned": false
     },
     {
-      "fullName": "konard/G-Ivan-A-clarify-engine-ai",
-      "fork": true,
-      "generatedNoise": false,
-      "associative": false,
-      "mentioned": false
-    },
-    {
-      "fullName": "konard/G-Ivan-A-hybrid-Intelligence-lab",
-      "fork": true,
-      "generatedNoise": false,
-      "associative": false,
-      "mentioned": false
-    },
-    {
-      "fullName": "konard/G-Ivan-A-mango_ba_prompts",
-      "fork": true,
-      "generatedNoise": false,
-      "associative": false,
-      "mentioned": false
-    },
-    {
-      "fullName": "konard/G-Ivan-A-mango-ba-ai-runtime",
-      "fork": true,
-      "generatedNoise": false,
-      "associative": false,
-      "mentioned": false
-    },
-    {
       "fullName": "konard/G-Ivan-A-open-ai.ru",
       "fork": true,
       "generatedNoise": false,
@@ -3111,13 +3090,6 @@
       "mentioned": false
     },
     {
-      "fullName": "konard/hive-mind",
-      "fork": true,
-      "generatedNoise": false,
-      "associative": false,
-      "mentioned": false
-    },
-    {
       "fullName": "konard/hive-solve-2025-11-13T04-00-57-948Z",
       "fork": false,
       "generatedNoise": true,
@@ -3154,7 +3126,7 @@
     },
     {
       "fullName": "konard/ideav-crm",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": true,
       "mentioned": false
@@ -3259,28 +3231,28 @@
     },
     {
       "fullName": "konard/IlyaElevrin-aboard_reserve",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
     },
     {
       "fullName": "konard/IlyaElevrin-fenrir_da_ml",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
     },
     {
       "fullName": "konard/IlyaElevrin-fenrir_website",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
     },
     {
       "fullName": "konard/IlyaElevrin-FreePLC",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
@@ -3332,6 +3304,13 @@
       "fork": false,
       "generatedNoise": false,
       "associative": false,
+      "mentioned": false
+    },
+    {
+      "fullName": "konard/izumitellur-link-cli",
+      "fork": true,
+      "generatedNoise": false,
+      "associative": true,
       "mentioned": false
     },
     {
@@ -3517,6 +3496,13 @@
       "mentioned": false
     },
     {
+      "fullName": "konard/judas-priest-hive-mind",
+      "fork": true,
+      "generatedNoise": false,
+      "associative": false,
+      "mentioned": false
+    },
+    {
       "fullName": "konard/KAiScriptor",
       "fork": true,
       "generatedNoise": false,
@@ -3630,7 +3616,7 @@
     },
     {
       "fullName": "konard/Krol-X-NiceMusicLibrary",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
@@ -3700,14 +3686,14 @@
     },
     {
       "fullName": "konard/levi-akkaman-fenrir-library",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
     },
     {
       "fullName": "konard/levi-akkaman-philoso",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
@@ -3721,6 +3707,13 @@
     },
     {
       "fullName": "konard/Like-minded-people---geography",
+      "fork": true,
+      "generatedNoise": false,
+      "associative": true,
+      "mentioned": false
+    },
+    {
+      "fullName": "konard/link-cli-benchmark",
       "fork": true,
       "generatedNoise": false,
       "associative": true,
@@ -8088,6 +8081,13 @@
       "mentioned": false
     },
     {
+      "fullName": "konard/medical-speech-to-text",
+      "fork": false,
+      "generatedNoise": false,
+      "associative": false,
+      "mentioned": false
+    },
+    {
       "fullName": "konard/medmancifra-heroui",
       "fork": false,
       "generatedNoise": false,
@@ -8550,8 +8550,15 @@
       "mentioned": false
     },
     {
-      "fullName": "konard/OpenProducer",
+      "fullName": "konard/openface",
       "fork": true,
+      "generatedNoise": false,
+      "associative": false,
+      "mentioned": false
+    },
+    {
+      "fullName": "konard/OpenProducer",
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
@@ -8733,6 +8740,13 @@
     },
     {
       "fullName": "konard/PavelChurkin-tech_tree0.4",
+      "fork": true,
+      "generatedNoise": false,
+      "associative": false,
+      "mentioned": false
+    },
+    {
+      "fullName": "konard/PavelChurkin-trading_bot_v0.2",
       "fork": true,
       "generatedNoise": false,
       "associative": false,
@@ -9432,6 +9446,13 @@
       "mentioned": false
     },
     {
+      "fullName": "konard/solar-distilling-dryer",
+      "fork": false,
+      "generatedNoise": false,
+      "associative": false,
+      "mentioned": false
+    },
+    {
       "fullName": "konard/solar-thermophotovoltaic-cell",
       "fork": false,
       "generatedNoise": false,
@@ -9748,6 +9769,13 @@
     },
     {
       "fullName": "konard/syncany",
+      "fork": true,
+      "generatedNoise": false,
+      "associative": false,
+      "mentioned": false
+    },
+    {
+      "fullName": "konard/t3code",
       "fork": true,
       "generatedNoise": false,
       "associative": false,
@@ -10139,6 +10167,13 @@
       "mentioned": false
     },
     {
+      "fullName": "konard/ui-issue-64-forms-preview",
+      "fork": true,
+      "generatedNoise": false,
+      "associative": true,
+      "mentioned": false
+    },
+    {
       "fullName": "konard/unfork",
       "fork": false,
       "generatedNoise": false,
@@ -10378,13 +10413,20 @@
     },
     {
       "fullName": "konard/VanillaCRM",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
     },
     {
       "fullName": "konard/VanillaFlowTelegramBot",
+      "fork": false,
+      "generatedNoise": false,
+      "associative": false,
+      "mentioned": false
+    },
+    {
+      "fullName": "konard/veb86-ACadHotKey",
       "fork": true,
       "generatedNoise": false,
       "associative": false,
@@ -10392,6 +10434,13 @@
     },
     {
       "fullName": "konard/veb86-AcadHttpServer",
+      "fork": true,
+      "generatedNoise": false,
+      "associative": false,
+      "mentioned": false
+    },
+    {
+      "fullName": "konard/veb86-ACadMenu",
       "fork": true,
       "generatedNoise": false,
       "associative": false,
@@ -10412,6 +10461,48 @@
       "mentioned": false
     },
     {
+      "fullName": "konard/veb86-ACadSmartLeader",
+      "fork": true,
+      "generatedNoise": false,
+      "associative": false,
+      "mentioned": false
+    },
+    {
+      "fullName": "konard/veb86-ANCAD_Latex2CAD",
+      "fork": true,
+      "generatedNoise": false,
+      "associative": false,
+      "mentioned": false
+    },
+    {
+      "fullName": "konard/veb86-ANCAD_SQLite",
+      "fork": true,
+      "generatedNoise": false,
+      "associative": false,
+      "mentioned": false
+    },
+    {
+      "fullName": "konard/veb86-ANCAD_XLSX",
+      "fork": true,
+      "generatedNoise": false,
+      "associative": false,
+      "mentioned": false
+    },
+    {
+      "fullName": "konard/veb86-ANCADLandscape",
+      "fork": true,
+      "generatedNoise": false,
+      "associative": false,
+      "mentioned": false
+    },
+    {
+      "fullName": "konard/veb86-ANCADVelecCableRouter",
+      "fork": true,
+      "generatedNoise": false,
+      "associative": false,
+      "mentioned": false
+    },
+    {
       "fullName": "konard/veb86-GristWidgets",
       "fork": true,
       "generatedNoise": false,
@@ -10420,6 +10511,20 @@
     },
     {
       "fullName": "konard/veb86-TeplovPrint-AutoCAD",
+      "fork": true,
+      "generatedNoise": false,
+      "associative": false,
+      "mentioned": false
+    },
+    {
+      "fullName": "konard/veb86-ZCAD_MCP_PYTHON",
+      "fork": true,
+      "generatedNoise": false,
+      "associative": false,
+      "mentioned": false
+    },
+    {
+      "fullName": "konard/veb86-ZCAD_MCP_SERVER",
       "fork": true,
       "generatedNoise": false,
       "associative": false,
@@ -10840,7 +10945,7 @@
     },
     {
       "fullName": "konard/xierongchuan-analysis_tools",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
@@ -10854,42 +10959,42 @@
     },
     {
       "fullName": "konard/xierongchuan-ibus-smartpinyin",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
     },
     {
       "fullName": "konard/xierongchuan-karpender",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
     },
     {
       "fullName": "konard/xierongchuan-TaskMateClient",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
     },
     {
       "fullName": "konard/xierongchuan-TaskMateServer",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
     },
     {
       "fullName": "konard/xierongchuan-vippr-landing",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
     },
     {
       "fullName": "konard/xierongchuan-yuriy-avto",
-      "fork": true,
+      "fork": false,
       "generatedNoise": false,
       "associative": false,
       "mentioned": false
@@ -11070,6 +11175,13 @@
       "mentioned": false
     },
     {
+      "fullName": "link-assistant/any-ai-api",
+      "fork": false,
+      "generatedNoise": false,
+      "associative": true,
+      "mentioned": false
+    },
+    {
       "fullName": "link-assistant/api-tester",
       "fork": false,
       "generatedNoise": false,
@@ -11119,11 +11231,32 @@
       "mentioned": false
     },
     {
+      "fullName": "link-assistant/hive-agents",
+      "fork": false,
+      "generatedNoise": false,
+      "associative": true,
+      "mentioned": false
+    },
+    {
       "fullName": "link-assistant/hive-mind",
       "fork": false,
       "generatedNoise": false,
       "associative": true,
       "mentioned": true
+    },
+    {
+      "fullName": "link-assistant/hive-mind-control-center",
+      "fork": false,
+      "generatedNoise": false,
+      "associative": true,
+      "mentioned": false
+    },
+    {
+      "fullName": "link-assistant/hive-runners",
+      "fork": false,
+      "generatedNoise": false,
+      "associative": true,
+      "mentioned": false
     },
     {
       "fullName": "link-assistant/human-language",
@@ -11256,14 +11389,14 @@
       "fork": false,
       "generatedNoise": false,
       "associative": true,
-      "mentioned": false
+      "mentioned": true
     },
     {
       "fullName": "link-assistant/web-search",
       "fork": false,
       "generatedNoise": false,
       "associative": true,
-      "mentioned": false
+      "mentioned": true
     },
     {
       "fullName": "link-foundation/.github",
@@ -11274,6 +11407,13 @@
     },
     {
       "fullName": "link-foundation/android-lodash-fix",
+      "fork": false,
+      "generatedNoise": false,
+      "associative": true,
+      "mentioned": false
+    },
+    {
+      "fullName": "link-foundation/any-api",
       "fork": false,
       "generatedNoise": false,
       "associative": true,
@@ -11462,6 +11602,13 @@
       "mentioned": false
     },
     {
+      "fullName": "link-foundation/ci-cd",
+      "fork": false,
+      "generatedNoise": false,
+      "associative": true,
+      "mentioned": false
+    },
+    {
       "fullName": "link-foundation/code-architecture-principles",
       "fork": false,
       "generatedNoise": false,
@@ -11476,11 +11623,25 @@
       "mentioned": false
     },
     {
-      "fullName": "link-foundation/command-stream",
+      "fullName": "link-foundation/code-evolution",
       "fork": false,
       "generatedNoise": false,
       "associative": true,
       "mentioned": false
+    },
+    {
+      "fullName": "link-foundation/code-quality",
+      "fork": false,
+      "generatedNoise": false,
+      "associative": true,
+      "mentioned": false
+    },
+    {
+      "fullName": "link-foundation/command-stream",
+      "fork": false,
+      "generatedNoise": false,
+      "associative": true,
+      "mentioned": true
     },
     {
       "fullName": "link-foundation/cpp-ai-driven-development-pipeline-template",
@@ -11714,6 +11875,13 @@
       "mentioned": false
     },
     {
+      "fullName": "link-foundation/file-converter",
+      "fork": false,
+      "generatedNoise": false,
+      "associative": true,
+      "mentioned": false
+    },
+    {
       "fullName": "link-foundation/firebase-push-notification",
       "fork": false,
       "generatedNoise": false,
@@ -11876,6 +12044,13 @@
     },
     {
       "fullName": "link-foundation/jsonschema-form",
+      "fork": false,
+      "generatedNoise": false,
+      "associative": true,
+      "mentioned": false
+    },
+    {
+      "fullName": "link-foundation/kotlin-ai-driven-development-pipeline-template",
       "fork": false,
       "generatedNoise": false,
       "associative": true,
@@ -12065,6 +12240,13 @@
     },
     {
       "fullName": "link-foundation/monaco-editor-auto-typings",
+      "fork": false,
+      "generatedNoise": false,
+      "associative": true,
+      "mentioned": false
+    },
+    {
+      "fullName": "link-foundation/net-probe",
       "fork": false,
       "generatedNoise": false,
       "associative": true,
@@ -12358,6 +12540,13 @@
       "mentioned": false
     },
     {
+      "fullName": "link-foundation/swift-ai-driven-development-pipeline-template",
+      "fork": false,
+      "generatedNoise": false,
+      "associative": true,
+      "mentioned": false
+    },
+    {
       "fullName": "link-foundation/sync-auth",
       "fork": false,
       "generatedNoise": false,
@@ -12400,7 +12589,21 @@
       "mentioned": true
     },
     {
+      "fullName": "link-foundation/tunnelink",
+      "fork": false,
+      "generatedNoise": false,
+      "associative": true,
+      "mentioned": false
+    },
+    {
       "fullName": "link-foundation/typescript-npm-package-template",
+      "fork": false,
+      "generatedNoise": false,
+      "associative": true,
+      "mentioned": false
+    },
+    {
+      "fullName": "link-foundation/ui",
       "fork": false,
       "generatedNoise": false,
       "associative": true,
@@ -13387,10 +13590,6 @@
       "mentioned": false
     }
   ],
-  "runtimeOmissions": [
-    "link-foundation/command-stream",
-    "link-assistant/web-capture",
-    "link-assistant/web-search"
-  ],
+  "runtimeOmissions": [],
   "report": "https://github.com/link-assistant/formal-ai/issues/1455"
 }

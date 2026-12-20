@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-10-28T17:27:01.380Z",
+  "collectedAt": "2026-12-20T09:18:17.799Z",
   "method": "All public repositories, including forks, of curated organizations and every public GitHub organization membership; generated logs remain in the audit but are excluded from source indicators.",
   "accounts": [
     {
@@ -36,15 +36,15 @@
     },
     {
       "login": "konard",
-      "publicRepositories": 1461
+      "publicRepositories": 1476
     },
     {
       "login": "link-assistant",
-      "publicRepositories": 30
+      "publicRepositories": 34
     },
     {
       "login": "link-foundation",
-      "publicRepositories": 172
+      "publicRepositories": 182
     },
     {
       "login": "links-games",
@@ -146,18 +146,18 @@
       "fork": false,
       "language": "TypeScript",
       "topics": [
-        "vk",
         "chatgpt",
-        "gpt",
-        "vk-mini-apps",
-        "react",
-        "signals",
         "dignals",
-        "vk-bridge",
+        "gpt",
         "nude",
         "nude-detection",
+        "react",
         "sd",
-        "stable-diffusion"
+        "signals",
+        "stable-diffusion",
+        "vk",
+        "vk-bridge",
+        "vk-mini-apps"
       ],
       "generatedNoise": false
     },
@@ -487,7 +487,7 @@
       "fullName": "deep-foundation/cyb-ts",
       "description": "Immortal robot for the Great Web",
       "fork": true,
-      "language": "TypeScript",
+      "language": null,
       "topics": [],
       "generatedNoise": false
     },
@@ -1380,6 +1380,16 @@
       "description": null,
       "fork": true,
       "language": null,
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
+      "name": "Advanced-Digital-Agency-tg_clients_parser",
+      "fullName": "konard/Advanced-Digital-Agency-tg_clients_parser",
+      "description": null,
+      "fork": true,
+      "language": "Python",
       "topics": [],
       "generatedNoise": false
     },
@@ -2362,7 +2372,7 @@
       "name": "CEHR2005-python-yellka",
       "fullName": "konard/CEHR2005-python-yellka",
       "description": null,
-      "fork": true,
+      "fork": false,
       "language": "Python",
       "topics": [],
       "generatedNoise": false
@@ -2432,7 +2442,7 @@
       "name": "codec",
       "fullName": "konard/codec",
       "description": "Go serializer/unserializer",
-      "fork": true,
+      "fork": false,
       "language": null,
       "topics": [],
       "generatedNoise": false
@@ -3657,7 +3667,7 @@
       "name": "deepcore",
       "fullName": "konard/deepcore",
       "description": null,
-      "fork": true,
+      "fork": false,
       "language": "Python",
       "topics": [],
       "generatedNoise": false
@@ -4028,7 +4038,7 @@
       "fullName": "konard/Flow3Pay-pay3flow",
       "description": "Cross-border payments via acquiring",
       "fork": true,
-      "language": null,
+      "language": "Rust",
       "topics": [],
       "generatedNoise": false
     },
@@ -4144,51 +4154,11 @@
     },
     {
       "owner": "konard",
-      "name": "G-Ivan-A-clarify-engine-ai",
-      "fullName": "konard/G-Ivan-A-clarify-engine-ai",
-      "description": "AI-powered tool for automated analysis of tender requirements (TZ) using RAG architecture. Classifies requirements as Yes/No/Partial/ND with citations to documentation.",
-      "fork": true,
-      "language": "Python",
-      "topics": [],
-      "generatedNoise": false
-    },
-    {
-      "owner": "konard",
-      "name": "G-Ivan-A-hybrid-Intelligence-lab",
-      "fullName": "konard/G-Ivan-A-hybrid-Intelligence-lab",
-      "description": null,
-      "fork": true,
-      "language": "Python",
-      "topics": [],
-      "generatedNoise": false
-    },
-    {
-      "owner": "konard",
-      "name": "G-Ivan-A-mango_ba_prompts",
-      "fullName": "konard/G-Ivan-A-mango_ba_prompts",
-      "description": null,
-      "fork": true,
-      "language": "Python",
-      "topics": [],
-      "generatedNoise": false
-    },
-    {
-      "owner": "konard",
-      "name": "G-Ivan-A-mango-ba-ai-runtime",
-      "fullName": "konard/G-Ivan-A-mango-ba-ai-runtime",
-      "description": "Переиспользуемые паттерны, стандарты и примеры для AI-бизнес-анализа. Методология работы гибридных команд человек + AI.",
-      "fork": true,
-      "language": "Shell",
-      "topics": [],
-      "generatedNoise": false
-    },
-    {
-      "owner": "konard",
       "name": "G-Ivan-A-open-ai.ru",
       "fullName": "konard/G-Ivan-A-open-ai.ru",
       "description": null,
       "fork": true,
-      "language": null,
+      "language": "JavaScript",
       "topics": [],
       "generatedNoise": false
     },
@@ -4554,16 +4524,6 @@
     },
     {
       "owner": "konard",
-      "name": "hive-mind",
-      "fullName": "konard/hive-mind",
-      "description": "The AI that controls AIs.",
-      "fork": true,
-      "language": "JavaScript",
-      "topics": [],
-      "generatedNoise": false
-    },
-    {
-      "owner": "konard",
       "name": "hive-solve-2025-11-13T04-00-57-948Z",
       "fullName": "konard/hive-solve-2025-11-13T04-00-57-948Z",
       "description": null,
@@ -4617,7 +4577,7 @@
       "name": "ideav-crm",
       "fullName": "konard/ideav-crm",
       "description": null,
-      "fork": true,
+      "fork": false,
       "language": "HTML",
       "topics": [],
       "generatedNoise": false
@@ -4767,7 +4727,7 @@
       "name": "IlyaElevrin-aboard_reserve",
       "fullName": "konard/IlyaElevrin-aboard_reserve",
       "description": null,
-      "fork": true,
+      "fork": false,
       "language": "Python",
       "topics": [],
       "generatedNoise": false
@@ -4777,7 +4737,7 @@
       "name": "IlyaElevrin-fenrir_da_ml",
       "fullName": "konard/IlyaElevrin-fenrir_da_ml",
       "description": null,
-      "fork": true,
+      "fork": false,
       "language": "Python",
       "topics": [],
       "generatedNoise": false
@@ -4787,7 +4747,7 @@
       "name": "IlyaElevrin-fenrir_website",
       "fullName": "konard/IlyaElevrin-fenrir_website",
       "description": null,
-      "fork": true,
+      "fork": false,
       "language": null,
       "topics": [],
       "generatedNoise": false
@@ -4797,7 +4757,7 @@
       "name": "IlyaElevrin-FreePLC",
       "fullName": "konard/IlyaElevrin-FreePLC",
       "description": null,
-      "fork": true,
+      "fork": false,
       "language": "Python",
       "topics": [],
       "generatedNoise": false
@@ -4869,6 +4829,16 @@
       "description": "IPA translation page",
       "fork": false,
       "language": "HTML",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
+      "name": "izumitellur-link-cli",
+      "fullName": "konard/izumitellur-link-cli",
+      "description": "Independent Rust performance fork of link-foundation/link-cli: indexed links, reproducible benchmarks and test results. English / Русский.",
+      "fork": true,
+      "language": null,
       "topics": [],
       "generatedNoise": false
     },
@@ -5134,6 +5104,16 @@
     },
     {
       "owner": "konard",
+      "name": "judas-priest-hive-mind",
+      "fullName": "konard/judas-priest-hive-mind",
+      "description": "The AI that controls AIs.",
+      "fork": true,
+      "language": "JavaScript",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
       "name": "KAiScriptor",
       "fullName": "konard/KAiScriptor",
       "description": null,
@@ -5297,7 +5277,7 @@
       "name": "Krol-X-NiceMusicLibrary",
       "fullName": "konard/Krol-X-NiceMusicLibrary",
       "description": "Personal music library with some nice features",
-      "fork": true,
+      "fork": false,
       "language": "Python",
       "topics": [],
       "generatedNoise": false
@@ -5397,7 +5377,7 @@
       "name": "levi-akkaman-fenrir-library",
       "fullName": "konard/levi-akkaman-fenrir-library",
       "description": null,
-      "fork": true,
+      "fork": false,
       "language": null,
       "topics": [],
       "generatedNoise": false
@@ -5407,7 +5387,7 @@
       "name": "levi-akkaman-philoso",
       "fullName": "konard/levi-akkaman-philoso",
       "description": null,
-      "fork": true,
+      "fork": false,
       "language": null,
       "topics": [],
       "generatedNoise": false
@@ -5427,6 +5407,16 @@
       "name": "Like-minded-people---geography",
       "fullName": "konard/Like-minded-people---geography",
       "description": "Google Map with locations",
+      "fork": true,
+      "language": null,
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
+      "name": "link-cli-benchmark",
+      "fullName": "konard/link-cli-benchmark",
+      "description": null,
       "fork": true,
       "language": null,
       "topics": [],
@@ -11681,6 +11671,16 @@
     },
     {
       "owner": "konard",
+      "name": "medical-speech-to-text",
+      "fullName": "konard/medical-speech-to-text",
+      "description": "A research on what methods for Speech to Text exit to work well in dental care of Australia",
+      "fork": false,
+      "language": "JavaScript",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
       "name": "medmancifra-heroui",
       "fullName": "konard/medmancifra-heroui",
       "description": "HeroUI",
@@ -12341,10 +12341,20 @@
     },
     {
       "owner": "konard",
+      "name": "openface",
+      "fullName": "konard/openface",
+      "description": null,
+      "fork": true,
+      "language": null,
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
       "name": "OpenProducer",
       "fullName": "konard/OpenProducer",
       "description": "Bot for opening issues",
-      "fork": true,
+      "fork": false,
       "language": "PHP",
       "topics": [],
       "generatedNoise": false
@@ -12611,6 +12621,16 @@
     },
     {
       "owner": "konard",
+      "name": "PavelChurkin-trading_bot_v0.2",
+      "fullName": "konard/PavelChurkin-trading_bot_v0.2",
+      "description": "Помощник для решений с акциями на московской бирже",
+      "fork": true,
+      "language": "Python",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
       "name": "PavelLiakh-ai-dev",
       "fullName": "konard/PavelLiakh-ai-dev",
       "description": null,
@@ -12723,7 +12743,7 @@
       "fullName": "konard/physical-unified-theory",
       "description": "The grand unified theory of everything for physics",
       "fork": false,
-      "language": "Shell",
+      "language": "Lean",
       "topics": [],
       "generatedNoise": false
     },
@@ -13612,6 +13632,16 @@
     },
     {
       "owner": "konard",
+      "name": "solar-distilling-dryer",
+      "fullName": "konard/solar-distilling-dryer",
+      "description": "A solar salt dryer that also doing distilling",
+      "fork": false,
+      "language": "JavaScript",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
       "name": "solar-thermophotovoltaic-cell",
       "fullName": "konard/solar-thermophotovoltaic-cell",
       "description": "An explanation of an idea of solar thermophotovoltaic cell for the most efficient possible conversion of solar or other enegry to electricity",
@@ -14072,6 +14102,16 @@
     },
     {
       "owner": "konard",
+      "name": "t3code",
+      "fullName": "konard/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "fork": true,
+      "language": null,
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
       "name": "T4GenericsExample",
       "fullName": "konard/T4GenericsExample",
       "description": "Generating multiple implementations of a generic interface using T4 text templates and .NET Core",
@@ -14121,7 +14161,7 @@
       "fullName": "konard/telegram-bot",
       "description": "Scripts to work with telegram",
       "fork": false,
-      "language": "TypeScript",
+      "language": "JavaScript",
       "topics": [],
       "generatedNoise": false
     },
@@ -14627,6 +14667,16 @@
     },
     {
       "owner": "konard",
+      "name": "ui-issue-64-forms-preview",
+      "fullName": "konard/ui-issue-64-forms-preview",
+      "description": "Just another associative UI framework",
+      "fork": true,
+      "language": "JavaScript",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
       "name": "unfork",
       "fullName": "konard/unfork",
       "description": "A script to unfork the repository",
@@ -14970,7 +15020,7 @@
       "name": "VanillaCRM",
       "fullName": "konard/VanillaCRM",
       "description": "The VanillaCRM",
-      "fork": true,
+      "fork": false,
       "language": "PHP",
       "topics": [],
       "generatedNoise": false
@@ -14980,8 +15030,18 @@
       "name": "VanillaFlowTelegramBot",
       "fullName": "konard/VanillaFlowTelegramBot",
       "description": "Vanilla Flow Telegram Bot",
-      "fork": true,
+      "fork": false,
       "language": "PHP",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
+      "name": "veb86-ACadHotKey",
+      "fullName": "konard/veb86-ACadHotKey",
+      "description": "Autocad перехват клавиш, для настоящих горячих клавиш",
+      "fork": true,
+      "language": "C#",
       "topics": [],
       "generatedNoise": false
     },
@@ -14992,6 +15052,16 @@
       "description": null,
       "fork": true,
       "language": "C#",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
+      "name": "veb86-ACadMenu",
+      "fullName": "konard/veb86-ACadMenu",
+      "description": "Меню и ribbon для моих модулей autocad",
+      "fork": true,
+      "language": "Python",
       "topics": [],
       "generatedNoise": false
     },
@@ -15017,6 +15087,66 @@
     },
     {
       "owner": "konard",
+      "name": "veb86-ACadSmartLeader",
+      "fullName": "konard/veb86-ACadSmartLeader",
+      "description": "Autocad создание умной выноски, которая считывает XDATA с объекта на который указывает и выводит",
+      "fork": true,
+      "language": "C#",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
+      "name": "veb86-ANCAD_Latex2CAD",
+      "fullName": "konard/veb86-ANCAD_Latex2CAD",
+      "description": "Превращает формулу Latex в нативное представление внутри CAD",
+      "fork": true,
+      "language": "C#",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
+      "name": "veb86-ANCAD_SQLite",
+      "fullName": "konard/veb86-ANCAD_SQLite",
+      "description": "GUI и инструметы для работы с БД внутри среды Autocad и Nanocad",
+      "fork": true,
+      "language": "C#",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
+      "name": "veb86-ANCAD_XLSX",
+      "fullName": "konard/veb86-ANCAD_XLSX",
+      "description": "Импорт и экспорт данных из информационной модели в XLSX",
+      "fork": true,
+      "language": "C#",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
+      "name": "veb86-ANCADLandscape",
+      "fullName": "konard/veb86-ANCADLandscape",
+      "description": "Autocad/Nanocad работа с рельефом. Построитель профиля",
+      "fork": true,
+      "language": "C#",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
+      "name": "veb86-ANCADVelecCableRouter",
+      "fullName": "konard/veb86-ANCADVelecCableRouter",
+      "description": null,
+      "fork": true,
+      "language": "C#",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
       "name": "veb86-GristWidgets",
       "fullName": "konard/veb86-GristWidgets",
       "description": null,
@@ -15032,6 +15162,26 @@
       "description": "Плагин пакетной печати форматов для AutoCAD",
       "fork": true,
       "language": "C#",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
+      "name": "veb86-ZCAD_MCP_PYTHON",
+      "fullName": "konard/veb86-ZCAD_MCP_PYTHON",
+      "description": "MCP для ZCAD на Python",
+      "fork": true,
+      "language": null,
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "konard",
+      "name": "veb86-ZCAD_MCP_SERVER",
+      "fullName": "konard/veb86-ZCAD_MCP_SERVER",
+      "description": null,
+      "fork": true,
+      "language": "JavaScript",
       "topics": [],
       "generatedNoise": false
     },
@@ -15636,7 +15786,7 @@
       "name": "xierongchuan-analysis_tools",
       "fullName": "konard/xierongchuan-analysis_tools",
       "description": "Аналитика рынка строительных инструментов.",
-      "fork": true,
+      "fork": false,
       "language": null,
       "topics": [],
       "generatedNoise": false
@@ -15656,7 +15806,7 @@
       "name": "xierongchuan-ibus-smartpinyin",
       "fullName": "konard/xierongchuan-ibus-smartpinyin",
       "description": "Smart Pinyin engine based on libpinyin for IBus — fork with SQLite-based user phrase learning",
-      "fork": true,
+      "fork": false,
       "language": null,
       "topics": [],
       "generatedNoise": false
@@ -15666,7 +15816,7 @@
       "name": "xierongchuan-karpender",
       "fullName": "konard/xierongchuan-karpender",
       "description": "Voice privacy tool for PipeWire with anonymization DSP and a virtual microphone",
-      "fork": true,
+      "fork": false,
       "language": null,
       "topics": [],
       "generatedNoise": false
@@ -15676,7 +15826,7 @@
       "name": "xierongchuan-TaskMateClient",
       "fullName": "konard/xierongchuan-TaskMateClient",
       "description": "TaskMate Client",
-      "fork": true,
+      "fork": false,
       "language": null,
       "topics": [],
       "generatedNoise": false
@@ -15686,7 +15836,7 @@
       "name": "xierongchuan-TaskMateServer",
       "fullName": "konard/xierongchuan-TaskMateServer",
       "description": "TaskMate Server",
-      "fork": true,
+      "fork": false,
       "language": null,
       "topics": [],
       "generatedNoise": false
@@ -15696,7 +15846,7 @@
       "name": "xierongchuan-vippr-landing",
       "fullName": "konard/xierongchuan-vippr-landing",
       "description": null,
-      "fork": true,
+      "fork": false,
       "language": "JavaScript",
       "topics": [],
       "generatedNoise": false
@@ -15706,7 +15856,7 @@
       "name": "xierongchuan-yuriy-avto",
       "fullName": "konard/xierongchuan-yuriy-avto",
       "description": null,
-      "fork": true,
+      "fork": false,
       "language": null,
       "topics": [],
       "generatedNoise": false
@@ -15947,7 +16097,7 @@
       "fullName": "link-assistant/agent",
       "description": "Thin agent based on OpenCode CLI (without TUI)",
       "fork": false,
-      "language": "TypeScript",
+      "language": "JavaScript",
       "topics": [],
       "generatedNoise": false
     },
@@ -15956,6 +16106,16 @@
       "name": "agent-commander",
       "fullName": "link-assistant/agent-commander",
       "description": "A JavaScript library to control agents enclosed in CLI commands like Anthropic Claude Code CLI, Codex CLI and others",
+      "fork": false,
+      "language": "JavaScript",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "link-assistant",
+      "name": "any-ai-api",
+      "fullName": "link-assistant/any-ai-api",
+      "description": "Sometimes you need programmatic access to any AI",
       "fork": false,
       "language": "JavaScript",
       "topics": [],
@@ -16033,9 +16193,39 @@
     },
     {
       "owner": "link-assistant",
+      "name": "hive-agents",
+      "fullName": "link-assistant/hive-agents",
+      "description": "Proactive autonomous AI agents, which live in background are accessible as Telegram Bots",
+      "fork": false,
+      "language": "JavaScript",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "link-assistant",
       "name": "hive-mind",
       "fullName": "link-assistant/hive-mind",
       "description": "The AI that controls AIs to do the automation of automation.",
+      "fork": false,
+      "language": "JavaScript",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "link-assistant",
+      "name": "hive-mind-control-center",
+      "fullName": "link-assistant/hive-mind-control-center",
+      "description": "Scripts to manage the Hive Mind deployment",
+      "fork": false,
+      "language": "JavaScript",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "link-assistant",
+      "name": "hive-runners",
+      "fullName": "link-assistant/hive-runners",
+      "description": "Orchestrator and deployment manager for GitHub Actions Runners and GitLab Runners",
       "fork": false,
       "language": "JavaScript",
       "topics": [],
@@ -16263,11 +16453,21 @@
     },
     {
       "owner": "link-foundation",
+      "name": "any-api",
+      "fullName": "link-foundation/any-api",
+      "description": "Use any page or resource in the internet as an API",
+      "fork": false,
+      "language": "JavaScript",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "link-foundation",
       "name": "anygram",
       "fullName": "link-foundation/anygram",
       "description": "A telegram library, to use best practices of telegram bots",
       "fork": false,
-      "language": "TypeScript",
+      "language": "JavaScript",
       "topics": [],
       "generatedNoise": false
     },
@@ -16523,6 +16723,16 @@
     },
     {
       "owner": "link-foundation",
+      "name": "ci-cd",
+      "fullName": "link-foundation/ci-cd",
+      "description": "Just another CI/CD tool and library",
+      "fork": false,
+      "language": "JavaScript",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "link-foundation",
       "name": "code-architecture-principles",
       "fullName": "link-foundation/code-architecture-principles",
       "description": "Architecture principles for code design",
@@ -16538,6 +16748,26 @@
       "description": "A tool to collect most frequent code changes that happen in the repository using its git history",
       "fork": false,
       "language": "Rust",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "link-foundation",
+      "name": "code-evolution",
+      "fullName": "link-foundation/code-evolution",
+      "description": "A tool to track and extract code evolution from version control systems",
+      "fork": false,
+      "language": "JavaScript",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "link-foundation",
+      "name": "code-quality",
+      "fullName": "link-foundation/code-quality",
+      "description": "A tool to score code quality",
+      "fork": false,
+      "language": "JavaScript",
       "topics": [],
       "generatedNoise": false
     },
@@ -16883,6 +17113,16 @@
     },
     {
       "owner": "link-foundation",
+      "name": "file-converter",
+      "fullName": "link-foundation/file-converter",
+      "description": "Converter of files",
+      "fork": false,
+      "language": "JavaScript",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "link-foundation",
       "name": "firebase-push-notification",
       "fullName": "link-foundation/firebase-push-notification",
       "description": "Provides links for working with @firebase/messaging and typescript library to simplify integration with this deep package",
@@ -16977,7 +17217,7 @@
       "fullName": "link-foundation/gh-upload-image",
       "description": "A tool to upload image to GitHub (for public and private repositories)",
       "fork": false,
-      "language": "TypeScript",
+      "language": "JavaScript",
       "topics": [],
       "generatedNoise": false
     },
@@ -17123,6 +17363,16 @@
     },
     {
       "owner": "link-foundation",
+      "name": "kotlin-ai-driven-development-pipeline-template",
+      "fullName": "link-foundation/kotlin-ai-driven-development-pipeline-template",
+      "description": "A template for AI driven development pipeline for Kotlin",
+      "fork": false,
+      "language": "Python",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "link-foundation",
       "name": "kotlin-docker-isolation-provider",
       "fullName": "link-foundation/kotlin-docker-isolation-provider",
       "description": null,
@@ -17157,7 +17407,7 @@
       "fullName": "link-foundation/links-client",
       "description": null,
       "fork": false,
-      "language": "JavaScript",
+      "language": "Rust",
       "topics": [],
       "generatedNoise": false
     },
@@ -17388,6 +17638,16 @@
       "description": "Automatically load declaration files while typing in monaco editor instances",
       "fork": false,
       "language": "TypeScript",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "link-foundation",
+      "name": "net-probe",
+      "fullName": "link-foundation/net-probe",
+      "description": "All in one tool to get diagnostics data about network",
+      "fork": false,
+      "language": "JavaScript",
       "topics": [],
       "generatedNoise": false
     },
@@ -17767,7 +18027,7 @@
       "fullName": "link-foundation/set-process-name",
       "description": "A library to set your process name across platforms",
       "fork": false,
-      "language": "TypeScript",
+      "language": "JavaScript",
       "topics": [],
       "generatedNoise": false
     },
@@ -17798,6 +18058,16 @@
       "description": "useState style data layers",
       "fork": false,
       "language": "TypeScript",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "link-foundation",
+      "name": "swift-ai-driven-development-pipeline-template",
+      "fullName": "link-foundation/swift-ai-driven-development-pipeline-template",
+      "description": "A template for AI driven development pipeline for Swift",
+      "fork": false,
+      "language": "Python",
       "topics": [],
       "generatedNoise": false
     },
@@ -17863,11 +18133,31 @@
     },
     {
       "owner": "link-foundation",
+      "name": "tunnelink",
+      "fullName": "link-foundation/tunnelink",
+      "description": "Networking tool",
+      "fork": false,
+      "language": "JavaScript",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "link-foundation",
       "name": "typescript-npm-package-template",
       "fullName": "link-foundation/typescript-npm-package-template",
       "description": null,
       "fork": false,
       "language": "TypeScript",
+      "topics": [],
+      "generatedNoise": false
+    },
+    {
+      "owner": "link-foundation",
+      "name": "ui",
+      "fullName": "link-foundation/ui",
+      "description": "Just another associative UI framework",
+      "fork": false,
+      "language": "JavaScript",
       "topics": [],
       "generatedNoise": false
     },
