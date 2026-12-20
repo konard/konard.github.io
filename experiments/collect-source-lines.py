@@ -32,6 +32,7 @@ GIT_CONFIG = {
 }
 NON_SOURCE_SUFFIXES = {
     '.json',
+    '.jsonl',
     '.md',
     '.markdown',
     '.yaml',
@@ -326,7 +327,7 @@ def count_files(repo, cloc):
     large_json = [
         name
         for name in tracked
-        if name.lower().endswith('.json')
+        if name.lower().endswith(('.json', '.jsonl'))
         and not excluded.intersection(Path(name).parts[:-1])
         and (repo / name).is_file()
         and (repo / name).stat().st_size > 1024**2

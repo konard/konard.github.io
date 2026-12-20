@@ -166,9 +166,13 @@ class SourceLinesTests(unittest.TestCase):
             repo = Path(directory)
             subprocess.check_call(['git', 'init', '-q', directory])
             (repo / 'data.json').write_text('\n{"value":"' + 'x' * 2_000_000 + '"}\n \n{}')
+            (repo / 'data.jsonl').write_text('{"value":"' + 'x' * 1_100_000 + '"}\n{}\n')
             (repo / 'code.py').write_text('# Comment\nprint(1)\n\n')
             subprocess.check_call(['git', '-C', directory, 'add', '.'])
-            files = collector.count_files(repo, os.environ['CLOC_PATH'])
+            with patch.object(collector, 'json_line_counts', wraps=collector.json_line_counts) as count:
+                files = collector.count_files(repo, os.environ['CLOC_PATH'])
+            self.assertEqual({call.args[0].name for call in count.call_args_list}, {'data.json', 'data.jsonl'})
+            self.assertEqual(files['./data.jsonl'], {'language': 'JSON', 'code': 2, 'comment': 0, 'blank': 0})
             self.assertEqual(files['./data.json'], {'language': 'JSON', 'code': 2, 'comment': 0, 'blank': 2})
             self.assertEqual(files['./code.py'], {'language': 'Python', 'code': 1, 'comment': 1, 'blank': 1})
 
