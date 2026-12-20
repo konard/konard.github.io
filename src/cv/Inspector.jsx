@@ -30,9 +30,10 @@ function Formatting({ style, set, root, node, t }) {
   );
   const range = (key, min, max, step, initial) => (
     <label>
-      {t(key)} · {style[key] ?? initial}
+      {t(key)} · {style[key] ?? t('default')}
       <input
         type="range"
+        aria-valuetext={style[key] == null ? t('default') : undefined}
         min={min}
         max={max}
         step={step}

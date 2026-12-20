@@ -95,6 +95,9 @@ test('visual edits persist, undo, redo, save a copy and return to the original d
   fireEvent.click(screen.getByText('Copies'));
   fireEvent.click(screen.getByText('Discard edits and use standard CV'));
   expect(screen.getByText('Download PDF')).toBeInTheDocument();
+  expect(screen.getByText('Back to editor')).toBeInTheDocument();
+  fireEvent.click(screen.getByText('Back to editor'));
+  expect(await screen.findByRole('tree')).toBeInTheDocument();
 });
 
 test('a live Russian variant exposes business wording and academic content', () => {

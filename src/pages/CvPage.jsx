@@ -90,7 +90,13 @@ export default function CvPage() {
       </header>
       {standard !== '1' ? (
         <Suspense fallback={<p role="status">…</p>}>
-          <Studio key={role + style + lang} cv={cv} config={config} update={update} />
+          <Studio
+            key={role + style + lang}
+            cv={cv}
+            config={config}
+            update={update}
+            showStandard={() => setStandard('1')}
+          />
         </Suspense>
       ) : (
         <div className="cv-paper">

@@ -13,7 +13,7 @@ import './studio.css';
 const flatten = (node) => [node, ...(node.children || []).flatMap(flatten)];
 const tabs = { design: SlidersHorizontal, offer: BriefcaseBusiness, facts: BookOpen, versions: Copy };
 
-export default function Studio({ cv, config, update }) {
+export default function Studio({ cv, config, update, showStandard }) {
   const { lang } = cv;
   const t = (key) => localized('editor_' + key)[lang];
   const { versions = [] } = config;
@@ -168,7 +168,7 @@ export default function Studio({ cv, config, update }) {
               setPast([]);
               setFuture([]);
               setSession(session + 1);
-              select('document');
+              showStandard();
             }}
           >
             {t('standard')}
