@@ -1,0 +1,11 @@
+
+ RUN  v5.1.2 .
+
+
+ Test Files  9 passed (9)
+      Tests  168 passed (168)
+   Start at  12:13:25
+   Duration  11.18s (tests 57%, environment 24%, setup 11%, transform 4%, import 3%)
+
+    Isolate  9 workers spawned · ~338ms startup each (spawn + environment, per file)
+             at least ~2.70s faster with isolate: false — reuses workers across files instead of one per file

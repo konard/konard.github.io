@@ -97,8 +97,8 @@
           blank 1505
         )
         JavaScript (
-          code 345969
-          comment 83666
+          code 347246
+          comment 82389
           blank 48376
         )
         Rust (
@@ -143,7 +143,7 @@
         )
       )
       sourceSha "87615b62c5675cd0dcd7898575d046f4c7f9eeeb"
-      sourceCollectedAt "2026-12-20T09:38:12.146685+00:00"
+      sourceCollectedAt "2026-12-20T11:20:29.178400+00:00"
     )
     (
       fullName "konard/twittermatrix"
@@ -185,7 +185,7 @@
         )
       )
       sourceSha "cbacabca29e97b0f4ded8463e8d68a8e5a5ad6ea"
-      sourceCollectedAt "2026-12-20T09:31:03.410335+00:00"
+      sourceCollectedAt "2026-12-20T11:15:59.343648+00:00"
     )
     (
       fullName "konard/LinksPlatform"
@@ -296,7 +296,7 @@
         )
       )
       sourceSha "9204dc44eb3773ea9c8b4559dc9e28744eb25cb9"
-      sourceCollectedAt "2026-12-20T09:28:46.146988+00:00"
+      sourceCollectedAt "2026-12-20T11:14:38.006754+00:00"
     )
     (
       fullName "linksplatform/Bot"
@@ -398,7 +398,7 @@
         )
       )
       sourceSha "52f608aaeb63ae90691323bd4c6f0b9d6e9a3ee1"
-      sourceCollectedAt "2026-12-20T10:19:56.802280+00:00"
+      sourceCollectedAt "2026-12-20T11:49:17.414492+00:00"
     )
     (
       fullName "deep-assistant/GPTutor"
@@ -525,7 +525,7 @@
         )
       )
       sourceSha "e886b50ad7b4301045c637b32568947c0d65683b"
-      sourceCollectedAt "2026-12-20T09:27:37.548207+00:00"
+      sourceCollectedAt "2026-12-20T11:13:54.423376+00:00"
     )
     (
       fullName "konard/ASP.NET-Core-WebSocket-Example"
@@ -593,7 +593,7 @@
         )
       )
       sourceSha "fb9345d7926df8fa689207ff6058ed43dd0c9d98"
-      sourceCollectedAt "2026-12-20T09:28:37.475079+00:00"
+      sourceCollectedAt "2026-12-20T11:14:32.875287+00:00"
     )
     (
       fullName "deep-foundation/dev"
@@ -660,7 +660,7 @@
         )
       )
       sourceSha "c96a697d36deeb58c9a9f1c2e298059de5f935af"
-      sourceCollectedAt "2026-12-20T09:28:01.741773+00:00"
+      sourceCollectedAt "2026-12-20T11:14:11.887430+00:00"
     )
     (
       fullName "linksplatform/Data.Doublets"
@@ -819,7 +819,7 @@
         )
       )
       sourceSha "5bada02563e1a1a2aa0c9c728fcf93dfed2e0381"
-      sourceCollectedAt "2026-12-20T10:21:05.741411+00:00"
+      sourceCollectedAt "2026-12-20T11:50:02.352342+00:00"
     )
     (
       fullName "link-foundation/use-m"
@@ -894,7 +894,7 @@
         )
       )
       sourceSha "3c2e1e1420bb7c0990bfe770e0c891e38ecb4d18"
-      sourceCollectedAt "2026-12-20T10:19:37.452966+00:00"
+      sourceCollectedAt "2026-12-20T11:49:05.514233+00:00"
     )
     (
       fullName "deep-foundation/deeplinks"
@@ -970,7 +970,7 @@
         )
       )
       sourceSha "381207dda313ab3c1fed0a4bfc2ddbe631750411"
-      sourceCollectedAt "2026-12-20T09:27:57.791303+00:00"
+      sourceCollectedAt "2026-12-20T11:14:09.823480+00:00"
     )
     (
       fullName "deep-foundation/hasura"
@@ -1023,7 +1023,7 @@
         )
       )
       sourceSha "8bdc644d5ec5dfa7c86537fcc6a934a3a5e47a1b"
-      sourceCollectedAt "2026-12-20T09:28:01.555594+00:00"
+      sourceCollectedAt "2026-12-20T11:14:11.975158+00:00"
     )
     (
       fullName "deep-foundation/sdk"
@@ -1129,7 +1129,7 @@
         )
       )
       sourceSha "d687155c7d2dd060a516a94d1dda6ea7a7c8ad98"
-      sourceCollectedAt "2026-12-20T09:28:17.982742+00:00"
+      sourceCollectedAt "2026-12-20T11:14:22.326167+00:00"
     )
     (
       fullName "linksplatform/RegularExpressions.Transformer.CSharpToCpp"
@@ -1187,7 +1187,7 @@
         )
       )
       sourceSha "31fad56757c58bcf5c26e1ef37188c0b4a7af7e1"
-      sourceCollectedAt "2026-12-20T10:20:55.875249+00:00"
+      sourceCollectedAt "2026-12-20T11:49:55.501290+00:00"
     )
     (
       fullName "deep-foundation/deepcase-app"
@@ -1308,7 +1308,7 @@
         )
       )
       sourceSha "7dff96d33989e9734d08cb3358365a199bff071e"
-      sourceCollectedAt "2026-12-20T09:27:53.884367+00:00"
+      sourceCollectedAt "2026-12-20T11:14:07.843426+00:00"
     )
     (
       fullName "deep-foundation/deep-memo-app"
@@ -1404,7 +1404,7 @@
         )
       )
       sourceSha "32d8abad8f7bc0646a0f25b5d10a23e13d94082d"
-      sourceCollectedAt "2026-12-20T09:27:49.863903+00:00"
+      sourceCollectedAt "2026-12-20T11:14:04.821315+00:00"
     )
     (
       fullName "link-assistant/agent"
@@ -1471,8 +1471,8 @@
           blank 5000
         )
         Rust (
-          code 25749
-          comment 3557
+          code 26068
+          comment 3238
           blank 3626
         )
         JavaScript (
@@ -1527,7 +1527,7 @@
         )
       )
       sourceSha "ecd0f9b497f293aee42fafd3c408e5dacad6d3ab"
-      sourceCollectedAt "2026-12-20T09:32:45.156616+00:00"
+      sourceCollectedAt "2026-12-20T11:17:03.996226+00:00"
     )
     (
       fullName "linksplatform/Data.Doublets.Gql"
@@ -1605,7 +1605,7 @@
         )
       )
       sourceSha "b11f33b4080a7ef6b6d1c056c40bbf758d6cdd7e"
-      sourceCollectedAt "2026-12-20T10:20:42.570526+00:00"
+      sourceCollectedAt "2026-12-20T11:49:48.200171+00:00"
     )
     (
       fullName "deep-foundation/documentation"
@@ -1653,7 +1653,7 @@
         )
       )
       sourceSha "b13c949d70010e3884f5a2b9b94c8b69c4133601"
-      sourceCollectedAt "2026-12-20T09:28:00.001377+00:00"
+      sourceCollectedAt "2026-12-20T11:14:10.739936+00:00"
     )
     (
       fullName "link-assistant/formal-ai"
@@ -1720,8 +1720,8 @@
           blank 11495
         )
         JavaScript (
-          code 457689
-          comment 60996
+          code 458330
+          comment 60355
           blank 37670
         )
         JSX (
@@ -1735,8 +1735,8 @@
           blank 1112
         )
         Rust (
-          code 689349
-          comment 104888
+          code 689760
+          comment 104477
           blank 56062
         )
         Python (
@@ -1916,7 +1916,7 @@
         )
       )
       sourceSha "f59a3198c10300ad25e8589bae98c527ebca0f01"
-      sourceCollectedAt "2026-12-20T09:45:31.830483+00:00"
+      sourceCollectedAt "2026-12-20T11:24:55.387136+00:00"
     )
     (
       fullName "link-foundation/link-cli"
@@ -2072,7 +2072,7 @@
         )
       )
       sourceSha "51f4b828b3e7eb776fb93fab296a8df44b8d41b1"
-      sourceCollectedAt "2026-12-20T10:02:24.208717+00:00"
+      sourceCollectedAt "2026-12-20T11:36:42.007979+00:00"
     )
     (
       fullName "deep-foundation/materialized-path"
@@ -2123,7 +2123,7 @@
         )
       )
       sourceSha "84408b102aff300166871b693f79a969c308354e"
-      sourceCollectedAt "2026-12-20T09:28:03.425056+00:00"
+      sourceCollectedAt "2026-12-20T11:14:12.992192+00:00"
     )
     (
       fullName "deep-foundation/npm-packager"
@@ -2177,7 +2177,7 @@
         )
       )
       sourceSha "511b9fe4b90fba05a8a5b9c73a3e494f2f33a9ef"
-      sourceCollectedAt "2026-12-20T09:28:04.846439+00:00"
+      sourceCollectedAt "2026-12-20T11:14:13.650405+00:00"
     )
     (
       fullName "deep-foundation/npm-automation"
@@ -2229,7 +2229,7 @@
         )
       )
       sourceSha "16e13237904f5ac472c01d45523907ba097415b3"
-      sourceCollectedAt "2026-12-20T09:28:04.123354+00:00"
+      sourceCollectedAt "2026-12-20T11:14:13.410925+00:00"
     )
     (
       fullName "deep-foundation/chatgpt"
@@ -2269,7 +2269,7 @@
         )
       )
       sourceSha "5e808efc6b30a3c23949c527066d50886ed3b535"
-      sourceCollectedAt "2026-12-20T09:27:41.736876+00:00"
+      sourceCollectedAt "2026-12-20T11:13:56.005311+00:00"
     )
     (
       fullName "deep-foundation/boilerplate"
@@ -2379,7 +2379,7 @@
         )
       )
       sourceSha "eb42557dc4cfa728046ea8aa4628b81ef9808a1d"
-      sourceCollectedAt "2026-12-20T09:27:37.747220+00:00"
+      sourceCollectedAt "2026-12-20T11:13:53.620395+00:00"
     )
     (
       fullName "deep-assistant/telegram-bot"
@@ -2448,7 +2448,7 @@
         )
       )
       sourceSha "809b54d202002df48610a5d82d3465536b91e9c7"
-      sourceCollectedAt "2026-12-20T09:27:36.566864+00:00"
+      sourceCollectedAt "2026-12-20T11:13:52.833075+00:00"
     )
     (
       fullName "deep-foundation/store"
@@ -2495,7 +2495,7 @@
         )
       )
       sourceSha "7e756cb6033928c6ee3f844ec8c44e98356f9482"
-      sourceCollectedAt "2026-12-20T09:28:16.300936+00:00"
+      sourceCollectedAt "2026-12-20T11:14:20.211771+00:00"
     )
     (
       fullName "deep-foundation/deepcase"
@@ -2541,7 +2541,7 @@
         )
       )
       sourceSha "18cfcad059f66d6697cae31584027e486f894989"
-      sourceCollectedAt "2026-12-20T09:27:50.481506+00:00"
+      sourceCollectedAt "2026-12-20T11:14:04.368142+00:00"
     )
     (
       fullName "deep-foundation/react-hasura"
@@ -2589,7 +2589,7 @@
         )
       )
       sourceSha "71d250d0109ea5b6204ff46d70b4535fd0310f06"
-      sourceCollectedAt "2026-12-20T09:28:09.483445+00:00"
+      sourceCollectedAt "2026-12-20T11:14:17.033803+00:00"
     )
     (
       fullName "deep-foundation/capacitor-network"
@@ -2641,7 +2641,7 @@
         )
       )
       sourceSha "6a5c054230e5543ffaa1961e20e90cf832e6271e"
-      sourceCollectedAt "2026-12-20T09:27:41.011993+00:00"
+      sourceCollectedAt "2026-12-20T11:13:55.645290+00:00"
     )
     (
       fullName "deep-foundation/capacitor-voice-recorder"
@@ -2699,7 +2699,7 @@
         )
       )
       sourceSha "db312d1cb4d3d73f9fdbd8b08d0875f878ee77e2"
-      sourceCollectedAt "2026-12-20T09:27:42.050751+00:00"
+      sourceCollectedAt "2026-12-20T11:13:56.237059+00:00"
     )
     (
       fullName "deep-foundation/firebase-push-notification"
@@ -2762,7 +2762,7 @@
         )
       )
       sourceSha "45b1d59966b5a3cca2c0a0bc838a86a664557a8b"
-      sourceCollectedAt "2026-12-20T09:28:00.681192+00:00"
+      sourceCollectedAt "2026-12-20T11:14:11.605838+00:00"
     )
     (
       fullName "deep-foundation/rust-docker-isolation-provider"
@@ -2819,7 +2819,7 @@
         )
       )
       sourceSha "5dbc2c9db369d9155113ae395b3a89b40bebd67b"
-      sourceCollectedAt "2026-12-20T09:28:13.375561+00:00"
+      sourceCollectedAt "2026-12-20T11:14:19.133304+00:00"
     )
     (
       fullName "deep-foundation/workflows"
@@ -2848,7 +2848,7 @@
         )
       )
       sourceSha "d12184a1d834a379abd2d907e50e7c555887a66c"
-      sourceCollectedAt "2026-12-20T09:28:36.113534+00:00"
+      sourceCollectedAt "2026-12-20T11:14:31.950996+00:00"
     )
     (
       fullName "deep-foundation/python-docker-isolation-provider"
@@ -2900,7 +2900,7 @@
         )
       )
       sourceSha "44fb7c94ec730fdfc5bb4340db0052acdd495892"
-      sourceCollectedAt "2026-12-20T09:28:08.176892+00:00"
+      sourceCollectedAt "2026-12-20T11:14:16.337330+00:00"
     )
     (
       fullName "deep-foundation/payments-tinkoff-c2b-test-integration"
@@ -2942,7 +2942,7 @@
         )
       )
       sourceSha "460b39e6d8b8dfc7e3a5f6e0a094f3b62e290bd9"
-      sourceCollectedAt "2026-12-20T09:28:05.538897+00:00"
+      sourceCollectedAt "2026-12-20T11:14:14.103407+00:00"
     )
     (
       fullName "deep-foundation/react-use-are-packages-installed"
@@ -2984,7 +2984,7 @@
         )
       )
       sourceSha "7ac6f8a6fd351b0009d35b706bcad7271352027c"
-      sourceCollectedAt "2026-12-20T09:28:10.283318+00:00"
+      sourceCollectedAt "2026-12-20T11:14:17.468647+00:00"
     )
     (
       fullName "linksplatform/doublets-rs"
@@ -3079,7 +3079,7 @@
         )
       )
       sourceSha "33c92430bde6349be44f2bb469eae43240c75d23"
-      sourceCollectedAt "2026-12-20T10:21:02.638195+00:00"
+      sourceCollectedAt "2026-12-20T11:49:59.303798+00:00"
     )
     (
       fullName "linksplatform/Data.Triplets"
@@ -3157,7 +3157,7 @@
         )
       )
       sourceSha "cf7bf6c2bde297faaa2cd27b77890a9c8ad5272c"
-      sourceCollectedAt "2026-12-20T10:20:44.431212+00:00"
+      sourceCollectedAt "2026-12-20T11:49:49.155185+00:00"
     )
     (
       fullName "linksplatform/Documentation"
@@ -3218,7 +3218,7 @@
         )
       )
       sourceSha "11943c152ddcf72640d4c7f285bcc8c6d69e3c9b"
-      sourceCollectedAt "2026-12-20T10:20:58.251538+00:00"
+      sourceCollectedAt "2026-12-20T11:49:57.217613+00:00"
     )
     (
       fullName "deep-foundation/deepcase.github.io"
@@ -3297,7 +3297,7 @@
         )
       )
       sourceSha "c05fcc282bc2fb301b83b75000809fe4622796e1"
-      sourceCollectedAt "2026-12-20T09:27:56.533421+00:00"
+      sourceCollectedAt "2026-12-20T11:14:07.895025+00:00"
     )
     (
       fullName "konard/problem-solving"
@@ -3347,7 +3347,7 @@
         )
       )
       sourceSha "1a15ca96ab423cc7279aa36b01b395ba0f928b6e"
-      sourceCollectedAt "2026-12-20T09:30:42.087282+00:00"
+      sourceCollectedAt "2026-12-20T11:15:46.555387+00:00"
     )
     (
       fullName "deep-foundation/browser-extension"
@@ -3394,7 +3394,7 @@
         )
       )
       sourceSha "34d8f9b2637f68fccf56ed8697a28b0ecd6406b8"
-      sourceCollectedAt "2026-12-20T09:27:38.227381+00:00"
+      sourceCollectedAt "2026-12-20T11:13:53.938536+00:00"
     )
     (
       fullName "deep-foundation/capacitor-camera"
@@ -3446,7 +3446,7 @@
         )
       )
       sourceSha "7454ad181d6bd62e7da656e845ae4b149f798879"
-      sourceCollectedAt "2026-12-20T09:27:38.966030+00:00"
+      sourceCollectedAt "2026-12-20T11:13:54.650359+00:00"
     )
     (
       fullName "deep-foundation/capacitor-device"
@@ -3498,7 +3498,7 @@
         )
       )
       sourceSha "2ba6cf881a36412f4a90c4b2f0c4ba86b9f35c33"
-      sourceCollectedAt "2026-12-20T09:27:40.368223+00:00"
+      sourceCollectedAt "2026-12-20T11:13:55.245191+00:00"
     )
     (
       fullName "deep-foundation/capacitor-geolocation"
@@ -3556,7 +3556,7 @@
         )
       )
       sourceSha "4dd35631d2b453c7cd5999225344195a97cd57a9"
-      sourceCollectedAt "2026-12-20T09:27:40.664226+00:00"
+      sourceCollectedAt "2026-12-20T11:13:55.273137+00:00"
     )
     (
       fullName "deep-foundation/capacitor-motion"
@@ -3608,7 +3608,7 @@
         )
       )
       sourceSha "f04989c46b99098b312720f812328b64e1ed0d32"
-      sourceCollectedAt "2026-12-20T09:27:41.077523+00:00"
+      sourceCollectedAt "2026-12-20T11:13:55.597962+00:00"
     )
     (
       fullName "deep-foundation/capacitor-screen-reader"
@@ -3660,7 +3660,7 @@
         )
       )
       sourceSha "18454cd14c11ca55223ac514f074e1e452a5f76d"
-      sourceCollectedAt "2026-12-20T09:27:41.313399+00:00"
+      sourceCollectedAt "2026-12-20T11:13:55.670471+00:00"
     )
     (
       fullName "deep-foundation/deep-memo"
@@ -3713,7 +3713,7 @@
         )
       )
       sourceSha "0400cc01d8ef0d0f003e15c454436a5de737482f"
-      sourceCollectedAt "2026-12-20T09:27:46.529957+00:00"
+      sourceCollectedAt "2026-12-20T11:14:02.229181+00:00"
     )
     (
       fullName "deep-foundation/tai"
@@ -3764,7 +3764,7 @@
         )
       )
       sourceSha "bfdc245fa14dac6bbc5c0752c44b190ef8d51128"
-      sourceCollectedAt "2026-12-20T09:28:16.880711+00:00"
+      sourceCollectedAt "2026-12-20T11:14:20.686046+00:00"
     )
     (
       fullName "deep-foundation/php-docker-isolation-provider"
@@ -3927,7 +3927,7 @@
         )
       )
       sourceSha "62ffb889e4537162ecc98d3f6499ea946c11ae24"
-      sourceCollectedAt "2026-12-20T09:28:15.491008+00:00"
+      sourceCollectedAt "2026-12-20T11:14:19.772956+00:00"
     )
     (
       fullName "deep-foundation/kotlin-docker-isolation-provider"
@@ -3984,7 +3984,7 @@
         )
       )
       sourceSha "f31dda6f9aadeea2be18ebfda3541554dd99a7a0"
-      sourceCollectedAt "2026-12-20T09:28:02.297215+00:00"
+      sourceCollectedAt "2026-12-20T11:14:12.253458+00:00"
     )
     (
       fullName "deep-foundation/android-lodash-fix"
@@ -4030,7 +4030,7 @@
         )
       )
       sourceSha "8e6b6a4776efb38bb1b9ed079afec2d5da44c2c8"
-      sourceCollectedAt "2026-12-20T09:27:36.904881+00:00"
+      sourceCollectedAt "2026-12-20T11:13:53.159765+00:00"
     )
     (
       fullName "deep-foundation/create-typescript-npm-package"
@@ -4077,7 +4077,7 @@
         )
       )
       sourceSha "7fa1419b2ef96f7af0db0909811ef4c9a398ea31"
-      sourceCollectedAt "2026-12-20T09:27:43.320482+00:00"
+      sourceCollectedAt "2026-12-20T11:13:56.757193+00:00"
     )
     (
       fullName "deep-foundation/deep-export"
@@ -4134,7 +4134,7 @@
         )
       )
       sourceSha "f52173565d7c79b75c2d810d391214543b44278a"
-      sourceCollectedAt "2026-12-20T09:27:44.041546+00:00"
+      sourceCollectedAt "2026-12-20T11:13:57.198825+00:00"
     )
     (
       fullName "deep-foundation/deep-import"
@@ -4191,7 +4191,7 @@
         )
       )
       sourceSha "11762ba68311a1ed361b259227f155e8627f6770"
-      sourceCollectedAt "2026-12-20T09:27:46.328729+00:00"
+      sourceCollectedAt "2026-12-20T11:14:02.263736+00:00"
     )
     (
       fullName "deep-foundation/deepcase-heroku"
@@ -4239,7 +4239,7 @@
         )
       )
       sourceSha "3f897fb89ebed7320e58b61e2e78266d9b909c3f"
-      sourceCollectedAt "2026-12-20T09:27:50.492645+00:00"
+      sourceCollectedAt "2026-12-20T11:14:05.361284+00:00"
     )
     (
       fullName "deep-foundation/golang-docker-isolation-provider"
@@ -4296,7 +4296,7 @@
         )
       )
       sourceSha "c061ad8a7f589ce225742c48896d2f7c767ff690"
-      sourceCollectedAt "2026-12-20T09:28:00.718750+00:00"
+      sourceCollectedAt "2026-12-20T11:14:11.466282+00:00"
     )
     (
       fullName "deep-foundation/logger"
@@ -4341,7 +4341,7 @@
         )
       )
       sourceSha "ecf85333a3bfedec0d5fcd646bfc34ecd8a65d0d"
-      sourceCollectedAt "2026-12-20T09:28:02.278666+00:00"
+      sourceCollectedAt "2026-12-20T11:14:12.364304+00:00"
     )
     (
       fullName "deep-foundation/nextjs-chatgpt-assistant-template"
@@ -4396,7 +4396,7 @@
         )
       )
       sourceSha "9420197e87de0d0a887f685a6c80df5991f3d774"
-      sourceCollectedAt "2026-12-20T09:28:03.634104+00:00"
+      sourceCollectedAt "2026-12-20T11:14:12.898342+00:00"
     )
     (
       fullName "deep-foundation/payments-tinkoff-c2b"
@@ -4443,7 +4443,7 @@
         )
       )
       sourceSha "c99a45fbfc10c837ce2c6f0a76a2ef7fe5ec6232"
-      sourceCollectedAt "2026-12-20T09:28:05.108305+00:00"
+      sourceCollectedAt "2026-12-20T11:14:13.795786+00:00"
     )
     (
       fullName "deep-foundation/payments-tinkoff-c2b-test"
@@ -4490,7 +4490,7 @@
         )
       )
       sourceSha "e14a7c7de98fe63f82d15d2eb269f5458068def6"
-      sourceCollectedAt "2026-12-20T09:28:05.546674+00:00"
+      sourceCollectedAt "2026-12-20T11:14:14.027586+00:00"
     )
     (
       fullName "deep-foundation/react-with-packages-installed"
@@ -4532,7 +4532,7 @@
         )
       )
       sourceSha "f45ee08bfe1b5901e0bc9e94dc10f5d00225da71"
-      sourceCollectedAt "2026-12-20T09:28:11.156875+00:00"
+      sourceCollectedAt "2026-12-20T11:14:17.984777+00:00"
     )
     (
       fullName "deep-foundation/typescript-npm-package-template"
@@ -4579,7 +4579,7 @@
         )
       )
       sourceSha "99768fb81a5be136da47f3109b38778d420d2e2a"
-      sourceCollectedAt "2026-12-20T09:28:35.680549+00:00"
+      sourceCollectedAt "2026-12-20T11:14:31.705579+00:00"
     )
     (
       fullName "deep-foundation/deepclient"
@@ -4727,7 +4727,7 @@
         )
       )
       sourceSha "2d1dab5a812a7af481dd2e3a80fff75d13b4eb77"
-      sourceCollectedAt "2026-12-20T09:28:34.614027+00:00"
+      sourceCollectedAt "2026-12-20T11:14:31.241260+00:00"
     )
     (
       fullName "deep-foundation/bot"
@@ -4761,7 +4761,7 @@
         )
       )
       sourceSha "d671c5e98936d9de96184d0d5950b76a5186f048"
-      sourceCollectedAt "2026-12-20T09:27:37.766448+00:00"
+      sourceCollectedAt "2026-12-20T11:13:53.528664+00:00"
     )
     (
       fullName "deep-foundation/vscode-deep-extension"
@@ -4795,7 +4795,7 @@
         )
       )
       sourceSha "3e19cc3020c324bbbd500313ae990a99f9e89345"
-      sourceCollectedAt "2026-12-20T09:28:35.465108+00:00"
+      sourceCollectedAt "2026-12-20T11:14:31.590380+00:00"
     )
     (
       fullName "link-foundation/links-notation"
@@ -5007,7 +5007,7 @@
         )
       )
       sourceSha "1ed6a447ef01ed5e065df01aad9556461023123d"
-      sourceCollectedAt "2026-12-20T10:02:05.307586+00:00"
+      sourceCollectedAt "2026-12-20T11:36:30.768166+00:00"
     )
     (
       fullName "konard/hh-job-application-automation"
@@ -5050,8 +5050,8 @@
           blank 1364
         )
         JavaScript (
-          code 36335
-          comment 7220
+          code 36695
+          comment 6860
           blank 4163
         )
         "Bourne Shell" (
@@ -5071,7 +5071,7 @@
         )
       )
       sourceSha "35d16e6dee402c734a21b910120320e60f6e1258"
-      sourceCollectedAt "2026-12-20T09:29:39.386683+00:00"
+      sourceCollectedAt "2026-12-20T11:15:08.258431+00:00"
     )
     (
       fullName "deep-foundation/.github"
@@ -5104,7 +5104,7 @@
         )
       )
       sourceSha "b6686a66673dab19a5085cef0a185bf590812941"
-      sourceCollectedAt "2026-12-20T09:27:35.908383+00:00"
+      sourceCollectedAt "2026-12-20T11:13:52.553119+00:00"
     )
     (
       fullName "deep-foundation/chatgpt-discord-listener"
@@ -5157,7 +5157,7 @@
         )
       )
       sourceSha "a046d2f322b209bdf41877c919ef84e74fd8f822"
-      sourceCollectedAt "2026-12-20T09:27:42.651453+00:00"
+      sourceCollectedAt "2026-12-20T11:13:56.426484+00:00"
     )
     (
       fullName "deep-foundation/logger-test"
@@ -5202,7 +5202,7 @@
         )
       )
       sourceSha "6ea33695fb49ff9fd94b62361f2aeaf896f9e10b"
-      sourceCollectedAt "2026-12-20T09:28:02.481289+00:00"
+      sourceCollectedAt "2026-12-20T11:14:12.340384+00:00"
     )
     (
       fullName "deep-foundation/Discussions"
@@ -5231,7 +5231,7 @@
         )
       )
       sourceSha "1f40d1ea876b9485e8b94a4eeb85f2afa1c38175"
-      sourceCollectedAt "2026-12-20T09:27:36.418926+00:00"
+      sourceCollectedAt "2026-12-20T11:13:52.843719+00:00"
     )
     (
       fullName "deep-foundation/jsonschema-form"
@@ -5261,7 +5261,7 @@
         )
       )
       sourceSha "96e331e76741609453be14931b31fe13b8ae1e24"
-      sourceCollectedAt "2026-12-20T09:28:01.525687+00:00"
+      sourceCollectedAt "2026-12-20T11:14:11.967619+00:00"
     )
     (
       fullName "konard/PegasusExample"
@@ -5316,7 +5316,7 @@
         )
       )
       sourceSha "165e36d7e04a86c6463079ae6de74e4318b9f0c5"
-      sourceCollectedAt "2026-12-20T09:28:51.435574+00:00"
+      sourceCollectedAt "2026-12-20T11:14:39.747612+00:00"
     )
     (
       fullName "konard/T4GenericsExample"
@@ -5368,7 +5368,7 @@
         )
       )
       sourceSha "10ad1255866bb98474a3e02de5d579cff42e5ac1"
-      sourceCollectedAt "2026-12-20T09:28:58.336749+00:00"
+      sourceCollectedAt "2026-12-20T11:14:44.197503+00:00"
     )
     (
       fullName "linksplatform/Comparisons.SQLiteVSDoublets"
@@ -5452,7 +5452,7 @@
         )
       )
       sourceSha "ba20dc53b52ed27e397e407b6787adca0b954bd7"
-      sourceCollectedAt "2026-12-20T10:20:07.208917+00:00"
+      sourceCollectedAt "2026-12-20T11:49:23.004824+00:00"
     )
     (
       fullName "link-foundation/command-stream"
@@ -5497,8 +5497,8 @@
           blank 6413
         )
         JavaScript (
-          code 104217
-          comment 13065
+          code 104728
+          comment 12554
           blank 14241
         )
         Text (
@@ -5517,8 +5517,8 @@
           blank 605
         )
         Rust (
-          code 54630
-          comment 7135
+          code 55235
+          comment 6530
           blank 5924
         )
         YAML (
@@ -5568,7 +5568,7 @@
         )
       )
       sourceSha "e6e0becc74eced701baa04b9b0ade678a0718659"
-      sourceCollectedAt "2026-12-20T10:01:05.094037+00:00"
+      sourceCollectedAt "2026-12-20T11:35:53.860105+00:00"
     )
     (
       fullName "linksplatform/RegularExpressions.Transformer"
@@ -5636,7 +5636,7 @@
         )
       )
       sourceSha "f94eeb5605ad2e57db120c0db1c5e9ad6a85a3a7"
-      sourceCollectedAt "2026-12-20T10:20:55.978105+00:00"
+      sourceCollectedAt "2026-12-20T11:49:55.510279+00:00"
     )
     (
       fullName "linksplatform/RegularExpressions.Transformer.PythonToNim"
@@ -5688,7 +5688,7 @@
         )
       )
       sourceSha "1182b7efa532332ae3fe30ecbeb643bec77134e9"
-      sourceCollectedAt "2026-12-20T10:20:57.268531+00:00"
+      sourceCollectedAt "2026-12-20T11:49:56.115672+00:00"
     )
     (
       fullName "link-assistant/claude-profiles"
@@ -5746,7 +5746,7 @@
         )
       )
       sourceSha "27ac4425926686bd876f771c46205cf1766afcc3"
-      sourceCollectedAt "2026-12-20T09:32:22.115759+00:00"
+      sourceCollectedAt "2026-12-20T11:16:51.718546+00:00"
     )
     (
       fullName "konard/p-vs-np"
@@ -5831,7 +5831,7 @@
         )
       )
       sourceSha "ecedd2b45f1c524d85c00b2da27a9c140025550c"
-      sourceCollectedAt "2026-12-20T09:30:50.716261+00:00"
+      sourceCollectedAt "2026-12-20T11:15:51.475619+00:00"
     )
     (
       fullName "linksplatform/Delegates"
@@ -5917,7 +5917,7 @@
         )
       )
       sourceSha "3749e1d655c3ba40f3d21d3eb1295cbdcfc193c3"
-      sourceCollectedAt "2026-12-20T10:20:44.875081+00:00"
+      sourceCollectedAt "2026-12-20T11:49:49.446579+00:00"
     )
     (
       fullName "konard/vk"
@@ -5964,7 +5964,7 @@
         )
       )
       sourceSha "f84899268b9b0f9ff366de4f5d581ebc5dba6d25"
-      sourceCollectedAt "2026-12-20T09:31:11.499124+00:00"
+      sourceCollectedAt "2026-12-20T11:16:03.842652+00:00"
     )
     (
       fullName "linksplatform/Ranges"
@@ -6056,7 +6056,7 @@
         )
       )
       sourceSha "b5153a7cba3dd8ce05a8a1e1ffb9cbdd3676f144"
-      sourceCollectedAt "2026-12-20T10:20:54.051257+00:00"
+      sourceCollectedAt "2026-12-20T11:49:54.532300+00:00"
     )
     (
       fullName "deep-foundation/scripts"
@@ -6097,7 +6097,7 @@
         )
       )
       sourceSha "d040ae10930a844361b0b9e713601486bfb98000"
-      sourceCollectedAt "2026-12-20T09:28:14.009874+00:00"
+      sourceCollectedAt "2026-12-20T11:14:19.449427+00:00"
     )
     (
       fullName "link-foundation/box"
@@ -6211,7 +6211,7 @@
         )
       )
       sourceSha "743bb5c89a34e3059ba656303998d0ec334cf05c"
-      sourceCollectedAt "2026-12-20T09:34:06.551424+00:00"
+      sourceCollectedAt "2026-12-20T11:17:54.301809+00:00"
     )
     (
       fullName "linksplatform/Interfaces"
@@ -6324,7 +6324,7 @@
         )
       )
       sourceSha "0b112169d41cdabbccaf431542b4e0bca72ddb1a"
-      sourceCollectedAt "2026-12-20T10:20:52.111230+00:00"
+      sourceCollectedAt "2026-12-20T11:49:53.696006+00:00"
     )
     (
       fullName "linksplatform/Numbers"
@@ -6437,7 +6437,7 @@
         )
       )
       sourceSha "6b486ca1e75379a49e86649936a87505f09f3768"
-      sourceCollectedAt "2026-12-20T10:20:53.298114+00:00"
+      sourceCollectedAt "2026-12-20T11:49:54.109580+00:00"
     )
     (
       fullName "konard/metalanguage"
@@ -6484,7 +6484,7 @@
         )
       )
       sourceSha "5dfb0cfaa0b163647ae02892f532a7bc0d59e933"
-      sourceCollectedAt "2026-12-20T09:30:34.182377+00:00"
+      sourceCollectedAt "2026-12-20T11:15:42.159513+00:00"
     )
     (
       fullName "linksplatform/IO"
@@ -6558,7 +6558,7 @@
         )
       )
       sourceSha "5e54a830290f603f8acd7fce50ff4405e382a5f8"
-      sourceCollectedAt "2026-12-20T10:20:48.779897+00:00"
+      sourceCollectedAt "2026-12-20T11:49:51.683302+00:00"
     )
     (
       fullName "linksplatform/.github"
@@ -6591,7 +6591,7 @@
         )
       )
       sourceSha "191b2d6cad53c4a29311ef20ac02bcdff4e6773f"
-      sourceCollectedAt "2026-12-20T10:19:53.344319+00:00"
+      sourceCollectedAt "2026-12-20T11:49:15.106135+00:00"
     )
     (
       fullName "deep-foundation/deep-theory"
@@ -6649,7 +6649,7 @@
         )
       )
       sourceSha "dbf783a0df0d0fcf5adb3ee91afd25eed081a989"
-      sourceCollectedAt "2026-12-20T09:27:47.585828+00:00"
+      sourceCollectedAt "2026-12-20T11:14:03.269288+00:00"
     )
     (
       fullName "deep-foundation/bun-js-docker-isolation-provider"
@@ -6701,7 +6701,7 @@
         )
       )
       sourceSha "05ce85020d2305d7f710601278ccf4f25471b0ba"
-      sourceCollectedAt "2026-12-20T09:27:38.279858+00:00"
+      sourceCollectedAt "2026-12-20T11:13:53.931096+00:00"
     )
     (
       fullName "deep-foundation/wiki"
@@ -6735,7 +6735,7 @@
         )
       )
       sourceSha "31346cf7e6e0bda17373476ced5b725406dbbb78"
-      sourceCollectedAt "2026-12-20T09:28:35.999744+00:00"
+      sourceCollectedAt "2026-12-20T11:14:31.887247+00:00"
     )
     (
       fullName "link-foundation/js-ai-driven-development-pipeline-template"
@@ -6784,8 +6784,8 @@
           blank 1164
         )
         JavaScript (
-          code 29022
-          comment 3170
+          code 29442
+          comment 2750
           blank 3051
         )
         Markdown (
@@ -6840,7 +6840,7 @@
         )
       )
       sourceSha "72a3856ce59b7c71ffcc7a791da47fc5e707deaa"
-      sourceCollectedAt "2026-12-20T10:01:37.189918+00:00"
+      sourceCollectedAt "2026-12-20T11:36:14.545031+00:00"
     )
     (
       fullName "link-foundation/rust-ai-driven-development-pipeline-template"
@@ -6885,8 +6885,8 @@
           blank 546
         )
         Rust (
-          code 12086
-          comment 1552
+          code 12475
+          comment 1163
           blank 1514
         )
         diff (
@@ -6931,7 +6931,7 @@
         )
       )
       sourceSha "73cf342af3746784fd4605865765c9b97d1e9574"
-      sourceCollectedAt "2026-12-20T10:19:12.704875+00:00"
+      sourceCollectedAt "2026-12-20T11:48:51.044926+00:00"
     )
     (
       fullName "link-assistant/router"
@@ -6983,8 +6983,8 @@
           blank 24056
         )
         JavaScript (
-          code 553562
-          comment 40570
+          code 553887
+          comment 40245
           blank 37291
         )
         JSON (
@@ -7003,8 +7003,8 @@
           blank 374
         )
         Rust (
-          code 282992
-          comment 26562
+          code 283614
+          comment 25940
           blank 19746
         )
         Python (
@@ -7069,7 +7069,7 @@
         )
       )
       sourceSha "cc0a33552a5e7aed7698c576efa9562b92f2feec"
-      sourceCollectedAt "2026-12-20T09:59:56.402903+00:00"
+      sourceCollectedAt "2026-12-20T11:35:08.313714+00:00"
     )
     (
       fullName "linksplatform/RegularExpressions.Transformer.CppToJava"
@@ -7144,7 +7144,7 @@
         )
       )
       sourceSha "f84240320ac6ab0bda8bb0a60b3d58c9f0ef1a39"
-      sourceCollectedAt "2026-12-20T10:20:56.693927+00:00"
+      sourceCollectedAt "2026-12-20T11:49:55.810268+00:00"
     )
     (
       fullName "linksplatform/RegularExpressions.Transformer.CSharpToPython"
@@ -7195,7 +7195,7 @@
         )
       )
       sourceSha "8ce7bf4f9104cd19914510f25608fcc186eb6ca6"
-      sourceCollectedAt "2026-12-20T10:20:56.592771+00:00"
+      sourceCollectedAt "2026-12-20T11:49:55.827733+00:00"
     )
     (
       fullName "linksplatform/mem-rs"
@@ -7263,7 +7263,7 @@
         )
       )
       sourceSha "0a5b7b2c3eb71453a6ae39401b7b77be44507c85"
-      sourceCollectedAt "2026-12-20T10:21:02.728589+00:00"
+      sourceCollectedAt "2026-12-20T11:49:59.164002+00:00"
     )
     (
       fullName "konard/voice-simulator"
@@ -7378,7 +7378,7 @@
         )
       )
       sourceSha "2089515a42880ea7f6fdc66c2d395bd3dd630e4d"
-      sourceCollectedAt "2026-12-20T09:32:03.510556+00:00"
+      sourceCollectedAt "2026-12-20T11:16:34.366025+00:00"
     )
     (
       fullName "link-foundation/gh-pull-all"
@@ -7461,7 +7461,7 @@
         )
       )
       sourceSha "a1111b842b3ceaba24ed23af9b8c34e7a18178bb"
-      sourceCollectedAt "2026-12-20T10:01:03.581187+00:00"
+      sourceCollectedAt "2026-12-20T11:35:54.061909+00:00"
     )
     (
       fullName "linksplatform/Solver"
@@ -7514,7 +7514,7 @@
         )
       )
       sourceSha "4601b6482b3033d649574db550aa22a13131db3a"
-      sourceCollectedAt "2026-12-20T10:20:59.828064+00:00"
+      sourceCollectedAt "2026-12-20T11:49:57.616653+00:00"
     )
     (
       fullName "correlation-center/corcen-telegram-bot"
@@ -7571,7 +7571,7 @@
         )
       )
       sourceSha "416c8add9c89fd5a022a815346835cda3cf912b9"
-      sourceCollectedAt "2026-12-20T09:27:33.563413+00:00"
+      sourceCollectedAt "2026-12-20T11:13:51.323574+00:00"
     )
     (
       fullName "konard/high-performance-gaussian-splatting"
@@ -7648,7 +7648,7 @@
         )
       )
       sourceSha "980fb224b17032f6f2eb1b27f92c264e051b4d8d"
-      sourceCollectedAt "2026-12-20T09:29:33.967380+00:00"
+      sourceCollectedAt "2026-12-20T11:15:04.584378+00:00"
     )
     (
       fullName "konard/vk-bot"
@@ -7701,7 +7701,7 @@
         )
       )
       sourceSha "175d2d13218d9e791ae2f3e824a0d24f10319dcb"
-      sourceCollectedAt "2026-12-20T09:31:13.269525+00:00"
+      sourceCollectedAt "2026-12-20T11:16:05.053974+00:00"
     )
     (
       fullName "deep-foundation/deep-visual"
@@ -7752,7 +7752,7 @@
         )
       )
       sourceSha "6ff8d3e559c809bcd878eb2f549a54dc5d757447"
-      sourceCollectedAt "2026-12-20T09:27:47.075218+00:00"
+      sourceCollectedAt "2026-12-20T11:14:02.557836+00:00"
     )
     (
       fullName "linksplatform/Collections"
@@ -7850,7 +7850,7 @@
         )
       )
       sourceSha "432deeb6e36d47c2358b9db391203566add35dd4"
-      sourceCollectedAt "2026-12-20T10:20:00.606217+00:00"
+      sourceCollectedAt "2026-12-20T11:49:19.160423+00:00"
     )
     (
       fullName "linksplatform/Unsafe"
@@ -7908,7 +7908,7 @@
         )
       )
       sourceSha "0b843d87b8605f203edf352e429e7070d20f8f2e"
-      sourceCollectedAt "2026-12-20T10:21:00.341996+00:00"
+      sourceCollectedAt "2026-12-20T11:49:57.936584+00:00"
     )
     (
       fullName "linksplatform/Data.Doublets.Json"
@@ -7959,7 +7959,7 @@
         )
       )
       sourceSha "3cbbcbe742303bc34a2a7bf5ef7b916afe1fae41"
-      sourceCollectedAt "2026-12-20T10:20:42.365232+00:00"
+      sourceCollectedAt "2026-12-20T11:49:48.017135+00:00"
     )
     (
       fullName "linksplatform/Data.Doublets.Xml"
@@ -8020,7 +8020,7 @@
         )
       )
       sourceSha "735d0977d30201730a60f95d47c01da9624ad54a"
-      sourceCollectedAt "2026-12-20T10:20:43.428381+00:00"
+      sourceCollectedAt "2026-12-20T11:49:48.589662+00:00"
     )
     (
       fullName "linksplatform/Examples.Doublets.CRUD"
@@ -8083,7 +8083,7 @@
         )
       )
       sourceSha "ed7777dd891d0bf04721cccf1fe20a4b301ff2dc"
-      sourceCollectedAt "2026-12-20T10:20:46.757199+00:00"
+      sourceCollectedAt "2026-12-20T11:49:50.296796+00:00"
     )
     (
       fullName "linksplatform/Hashing"
@@ -8152,7 +8152,7 @@
         )
       )
       sourceSha "2cb004159bf95a0fa9ab0ef58ab02fa767dc9b1d"
-      sourceCollectedAt "2026-12-20T10:20:48.257956+00:00"
+      sourceCollectedAt "2026-12-20T11:49:51.234481+00:00"
     )
     (
       fullName "linksplatform/RawDoubletsViewer"
@@ -8199,7 +8199,7 @@
         )
       )
       sourceSha "9ce26288b58c9e446418173f5292601a8e4212e1"
-      sourceCollectedAt "2026-12-20T10:20:54.399320+00:00"
+      sourceCollectedAt "2026-12-20T11:49:54.720760+00:00"
     )
     (
       fullName "linksplatform/Data.Doublets.Lino"
@@ -8251,7 +8251,7 @@
         )
       )
       sourceSha "e01fa3a9452129a27a3c5590113522106b88e494"
-      sourceCollectedAt "2026-12-20T10:20:42.729210+00:00"
+      sourceCollectedAt "2026-12-20T11:49:48.149064+00:00"
     )
     (
       fullName "konard/telegram-terminal-bot"
@@ -8291,7 +8291,7 @@
         )
       )
       sourceSha "7f3aeee50965160b31dca62b6e5b4e4a7af99bea"
-      sourceCollectedAt "2026-12-20T09:31:00.447665+00:00"
+      sourceCollectedAt "2026-12-20T11:15:57.856135+00:00"
     )
     (
       fullName "linksplatform/Data.Doublets.Gql.Client"
@@ -8342,7 +8342,7 @@
         )
       )
       sourceSha "96dd41e1fad4471f398092035046360f504206ab"
-      sourceCollectedAt "2026-12-20T10:20:41.958721+00:00"
+      sourceCollectedAt "2026-12-20T11:49:47.723585+00:00"
     )
     (
       fullName "deep-foundation/perception-app"
@@ -8458,7 +8458,7 @@
         )
       )
       sourceSha "4e07970009d1f89751c9eb80e79dc13958ae8c1f"
-      sourceCollectedAt "2026-12-20T09:28:11.936083+00:00"
+      sourceCollectedAt "2026-12-20T11:14:18.260674+00:00"
     )
     (
       fullName "deep-foundation/russian-laws-bot"
@@ -8522,7 +8522,7 @@
         )
       )
       sourceSha "10d05f71b86aa0a2eee1ed3308a54fcb0a92708f"
-      sourceCollectedAt "2026-12-20T09:28:12.774432+00:00"
+      sourceCollectedAt "2026-12-20T11:14:18.807603+00:00"
     )
     (
       fullName "deep-foundation/object-to-links-async-converter"
@@ -8585,7 +8585,7 @@
         )
       )
       sourceSha "73d08c5074b787af4b2e56642f4fceda9c2270fe"
-      sourceCollectedAt "2026-12-20T09:28:04.575574+00:00"
+      sourceCollectedAt "2026-12-20T11:14:13.507266+00:00"
     )
     (
       fullName "konard/AntlrExample"
@@ -8643,7 +8643,7 @@
         )
       )
       sourceSha "c33edd0d85aa16d70049f44b45080d5635ec206a"
-      sourceCollectedAt "2026-12-20T09:28:38.896104+00:00"
+      sourceCollectedAt "2026-12-20T11:14:33.089375+00:00"
     )
     (
       fullName "konard/CppCLIGenericsExample"
@@ -8702,7 +8702,7 @@
         )
       )
       sourceSha "33a9a1d18ca358788fdcbdbaade40346c318ce6a"
-      sourceCollectedAt "2026-12-20T09:28:38.070689+00:00"
+      sourceCollectedAt "2026-12-20T11:14:33.410042+00:00"
     )
     (
       fullName "styleschool/moodle-auth_billing"
@@ -8759,7 +8759,7 @@
         )
       )
       sourceSha "2f24c581baaf4d1c779ea83901c4d946b384e6c3"
-      sourceCollectedAt "2026-12-20T10:21:25.471966+00:00"
+      sourceCollectedAt "2026-12-20T11:50:14.086209+00:00"
     )
     (
       fullName "OSWS/Templates"
@@ -8813,7 +8813,7 @@
         )
       )
       sourceSha "0d770bb85e643dc50c051342bd30bb7babdd092d"
-      sourceCollectedAt "2026-12-20T09:27:29.395472+00:00"
+      sourceCollectedAt "2026-12-20T11:13:48.569133+00:00"
     )
     (
       fullName "link-foundation/log-lazy"
@@ -8898,7 +8898,7 @@
         )
       )
       sourceSha "63b188fbf1054b2095aecc17a93bdf0f2b980bba"
-      sourceCollectedAt "2026-12-20T10:01:53.509773+00:00"
+      sourceCollectedAt "2026-12-20T11:36:23.790864+00:00"
     )
     (
       fullName "link-foundation/python-ai-driven-development-pipeline-template"
@@ -8979,7 +8979,7 @@
         )
       )
       sourceSha "d22a817e26884b15314a2244057d44caa358c09f"
-      sourceCollectedAt "2026-12-20T10:19:04.804655+00:00"
+      sourceCollectedAt "2026-12-20T11:48:46.531561+00:00"
     )
     (
       fullName "link-foundation/start"
@@ -9023,8 +9023,8 @@
           blank 173
         )
         JavaScript (
-          code 69923
-          comment 10029
+          code 70457
+          comment 9495
           blank 6459
         )
         Markdown (
@@ -9069,7 +9069,7 @@
         )
       )
       sourceSha "9fadb45560864398a93620bfd4935e1b0fe24376"
-      sourceCollectedAt "2026-12-20T10:19:51.635402+00:00"
+      sourceCollectedAt "2026-12-20T11:49:14.673502+00:00"
     )
     (
       fullName "link-foundation/gh-setup-git-identity"
@@ -9133,7 +9133,7 @@
         )
       )
       sourceSha "9f7c534ea703f17b2125532e8ebb7d43294010ba"
-      sourceCollectedAt "2026-12-20T10:01:04.956147+00:00"
+      sourceCollectedAt "2026-12-20T11:35:54.746843+00:00"
     )
     (
       fullName "link-foundation/browser-commander"
@@ -9261,7 +9261,7 @@
         )
       )
       sourceSha "7dbb7888c60f48d4dc7bbc0e14db299514501043"
-      sourceCollectedAt "2026-12-20T09:34:42.990671+00:00"
+      sourceCollectedAt "2026-12-20T11:18:16.180024+00:00"
     )
     (
       fullName "link-foundation/meta-language"
@@ -9292,8 +9292,8 @@
       topics ()
       sourceLines (
         JavaScript (
-          code 320303
-          comment 19176
+          code 320779
+          comment 18700
           blank 15395
         )
         Markdown (
@@ -9408,7 +9408,7 @@
         )
       )
       sourceSha "1510a75117a7ae634a431a72387ed21718bb7c4d"
-      sourceCollectedAt "2026-12-20T10:07:45.763897+00:00"
+      sourceCollectedAt "2026-12-20T11:40:21.429404+00:00"
     )
     (
       fullName "linksplatform/Collections.Methods"
@@ -9522,7 +9522,7 @@
         )
       )
       sourceSha "30052c790ba13e124257f3e6bd24edbaa24f66e3"
-      sourceCollectedAt "2026-12-20T10:20:04.580971+00:00"
+      sourceCollectedAt "2026-12-20T11:49:21.653298+00:00"
     )
     (
       fullName "link-foundation/sensitive-data-sanitizer"
@@ -9638,7 +9638,7 @@
         )
       )
       sourceSha "4c74f958340023776399129ac7c6db827e98faf8"
-      sourceCollectedAt "2026-12-20T10:19:30.903517+00:00"
+      sourceCollectedAt "2026-12-20T11:49:02.225999+00:00"
     )
     (
       fullName "linksplatform/Memory"
@@ -9757,7 +9757,7 @@
         )
       )
       sourceSha "6d61b82c9831e262132d9325649766aad59bc518"
-      sourceCollectedAt "2026-12-20T10:20:52.358365+00:00"
+      sourceCollectedAt "2026-12-20T11:49:53.433715+00:00"
     )
     (
       fullName "link-foundation/linksql"
@@ -9874,7 +9874,7 @@
         )
       )
       sourceSha "5565e22190115eeb24967003fe79f5385cfae79b"
-      sourceCollectedAt "2026-12-20T10:01:39.614643+00:00"
+      sourceCollectedAt "2026-12-20T11:36:16.096747+00:00"
     )
     (
       fullName "konard/broadcast"
@@ -9921,7 +9921,7 @@
         )
       )
       sourceSha "2d3a94a98e4b47499ae3c645d0414377d14733f8"
-      sourceCollectedAt "2026-12-20T09:29:25.086778+00:00"
+      sourceCollectedAt "2026-12-20T11:14:58.986245+00:00"
     )
     (
       fullName "link-foundation/glab-pull-all"
@@ -9995,7 +9995,7 @@
         )
       )
       sourceSha "ae59e558a3c97968806229fdbc60a60b6c90f1e1"
-      sourceCollectedAt "2026-12-20T10:01:27.933926+00:00"
+      sourceCollectedAt "2026-12-20T11:36:09.180433+00:00"
     )
     (
       fullName "linksplatform/data-rs"
@@ -10042,7 +10042,7 @@
         )
       )
       sourceSha "60397d59e1f3eb9a5a41b287cc0d91bf8564bac7"
-      sourceCollectedAt "2026-12-20T10:21:00.637707+00:00"
+      sourceCollectedAt "2026-12-20T11:49:58.025476+00:00"
     )
     (
       fullName "konard/immortality"
@@ -10116,7 +10116,7 @@
         )
       )
       sourceSha "16a6172c38fc120133485f805c49d980b9850bc4"
-      sourceCollectedAt "2026-12-20T09:29:38.256345+00:00"
+      sourceCollectedAt "2026-12-20T11:15:07.179298+00:00"
     )
     (
       fullName "konard/lazada-search"
@@ -10180,8 +10180,8 @@
           blank 3493
         )
         JavaScript (
-          code 80637
-          comment 3251
+          code 79984
+          comment 3904
           blank 4625
         )
         "Bourne Shell" (
@@ -10221,7 +10221,7 @@
         )
       )
       sourceSha "cec067aaaa1cacabeb2d57d04bb753fdde83731b"
-      sourceCollectedAt "2026-12-20T09:30:27.243225+00:00"
+      sourceCollectedAt "2026-12-20T11:15:38.402201+00:00"
     )
     (
       fullName "konard/vietnam-accomodation-search"
@@ -10324,7 +10324,7 @@
         )
       )
       sourceSha "fdb6c8709f6397e3642194bad41039df6fd27a2e"
-      sourceCollectedAt "2026-12-20T09:31:22.867185+00:00"
+      sourceCollectedAt "2026-12-20T11:16:09.359592+00:00"
     )
     (
       fullName "link-assistant/web-search"
@@ -10406,7 +10406,7 @@
         )
       )
       sourceSha "27760060e6376d08b26a662f0aafad901561eed9"
-      sourceCollectedAt "2026-12-20T09:33:21.589861+00:00"
+      sourceCollectedAt "2026-12-20T11:17:29.007641+00:00"
     )
     (
       fullName "linksplatform/Comparisons.DeepGqlStandard"
@@ -10490,7 +10490,7 @@
         )
       )
       sourceSha "6b499995b473222f6c227143234f6c1babbc5f9d"
-      sourceCollectedAt "2026-12-20T10:20:01.954341+00:00"
+      sourceCollectedAt "2026-12-20T11:49:19.736343+00:00"
     )
     (
       fullName "konard/anime-avatar"
@@ -10552,7 +10552,7 @@
         )
       )
       sourceSha "92015dbb9dcbfc0b37e7fd5b49c3c485f184e1bf"
-      sourceCollectedAt "2026-12-20T09:29:21.746628+00:00"
+      sourceCollectedAt "2026-12-20T11:14:57.624158+00:00"
     )
     (
       fullName "konard/github-pages-telegram-mini-app"
@@ -10616,7 +10616,7 @@
         )
       )
       sourceSha "dae8bb79aa4c4d5f9791cfbe6503a22267cfaae6"
-      sourceCollectedAt "2026-12-20T09:29:30.822011+00:00"
+      sourceCollectedAt "2026-12-20T11:15:02.764906+00:00"
     )
     (
       fullName "konard/rotating-yin-yang"
@@ -10694,7 +10694,7 @@
         )
       )
       sourceSha "311af1a9fae2b593ada64e15da640f71f51fe486"
-      sourceCollectedAt "2026-12-20T09:30:43.923238+00:00"
+      sourceCollectedAt "2026-12-20T11:15:47.452068+00:00"
     )
     (
       fullName "konard/sonar"
@@ -10753,7 +10753,7 @@
         )
       )
       sourceSha "28f6b95b4b352869ef9ecc526d57e52ac036c105"
-      sourceCollectedAt "2026-12-20T09:30:49.121583+00:00"
+      sourceCollectedAt "2026-12-20T11:15:50.151256+00:00"
     )
     (
       fullName "linksplatform/Scripts"
@@ -10811,7 +10811,7 @@
         )
       )
       sourceSha "56123b0fa19da3a0a938e386f3037b122d05638a"
-      sourceCollectedAt "2026-12-20T10:20:58.098247+00:00"
+      sourceCollectedAt "2026-12-20T11:49:56.601117+00:00"
     )
     (
       fullName "link-foundation/code-architecture-principles"
@@ -10839,7 +10839,7 @@
         )
       )
       sourceSha "f8a3d6ce6312b2e6f752bab43c4c28d003df3ae7"
-      sourceCollectedAt "2026-12-20T10:00:26.663103+00:00"
+      sourceCollectedAt "2026-12-20T11:35:31.109396+00:00"
     )
     (
       fullName "konard/2DPatterns"
@@ -10890,7 +10890,7 @@
         )
       )
       sourceSha "efcb45db0133374dc68ec0a13af13de0d8df91de"
-      sourceCollectedAt "2026-12-20T09:28:36.553018+00:00"
+      sourceCollectedAt "2026-12-20T11:14:32.261053+00:00"
     )
     (
       fullName "konard/Konard"
@@ -10918,7 +10918,7 @@
         )
       )
       sourceSha "2e60cc9f5ab3b097136d94fe355a40b58d684eb0"
-      sourceCollectedAt "2026-12-20T09:28:41.083761+00:00"
+      sourceCollectedAt "2026-12-20T11:14:34.915009+00:00"
     )
     (
       fullName "konard/universal-vector-search"
@@ -10966,7 +10966,7 @@
         )
       )
       sourceSha "205508927fc0ae2bdaf38b37a626d84ad9f13ba0"
-      sourceCollectedAt "2026-12-20T09:31:03.414709+00:00"
+      sourceCollectedAt "2026-12-20T11:15:59.393735+00:00"
     )
     (
       fullName "konard/cbr-key-rate-monitor"
@@ -11022,7 +11022,7 @@
         )
       )
       sourceSha "861381f12a7dcab55d93ab13f8944d9773d654a9"
-      sourceCollectedAt "2026-12-20T09:29:25.233600+00:00"
+      sourceCollectedAt "2026-12-20T11:14:59.099453+00:00"
     )
     (
       fullName "linksplatform/Data"
@@ -11114,7 +11114,7 @@
         )
       )
       sourceSha "b73d27124d8ba655dc232d0963525f372c6e59c4"
-      sourceCollectedAt "2026-12-20T10:20:41.468726+00:00"
+      sourceCollectedAt "2026-12-20T11:49:47.533345+00:00"
     )
     (
       fullName "linksplatform/Data.Doublets.Sequences"
@@ -11176,7 +11176,7 @@
         )
       )
       sourceSha "6a6a69fc3ce42b0bd3e421c17c810ec2f37cb12b"
-      sourceCollectedAt "2026-12-20T10:20:43.881299+00:00"
+      sourceCollectedAt "2026-12-20T11:49:49.010123+00:00"
     )
     (
       fullName "linksplatform/Data.Triplets.Kernel"
@@ -11267,7 +11267,7 @@
         )
       )
       sourceSha "64690f356c36b914ef9bac4c13513be1b657e427"
-      sourceCollectedAt "2026-12-20T10:20:44.633627+00:00"
+      sourceCollectedAt "2026-12-20T11:49:49.160331+00:00"
     )
     (
       fullName "linksplatform/Disposables"
@@ -11346,7 +11346,7 @@
         )
       )
       sourceSha "5ec1d2db5478db0e1f97a9de8c286e43323afd9d"
-      sourceCollectedAt "2026-12-20T10:20:45.483887+00:00"
+      sourceCollectedAt "2026-12-20T11:49:49.617965+00:00"
     )
     (
       fullName "linksplatform/Exceptions"
@@ -11438,7 +11438,7 @@
         )
       )
       sourceSha "9b0be71f6a2b39193f40f4e4d84a78ac0b3888a3"
-      sourceCollectedAt "2026-12-20T10:20:47.390334+00:00"
+      sourceCollectedAt "2026-12-20T11:49:50.802404+00:00"
     )
     (
       fullName "linksplatform/Reflection"
@@ -11506,7 +11506,7 @@
         )
       )
       sourceSha "377d2c44434a0a2e9b0736329bb1b74ae79610fb"
-      sourceCollectedAt "2026-12-20T10:20:55.129367+00:00"
+      sourceCollectedAt "2026-12-20T11:49:55.076981+00:00"
     )
     (
       fullName "linksplatform/Setters"
@@ -11603,7 +11603,7 @@
         )
       )
       sourceSha "ccba1fc61a074d280b6d5d9154fb1f8a9c0b2a01"
-      sourceCollectedAt "2026-12-20T10:20:58.640845+00:00"
+      sourceCollectedAt "2026-12-20T11:49:56.821461+00:00"
     )
     (
       fullName "linksplatform/react-deep-tree"
@@ -11661,7 +11661,7 @@
         )
       )
       sourceSha "728d5198ca372af444620eb06ccade9c024eb3ae"
-      sourceCollectedAt "2026-12-20T10:21:21.424700+00:00"
+      sourceCollectedAt "2026-12-20T11:50:12.212900+00:00"
     )
     (
       fullName "linksplatform/Data.Sequences"
@@ -11717,7 +11717,7 @@
         )
       )
       sourceSha "d364c11a75b9d35cdcb4c1a07ca01430c4e6f155"
-      sourceCollectedAt "2026-12-20T10:20:43.972393+00:00"
+      sourceCollectedAt "2026-12-20T11:49:48.774963+00:00"
     )
     (
       fullName "linksplatform/Settings"
@@ -11755,7 +11755,7 @@
         )
       )
       sourceSha "418eb90d8cfc3a676173774686e12ee8672d7c18"
-      sourceCollectedAt "2026-12-20T10:20:58.674587+00:00"
+      sourceCollectedAt "2026-12-20T11:49:56.866010+00:00"
     )
     (
       fullName "linksplatform/DoubletsVsClickHouseBenchmarks"
@@ -11818,7 +11818,7 @@
         )
       )
       sourceSha "8dc85adea1c961f7ad4a490a3289b1518f5c0950"
-      sourceCollectedAt "2026-12-20T10:20:46.457947+00:00"
+      sourceCollectedAt "2026-12-20T11:49:50.635676+00:00"
     )
     (
       fullName "konard/auto-merge"
@@ -11869,7 +11869,7 @@
         )
       )
       sourceSha "03dbb27d349ffb864e039381371d537c29e9b9d9"
-      sourceCollectedAt "2026-12-20T09:29:22.707464+00:00"
+      sourceCollectedAt "2026-12-20T11:14:57.979938+00:00"
     )
     (
       fullName "deep-foundation/discord-code-executor"
@@ -11910,7 +11910,7 @@
         )
       )
       sourceSha "4581610e756cd156701d607aa7a1847733608d0f"
-      sourceCollectedAt "2026-12-20T09:27:59.234615+00:00"
+      sourceCollectedAt "2026-12-20T11:14:10.139916+00:00"
     )
     (
       fullName "deep-foundation/capacitor-action-sheet"
@@ -11946,7 +11946,7 @@
         )
       )
       sourceSha "ffd252db00b83bbd0e0e252a18361157103833a7"
-      sourceCollectedAt "2026-12-20T09:27:38.671111+00:00"
+      sourceCollectedAt "2026-12-20T11:13:54.208850+00:00"
     )
     (
       fullName "deep-foundation/capacitor-contacts"
@@ -11998,7 +11998,7 @@
         )
       )
       sourceSha "163db673514e742ddfa3df0772fb071b71473241"
-      sourceCollectedAt "2026-12-20T09:27:39.542623+00:00"
+      sourceCollectedAt "2026-12-20T11:13:54.803559+00:00"
     )
     (
       fullName "deep-foundation/russian-laws"
@@ -12063,7 +12063,7 @@
         )
       )
       sourceSha "3507a48f311e617c356adfbfdfb470d94a897f41"
-      sourceCollectedAt "2026-12-20T09:28:15.997292+00:00"
+      sourceCollectedAt "2026-12-20T11:14:20.838486+00:00"
     )
     (
       fullName "deep-foundation/deep-vision"
@@ -12115,7 +12115,7 @@
         )
       )
       sourceSha "3951288e37b56a07d3b851c0c122b9b4bf730d3e"
-      sourceCollectedAt "2026-12-20T09:27:47.046725+00:00"
+      sourceCollectedAt "2026-12-20T11:14:02.529097+00:00"
     )
     (
       fullName "deep-foundation/object-to-links-converter"
@@ -12173,7 +12173,7 @@
         )
       )
       sourceSha "5f45804e099af6faf92315e2fc4d61b4d12ba4ec"
-      sourceCollectedAt "2026-12-20T09:28:04.878138+00:00"
+      sourceCollectedAt "2026-12-20T11:14:13.773524+00:00"
     )
     (
       fullName "deep-foundation/cpp-docker-isolation-provider"
@@ -12244,7 +12244,7 @@
         )
       )
       sourceSha "c1cb4c4d46a3981a0f99e85ed51974b82667ceff"
-      sourceCollectedAt "2026-12-20T09:27:45.261678+00:00"
+      sourceCollectedAt "2026-12-20T11:13:58.213552+00:00"
     )
     (
       fullName "deep-foundation/yoptascript-docker-isolation-provider"
@@ -12297,7 +12297,7 @@
         )
       )
       sourceSha "a74dfcb4966c655f8a4e5a352ac15a8ebd9a7b84"
-      sourceCollectedAt "2026-12-20T09:28:36.293569+00:00"
+      sourceCollectedAt "2026-12-20T11:14:32.069697+00:00"
     )
     (
       fullName "deep-foundation/puppeteer-docker-isolation-provider"
@@ -12354,7 +12354,7 @@
         )
       )
       sourceSha "2a906ae9301a286a0a5a9ea54315354380bbe775"
-      sourceCollectedAt "2026-12-20T09:28:07.580493+00:00"
+      sourceCollectedAt "2026-12-20T11:14:15.600479+00:00"
     )
     (
       fullName "linksplatform/resourse-cooperation"
@@ -12401,7 +12401,7 @@
         )
       )
       sourceSha "4449762d910af2eb049697b5ea3672705d6be143"
-      sourceCollectedAt "2026-12-20T10:21:21.566261+00:00"
+      sourceCollectedAt "2026-12-20T11:50:12.235654+00:00"
     )
     (
       fullName "styleschool/uniforms-masked-phone-field"
@@ -12447,7 +12447,7 @@
         )
       )
       sourceSha "b8c485942e15ca4530759a2f51599feafec05788"
-      sourceCollectedAt "2026-12-20T10:21:25.729865+00:00"
+      sourceCollectedAt "2026-12-20T11:50:14.250902+00:00"
     )
     (
       fullName "styleschool/meteorjs-api_service"
@@ -12509,7 +12509,7 @@
         )
       )
       sourceSha "2af207947e1c77d648ace2c604e853f4dc9be738"
-      sourceCollectedAt "2026-12-20T10:21:25.420106+00:00"
+      sourceCollectedAt "2026-12-20T11:50:13.975247+00:00"
     )
     (
       fullName "OSWS/gulp-oswst"
@@ -12554,7 +12554,7 @@
         )
       )
       sourceSha "1331ba43223e194c132f434d1c36e83a12e87b9c"
-      sourceCollectedAt "2026-12-20T09:27:29.851268+00:00"
+      sourceCollectedAt "2026-12-20T11:13:49.020085+00:00"
     )
     (
       fullName "konard/konard.github.io"
@@ -12608,8 +12608,8 @@
           blank 0
         )
         JavaScript (
-          code 39800
-          comment 4953
+          code 40054
+          comment 4699
           blank 2459
         )
         CSS (
@@ -12654,7 +12654,7 @@
         )
       )
       sourceSha "ea2aec20c3a08614d100c7ad17da7158ed2abd53"
-      sourceCollectedAt "2026-12-20T09:30:04.359594+00:00"
+      sourceCollectedAt "2026-12-20T11:15:23.294303+00:00"
     )
     (
       fullName "link-foundation/cpp-ai-driven-development-pipeline-template"
@@ -12752,7 +12752,7 @@
         )
       )
       sourceSha "d91bf24b5d48e170730a8eb50aecae08567978e7"
-      sourceCollectedAt "2026-12-20T10:00:34.444233+00:00"
+      sourceCollectedAt "2026-12-20T11:35:35.690406+00:00"
     )
     (
       fullName "link-foundation/net-probe"
@@ -12855,7 +12855,7 @@
         )
       )
       sourceSha "a47199b03f722c5c2c23e9380605bd6790efd7c3"
-      sourceCollectedAt "2026-12-20T10:02:17.559785+00:00"
+      sourceCollectedAt "2026-12-20T11:36:39.053432+00:00"
     )
     (
       fullName "link-foundation/package-registry-manager"
@@ -12886,9 +12886,9 @@
       topics ()
       sourceLines (
         Markdown (
-          code 8450
+          code 8465
           comment 1
-          blank 2676
+          blank 2680
         )
         JSON (
           code 4258
@@ -12901,14 +12901,14 @@
           blank 991
         )
         Rust (
-          code 44596
-          comment 3959
-          blank 3017
+          code 45291
+          comment 3501
+          blank 3028
         )
         JavaScript (
-          code 46813
-          comment 2445
-          blank 1830
+          code 47066
+          comment 2451
+          blank 1841
         )
         diff (
           code 690
@@ -12981,8 +12981,8 @@
           blank 0
         )
       )
-      sourceSha "75f10661b1e11a21e44c0e23f921eed217c16edb"
-      sourceCollectedAt "2026-12-20T10:02:38.356396+00:00"
+      sourceSha "9092a150918010986250eb9b430db7e1e0a4f02e"
+      sourceCollectedAt "2026-12-20T11:36:50.996028+00:00"
     )
     (
       fullName "link-foundation/tunnelink"
@@ -13028,8 +13028,8 @@
           blank 1156
         )
         JavaScript (
-          code 28182
-          comment 3169
+          code 28602
+          comment 2749
           blank 3032
         )
         Markdown (
@@ -13084,7 +13084,7 @@
         )
       )
       sourceSha "580a12cccf310b23af0e3d6948c8f411bd187076"
-      sourceCollectedAt "2026-12-20T10:19:25.587888+00:00"
+      sourceCollectedAt "2026-12-20T11:48:57.856304+00:00"
     )
     (
       fullName "link-foundation/ui"
@@ -13149,8 +13149,8 @@
           blank 353
         )
         JavaScript (
-          code 191753
-          comment 20924
+          code 192244
+          comment 20433
           blank 12272
         )
         Swift (
@@ -13235,7 +13235,7 @@
         )
       )
       sourceSha "af502619508d9a811ea8a015919779b1974a3eaa"
-      sourceCollectedAt "2026-12-20T10:19:59.939494+00:00"
+      sourceCollectedAt "2026-12-20T11:49:18.810554+00:00"
     )
     (
       fullName "link-foundation/universal-translator"
@@ -13524,7 +13524,7 @@
         )
       )
       sourceSha "110449b7430466d9701c3b14ba2c82ac9f2c2ceb"
-      sourceCollectedAt "2026-12-20T10:20:21.670432+00:00"
+      sourceCollectedAt "2026-12-20T11:49:32.261615+00:00"
     )
     (
       fullName "link-assistant/agent-commander"
@@ -13612,7 +13612,7 @@
         )
       )
       sourceSha "39451b3010facb9d924f9caafe809b5d8d2ab236"
-      sourceCollectedAt "2026-12-20T09:32:21.191708+00:00"
+      sourceCollectedAt "2026-12-20T11:16:51.175827+00:00"
     )
     (
       fullName "link-assistant/conversation"
@@ -13718,7 +13718,7 @@
         )
       )
       sourceSha "ec13bdd17acc8aa84ca3a91e494f56bae1068701"
-      sourceCollectedAt "2026-12-20T09:32:26.751024+00:00"
+      sourceCollectedAt "2026-12-20T11:16:54.167837+00:00"
     )
     (
       fullName "link-assistant/hive-mind-control-center"
@@ -13828,7 +13828,7 @@
         )
       )
       sourceSha "f6d05178d8dc8d722afab82cfa7e067630bc5432"
-      sourceCollectedAt "2026-12-20T09:32:39.469599+00:00"
+      sourceCollectedAt "2026-12-20T11:17:02.334064+00:00"
     )
     (
       fullName "link-assistant/hive-runners"
@@ -13956,7 +13956,7 @@
         )
       )
       sourceSha "68b32e40d9ff5956a891d9aacb6e1dedc988a0ab"
-      sourceCollectedAt "2026-12-20T09:32:48.176705+00:00"
+      sourceCollectedAt "2026-12-20T11:17:07.477685+00:00"
     )
     (
       fullName "link-foundation/disk-space-saviour"
@@ -14067,7 +14067,7 @@
         )
       )
       sourceSha "cefeaad3a53bd5a46fe11ab8170e947e715ec2cc"
-      sourceCollectedAt "2026-12-20T10:00:59.729766+00:00"
+      sourceCollectedAt "2026-12-20T11:35:51.749399+00:00"
     )
     (
       fullName "link-foundation/lino-arguments"
@@ -14136,7 +14136,7 @@
         )
       )
       sourceSha "d7224944816476210596076fb9bdd515964ffb73"
-      sourceCollectedAt "2026-12-20T10:01:41.697083+00:00"
+      sourceCollectedAt "2026-12-20T11:36:17.606130+00:00"
     )
     (
       fullName "link-assistant/calculator"
@@ -14249,7 +14249,7 @@
         )
       )
       sourceSha "a5aa6c9847c4954d1a443e2826fc15e17dfb812f"
-      sourceCollectedAt "2026-12-20T09:32:28.647309+00:00"
+      sourceCollectedAt "2026-12-20T11:16:55.163191+00:00"
     )
     (
       fullName "link-foundation/csharp-ai-driven-development-pipeline-template"
@@ -14356,7 +14356,7 @@
         )
       )
       sourceSha "33dced997cebcdd6b660a4e080ef42f6f9a073af"
-      sourceCollectedAt "2026-12-20T10:00:37.354058+00:00"
+      sourceCollectedAt "2026-12-20T11:35:37.609749+00:00"
     )
     (
       fullName "link-foundation/kotlin-ai-driven-development-pipeline-template"
@@ -14457,7 +14457,7 @@
         )
       )
       sourceSha "b1c82850642a804bbd2fdfdc3237cf558feea01a"
-      sourceCollectedAt "2026-12-20T10:01:31.854861+00:00"
+      sourceCollectedAt "2026-12-20T11:36:11.673943+00:00"
     )
     (
       fullName "link-foundation/swift-ai-driven-development-pipeline-template"
@@ -14523,7 +14523,7 @@
         )
       )
       sourceSha "c8b67edf2deb291ac410bddd47ab6e078e669a80"
-      sourceCollectedAt "2026-12-20T10:19:15.654285+00:00"
+      sourceCollectedAt "2026-12-20T11:48:53.014943+00:00"
     )
     (
       fullName "link-assistant/any-ai-api"
@@ -14626,7 +14626,7 @@
         )
       )
       sourceSha "97629b6b026000d1be7aff246a15dd93fd590277"
-      sourceCollectedAt "2026-12-20T09:32:22.589968+00:00"
+      sourceCollectedAt "2026-12-20T11:16:51.770971+00:00"
     )
     (
       fullName "link-assistant/web-capture"
@@ -14725,7 +14725,7 @@
         )
       )
       sourceSha "87aba229491768026e568642d9dee5da2a5dd3d6"
-      sourceCollectedAt "2026-12-20T09:33:19.099781+00:00"
+      sourceCollectedAt "2026-12-20T11:17:27.194800+00:00"
     )
     (
       fullName "link-foundation/any-api"
@@ -14828,7 +14828,7 @@
         )
       )
       sourceSha "5a386a11e6fc951ae7007eba6c0bae09dd6e4f37"
-      sourceCollectedAt "2026-12-20T09:33:30.292782+00:00"
+      sourceCollectedAt "2026-12-20T11:17:34.042321+00:00"
     )
     (
       fullName "link-foundation/lino-i18n"
@@ -14944,7 +14944,7 @@
         )
       )
       sourceSha "d58a660cbbdbf837ada8c5102573936c1614bb62"
-      sourceCollectedAt "2026-12-20T10:01:51.447625+00:00"
+      sourceCollectedAt "2026-12-20T11:36:22.464195+00:00"
     )
     (
       fullName "link-foundation/lino-objects-codec"
@@ -15056,7 +15056,7 @@
         )
       )
       sourceSha "7b3e230d99002938addbb76c2a2578659023c9ed"
-      sourceCollectedAt "2026-12-20T10:01:49.662723+00:00"
+      sourceCollectedAt "2026-12-20T11:36:21.775386+00:00"
     )
     (
       fullName "linksplatform/Comparisons.RedisVSDoublets"
@@ -15146,7 +15146,7 @@
         )
       )
       sourceSha "9f1592cd07555b857d152959f9639beb72b448e4"
-      sourceCollectedAt "2026-12-20T10:20:04.657936+00:00"
+      sourceCollectedAt "2026-12-20T11:49:21.131180+00:00"
     )
     (
       fullName "link-foundation/ci-cd"
@@ -15249,7 +15249,7 @@
         )
       )
       sourceSha "8327882358e0b00d75127fb6b38d8e1a5a5d8e06"
-      sourceCollectedAt "2026-12-20T10:00:31.655003+00:00"
+      sourceCollectedAt "2026-12-20T11:35:34.587873+00:00"
     )
     (
       fullName "link-foundation/go-ai-driven-development-pipeline-template"
@@ -15309,7 +15309,7 @@
         )
       )
       sourceSha "2f3d80425b8dd850b84f365db2bf5c8fd629742d"
-      sourceCollectedAt "2026-12-20T10:01:28.852921+00:00"
+      sourceCollectedAt "2026-12-20T11:36:09.579209+00:00"
     )
     (
       fullName "link-foundation/java-ai-driven-development-pipeline-template"
@@ -15404,7 +15404,7 @@
         )
       )
       sourceSha "5d3964a869291580006eeb0da6adf42e99e7149b"
-      sourceCollectedAt "2026-12-20T10:01:30.736714+00:00"
+      sourceCollectedAt "2026-12-20T11:36:10.660763+00:00"
     )
     (
       fullName "link-foundation/meta-sovereign"
@@ -15455,8 +15455,8 @@
           blank 23515
         )
         JavaScript (
-          code 841691
-          comment 37673
+          code 842258
+          comment 37106
           blank 33090
         )
         YAML (
@@ -15536,7 +15536,7 @@
         )
       )
       sourceSha "c3a2409441b4f34a51d3e8e80e73039dbfb92066"
-      sourceCollectedAt "2026-12-20T10:18:45.829203+00:00"
+      sourceCollectedAt "2026-12-20T11:48:31.806904+00:00"
     )
     (
       fullName "link-foundation/php-ai-driven-development-pipeline-template"
@@ -15669,7 +15669,7 @@
         )
       )
       sourceSha "13d0284c110d151ca8565ebd31b0c8e6865f1268"
-      sourceCollectedAt "2026-12-20T10:19:06.071364+00:00"
+      sourceCollectedAt "2026-12-20T11:48:47.196901+00:00"
     )
     (
       fullName "konard/medical-neural-network-ml"
@@ -15765,7 +15765,7 @@
         )
       )
       sourceSha "78cd0dc7cdbc1c27ceb7c65b3cfc2db867992267"
-      sourceCollectedAt "2026-12-20T09:30:33.744211+00:00"
+      sourceCollectedAt "2026-12-20T11:15:41.804017+00:00"
     )
     (
       fullName "link-assistant/models"
@@ -15852,7 +15852,7 @@
         )
       )
       sourceSha "e4b0fc9fb0048c5b4638a70cee287d6df2a316b7"
-      sourceCollectedAt "2026-12-20T09:32:59.634124+00:00"
+      sourceCollectedAt "2026-12-20T11:17:15.409946+00:00"
     )
     (
       fullName "link-foundation/meta-ontology"
@@ -15968,7 +15968,7 @@
         )
       )
       sourceSha "a4db5bbb25b8817536e41b63ec81f58fab8018c6"
-      sourceCollectedAt "2026-12-20T10:02:00.515847+00:00"
+      sourceCollectedAt "2026-12-20T11:36:27.551805+00:00"
     )
     (
       fullName "konard/wavy-physics"
@@ -16065,7 +16065,7 @@
         )
       )
       sourceSha "29ab6998855db4e90ccaba3fa2406f7cb4b6a4a5"
-      sourceCollectedAt "2026-12-20T09:31:25.283679+00:00"
+      sourceCollectedAt "2026-12-20T11:16:12.337212+00:00"
     )
     (
       fullName "link-assistant/hive-agents"
@@ -16168,7 +16168,7 @@
         )
       )
       sourceSha "03955162f6f762437ab6c7e9c23467b2dd9b06b9"
-      sourceCollectedAt "2026-12-20T09:32:32.638771+00:00"
+      sourceCollectedAt "2026-12-20T11:16:58.087897+00:00"
     )
     (
       fullName "link-assistant/trader-bot"
@@ -16244,7 +16244,7 @@
         )
       )
       sourceSha "bb65000735b395dda1fabcd0e26b4b0dafc73f62"
-      sourceCollectedAt "2026-12-20T09:33:13.635023+00:00"
+      sourceCollectedAt "2026-12-20T11:17:23.372177+00:00"
     )
     (
       fullName "linksplatform/CSharpToCppTranslator"
@@ -16308,7 +16308,7 @@
         )
       )
       sourceSha "82323474b46d6ed849669c2b77931bceca2b7167"
-      sourceCollectedAt "2026-12-20T10:19:57.904826+00:00"
+      sourceCollectedAt "2026-12-20T11:49:17.875814+00:00"
     )
     (
       fullName "linksplatform/CSharpToCppTranslatorTestSolution"
@@ -16349,7 +16349,7 @@
         )
       )
       sourceSha "1dd5a74827fd9c4baaddbb5c5d0923c3e36258ed"
-      sourceCollectedAt "2026-12-20T10:19:58.943540+00:00"
+      sourceCollectedAt "2026-12-20T11:49:17.927666+00:00"
     )
     (
       fullName "linksplatform/RegularExpressions.Transformer.HasuraSQLSimplifier"
@@ -16408,7 +16408,7 @@
         )
       )
       sourceSha "a34fe46bf383a7a752637c7d62de675e42f863c2"
-      sourceCollectedAt "2026-12-20T10:20:57.211708+00:00"
+      sourceCollectedAt "2026-12-20T11:49:56.132454+00:00"
     )
     (
       fullName "link-foundation/file-converter"
@@ -16510,7 +16510,7 @@
         )
       )
       sourceSha "057fe403bb0900ae765e52b4969fd8b3d7a7f80e"
-      sourceCollectedAt "2026-12-20T10:00:59.498471+00:00"
+      sourceCollectedAt "2026-12-20T11:35:52.006186+00:00"
     )
     (
       fullName "konard/vk-bot-desktop"
@@ -16629,7 +16629,7 @@
         )
       )
       sourceSha "92532102f36b8598ecc8e861b0c7781ed46ea945"
-      sourceCollectedAt "2026-12-20T09:31:17.958943+00:00"
+      sourceCollectedAt "2026-12-20T11:16:08.775452+00:00"
     )
     (
       fullName "link-assistant/law"
@@ -16728,7 +16728,7 @@
         )
       )
       sourceSha "dcde252539230536df9679080fbce88368836309"
-      sourceCollectedAt "2026-12-20T09:32:54.386773+00:00"
+      sourceCollectedAt "2026-12-20T11:17:11.039608+00:00"
     )
     (
       fullName "link-assistant/money-making-machines"
@@ -16808,7 +16808,7 @@
         )
       )
       sourceSha "b5dc461a03d7fafa6fb81fe8c1fda4491695d51b"
-      sourceCollectedAt "2026-12-20T09:33:01.378074+00:00"
+      sourceCollectedAt "2026-12-20T11:17:16.302786+00:00"
     )
     (
       fullName "link-assistant/speech-to-text"
@@ -16878,7 +16878,7 @@
         )
       )
       sourceSha "99442c6b37c52a4a8f24e223b2fbab27e46d60fc"
-      sourceCollectedAt "2026-12-20T09:33:10.606937+00:00"
+      sourceCollectedAt "2026-12-20T11:17:21.500297+00:00"
     )
     (
       fullName "linksplatform/trees-rs"
@@ -16940,7 +16940,7 @@
         )
       )
       sourceSha "55881169c4021b5a4447cf994afeb010ee866ee1"
-      sourceCollectedAt "2026-12-20T10:21:22.199939+00:00"
+      sourceCollectedAt "2026-12-20T11:50:12.635587+00:00"
     )
     (
       fullName "link-foundation/gh-upload-log"
@@ -17013,7 +17013,7 @@
         )
       )
       sourceSha "ff77ce34214e8d66e0dc2b4db27e0446616568d0"
-      sourceCollectedAt "2026-12-20T10:01:30.051862+00:00"
+      sourceCollectedAt "2026-12-20T11:36:10.779390+00:00"
     )
     (
       fullName "link-foundation/lfs"
@@ -17059,8 +17059,8 @@
           blank 61
         )
         Rust (
-          code 27707
-          comment 3356
+          code 28026
+          comment 3037
           blank 2793
         )
         diff (
@@ -17115,7 +17115,7 @@
         )
       )
       sourceSha "014eeea1b90160403b18a55a6ac75a63530850ac"
-      sourceCollectedAt "2026-12-20T10:01:37.119756+00:00"
+      sourceCollectedAt "2026-12-20T11:36:14.693014+00:00"
     )
     (
       fullName "link-foundation/links-client"
@@ -17196,7 +17196,7 @@
         )
       )
       sourceSha "48676b5a58b1545780682206bceae8761c357376"
-      sourceCollectedAt "2026-12-20T10:01:35.053179+00:00"
+      sourceCollectedAt "2026-12-20T11:36:13.178523+00:00"
     )
     (
       fullName "konard/physical-unified-theory"
@@ -17264,7 +17264,7 @@
         )
       )
       sourceSha "8756dd414774ac1f9e821bb91aeba778e2467753"
-      sourceCollectedAt "2026-12-20T09:30:39.967346+00:00"
+      sourceCollectedAt "2026-12-20T11:15:45.317520+00:00"
     )
     (
       fullName "link-foundation/gh-load-issue"
@@ -17323,7 +17323,7 @@
         )
       )
       sourceSha "6f5575f0daeb85522fc482d0e2ad32f301a955da"
-      sourceCollectedAt "2026-12-20T10:01:01.511224+00:00"
+      sourceCollectedAt "2026-12-20T11:35:52.804630+00:00"
     )
     (
       fullName "konard/money-machine"
@@ -17390,7 +17390,7 @@
         )
       )
       sourceSha "a5804678e0e5d320848c85c4007a40512a590a74"
-      sourceCollectedAt "2026-12-20T09:30:36.275154+00:00"
+      sourceCollectedAt "2026-12-20T11:15:43.395098+00:00"
     )
     (
       fullName "link-foundation/relative-meta-logic"
@@ -17478,7 +17478,7 @@
         )
       )
       sourceSha "14372da81b10a934b1b18895f2ef293c3e111cd5"
-      sourceCollectedAt "2026-12-20T10:19:16.600916+00:00"
+      sourceCollectedAt "2026-12-20T11:48:53.149047+00:00"
     )
     (
       fullName "link-foundation/gh-download-gist"
@@ -17536,7 +17536,7 @@
         )
       )
       sourceSha "9ef6cdb139c3423ed07c103d8553501eec312cbb"
-      sourceCollectedAt "2026-12-20T10:01:00.531233+00:00"
+      sourceCollectedAt "2026-12-20T11:35:52.423202+00:00"
     )
     (
       fullName "link-foundation/gh-uncommitted"
@@ -17590,7 +17590,7 @@
         )
       )
       sourceSha "39f9c58bfd06573858c6373d909259ee73eec69e"
-      sourceCollectedAt "2026-12-20T10:01:05.886061+00:00"
+      sourceCollectedAt "2026-12-20T11:35:54.884282+00:00"
     )
     (
       fullName "link-foundation/code-evolution"
@@ -17692,7 +17692,7 @@
         )
       )
       sourceSha "2722ecc9593448833233f7290eea45c79ea70383"
-      sourceCollectedAt "2026-12-20T10:00:31.506123+00:00"
+      sourceCollectedAt "2026-12-20T11:35:33.940667+00:00"
     )
     (
       fullName "link-foundation/code-quality"
@@ -17811,7 +17811,7 @@
         )
       )
       sourceSha "d73a00d390ef0e379dc72c631db46b9cffa92ec6"
-      sourceCollectedAt "2026-12-20T10:00:34.638266+00:00"
+      sourceCollectedAt "2026-12-20T11:35:36.001661+00:00"
     )
     (
       fullName "link-assistant/image-to-number"
@@ -17873,7 +17873,7 @@
         )
       )
       sourceSha "432c9fd8e8556eb7e7cda7365a8e63894d46aa50"
-      sourceCollectedAt "2026-12-20T09:32:49.207618+00:00"
+      sourceCollectedAt "2026-12-20T11:17:06.462137+00:00"
     )
     (
       fullName "link-assistant/legal"
@@ -17985,7 +17985,7 @@
         )
       )
       sourceSha "9575888a11bd31fd729e51131210a99d3ed7b2b5"
-      sourceCollectedAt "2026-12-20T09:32:55.141498+00:00"
+      sourceCollectedAt "2026-12-20T11:17:12.755367+00:00"
     )
     (
       fullName "link-foundation/links-queue"
@@ -18062,7 +18062,7 @@
         )
       )
       sourceSha "523018c2e0866ad8f629405723cb3ff6ad917c75"
-      sourceCollectedAt "2026-12-20T10:01:42.649182+00:00"
+      sourceCollectedAt "2026-12-20T11:36:17.784139+00:00"
     )
     (
       fullName "link-foundation/lino-cache"
@@ -18124,7 +18124,7 @@
         )
       )
       sourceSha "5bfebf39fcd59395a48092a6dc8115b51d2d4613"
-      sourceCollectedAt "2026-12-20T10:01:42.953425+00:00"
+      sourceCollectedAt "2026-12-20T11:36:18.093410+00:00"
     )
     (
       fullName "link-foundation/meta-notation"
@@ -18194,7 +18194,7 @@
         )
       )
       sourceSha "285df93e65edd3ec498b8d8fbecb5f69638ac7d5"
-      sourceCollectedAt "2026-12-20T10:01:55.376835+00:00"
+      sourceCollectedAt "2026-12-20T11:36:24.672445+00:00"
     )
     (
       fullName "link-foundation/rust-web-box"
@@ -18285,7 +18285,7 @@
         )
       )
       sourceSha "50f7a3090bb8a597036fb0287468ff383eab6e89"
-      sourceCollectedAt "2026-12-20T10:19:13.211195+00:00"
+      sourceCollectedAt "2026-12-20T11:48:51.197024+00:00"
     )
     (
       fullName "link-foundation/gh-upload-image"
@@ -18348,7 +18348,7 @@
         )
       )
       sourceSha "3bb8c96470e401acf0fcdbe833831d55750fd4ed"
-      sourceCollectedAt "2026-12-20T10:01:27.855516+00:00"
+      sourceCollectedAt "2026-12-20T11:36:09.116187+00:00"
     )
     (
       fullName "link-foundation/lino-rest-api"
@@ -18423,7 +18423,7 @@
         )
       )
       sourceSha "e2be1c14ee92d916f96cfe4b126962df6f543ed6"
-      sourceCollectedAt "2026-12-20T10:01:52.216372+00:00"
+      sourceCollectedAt "2026-12-20T11:36:23.188248+00:00"
     )
     (
       fullName "link-foundation/set-process-name"
@@ -18490,7 +18490,7 @@
         )
       )
       sourceSha "5718735a090de95a32ff07668486f9b077cd0144"
-      sourceCollectedAt "2026-12-20T10:19:14.089525+00:00"
+      sourceCollectedAt "2026-12-20T11:48:51.736172+00:00"
     )
     (
       fullName "linksplatform/doublets-web"
@@ -18581,7 +18581,7 @@
         )
       )
       sourceSha "520b53ad3129ae0980496fe84090346931c7af95"
-      sourceCollectedAt "2026-12-20T10:21:01.463449+00:00"
+      sourceCollectedAt "2026-12-20T11:49:58.570476+00:00"
     )
     (
       fullName "konard/follow"
@@ -18622,7 +18622,7 @@
         )
       )
       sourceSha "6084e7bc5936d03faf371960605bfb3b879713ee"
-      sourceCollectedAt "2026-12-20T09:29:29.665563+00:00"
+      sourceCollectedAt "2026-12-20T11:15:02.303434+00:00"
     )
     (
       fullName "konard/telegram-bot"
@@ -18668,7 +18668,7 @@
         )
       )
       sourceSha "a8829163a1fb563caa3c508ffedfba9b56591f87"
-      sourceCollectedAt "2026-12-20T09:30:59.754323+00:00"
+      sourceCollectedAt "2026-12-20T11:15:57.495916+00:00"
     )
     (
       fullName "link-foundation/gh-manager"
@@ -18762,7 +18762,7 @@
         )
       )
       sourceSha "959923c18d116307d883ea371b24a786dcb3531c"
-      sourceCollectedAt "2026-12-20T10:01:06.332606+00:00"
+      sourceCollectedAt "2026-12-20T11:35:55.501923+00:00"
     )
     (
       fullName "link-assistant/meta-expression"
@@ -18854,7 +18854,7 @@
         )
       )
       sourceSha "f54629ddeb94cf66a15d0a1067fae22e1e970c9d"
-      sourceCollectedAt "2026-12-20T09:33:02.548108+00:00"
+      sourceCollectedAt "2026-12-20T11:17:16.448959+00:00"
     )
     (
       fullName "linksplatform/Comparisons.Neo4jVSDoublets"
@@ -18933,7 +18933,7 @@
         )
       )
       sourceSha "bf42d6783c13f769d6c674b4010ddde7496b4ee8"
-      sourceCollectedAt "2026-12-20T10:20:03.304941+00:00"
+      sourceCollectedAt "2026-12-20T11:49:20.427445+00:00"
     )
     (
       fullName "link-assistant/model-in-browser"
@@ -19022,7 +19022,7 @@
         )
       )
       sourceSha "9948470768a673deaf1101ad1c6fb5a3b908695c"
-      sourceCollectedAt "2026-12-20T09:32:56.854615+00:00"
+      sourceCollectedAt "2026-12-20T11:17:13.763462+00:00"
     )
     (
       fullName "konard/medical-speech-to-text"
@@ -19135,7 +19135,7 @@
         )
       )
       sourceSha "9e7b8646719165ec1e3c1ed7ca8b5105dad766e4"
-      sourceCollectedAt "2026-12-20T09:30:38.489170+00:00"
+      sourceCollectedAt "2026-12-20T11:15:44.828832+00:00"
     )
     (
       fullName "link-foundation/anygram"
@@ -19218,7 +19218,7 @@
         )
       )
       sourceSha "cbda283c9711ecc96df60cb48b18b41586d27d50"
-      sourceCollectedAt "2026-12-20T09:33:43.826314+00:00"
+      sourceCollectedAt "2026-12-20T11:17:42.117670+00:00"
     )
     (
       fullName "link-foundation/cw-deep"
@@ -19279,7 +19279,7 @@
         )
       )
       sourceSha "5fb7266812e4b78932e75bde92313fab932e561a"
-      sourceCollectedAt "2026-12-20T10:00:35.460129+00:00"
+      sourceCollectedAt "2026-12-20T11:35:36.604848+00:00"
     )
     (
       fullName "link-foundation/grammar-expressions"
@@ -19358,7 +19358,7 @@
         )
       )
       sourceSha "2e05652f00828f9d152abaa7c9daa6953d259079"
-      sourceCollectedAt "2026-12-20T10:01:28.906254+00:00"
+      sourceCollectedAt "2026-12-20T11:36:09.605520+00:00"
     )
     (
       fullName "link-foundation/links-logs-vault"
@@ -19428,7 +19428,7 @@
         )
       )
       sourceSha "e81eab0be786501f0fd065e3085f6f7653f0d6af"
-      sourceCollectedAt "2026-12-20T10:01:36.677242+00:00"
+      sourceCollectedAt "2026-12-20T11:36:13.924731+00:00"
     )
     (
       fullName "link-foundation/network-isomorphism-solver"
@@ -19480,7 +19480,7 @@
         )
       )
       sourceSha "fc72f2c04ad04900732225cf91d585b366fa2a2c"
-      sourceCollectedAt "2026-12-20T10:02:18.588848+00:00"
+      sourceCollectedAt "2026-12-20T11:36:39.481441+00:00"
     )
     (
       fullName "link-foundation/sync-auth"
@@ -19548,7 +19548,7 @@
         )
       )
       sourceSha "c94345431c71f19c10ee1afc5163d4113ed7151f"
-      sourceCollectedAt "2026-12-20T10:19:16.460110+00:00"
+      sourceCollectedAt "2026-12-20T11:48:53.585793+00:00"
     )
     (
       fullName "link-foundation/test-anywhere"
@@ -19616,7 +19616,7 @@
         )
       )
       sourceSha "d9647c927d2017194cad9888e72a45fc88facbe2"
-      sourceCollectedAt "2026-12-20T10:19:19.519111+00:00"
+      sourceCollectedAt "2026-12-20T11:48:55.175785+00:00"
     )
     (
       fullName "link-foundation/transformer"
@@ -19668,7 +19668,7 @@
         )
       )
       sourceSha "5b2681e4d529aae15207af16bd5ee45fda8ecd2c"
-      sourceCollectedAt "2026-12-20T10:19:19.056152+00:00"
+      sourceCollectedAt "2026-12-20T11:48:54.384180+00:00"
     )
     (
       fullName "konard/solar-distilling-dryer"
@@ -19777,7 +19777,7 @@
         )
       )
       sourceSha "1a051d0dcfa9d7e913edf8180230acbcadaba24e"
-      sourceCollectedAt "2026-12-20T09:30:51.252689+00:00"
+      sourceCollectedAt "2026-12-20T11:15:51.374615+00:00"
     )
     (
       fullName "link-foundation/lino-env"
@@ -19835,7 +19835,7 @@
         )
       )
       sourceSha "69154162a4ec99f9ec5d8f7694c9c4b49e91d595"
-      sourceCollectedAt "2026-12-20T10:01:43.984881+00:00"
+      sourceCollectedAt "2026-12-20T11:36:18.600269+00:00"
     )
     (
       fullName "link-foundation/watermarks-remover"
@@ -19941,7 +19941,7 @@
         )
       )
       sourceSha "5183d92872970d810409cba85ba59edb7fcdd1ce"
-      sourceCollectedAt "2026-12-20T10:19:42.237771+00:00"
+      sourceCollectedAt "2026-12-20T11:49:08.193647+00:00"
     )
     (
       fullName "konard/numbers-vectorization"
@@ -20041,7 +20041,7 @@
         )
       )
       sourceSha "582b192ac4364325ba9160b757e237b7976b332e"
-      sourceCollectedAt "2026-12-20T09:30:38.609652+00:00"
+      sourceCollectedAt "2026-12-20T11:15:44.474578+00:00"
     )
     (
       fullName "link-assistant/human-language"
@@ -20133,7 +20133,7 @@
         )
       )
       sourceSha "68a2799f11066e306547ae8edeee7baea77e7672"
-      sourceCollectedAt "2026-12-20T09:32:48.668126+00:00"
+      sourceCollectedAt "2026-12-20T11:17:05.912407+00:00"
     )
     (
       fullName "konard/gh-org-migrator"
@@ -20185,7 +20185,7 @@
         )
       )
       sourceSha "c64be19a1ed146189d986d586098e4ab9abf8965"
-      sourceCollectedAt "2026-12-20T09:29:30.424688+00:00"
+      sourceCollectedAt "2026-12-20T11:15:02.693253+00:00"
     )
     (
       fullName "konard/marketplace-retail-ai-control"
@@ -20274,7 +20274,7 @@
         )
       )
       sourceSha "8cf0d67d55f46eb3378b6b7cab3f7e3d23e571f9"
-      sourceCollectedAt "2026-12-20T09:30:31.716692+00:00"
+      sourceCollectedAt "2026-12-20T11:15:40.743229+00:00"
     )
     (
       fullName "konard/links-visuals"
@@ -20333,7 +20333,7 @@
         )
       )
       sourceSha "0876473c5db789ac9b7eae54b235b54ecd516d23"
-      sourceCollectedAt "2026-12-20T09:29:44.556360+00:00"
+      sourceCollectedAt "2026-12-20T11:15:10.795060+00:00"
     )
     (
       fullName "link-foundation/.github"
@@ -20389,7 +20389,7 @@
         )
       )
       sourceSha "b55a5bf3ead32783215facae7b418f150a1bd693"
-      sourceCollectedAt "2026-12-20T09:33:22.649737+00:00"
+      sourceCollectedAt "2026-12-20T11:17:29.435344+00:00"
     )
     (
       fullName "linksplatform/Comparisons.PostgreSQLVSDoublets"
@@ -20468,7 +20468,7 @@
         )
       )
       sourceSha "f48defedb49cb7bce1c7d6d2d1f44397867009f3"
-      sourceCollectedAt "2026-12-20T10:20:03.812458+00:00"
+      sourceCollectedAt "2026-12-20T11:49:20.472369+00:00"
     )
     (
       fullName "linksplatform/Comparisons.SpacetimeDBVSDoublets"
@@ -20558,7 +20558,7 @@
         )
       )
       sourceSha "b43b22bb511055137a47fdfa473eb5b0ad03a1aa"
-      sourceCollectedAt "2026-12-20T10:20:06.695786+00:00"
+      sourceCollectedAt "2026-12-20T11:49:22.388960+00:00"
     )
     (
       fullName "link-foundation/meta-theory"
@@ -20643,7 +20643,7 @@
         )
       )
       sourceSha "d5923a7d0996ab4abf70bf03e9f212e3d1a8e6cc"
-      sourceCollectedAt "2026-12-20T10:02:11.761319+00:00"
+      sourceCollectedAt "2026-12-20T11:36:35.194489+00:00"
     )
     (
       fullName "konard/tsp"
@@ -20725,7 +20725,7 @@
         )
       )
       sourceSha "3effcbe60b88d209425edac9a1cd4c70804602aa"
-      sourceCollectedAt "2026-12-20T09:31:06.853153+00:00"
+      sourceCollectedAt "2026-12-20T11:16:01.651694+00:00"
     )
     (
       fullName "konard/documents-processing"
@@ -20814,7 +20814,7 @@
         )
       )
       sourceSha "b4e32ad9e0d355409801a958ec7e10f95b45a576"
-      sourceCollectedAt "2026-12-20T09:29:33.457296+00:00"
+      sourceCollectedAt "2026-12-20T11:15:04.446738+00:00"
     )
     (
       fullName "konard/spacecraft"
@@ -20842,7 +20842,7 @@
         )
       )
       sourceSha "2a2131ee8233e52b1b42369c6acb6976d92939e2"
-      sourceCollectedAt "2026-12-20T09:30:51.956748+00:00"
+      sourceCollectedAt "2026-12-20T11:15:51.623293+00:00"
     )
     (
       fullName "konard/audio-decomposer"
@@ -20925,7 +20925,7 @@
         )
       )
       sourceSha "54d9d5f1503226e1e83b7e68e4ce9897b63d91f4"
-      sourceCollectedAt "2026-12-20T09:29:23.846554+00:00"
+      sourceCollectedAt "2026-12-20T11:14:58.181508+00:00"
     )
     (
       fullName "konard/air-navigator"
@@ -21016,7 +21016,7 @@
         )
       )
       sourceSha "70eff25971d943e3320a8ffa956d6827868497c4"
-      sourceCollectedAt "2026-12-20T09:29:18.501256+00:00"
+      sourceCollectedAt "2026-12-20T11:14:54.908688+00:00"
     )
     (
       fullName "konard/gravity-simulation"
@@ -21085,7 +21085,7 @@
         )
       )
       sourceSha "d0e8d8f640e989a0c901f96a6d8c2b94b12ed44c"
-      sourceCollectedAt "2026-12-20T09:29:32.434702+00:00"
+      sourceCollectedAt "2026-12-20T11:15:03.707159+00:00"
     )
     (
       fullName "konard/tasks-registry"
@@ -21153,7 +21153,7 @@
         )
       )
       sourceSha "dcc392e50cf4ada76f2fdcc120245045cc11988e"
-      sourceCollectedAt "2026-12-20T09:31:00.064226+00:00"
+      sourceCollectedAt "2026-12-20T11:15:57.689336+00:00"
     )
     (
       fullName "konard/yougile-to-gh"
@@ -21219,7 +21219,7 @@
         )
       )
       sourceSha "323b0f2c2370f86b00907a4c4b3dae54f3f53afe"
-      sourceCollectedAt "2026-12-20T09:32:15.933839+00:00"
+      sourceCollectedAt "2026-12-20T11:16:47.773267+00:00"
     )
     (
       fullName "link-foundation/wiki-referencify"
@@ -21286,7 +21286,7 @@
         )
       )
       sourceSha "3148853bbe7db279d01468c46dba8822ea5fc415"
-      sourceCollectedAt "2026-12-20T10:19:43.137484+00:00"
+      sourceCollectedAt "2026-12-20T11:49:08.765871+00:00"
     )
     (
       fullName "konard/Payel-git-ol-Octra"
@@ -21388,7 +21388,7 @@
         )
       )
       sourceSha "5d713671483ac3a26d24826f89c61cecdb6a0da3"
-      sourceCollectedAt "2026-12-20T09:28:57.590028+00:00"
+      sourceCollectedAt "2026-12-20T11:14:43.824872+00:00"
     )
     (
       fullName "link-assistant/react-chat-ui"
@@ -21491,7 +21491,7 @@
         )
       )
       sourceSha "eff67a26932f0551d6ee01006891690ad35d6cfe"
-      sourceCollectedAt "2026-12-20T09:33:05.736825+00:00"
+      sourceCollectedAt "2026-12-20T11:17:18.307990+00:00"
     )
     (
       fullName "link-assistant/fact-checker-bot"
@@ -21539,7 +21539,7 @@
         )
       )
       sourceSha "e765c9590b1c392fd9d20bd20ad1f501c786068b"
-      sourceCollectedAt "2026-12-20T09:32:23.352319+00:00"
+      sourceCollectedAt "2026-12-20T11:16:52.398109+00:00"
     )
     (
       fullName "link-foundation/dedup-log"
@@ -21634,7 +21634,7 @@
         )
       )
       sourceSha "485cb24bc8e36239968229e65e6914ee9ec09152"
-      sourceCollectedAt "2026-12-20T10:00:37.562596+00:00"
+      sourceCollectedAt "2026-12-20T11:35:37.751180+00:00"
     )
     (
       fullName "konard/tron-demo"
@@ -21721,7 +21721,7 @@
         )
       )
       sourceSha "549c8c0709c473c707c4c117993d605df8eb0ae4"
-      sourceCollectedAt "2026-12-20T09:31:02.134209+00:00"
+      sourceCollectedAt "2026-12-20T11:15:58.744962+00:00"
     )
     (
       fullName "link-foundation/bridge"
@@ -21763,7 +21763,7 @@
         )
       )
       sourceSha "e170adc35e9905fa3e650fd75d199e40c19dce5f"
-      sourceCollectedAt "2026-12-20T09:34:08.311658+00:00"
+      sourceCollectedAt "2026-12-20T11:17:55.043614+00:00"
     )
     (
       fullName "konard/russian-law"
@@ -21821,7 +21821,7 @@
         )
       )
       sourceSha "ab2fed7e7fc7dc9044cd6419f9217b60bbe502c4"
-      sourceCollectedAt "2026-12-20T09:30:56.623066+00:00"
+      sourceCollectedAt "2026-12-20T11:15:55.221469+00:00"
     )
     (
       fullName "link-foundation/code-changes-collector"
@@ -21890,7 +21890,7 @@
         )
       )
       sourceSha "13b6d6aaa71776fb63898e5d9edc672db0aa615c"
-      sourceCollectedAt "2026-12-20T10:00:27.109670+00:00"
+      sourceCollectedAt "2026-12-20T11:35:31.387970+00:00"
     )
     (
       fullName "link-foundation/grammar-inference"
@@ -21961,7 +21961,7 @@
         )
       )
       sourceSha "40f062ada9f1c42bee50c68b6868ff50fe4540c2"
-      sourceCollectedAt "2026-12-20T10:01:29.493663+00:00"
+      sourceCollectedAt "2026-12-20T11:36:09.948475+00:00"
     )
     (
       fullName "link-foundation/rules-inference"
@@ -22030,7 +22030,7 @@
         )
       )
       sourceSha "2dea20369cfd876111ed25303a5f42414bf53d86"
-      sourceCollectedAt "2026-12-20T10:19:07.028272+00:00"
+      sourceCollectedAt "2026-12-20T11:48:47.748410+00:00"
     )
     (
       fullName "konard/test-task-1"
@@ -22081,7 +22081,7 @@
         )
       )
       sourceSha "39a440eadb6776277802dff166e396f3badf18f2"
-      sourceCollectedAt "2026-12-20T09:31:00.760382+00:00"
+      sourceCollectedAt "2026-12-20T11:15:57.986515+00:00"
     )
     (
       fullName "link-foundation/lino-document-markup-language"
@@ -22156,7 +22156,7 @@
         )
       )
       sourceSha "7436b8d254ee8718bd49523f1c4532372121034c"
-      sourceCollectedAt "2026-12-20T10:01:43.794217+00:00"
+      sourceCollectedAt "2026-12-20T11:36:18.429014+00:00"
     )
     (
       fullName "konard/MixaByk1996-elements-app"
@@ -22225,7 +22225,7 @@
         )
       )
       sourceSha "2f1ef97fb1de466f858418724318501ac60c4d5e"
-      sourceCollectedAt "2026-12-20T09:28:46.775087+00:00"
+      sourceCollectedAt "2026-12-20T11:14:37.178455+00:00"
     )
     (
       fullName "konard/trello-api-tools"
@@ -22292,7 +22292,7 @@
         )
       )
       sourceSha "d1d35750b0fcbec32900a8e7c3657500f9ac7b03"
-      sourceCollectedAt "2026-12-20T09:31:01.928662+00:00"
+      sourceCollectedAt "2026-12-20T11:15:58.581819+00:00"
     )
     (
       fullName "konard/MixaByk1996-laravel-docker-project"
@@ -22394,7 +22394,7 @@
         )
       )
       sourceSha "af25665de943e3ba22b6a424a18ee7ba59b06435"
-      sourceCollectedAt "2026-12-20T09:28:48.305372+00:00"
+      sourceCollectedAt "2026-12-20T11:14:38.384752+00:00"
     )
     (
       fullName "link-foundation/glab-setup-git-identity"
@@ -22462,7 +22462,7 @@
         )
       )
       sourceSha "5a2f18cb531a9fc0ad41b5c35c3fe5a10ac87242"
-      sourceCollectedAt "2026-12-20T10:01:27.987943+00:00"
+      sourceCollectedAt "2026-12-20T11:36:09.211569+00:00"
     )
     (
       fullName "konard/fetch-youtube-transcript"
@@ -22532,7 +22532,7 @@
         )
       )
       sourceSha "0301863d7b1afa3a6cae55ee4309fc6dc9f703c3"
-      sourceCollectedAt "2026-12-20T09:29:29.515569+00:00"
+      sourceCollectedAt "2026-12-20T11:15:02.098059+00:00"
     )
     (
       fullName "konard/solar-thermophotovoltaic-cell"
@@ -22561,7 +22561,7 @@
         )
       )
       sourceSha "56ecba4ed626fd8c2d27d92b0f6455b6090bb625"
-      sourceCollectedAt "2026-12-20T09:30:48.064006+00:00"
+      sourceCollectedAt "2026-12-20T11:15:49.548995+00:00"
     )
     (
       fullName "link-foundation/lino-schema"
@@ -22628,7 +22628,7 @@
         )
       )
       sourceSha "2516cd686d4009e204a1f78e876eeec2a34957b8"
-      sourceCollectedAt "2026-12-20T10:01:52.549949+00:00"
+      sourceCollectedAt "2026-12-20T11:36:23.089510+00:00"
     )
     (
       fullName "konard/MixaByk1996-gamestock.shop"
@@ -22695,7 +22695,7 @@
         )
       )
       sourceSha "4aec22590f54563a6fae3aed74e43e92a60d79ad"
-      sourceCollectedAt "2026-12-20T09:28:47.903117+00:00"
+      sourceCollectedAt "2026-12-20T11:14:37.802347+00:00"
     )
     (
       fullName "konard/hash-inversion"
@@ -22772,7 +22772,7 @@
         )
       )
       sourceSha "f4fec584915f02b339d1052674e71a7e018f9709"
-      sourceCollectedAt "2026-12-20T09:29:32.364439+00:00"
+      sourceCollectedAt "2026-12-20T11:15:03.646857+00:00"
     )
     (
       fullName "konard/subset-sum"
@@ -22856,7 +22856,7 @@
         )
       )
       sourceSha "879a6283c35faf74a743b3ada1b1417986badc67"
-      sourceCollectedAt "2026-12-20T09:30:51.943090+00:00"
+      sourceCollectedAt "2026-12-20T11:15:51.884063+00:00"
     )
     (
       fullName "link-foundation/pdf-to-markdown"
@@ -22923,7 +22923,7 @@
         )
       )
       sourceSha "df1b667039886eb37f3ed0f51f9108350dc31fac"
-      sourceCollectedAt "2026-12-20T10:02:28.813202+00:00"
+      sourceCollectedAt "2026-12-20T11:36:44.388105+00:00"
     )
     (
       fullName "konard/fractal-interference"
@@ -22976,7 +22976,7 @@
         )
       )
       sourceSha "9d014fb20a63478c7c97dc34933bda5b2f760f71"
-      sourceCollectedAt "2026-12-20T09:29:30.236827+00:00"
+      sourceCollectedAt "2026-12-20T11:15:02.435405+00:00"
     )
     (
       fullName "link-assistant/semantic-primes"
@@ -23022,7 +23022,7 @@
         )
       )
       sourceSha "4980660d5204eed3decbb7909856abf3557c0645"
-      sourceCollectedAt "2026-12-20T09:33:09.485691+00:00"
+      sourceCollectedAt "2026-12-20T11:17:21.100263+00:00"
     )
     (
       fullName "link-assistant/scalper-trader-bot"
@@ -23076,7 +23076,7 @@
         )
       )
       sourceSha "0e4af4f10951d16a91e9bec19aea0a7f8756b05f"
-      sourceCollectedAt "2026-12-20T09:33:06.613266+00:00"
+      sourceCollectedAt "2026-12-20T11:17:18.768224+00:00"
     )
     (
       fullName "link-assistant/market-research"
@@ -23109,7 +23109,7 @@
         )
       )
       sourceSha "8abf1e5acb991c575f3de83a16a6c7fcbe070313"
-      sourceCollectedAt "2026-12-20T09:32:54.999508+00:00"
+      sourceCollectedAt "2026-12-20T11:17:11.502198+00:00"
     )
     (
       fullName "link-foundation/gh-load-pull-request"
@@ -23163,7 +23163,7 @@
         )
       )
       sourceSha "0281b28120a9d40f7ad96aec4def8c094374366a"
-      sourceCollectedAt "2026-12-20T10:01:01.463037+00:00"
+      sourceCollectedAt "2026-12-20T11:35:52.895350+00:00"
     )
     (
       fullName "link-foundation/ideav-local-associative-js"
@@ -23218,7 +23218,7 @@
         )
       )
       sourceSha "51a3c466bc5a7f3602c14e4f97c59558186b0a70"
-      sourceCollectedAt "2026-12-20T10:01:30.807247+00:00"
+      sourceCollectedAt "2026-12-20T11:36:11.125333+00:00"
     )
     (
       fullName "link-foundation/deduplino"
@@ -23266,7 +23266,7 @@
         )
       )
       sourceSha "1390817463c1fba615fa3a4c62b3efd123e8a797"
-      sourceCollectedAt "2026-12-20T10:00:38.392050+00:00"
+      sourceCollectedAt "2026-12-20T11:35:38.254613+00:00"
     )
     (
       fullName "konard/gpu-sorting"
@@ -23330,7 +23330,7 @@
         )
       )
       sourceSha "8ff56d87a51f80c365ac2890b28535669f09d898"
-      sourceCollectedAt "2026-12-20T09:29:31.771132+00:00"
+      sourceCollectedAt "2026-12-20T11:15:03.443194+00:00"
     )
     (
       fullName "konard/cyber-synthesis-python-test-assigment"
@@ -23393,7 +23393,7 @@
         )
       )
       sourceSha "4cf7bb9d9f6b726f710338dfa9be21c13cd99118"
-      sourceCollectedAt "2026-12-20T09:29:28.090168+00:00"
+      sourceCollectedAt "2026-12-20T11:15:01.381186+00:00"
     )
     (
       fullName "konard/mybusiness2-php-yii-test-assignment"
@@ -23475,7 +23475,7 @@
         )
       )
       sourceSha "9d4593f2986064dc6e241ee4179130f1e38074c5"
-      sourceCollectedAt "2026-12-20T09:30:35.937946+00:00"
+      sourceCollectedAt "2026-12-20T11:15:43.008052+00:00"
     )
     (
       fullName "link-assistant/api-tester"
@@ -23528,7 +23528,7 @@
         )
       )
       sourceSha "2d730ea3025d5ea7e70629307de001b646f8c9cc"
-      sourceCollectedAt "2026-12-20T09:32:16.761754+00:00"
+      sourceCollectedAt "2026-12-20T11:16:48.132420+00:00"
     )
     (
       fullName "konard/todo"
@@ -23591,7 +23591,7 @@
         )
       )
       sourceSha "8a2531ad7e95b625ebf7b1426f1fdbedcede0f50"
-      sourceCollectedAt "2026-12-20T09:31:01.297745+00:00"
+      sourceCollectedAt "2026-12-20T11:15:58.236232+00:00"
     )
     (
       fullName "deep-assistant/server-migration"
@@ -23628,7 +23628,7 @@
         )
       )
       sourceSha "8516759bdd159847711c21a58f7cc844d66d3d8d"
-      sourceCollectedAt "2026-12-20T09:27:35.166498+00:00"
+      sourceCollectedAt "2026-12-20T11:13:51.944644+00:00"
     )
     (
       fullName "konard/AIZAMAN"
@@ -23673,7 +23673,7 @@
         )
       )
       sourceSha "611963a5201b3ab2581bb6b0747358ba16feea5c"
-      sourceCollectedAt "2026-12-20T09:28:36.909728+00:00"
+      sourceCollectedAt "2026-12-20T11:14:32.431834+00:00"
     )
     (
       fullName "konard/price-power-law-inference"
@@ -23735,7 +23735,7 @@
         )
       )
       sourceSha "c20a950bf2c89cd4bf3d7ddb427fd820e2c4c354"
-      sourceCollectedAt "2026-12-20T09:30:41.145215+00:00"
+      sourceCollectedAt "2026-12-20T11:15:45.990948+00:00"
     )
     (
       fullName "deep-assistant/api-gateway"
@@ -23788,7 +23788,7 @@
         )
       )
       sourceSha "488aaba865b2d978d9bfcab12e215fd4fd6f42a2"
-      sourceCollectedAt "2026-12-20T09:27:35.073561+00:00"
+      sourceCollectedAt "2026-12-20T11:13:52.112066+00:00"
     )
     (
       fullName "konard/a2d2"
@@ -23873,7 +23873,7 @@
         )
       )
       sourceSha "8478dbcca74f10cefc80ae1b22b817958ba9d565"
-      sourceCollectedAt "2026-12-20T09:29:15.559735+00:00"
+      sourceCollectedAt "2026-12-20T11:14:53.701583+00:00"
     )
     (
       fullName "link-assistant/operator"
@@ -23928,7 +23928,7 @@
         )
       )
       sourceSha "3989e1be31ddc1849ec6db286ecd3916bd30807c"
-      sourceCollectedAt "2026-12-20T09:33:02.555086+00:00"
+      sourceCollectedAt "2026-12-20T11:17:16.755133+00:00"
     )
     (
       fullName "konard/api-concurrent-processing-example"
@@ -23975,7 +23975,7 @@
         )
       )
       sourceSha "694fe616db207f229cdbeb1135d494f54ad74e17"
-      sourceCollectedAt "2026-12-20T09:29:20.384123+00:00"
+      sourceCollectedAt "2026-12-20T11:14:56.179373+00:00"
     )
     (
       fullName "konard/hh-questions"
@@ -24019,7 +24019,7 @@
         )
       )
       sourceSha "de7d7cb4e05fc99b957b435f8f8f161d5117a48b"
-      sourceCollectedAt "2026-12-20T09:29:33.115310+00:00"
+      sourceCollectedAt "2026-12-20T11:15:04.057088+00:00"
     )
     (
       fullName "konard/test-task"
@@ -24065,7 +24065,7 @@
         )
       )
       sourceSha "1a6bc63505a16f177607584171ce382999f72ae0"
-      sourceCollectedAt "2026-12-20T09:31:00.606677+00:00"
+      sourceCollectedAt "2026-12-20T11:15:57.933114+00:00"
     )
     (
       fullName "link-foundation/gh-tree"
@@ -24118,7 +24118,7 @@
         )
       )
       sourceSha "6631827794726efb57293a9e7bf845aedb9c0664"
-      sourceCollectedAt "2026-12-20T10:01:05.603777+00:00"
+      sourceCollectedAt "2026-12-20T11:35:54.456819+00:00"
     )
     (
       fullName "correlation-center/make-rbe-real"
@@ -24159,7 +24159,7 @@
         )
       )
       sourceSha "b5de4994ae7a647746c203a306d1768b618c2627"
-      sourceCollectedAt "2026-12-20T09:27:33.131109+00:00"
+      sourceCollectedAt "2026-12-20T11:13:50.893697+00:00"
     )
     (
       fullName "link-assistant/master-plan"
@@ -24189,7 +24189,7 @@
         )
       )
       sourceSha "fcb12a9bd13a60cc7b972d336cf275d53a911040"
-      sourceCollectedAt "2026-12-20T09:32:55.509057+00:00"
+      sourceCollectedAt "2026-12-20T11:17:11.853259+00:00"
     )
     (
       fullName "deep-assistant/.github"
@@ -24217,7 +24217,7 @@
         )
       )
       sourceSha "cc54ffd193d5f08c62a646ddc27b407fb04a063d"
-      sourceCollectedAt "2026-12-20T09:27:34.125619+00:00"
+      sourceCollectedAt "2026-12-20T11:13:51.390680+00:00"
     )
     (
       fullName "konard/ln2json"
@@ -24275,7 +24275,7 @@
         )
       )
       sourceSha "3a71fb5e78ed7e96354998f9b95f27e100f252ab"
-      sourceCollectedAt "2026-12-20T09:29:43.955242+00:00"
+      sourceCollectedAt "2026-12-20T11:15:10.468614+00:00"
     )
     (
       fullName "konard/ProcessEvents"
@@ -24331,7 +24331,7 @@
         )
       )
       sourceSha "a198cba2174d5978255ce45786635f424b055038"
-      sourceCollectedAt "2026-12-20T09:28:52.108448+00:00"
+      sourceCollectedAt "2026-12-20T11:14:40.106127+00:00"
     )
     (
       fullName "konard/verdicts-bot"
@@ -24372,7 +24372,7 @@
         )
       )
       sourceSha "e174046cef7ad6b1321cdc9c0faeaae55d32214e"
-      sourceCollectedAt "2026-12-20T09:31:11.008788+00:00"
+      sourceCollectedAt "2026-12-20T11:16:03.469677+00:00"
     )
     (
       fullName "konard/vk-export"
@@ -24424,7 +24424,7 @@
         )
       )
       sourceSha "f46cb140b2cb2fa96efda98bcffd48f6b6152743"
-      sourceCollectedAt "2026-12-20T09:31:14.468766+00:00"
+      sourceCollectedAt "2026-12-20T11:16:05.674985+00:00"
     )
     (
       fullName "konard/warrick"
@@ -24515,7 +24515,7 @@
         )
       )
       sourceSha "f4f918c7308c768cc4f53ce4e1573e9e24832d37"
-      sourceCollectedAt "2026-12-20T09:31:19.712988+00:00"
+      sourceCollectedAt "2026-12-20T11:16:09.713028+00:00"
     )
     (
       fullName "deep-foundation/deepvc"
@@ -24561,7 +24561,7 @@
         )
       )
       sourceSha "85793c47742119be93070dc21d57fd780942e568"
-      sourceCollectedAt "2026-12-20T09:27:58.762293+00:00"
+      sourceCollectedAt "2026-12-20T11:14:09.264013+00:00"
     )
     (
       fullName "konard/draw-to-solve"
@@ -24603,7 +24603,7 @@
         )
       )
       sourceSha "5d012508d0c1e02ccc84f14c3e9a8b6803b5720a"
-      sourceCollectedAt "2026-12-20T09:29:28.785412+00:00"
+      sourceCollectedAt "2026-12-20T11:15:01.845850+00:00"
     )
     (
       fullName "konard/elastic-search"
@@ -24655,7 +24655,7 @@
         )
       )
       sourceSha "dbfa1cdedc1813379ce7a39655c8dce837ecb36a"
-      sourceCollectedAt "2026-12-20T09:29:28.986848+00:00"
+      sourceCollectedAt "2026-12-20T11:15:01.885567+00:00"
     )
     (
       fullName "konard/foundation"
@@ -24701,7 +24701,7 @@
         )
       )
       sourceSha "75595ff64aa960492f7571f2f0888a3e2aadc4b0"
-      sourceCollectedAt "2026-12-20T09:29:29.664555+00:00"
+      sourceCollectedAt "2026-12-20T11:15:02.266463+00:00"
     )
     (
       fullName "konard/knex-sql-injection-detector"
@@ -24747,7 +24747,7 @@
         )
       )
       sourceSha "c817f9850094e9eb19127b7a7f39ffc08fa44b0c"
-      sourceCollectedAt "2026-12-20T09:29:38.605218+00:00"
+      sourceCollectedAt "2026-12-20T11:15:07.153874+00:00"
     )
     (
       fullName "konard/log-it"
@@ -24794,7 +24794,7 @@
         )
       )
       sourceSha "1fc97a00ef59f8d73e148c074850e70dce0c11de"
-      sourceCollectedAt "2026-12-20T09:29:44.497709+00:00"
+      sourceCollectedAt "2026-12-20T11:15:10.771729+00:00"
     )
     (
       fullName "konard/selectel"
@@ -24840,7 +24840,7 @@
         )
       )
       sourceSha "6ad845907c0b224e4941f20df25fa2b7b45cf70c"
-      sourceCollectedAt "2026-12-20T09:30:45.097685+00:00"
+      sourceCollectedAt "2026-12-20T11:15:48.040533+00:00"
     )
     (
       fullName "linksplatform/Converters"
@@ -24932,7 +24932,7 @@
         )
       )
       sourceSha "19e968adeeaeb0e84cf6ce4f84c51bb837ee04e6"
-      sourceCollectedAt "2026-12-20T10:20:41.311057+00:00"
+      sourceCollectedAt "2026-12-20T11:49:47.430994+00:00"
     )
     (
       fullName "linksplatform/Protocols"
@@ -24995,7 +24995,7 @@
         )
       )
       sourceSha "908100e1898f8bd0047fb8edec83110cf13e4fef"
-      sourceCollectedAt "2026-12-20T10:20:53.222423+00:00"
+      sourceCollectedAt "2026-12-20T11:49:54.104595+00:00"
     )
     (
       fullName "linksplatform/Random"
@@ -25092,7 +25092,7 @@
         )
       )
       sourceSha "08292e4fe2113320babde7956e1962fa6c9f6831"
-      sourceCollectedAt "2026-12-20T10:20:53.824475+00:00"
+      sourceCollectedAt "2026-12-20T11:49:54.443874+00:00"
     )
     (
       fullName "linksplatform/Singletons"
@@ -25171,7 +25171,7 @@
         )
       )
       sourceSha "a14bdea173e59ed572becc3ee52ca66315cd8125"
-      sourceCollectedAt "2026-12-20T10:20:58.928962+00:00"
+      sourceCollectedAt "2026-12-20T11:49:57.171529+00:00"
     )
     (
       fullName "linksplatform/Threading"
@@ -25240,7 +25240,7 @@
         )
       )
       sourceSha "1a55cfa1d5101f169f55dcdf6e15b0b737f72b6f"
-      sourceCollectedAt "2026-12-20T10:20:59.438957+00:00"
+      sourceCollectedAt "2026-12-20T11:49:57.545586+00:00"
     )
     (
       fullName "linksplatform/Timestamps"
@@ -25330,7 +25330,7 @@
         )
       )
       sourceSha "08bac474c299c0843c14270f579e2d5ecd930769"
-      sourceCollectedAt "2026-12-20T10:20:59.598762+00:00"
+      sourceCollectedAt "2026-12-20T11:49:57.570839+00:00"
     )
     (
       fullName "linksplatform/Comparers"
@@ -25388,7 +25388,7 @@
         )
       )
       sourceSha "198df39bd42e5e4ba5ccd9f80b4dbb7ddac23ada"
-      sourceCollectedAt "2026-12-20T10:20:01.513040+00:00"
+      sourceCollectedAt "2026-12-20T11:49:19.548053+00:00"
     )
     (
       fullName "linksplatform/Data.Doublets.Sql"
@@ -25422,7 +25422,7 @@
         )
       )
       sourceSha "a79d1b71e269a60a3c9c5039a1b5d8dee210ae4e"
-      sourceCollectedAt "2026-12-20T10:20:43.217300+00:00"
+      sourceCollectedAt "2026-12-20T11:49:48.456614+00:00"
     )
     (
       fullName "linksplatform/Incrementers"
@@ -25496,7 +25496,7 @@
         )
       )
       sourceSha "fa9d6ce7f6acbabe6a2c1b3bb6fdf936d37e2e52"
-      sourceCollectedAt "2026-12-20T10:20:49.486761+00:00"
+      sourceCollectedAt "2026-12-20T11:49:52.135166+00:00"
     )
     (
       fullName "linksplatform/InfiniteDepthTreeWebUIPrototype"
@@ -25548,7 +25548,7 @@
         )
       )
       sourceSha "236c3109c9707495c7e86399285ae7ab6df5bb52"
-      sourceCollectedAt "2026-12-20T10:20:50.112371+00:00"
+      sourceCollectedAt "2026-12-20T11:49:52.174515+00:00"
     )
     (
       fullName "linksplatform/linksplatform.github.io"
@@ -25599,7 +25599,7 @@
         )
       )
       sourceSha "86d085b7f58b2b2d459cc00078a243e376493cdf"
-      sourceCollectedAt "2026-12-20T10:21:01.361989+00:00"
+      sourceCollectedAt "2026-12-20T11:49:58.384417+00:00"
     )
     (
       fullName "linksplatform/Scopes"
@@ -25657,7 +25657,7 @@
         )
       )
       sourceSha "dfcc3eab33677657619590eeaf982a10818d4fea"
-      sourceCollectedAt "2026-12-20T10:20:57.914398+00:00"
+      sourceCollectedAt "2026-12-20T11:49:56.479295+00:00"
     )
     (
       fullName "linksplatform/Workflows"
@@ -25686,7 +25686,7 @@
         )
       )
       sourceSha "06a7067ca2f68b088cc4a016313243f1b2a419cd"
-      sourceCollectedAt "2026-12-20T10:21:00.090194+00:00"
+      sourceCollectedAt "2026-12-20T11:49:57.819336+00:00"
     )
     (
       fullName "konard/install-cursor-agent"
@@ -25723,7 +25723,7 @@
         )
       )
       sourceSha "1a5df6af9ed2e735cc0ba84cd2b353c531d56ae2"
-      sourceCollectedAt "2026-12-20T09:29:36.881091+00:00"
+      sourceCollectedAt "2026-12-20T11:15:06.232410+00:00"
     )
     (
       fullName "konard/kaiten-api-tools"
@@ -25769,7 +25769,7 @@
         )
       )
       sourceSha "c21b2d406ecdb348dc022688f338a64ef752d45b"
-      sourceCollectedAt "2026-12-20T09:29:39.115977+00:00"
+      sourceCollectedAt "2026-12-20T11:15:07.544858+00:00"
     )
     (
       fullName "konard/networth-calculator"
@@ -25806,7 +25806,7 @@
         )
       )
       sourceSha "2f3c7e9dfc3afa993ed46672c22901b19fc34d43"
-      sourceCollectedAt "2026-12-20T09:30:35.550999+00:00"
+      sourceCollectedAt "2026-12-20T11:15:42.749032+00:00"
     )
     (
       fullName "konard/gitpod-workspace"
@@ -25850,7 +25850,7 @@
         )
       )
       sourceSha "806f05d0560ac55f36822fc14cf5b2d7b8dcb854"
-      sourceCollectedAt "2026-12-20T09:29:31.274036+00:00"
+      sourceCollectedAt "2026-12-20T11:15:03.061395+00:00"
     )
     (
       fullName "konard/gh-artifact-download"
@@ -25896,7 +25896,7 @@
         )
       )
       sourceSha "d36e60dabfa96772fc4415f16924f2c02f2c1607"
-      sourceCollectedAt "2026-12-20T09:29:30.234359+00:00"
+      sourceCollectedAt "2026-12-20T11:15:02.567138+00:00"
     )
     (
       fullName "konard/time-left"
@@ -25925,7 +25925,7 @@
         )
       )
       sourceSha "a25ca3e502bc2eec9405c9e4d0c02f9814a57012"
-      sourceCollectedAt "2026-12-20T09:31:01.029758+00:00"
+      sourceCollectedAt "2026-12-20T11:15:58.169927+00:00"
     )
     (
       fullName "link-assistant/control-center"
@@ -25967,7 +25967,7 @@
         )
       )
       sourceSha "50096ba28918056c2316714209db0857241ba7ea"
-      sourceCollectedAt "2026-12-20T09:32:22.735403+00:00"
+      sourceCollectedAt "2026-12-20T11:16:52.048151+00:00"
     )
     (
       fullName "konard/associative-markov-network"
@@ -26010,7 +26010,7 @@
         )
       )
       sourceSha "1c1dbef4c6666e081b21426f6e62f7cf3b2010a5"
-      sourceCollectedAt "2026-12-20T09:29:21.807869+00:00"
+      sourceCollectedAt "2026-12-20T11:14:56.597877+00:00"
     )
     (
       fullName "konard/vk-browser"
@@ -26048,7 +26048,7 @@
         )
       )
       sourceSha "f4895b8b21bbf166e9a5262e8ca768bcf2868272"
-      sourceCollectedAt "2026-12-20T09:31:13.880239+00:00"
+      sourceCollectedAt "2026-12-20T11:16:05.353605+00:00"
     )
     (
       fullName "konard/source-code-tracer"
@@ -26099,7 +26099,7 @@
         )
       )
       sourceSha "9b89e856f76d412747c7f953fe2bc7062476bcf1"
-      sourceCollectedAt "2026-12-20T09:30:49.795452+00:00"
+      sourceCollectedAt "2026-12-20T11:15:50.479329+00:00"
     )
     (
       fullName "konard/use-m-ink-react"
@@ -26135,7 +26135,7 @@
         )
       )
       sourceSha "8b35e7692907c897b655b2401ea5379c361c517e"
-      sourceCollectedAt "2026-12-20T09:31:04.042515+00:00"
+      sourceCollectedAt "2026-12-20T11:15:59.696838+00:00"
     )
     (
       fullName "linksplatform/Diagnostics"
@@ -26197,7 +26197,7 @@
         )
       )
       sourceSha "58c4b12009614aeffa60bf6bfb597985d5d5be3b"
-      sourceCollectedAt "2026-12-20T10:20:44.977506+00:00"
+      sourceCollectedAt "2026-12-20T11:49:49.494857+00:00"
     )
     (
       fullName "linksplatform/Files"
@@ -26241,7 +26241,7 @@
         )
       )
       sourceSha "6ddb0dbf58920927a657d138798707494118bf48"
-      sourceCollectedAt "2026-12-20T10:20:47.307704+00:00"
+      sourceCollectedAt "2026-12-20T11:49:50.926510+00:00"
     )
     (
       fullName "link-foundation/si-units"
@@ -26288,7 +26288,7 @@
         )
       )
       sourceSha "5cf4846e8f2c844b78a02c99bbdd9adf68ffa968"
-      sourceCollectedAt "2026-12-20T10:19:14.415000+00:00"
+      sourceCollectedAt "2026-12-20T11:48:52.054531+00:00"
     )
     (
       fullName "konard/openproject-tools"
@@ -26329,7 +26329,7 @@
         )
       )
       sourceSha "c3076a210f799c53831063e9114771f67c4d22dc"
-      sourceCollectedAt "2026-12-20T09:30:38.238997+00:00"
+      sourceCollectedAt "2026-12-20T11:15:44.301240+00:00"
     )
     (
       fullName "deep-assistant/agreement"
@@ -26358,7 +26358,7 @@
         )
       )
       sourceSha "802c1f85356d1c1546bf8cbf5d963005c07fadec"
-      sourceCollectedAt "2026-12-20T09:27:34.593508+00:00"
+      sourceCollectedAt "2026-12-20T11:13:51.649970+00:00"
     )
     (
       fullName "konard/auto-issue"
@@ -26387,7 +26387,7 @@
         )
       )
       sourceSha "c9a8bf02516293278d913994c80051382ff85993"
-      sourceCollectedAt "2026-12-20T09:29:22.403251+00:00"
+      sourceCollectedAt "2026-12-20T11:14:57.103050+00:00"
     )
     (
       fullName "konard/payplay-api"
@@ -26449,7 +26449,7 @@
         )
       )
       sourceSha "8fe39c591c9395b901d7bbe9ff9af8c7370e9745"
-      sourceCollectedAt "2026-12-20T09:30:42.217139+00:00"
+      sourceCollectedAt "2026-12-20T11:15:46.512176+00:00"
     )
     (
       fullName "konard/premium-exchanger-pay-play-merchant"
@@ -26507,7 +26507,7 @@
         )
       )
       sourceSha "c6789b4c4621965cd1ada3e2a3942a30a5a485b9"
-      sourceCollectedAt "2026-12-20T09:30:40.273505+00:00"
+      sourceCollectedAt "2026-12-20T11:15:45.520339+00:00"
     )
     (
       fullName "konard/premium-exchanger-pay-play-payout"
@@ -26571,7 +26571,7 @@
         )
       )
       sourceSha "eff3b7e2559192b1a18edee9f5997ef0ea979df7"
-      sourceCollectedAt "2026-12-20T09:30:40.817506+00:00"
+      sourceCollectedAt "2026-12-20T11:15:45.709718+00:00"
     )
     (
       fullName "konard/unfork"
@@ -26606,7 +26606,7 @@
         )
       )
       sourceSha "fef094a54446d407570442a6e5ef9de3693f8f9e"
-      sourceCollectedAt "2026-12-20T09:31:02.673509+00:00"
+      sourceCollectedAt "2026-12-20T11:15:59.016654+00:00"
     )
     (
       fullName "konard/watermark-it"
@@ -26653,7 +26653,7 @@
         )
       )
       sourceSha "a8575cf12a54ef10d0daf48b5157dc30218400e9"
-      sourceCollectedAt "2026-12-20T09:31:20.357468+00:00"
+      sourceCollectedAt "2026-12-20T11:16:09.705147+00:00"
     )
     (
       fullName "konard/commit-file-versions"
@@ -26689,7 +26689,7 @@
         )
       )
       sourceSha "4cb5a4b760aab59e96e960c12a71b58671a4eabf"
-      sourceCollectedAt "2026-12-20T09:29:26.215667+00:00"
+      sourceCollectedAt "2026-12-20T11:14:59.794647+00:00"
     )
     (
       fullName "konard/js-cst-experiment"
@@ -26739,7 +26739,7 @@
         )
       )
       sourceSha "a1ab6a5370df461693bffe0a3d5b0a666dc40026"
-      sourceCollectedAt "2026-12-20T09:29:38.064235+00:00"
+      sourceCollectedAt "2026-12-20T11:15:06.732238+00:00"
     )
     (
       fullName "konard/wave-simulation"
@@ -26776,7 +26776,7 @@
         )
       )
       sourceSha "dc93676a361799c913c7e79e5492a8f3b5263567"
-      sourceCollectedAt "2026-12-20T09:31:20.937921+00:00"
+      sourceCollectedAt "2026-12-20T11:16:09.985371+00:00"
     )
     (
       fullName "konard/auto-review"
@@ -26813,7 +26813,7 @@
         )
       )
       sourceSha "c61edb953e29f5979fc44540b40dbe4d596d1a4a"
-      sourceCollectedAt "2026-12-20T09:29:23.049452+00:00"
+      sourceCollectedAt "2026-12-20T11:14:58.100733+00:00"
     )
     (
       fullName "konard/open-interpreter-server-sandbox"
@@ -26869,7 +26869,7 @@
         )
       )
       sourceSha "ef275fe2da7318a5ca94f556da70f2bf5daf075c"
-      sourceCollectedAt "2026-12-20T09:30:37.670518+00:00"
+      sourceCollectedAt "2026-12-20T11:15:43.998078+00:00"
     )
     (
       fullName "konard/codex-sandbox"
@@ -26909,7 +26909,7 @@
         )
       )
       sourceSha "7d832cda7c3c232ca4e9066bc071c629d0b55c50"
-      sourceCollectedAt "2026-12-20T09:29:26.016516+00:00"
+      sourceCollectedAt "2026-12-20T11:14:59.793026+00:00"
     )
     (
       fullName "konard/open-interpreter-sandbox"
@@ -26955,7 +26955,7 @@
         )
       )
       sourceSha "a42f9d93a030e3b498176e894ffbff81ee95b81e"
-      sourceCollectedAt "2026-12-20T09:30:37.066989+00:00"
+      sourceCollectedAt "2026-12-20T11:15:43.678560+00:00"
     )
     (
       fullName "deep-foundation/deep"
@@ -27056,7 +27056,7 @@
         )
       )
       sourceSha "83df56142a8ce06cc91a03358bca58be24414157"
-      sourceCollectedAt "2026-12-20T09:27:43.915750+00:00"
+      sourceCollectedAt "2026-12-20T11:13:57.243178+00:00"
     )
     (
       fullName "konard/restore-history"
@@ -27092,7 +27092,7 @@
         )
       )
       sourceSha "11884d2468f1672c7ea46471465702092a4a2c85"
-      sourceCollectedAt "2026-12-20T09:30:43.366533+00:00"
+      sourceCollectedAt "2026-12-20T11:15:47.127438+00:00"
     )
     (
       fullName "link-foundation/people-and-projects"
@@ -27122,7 +27122,7 @@
         )
       )
       sourceSha "1ed4d03fca9b80807757fd593ea0f242668a1d5a"
-      sourceCollectedAt "2026-12-20T10:02:30.125326+00:00"
+      sourceCollectedAt "2026-12-20T11:36:44.992837+00:00"
     )
     (
       fullName "konard/semantic-prime-explorer"
@@ -27196,7 +27196,7 @@
         )
       )
       sourceSha "62452f96a4ebee611c7eee5d89c88e682e07167d"
-      sourceCollectedAt "2026-12-20T09:30:45.720552+00:00"
+      sourceCollectedAt "2026-12-20T11:15:48.385010+00:00"
     )
     (
       fullName "konard/websearch"
@@ -27248,7 +27248,7 @@
         )
       )
       sourceSha "ea51648d2af94cbaab0b48838fe97d06cb4a0a10"
-      sourceCollectedAt "2026-12-20T09:31:23.974099+00:00"
+      sourceCollectedAt "2026-12-20T11:16:10.621140+00:00"
     )
     (
       fullName "link-foundation/deep"
@@ -27350,7 +27350,7 @@
         )
       )
       sourceSha "83df56142a8ce06cc91a03358bca58be24414157"
-      sourceCollectedAt "2026-12-20T10:00:39.299743+00:00"
+      sourceCollectedAt "2026-12-20T11:35:38.964792+00:00"
     )
     (
       fullName "link-foundation/deep-theory"
@@ -27409,7 +27409,7 @@
         )
       )
       sourceSha "b8b35e3a993db56ac66270f1378c9c106b4cb1fc"
-      sourceCollectedAt "2026-12-20T10:00:42.416429+00:00"
+      sourceCollectedAt "2026-12-20T11:35:40.733930+00:00"
     )
     (
       fullName "link-foundation/deeplinks"
@@ -27468,7 +27468,7 @@
         )
       )
       sourceSha "0cf22b6d506631f95b93113a3993b8d66b0311b9"
-      sourceCollectedAt "2026-12-20T10:00:48.494520+00:00"
+      sourceCollectedAt "2026-12-20T11:35:45.129401+00:00"
     )
     (
       fullName "link-foundation/hasura"
@@ -27522,7 +27522,7 @@
         )
       )
       sourceSha "a33ca162f8959833116e44094eae41c82548339e"
-      sourceCollectedAt "2026-12-20T10:01:29.491078+00:00"
+      sourceCollectedAt "2026-12-20T11:36:09.944278+00:00"
     )
     (
       fullName "link-foundation/js-docker-isolation-provider"
@@ -27574,7 +27574,7 @@
         )
       )
       sourceSha "68dbe7ca5ba1948ab73f3545ce15325977d09ed9"
-      sourceCollectedAt "2026-12-20T10:01:31.464030+00:00"
+      sourceCollectedAt "2026-12-20T11:36:11.573439+00:00"
     )
     (
       fullName "link-foundation/perception-app"
@@ -27691,7 +27691,7 @@
         )
       )
       sourceSha "4e07970009d1f89751c9eb80e79dc13958ae8c1f"
-      sourceCollectedAt "2026-12-20T10:02:35.787106+00:00"
+      sourceCollectedAt "2026-12-20T11:36:48.523996+00:00"
     )
     (
       fullName "link-foundation/perception-imports"
@@ -27739,7 +27739,7 @@
         )
       )
       sourceSha "3481acc46dd46e56347d3ab9f4b020b2491baa3c"
-      sourceCollectedAt "2026-12-20T10:02:38.375609+00:00"
+      sourceCollectedAt "2026-12-20T11:36:49.769689+00:00"
     )
     (
       fullName "link-foundation/store"
@@ -27787,7 +27787,7 @@
         )
       )
       sourceSha "7bec41ad89e1d1b5ea990006b635d6fd6095f0ba"
-      sourceCollectedAt "2026-12-20T10:19:15.043216+00:00"
+      sourceCollectedAt "2026-12-20T11:48:52.449284+00:00"
     )
     (
       fullName "konard/check-telegram-user-reaction"
@@ -27836,7 +27836,7 @@
         )
       )
       sourceSha "d4043ae5bbe3e21a0096636d6a48e795567c2d63"
-      sourceCollectedAt "2026-12-20T09:29:25.776476+00:00"
+      sourceCollectedAt "2026-12-20T11:14:59.334029+00:00"
     )
     (
       fullName "konard/sets-paradox"
@@ -27871,7 +27871,7 @@
         )
       )
       sourceSha "0825bbfd21836f72f456d178a408dd2bbf0e4356"
-      sourceCollectedAt "2026-12-20T09:30:46.303342+00:00"
+      sourceCollectedAt "2026-12-20T11:15:48.585720+00:00"
     )
     (
       fullName "konard/macos-ram-volume"
@@ -27907,7 +27907,7 @@
         )
       )
       sourceSha "d2941a4bd894beaf40dbfacaa0e305a89e29700c"
-      sourceCollectedAt "2026-12-20T09:29:44.995704+00:00"
+      sourceCollectedAt "2026-12-20T11:15:11.045291+00:00"
     )
     (
       fullName "konard/sat"
@@ -27959,7 +27959,7 @@
         )
       )
       sourceSha "5e85f7f131956eff827ad06b736735d6b1ab8eb9"
-      sourceCollectedAt "2026-12-20T09:30:44.496693+00:00"
+      sourceCollectedAt "2026-12-20T11:15:47.736504+00:00"
     )
     (
       fullName "konard/jest-template"
@@ -28007,7 +28007,7 @@
         )
       )
       sourceSha "182d00d4ee7f0e560de8f216616aaea5cf1a4125"
-      sourceCollectedAt "2026-12-20T09:29:37.471128+00:00"
+      sourceCollectedAt "2026-12-20T11:15:06.522422+00:00"
     )
     (
       fullName "deep-foundation/perception-imports"
@@ -28054,7 +28054,7 @@
         )
       )
       sourceSha "3481acc46dd46e56347d3ab9f4b020b2491baa3c"
-      sourceCollectedAt "2026-12-20T09:28:06.861267+00:00"
+      sourceCollectedAt "2026-12-20T11:14:14.961149+00:00"
     )
     (
       fullName "konard/recurscan"
@@ -28102,7 +28102,7 @@
         )
       )
       sourceSha "72ca63aada38e4fc1fba8d09dde527b699e50fd4"
-      sourceCollectedAt "2026-12-20T09:30:42.809770+00:00"
+      sourceCollectedAt "2026-12-20T11:15:46.861840+00:00"
     )
     (
       fullName "linksplatform/Equality"
@@ -28160,7 +28160,7 @@
         )
       )
       sourceSha "6425deff40cc805642d34b038e2c0acfeccf18f4"
-      sourceCollectedAt "2026-12-20T10:20:46.150380+00:00"
+      sourceCollectedAt "2026-12-20T11:49:49.953008+00:00"
     )
     (
       fullName "link-foundation/deep-gpt"
@@ -28208,7 +28208,7 @@
         )
       )
       sourceSha "ce918a1a077ff31d2106254ff6fe8a88211fa4e0"
-      sourceCollectedAt "2026-12-20T10:00:40.407511+00:00"
+      sourceCollectedAt "2026-12-20T11:35:39.688966+00:00"
     )
     (
       fullName "link-foundation/bun-js-docker-isolation-provider"
@@ -28261,7 +28261,7 @@
         )
       )
       sourceSha "05ce85020d2305d7f710601278ccf4f25471b0ba"
-      sourceCollectedAt "2026-12-20T09:34:44.430853+00:00"
+      sourceCollectedAt "2026-12-20T11:18:18.252111+00:00"
     )
     (
       fullName "link-foundation/call-history"
@@ -28307,7 +28307,7 @@
         )
       )
       sourceSha "9e6f1f1f96f29b55d61763654edefd5cf87ca8ba"
-      sourceCollectedAt "2026-12-20T09:34:45.059364+00:00"
+      sourceCollectedAt "2026-12-20T11:18:18.930388+00:00"
     )
     (
       fullName "link-foundation/capacitor-action-sheet"
@@ -28344,7 +28344,7 @@
         )
       )
       sourceSha "ffd252db00b83bbd0e0e252a18361157103833a7"
-      sourceCollectedAt "2026-12-20T09:34:45.596881+00:00"
+      sourceCollectedAt "2026-12-20T11:18:19.387939+00:00"
     )
     (
       fullName "link-foundation/capacitor-clipboard"
@@ -28377,7 +28377,7 @@
         )
       )
       sourceSha "c5ae06d85902adf4511b5c9fd6eb753fe305f36a"
-      sourceCollectedAt "2026-12-20T09:34:47.004125+00:00"
+      sourceCollectedAt "2026-12-20T11:18:20.732957+00:00"
     )
     (
       fullName "link-foundation/capacitor-contacts"
@@ -28422,7 +28422,7 @@
         )
       )
       sourceSha "08622bc0ec3a0e1639ca212f0ecbb2c0d13eeb93"
-      sourceCollectedAt "2026-12-20T09:34:47.599787+00:00"
+      sourceCollectedAt "2026-12-20T11:18:21.075539+00:00"
     )
     (
       fullName "link-foundation/capacitor-dialog"
@@ -28459,7 +28459,7 @@
         )
       )
       sourceSha "831047f3b09f4f792fe9bdcc704f96f150a78099"
-      sourceCollectedAt "2026-12-20T10:00:24.867651+00:00"
+      sourceCollectedAt "2026-12-20T11:35:30.221841+00:00"
     )
     (
       fullName "link-foundation/capacitor-haptics"
@@ -28496,7 +28496,7 @@
         )
       )
       sourceSha "9b347afc7e6cbd156a08c4b64e757c6c28d392cb"
-      sourceCollectedAt "2026-12-20T10:00:24.858282+00:00"
+      sourceCollectedAt "2026-12-20T11:35:30.216751+00:00"
     )
     (
       fullName "link-foundation/chatgpt-azure"
@@ -28532,7 +28532,7 @@
         )
       )
       sourceSha "8e14918abce43f05f5bf46cd5b6faec875b4bec2"
-      sourceCollectedAt "2026-12-20T10:00:26.131791+00:00"
+      sourceCollectedAt "2026-12-20T11:35:30.877016+00:00"
     )
     (
       fullName "link-foundation/chatgpt-azure-discord-listener"
@@ -28586,7 +28586,7 @@
         )
       )
       sourceSha "f565a67be41028e4c85d551c2b46a4861cc06abd"
-      sourceCollectedAt "2026-12-20T10:00:26.123867+00:00"
+      sourceCollectedAt "2026-12-20T11:35:30.850113+00:00"
     )
     (
       fullName "link-foundation/chatgpt-telegram-bot"
@@ -28640,7 +28640,7 @@
         )
       )
       sourceSha "ff1db5418d77f650f77c2dbc8441a20bcca9385a"
-      sourceCollectedAt "2026-12-20T10:00:26.357678+00:00"
+      sourceCollectedAt "2026-12-20T11:35:31.032743+00:00"
     )
     (
       fullName "link-foundation/cyb-ts"
@@ -28742,7 +28742,7 @@
         )
       )
       sourceSha "e380cb0a56911c3b2d1d0acf675eaae7d9bac795"
-      sourceCollectedAt "2026-12-20T10:00:39.511856+00:00"
+      sourceCollectedAt "2026-12-20T11:35:39.490084+00:00"
     )
     (
       fullName "link-foundation/deep-chain"
@@ -28839,7 +28839,7 @@
         )
       )
       sourceSha "ba133c15bc210d467fa494c9e09255198415155d"
-      sourceCollectedAt "2026-12-20T10:00:41.364566+00:00"
+      sourceCollectedAt "2026-12-20T11:35:40.058115+00:00"
     )
     (
       fullName "link-foundation/deep-vision"
@@ -28892,7 +28892,7 @@
         )
       )
       sourceSha "3951288e37b56a07d3b851c0c122b9b4bf730d3e"
-      sourceCollectedAt "2026-12-20T10:00:42.170833+00:00"
+      sourceCollectedAt "2026-12-20T11:35:40.525486+00:00"
     )
     (
       fullName "link-foundation/deepmemo-app"
@@ -29000,7 +29000,7 @@
         )
       )
       sourceSha "f3c3f3aa05bcf0afc9145f0636603eea74a914ec"
-      sourceCollectedAt "2026-12-20T10:00:51.251775+00:00"
+      sourceCollectedAt "2026-12-20T11:35:47.039142+00:00"
     )
     (
       fullName "link-foundation/deepmemo-imports"
@@ -29049,7 +29049,7 @@
         )
       )
       sourceSha "c91d6d8a57f57eb34e280ca9396b793f2cecacbb"
-      sourceCollectedAt "2026-12-20T10:00:49.176422+00:00"
+      sourceCollectedAt "2026-12-20T11:35:45.483673+00:00"
     )
     (
       fullName "link-foundation/deepmemo-links"
@@ -29080,7 +29080,7 @@
         )
       )
       sourceSha "d6c8332dc7e5d2c73fdff8703a346ff65ca483b1"
-      sourceCollectedAt "2026-12-20T10:00:49.753401+00:00"
+      sourceCollectedAt "2026-12-20T11:35:45.807060+00:00"
     )
     (
       fullName "link-foundation/discord-code-executor"
@@ -29122,7 +29122,7 @@
         )
       )
       sourceSha "4581610e756cd156701d607aa7a1847733608d0f"
-      sourceCollectedAt "2026-12-20T10:00:51.844572+00:00"
+      sourceCollectedAt "2026-12-20T11:35:47.350544+00:00"
     )
     (
       fullName "link-foundation/loggify-js"
@@ -29169,7 +29169,7 @@
         )
       )
       sourceSha "a6c0565b7e760acf38fa65b0d3ecc6526d948205"
-      sourceCollectedAt "2026-12-20T10:01:54.099228+00:00"
+      sourceCollectedAt "2026-12-20T11:36:24.119514+00:00"
     )
     (
       fullName "link-foundation/news-analytics-demo"
@@ -29202,7 +29202,7 @@
         )
       )
       sourceSha "c270eecdbeaa02fc78c11087b494cd0ddd75946b"
-      sourceCollectedAt "2026-12-20T10:02:19.129242+00:00"
+      sourceCollectedAt "2026-12-20T11:36:39.766528+00:00"
     )
     (
       fullName "link-foundation/object-to-links-async-converter"
@@ -29242,7 +29242,7 @@
         )
       )
       sourceSha "5486096aa9fd30cfa0026efb9225233ab516a7d4"
-      sourceCollectedAt "2026-12-20T10:02:22.125971+00:00"
+      sourceCollectedAt "2026-12-20T11:36:41.352820+00:00"
     )
     (
       fullName "link-foundation/object-to-links-converter"
@@ -29301,7 +29301,7 @@
         )
       )
       sourceSha "5f45804e099af6faf92315e2fc4d61b4d12ba4ec"
-      sourceCollectedAt "2026-12-20T10:02:22.768833+00:00"
+      sourceCollectedAt "2026-12-20T11:36:41.702411+00:00"
     )
     (
       fullName "link-foundation/payments-tinkoff-c2c"
@@ -29339,7 +29339,7 @@
         )
       )
       sourceSha "fc7fc546ea3735898c58198d8176d2d8887cb63d"
-      sourceCollectedAt "2026-12-20T10:02:27.551548+00:00"
+      sourceCollectedAt "2026-12-20T11:36:43.602391+00:00"
     )
     (
       fullName "link-foundation/questions-and-answers"
@@ -29369,7 +29369,7 @@
         )
       )
       sourceSha "7a993da74249f8f7bc29eda18bbe66746453e3b7"
-      sourceCollectedAt "2026-12-20T10:19:04.505931+00:00"
+      sourceCollectedAt "2026-12-20T11:48:46.354941+00:00"
     )
     (
       fullName "link-foundation/russian-laws"
@@ -29429,7 +29429,7 @@
         )
       )
       sourceSha "5d252d39ee7e294263bc99a648ad082fbfd37a36"
-      sourceCollectedAt "2026-12-20T10:19:09.702089+00:00"
+      sourceCollectedAt "2026-12-20T11:48:49.122918+00:00"
     )
     (
       fullName "link-foundation/russian-laws-bot"
@@ -29494,7 +29494,7 @@
         )
       )
       sourceSha "10d05f71b86aa0a2eee1ed3308a54fcb0a92708f"
-      sourceCollectedAt "2026-12-20T10:19:08.284380+00:00"
+      sourceCollectedAt "2026-12-20T11:48:48.182684+00:00"
     )
     (
       fullName "link-foundation/scripts"
@@ -29536,7 +29536,7 @@
         )
       )
       sourceSha "d040ae10930a844361b0b9e713601486bfb98000"
-      sourceCollectedAt "2026-12-20T10:19:11.663464+00:00"
+      sourceCollectedAt "2026-12-20T11:48:50.655607+00:00"
     )
     (
       fullName "link-foundation/telegram-bot-listener"
@@ -29594,7 +29594,7 @@
         )
       )
       sourceSha "ffe34fb836759c3cbc35b5c38344ffa374765c84"
-      sourceCollectedAt "2026-12-20T10:19:17.223936+00:00"
+      sourceCollectedAt "2026-12-20T11:48:53.900215+00:00"
     )
     (
       fullName "link-foundation/wisper-transcribation-telegram-bot"
@@ -29634,7 +29634,7 @@
         )
       )
       sourceSha "1303b3ccf52c6da2d1bc672db146ebaffce98e57"
-      sourceCollectedAt "2026-12-20T10:19:43.695143+00:00"
+      sourceCollectedAt "2026-12-20T11:49:09.064610+00:00"
     )
     (
       fullName "link-foundation/yoptascript-docker-isolation-provider"
@@ -29688,7 +29688,7 @@
         )
       )
       sourceSha "a74dfcb4966c655f8a4e5a352ac15a8ebd9a7b84"
-      sourceCollectedAt "2026-12-20T10:19:46.361217+00:00"
+      sourceCollectedAt "2026-12-20T11:49:10.708379+00:00"
     )
     (
       fullName "link-foundation/android-lodash-fix"
@@ -29735,7 +29735,7 @@
         )
       )
       sourceSha "8e6b6a4776efb38bb1b9ed079afec2d5da44c2c8"
-      sourceCollectedAt "2026-12-20T09:33:23.878024+00:00"
+      sourceCollectedAt "2026-12-20T11:17:29.940679+00:00"
     )
     (
       fullName "link-foundation/boilerplate"
@@ -29841,7 +29841,7 @@
         )
       )
       sourceSha "646a20e313bfe4394a658f2e37dca0a9fd2799a1"
-      sourceCollectedAt "2026-12-20T09:33:45.446739+00:00"
+      sourceCollectedAt "2026-12-20T11:17:42.981085+00:00"
     )
     (
       fullName "link-foundation/browser-extension"
@@ -29889,7 +29889,7 @@
         )
       )
       sourceSha "34d8f9b2637f68fccf56ed8697a28b0ecd6406b8"
-      sourceCollectedAt "2026-12-20T09:34:43.843189+00:00"
+      sourceCollectedAt "2026-12-20T11:18:17.297802+00:00"
     )
     (
       fullName "link-foundation/capacitor-camera"
@@ -29937,7 +29937,7 @@
         )
       )
       sourceSha "e7a186078729e18a8d77d8ef639133f5d75d0c6d"
-      sourceCollectedAt "2026-12-20T09:34:46.334164+00:00"
+      sourceCollectedAt "2026-12-20T11:18:20.235736+00:00"
     )
     (
       fullName "link-foundation/capacitor-device"
@@ -29984,7 +29984,7 @@
         )
       )
       sourceSha "57b737b5e96bc0b2fbd6c856dd9d346024662f8c"
-      sourceCollectedAt "2026-12-20T09:34:49.105543+00:00"
+      sourceCollectedAt "2026-12-20T11:18:21.954857+00:00"
     )
     (
       fullName "link-foundation/capacitor-geolocation"
@@ -30029,7 +30029,7 @@
         )
       )
       sourceSha "2405a3afc59893f14bc0c028dbecfd4feec80e27"
-      sourceCollectedAt "2026-12-20T10:00:25.076637+00:00"
+      sourceCollectedAt "2026-12-20T11:35:30.325487+00:00"
     )
     (
       fullName "link-foundation/capacitor-motion"
@@ -30076,7 +30076,7 @@
         )
       )
       sourceSha "4fdffa3aa02f9cd5c3e87e5073413e3e0c38e8fb"
-      sourceCollectedAt "2026-12-20T10:00:25.229604+00:00"
+      sourceCollectedAt "2026-12-20T11:35:30.408738+00:00"
     )
     (
       fullName "link-foundation/capacitor-network"
@@ -30124,7 +30124,7 @@
         )
       )
       sourceSha "ea99dcf632308a1e1576d760b6fa2170f828f512"
-      sourceCollectedAt "2026-12-20T10:00:25.451461+00:00"
+      sourceCollectedAt "2026-12-20T11:35:30.544642+00:00"
     )
     (
       fullName "link-foundation/capacitor-screen-reader"
@@ -30177,7 +30177,7 @@
         )
       )
       sourceSha "18454cd14c11ca55223ac514f074e1e452a5f76d"
-      sourceCollectedAt "2026-12-20T10:00:25.473138+00:00"
+      sourceCollectedAt "2026-12-20T11:35:30.542433+00:00"
     )
     (
       fullName "link-foundation/capacitor-voice-recorder"
@@ -30226,7 +30226,7 @@
         )
       )
       sourceSha "5a720219c70fae7bda2b52ebe123a29c322d23df"
-      sourceCollectedAt "2026-12-20T10:00:25.854892+00:00"
+      sourceCollectedAt "2026-12-20T11:35:30.771935+00:00"
     )
     (
       fullName "link-foundation/chatgpt"
@@ -30267,7 +30267,7 @@
         )
       )
       sourceSha "5e808efc6b30a3c23949c527066d50886ed3b535"
-      sourceCollectedAt "2026-12-20T10:00:25.796435+00:00"
+      sourceCollectedAt "2026-12-20T11:35:30.664707+00:00"
     )
     (
       fullName "link-foundation/chatgpt-discord-listener"
@@ -30321,7 +30321,7 @@
         )
       )
       sourceSha "a046d2f322b209bdf41877c919ef84e74fd8f822"
-      sourceCollectedAt "2026-12-20T10:00:26.375696+00:00"
+      sourceCollectedAt "2026-12-20T11:35:30.971161+00:00"
     )
     (
       fullName "link-foundation/cpp-docker-isolation-provider"
@@ -30393,7 +30393,7 @@
         )
       )
       sourceSha "c1cb4c4d46a3981a0f99e85ed51974b82667ceff"
-      sourceCollectedAt "2026-12-20T10:00:34.859840+00:00"
+      sourceCollectedAt "2026-12-20T11:35:36.517631+00:00"
     )
     (
       fullName "link-foundation/create-typescript-npm-package"
@@ -30437,7 +30437,7 @@
         )
       )
       sourceSha "2d01c325660f4588a188336b610ea434270d4647"
-      sourceCollectedAt "2026-12-20T10:00:35.134302+00:00"
+      sourceCollectedAt "2026-12-20T11:35:36.216957+00:00"
     )
     (
       fullName "link-foundation/deep-export"
@@ -30477,7 +30477,7 @@
         )
       )
       sourceSha "556eed81667698da6ece7890b4de36d431ba88ca"
-      sourceCollectedAt "2026-12-20T10:00:40.051152+00:00"
+      sourceCollectedAt "2026-12-20T11:35:39.375732+00:00"
     )
     (
       fullName "link-foundation/deep-import"
@@ -30517,7 +30517,7 @@
         )
       )
       sourceSha "8f52ba2576ad0197eae69c2f4203fabac516e9b2"
-      sourceCollectedAt "2026-12-20T10:00:40.655676+00:00"
+      sourceCollectedAt "2026-12-20T11:35:39.835160+00:00"
     )
     (
       fullName "link-foundation/deep-memo"
@@ -30563,7 +30563,7 @@
         )
       )
       sourceSha "9aa2dc7475b91065ffb8b2fa0cfa8f3b0f8a07be"
-      sourceCollectedAt "2026-12-20T10:00:40.981608+00:00"
+      sourceCollectedAt "2026-12-20T11:35:39.975409+00:00"
     )
     (
       fullName "link-foundation/deep-memo-app"
@@ -30660,7 +30660,7 @@
         )
       )
       sourceSha "32fc1337dc0f3237f6ba63c8f9d7f426cff52cc1"
-      sourceCollectedAt "2026-12-20T10:00:42.666959+00:00"
+      sourceCollectedAt "2026-12-20T11:35:41.159333+00:00"
     )
     (
       fullName "link-foundation/deepcase"
@@ -30707,7 +30707,7 @@
         )
       )
       sourceSha "18cd43dce9a40e5cc0ff725f506a77743e621653"
-      sourceCollectedAt "2026-12-20T10:00:44.411356+00:00"
+      sourceCollectedAt "2026-12-20T11:35:42.047060+00:00"
     )
     (
       fullName "link-foundation/deepcase-app"
@@ -30781,7 +30781,7 @@
         )
       )
       sourceSha "ccd8d95c45a3b59e1323451a044d15d5222ad6f1"
-      sourceCollectedAt "2026-12-20T10:00:46.545419+00:00"
+      sourceCollectedAt "2026-12-20T11:35:43.745794+00:00"
     )
     (
       fullName "link-foundation/deepcase-heroku"
@@ -30830,7 +30830,7 @@
         )
       )
       sourceSha "3f897fb89ebed7320e58b61e2e78266d9b909c3f"
-      sourceCollectedAt "2026-12-20T10:00:45.550574+00:00"
+      sourceCollectedAt "2026-12-20T11:35:43.160483+00:00"
     )
     (
       fullName "link-foundation/deepcase.github.io"
@@ -30894,7 +30894,7 @@
         )
       )
       sourceSha "2a454fe555f54ccb26f56e600ea6609757bde692"
-      sourceCollectedAt "2026-12-20T10:01:17.148580+00:00"
+      sourceCollectedAt "2026-12-20T11:36:02.350618+00:00"
     )
     (
       fullName "link-foundation/deepclient"
@@ -30937,7 +30937,7 @@
         )
       )
       sourceSha "2bf3055c82c5ea3b35456405da82713d5cc7223b"
-      sourceCollectedAt "2026-12-20T10:00:46.112993+00:00"
+      sourceCollectedAt "2026-12-20T11:35:43.461718+00:00"
     )
     (
       fullName "link-foundation/dev"
@@ -31000,7 +31000,7 @@
         )
       )
       sourceSha "66db4015d73d276d50cccfb4eff522948ec3d5df"
-      sourceCollectedAt "2026-12-20T10:00:51.974984+00:00"
+      sourceCollectedAt "2026-12-20T11:35:47.225609+00:00"
     )
     (
       fullName "link-foundation/Discussions"
@@ -31030,7 +31030,7 @@
         )
       )
       sourceSha "1f40d1ea876b9485e8b94a4eeb85f2afa1c38175"
-      sourceCollectedAt "2026-12-20T09:33:23.245758+00:00"
+      sourceCollectedAt "2026-12-20T11:17:29.671752+00:00"
     )
     (
       fullName "link-foundation/documentation"
@@ -31079,7 +31079,7 @@
         )
       )
       sourceSha "5150abf0779a1077a8fd9ddd2b452cdc588fa955"
-      sourceCollectedAt "2026-12-20T10:00:52.979705+00:00"
+      sourceCollectedAt "2026-12-20T11:35:47.978214+00:00"
     )
     (
       fullName "link-foundation/firebase-push-notification"
@@ -31127,7 +31127,7 @@
         )
       )
       sourceSha "9e8a0954cd2954f66e52370ed61ca1d6cc5d92ac"
-      sourceCollectedAt "2026-12-20T10:01:00.283688+00:00"
+      sourceCollectedAt "2026-12-20T11:35:52.148660+00:00"
     )
     (
       fullName "link-foundation/golang-docker-isolation-provider"
@@ -31185,7 +31185,7 @@
         )
       )
       sourceSha "c061ad8a7f589ce225742c48896d2f7c767ff690"
-      sourceCollectedAt "2026-12-20T10:01:28.662685+00:00"
+      sourceCollectedAt "2026-12-20T11:36:09.500746+00:00"
     )
     (
       fullName "link-foundation/jsonschema-form"
@@ -31216,7 +31216,7 @@
         )
       )
       sourceSha "96e331e76741609453be14931b31fe13b8ae1e24"
-      sourceCollectedAt "2026-12-20T10:01:31.611212+00:00"
+      sourceCollectedAt "2026-12-20T11:36:11.202679+00:00"
     )
     (
       fullName "link-foundation/kotlin-docker-isolation-provider"
@@ -31274,7 +31274,7 @@
         )
       )
       sourceSha "64fe0857e8bf55e90708957d0a187b3b1d3e9925"
-      sourceCollectedAt "2026-12-20T10:01:32.385405+00:00"
+      sourceCollectedAt "2026-12-20T11:36:11.675333+00:00"
     )
     (
       fullName "link-foundation/logger"
@@ -31317,7 +31317,7 @@
         )
       )
       sourceSha "c42e672294c3888af4926f9b2aacb8c459fda447"
-      sourceCollectedAt "2026-12-20T10:01:53.151987+00:00"
+      sourceCollectedAt "2026-12-20T11:36:23.508031+00:00"
     )
     (
       fullName "link-foundation/logger-test"
@@ -31360,7 +31360,7 @@
         )
       )
       sourceSha "1b973ab8fb67bd6548dc8f03d03b3e5fd99cb471"
-      sourceCollectedAt "2026-12-20T10:01:53.726462+00:00"
+      sourceCollectedAt "2026-12-20T11:36:23.829843+00:00"
     )
     (
       fullName "link-foundation/materialized-path"
@@ -31402,7 +31402,7 @@
         )
       )
       sourceSha "a56fd8f3300b46f3c7881c3e0f0cb056aa84cb41"
-      sourceCollectedAt "2026-12-20T10:01:54.522865+00:00"
+      sourceCollectedAt "2026-12-20T11:36:24.229679+00:00"
     )
     (
       fullName "link-foundation/monaco-editor-auto-typings"
@@ -31468,7 +31468,7 @@
         )
       )
       sourceSha "6527e2c2bddc015a6e339fb259849d71c008fe7f"
-      sourceCollectedAt "2026-12-20T10:02:12.468503+00:00"
+      sourceCollectedAt "2026-12-20T11:36:35.563577+00:00"
     )
     (
       fullName "link-foundation/nextjs-chatgpt-assistant-template"
@@ -31524,7 +31524,7 @@
         )
       )
       sourceSha "9420197e87de0d0a887f685a6c80df5991f3d774"
-      sourceCollectedAt "2026-12-20T10:02:19.777179+00:00"
+      sourceCollectedAt "2026-12-20T11:36:40.101579+00:00"
     )
     (
       fullName "link-foundation/npm-automation"
@@ -31577,7 +31577,7 @@
         )
       )
       sourceSha "09e803de3ed10f3e886fec000332b0bd778d2bee"
-      sourceCollectedAt "2026-12-20T10:02:20.590163+00:00"
+      sourceCollectedAt "2026-12-20T11:36:40.505556+00:00"
     )
     (
       fullName "link-foundation/npm-packager"
@@ -31630,7 +31630,7 @@
         )
       )
       sourceSha "511b9fe4b90fba05a8a5b9c73a3e494f2f33a9ef"
-      sourceCollectedAt "2026-12-20T10:02:21.536406+00:00"
+      sourceCollectedAt "2026-12-20T11:36:41.069862+00:00"
     )
     (
       fullName "link-foundation/payments-tinkoff-c2b"
@@ -31678,7 +31678,7 @@
         )
       )
       sourceSha "c99a45fbfc10c837ce2c6f0a76a2ef7fe5ec6232"
-      sourceCollectedAt "2026-12-20T10:02:25.514001+00:00"
+      sourceCollectedAt "2026-12-20T11:36:42.397905+00:00"
     )
     (
       fullName "link-foundation/payments-tinkoff-c2b-test"
@@ -31723,7 +31723,7 @@
         )
       )
       sourceSha "fe5f34dbad46af161101e8bda28278187c6f12cb"
-      sourceCollectedAt "2026-12-20T10:02:26.062051+00:00"
+      sourceCollectedAt "2026-12-20T11:36:42.739555+00:00"
     )
     (
       fullName "link-foundation/payments-tinkoff-c2b-test-integration"
@@ -31766,7 +31766,7 @@
         )
       )
       sourceSha "460b39e6d8b8dfc7e3a5f6e0a094f3b62e290bd9"
-      sourceCollectedAt "2026-12-20T10:02:26.796492+00:00"
+      sourceCollectedAt "2026-12-20T11:36:43.078960+00:00"
     )
     (
       fullName "link-foundation/php-docker-isolation-provider"
@@ -31930,7 +31930,7 @@
         )
       )
       sourceSha "62ffb889e4537162ecc98d3f6499ea946c11ae24"
-      sourceCollectedAt "2026-12-20T10:19:10.774397+00:00"
+      sourceCollectedAt "2026-12-20T11:48:50.214298+00:00"
     )
     (
       fullName "link-foundation/puppeteer-docker-isolation-provider"
@@ -31988,7 +31988,7 @@
         )
       )
       sourceSha "2a906ae9301a286a0a5a9ea54315354380bbe775"
-      sourceCollectedAt "2026-12-20T10:19:02.735980+00:00"
+      sourceCollectedAt "2026-12-20T11:48:45.373841+00:00"
     )
     (
       fullName "link-foundation/python-docker-isolation-provider"
@@ -32041,7 +32041,7 @@
         )
       )
       sourceSha "44fb7c94ec730fdfc5bb4340db0052acdd495892"
-      sourceCollectedAt "2026-12-20T10:19:03.368868+00:00"
+      sourceCollectedAt "2026-12-20T11:48:45.711850+00:00"
     )
     (
       fullName "link-foundation/react-hasura"
@@ -32090,7 +32090,7 @@
         )
       )
       sourceSha "c331dc0d0a818abe8dac8ae3c57e879a38f34387"
-      sourceCollectedAt "2026-12-20T10:19:05.085005+00:00"
+      sourceCollectedAt "2026-12-20T11:48:46.684241+00:00"
     )
     (
       fullName "link-foundation/react-use-are-packages-installed"
@@ -32133,7 +32133,7 @@
         )
       )
       sourceSha "7ac6f8a6fd351b0009d35b706bcad7271352027c"
-      sourceCollectedAt "2026-12-20T10:19:05.560316+00:00"
+      sourceCollectedAt "2026-12-20T11:48:46.989126+00:00"
     )
     (
       fullName "link-foundation/react-with-packages-installed"
@@ -32176,7 +32176,7 @@
         )
       )
       sourceSha "f45ee08bfe1b5901e0bc9e94dc10f5d00225da71"
-      sourceCollectedAt "2026-12-20T10:19:05.830632+00:00"
+      sourceCollectedAt "2026-12-20T11:48:47.117999+00:00"
     )
     (
       fullName "link-foundation/rust-docker-isolation-provider"
@@ -32224,7 +32224,7 @@
         )
       )
       sourceSha "9bab8a9d9affaffb0c864e776b2549806e15df40"
-      sourceCollectedAt "2026-12-20T10:19:10.308601+00:00"
+      sourceCollectedAt "2026-12-20T11:48:49.439942+00:00"
     )
     (
       fullName "link-foundation/sdk"
@@ -32320,7 +32320,7 @@
         )
       )
       sourceSha "579a053e17bc84b3f84d8cb3273159701e5f0099"
-      sourceCollectedAt "2026-12-20T10:19:13.765149+00:00"
+      sourceCollectedAt "2026-12-20T11:48:51.944978+00:00"
     )
     (
       fullName "link-foundation/tai"
@@ -32372,7 +32372,7 @@
         )
       )
       sourceSha "bfdc245fa14dac6bbc5c0752c44b190ef8d51128"
-      sourceCollectedAt "2026-12-20T10:19:17.336110+00:00"
+      sourceCollectedAt "2026-12-20T11:48:53.659038+00:00"
     )
     (
       fullName "link-foundation/typescript-npm-package-template"
@@ -32420,7 +32420,7 @@
         )
       )
       sourceSha "99768fb81a5be136da47f3109b38778d420d2e2a"
-      sourceCollectedAt "2026-12-20T10:19:20.637718+00:00"
+      sourceCollectedAt "2026-12-20T11:48:55.590301+00:00"
     )
     (
       fullName "link-foundation/vscode-deep-extension"
@@ -32455,7 +32455,7 @@
         )
       )
       sourceSha "3e19cc3020c324bbbd500313ae990a99f9e89345"
-      sourceCollectedAt "2026-12-20T10:19:38.064751+00:00"
+      sourceCollectedAt "2026-12-20T11:49:05.810681+00:00"
     )
     (
       fullName "link-foundation/workflows"
@@ -32485,7 +32485,7 @@
         )
       )
       sourceSha "d12184a1d834a379abd2d907e50e7c555887a66c"
-      sourceCollectedAt "2026-12-20T10:19:44.227262+00:00"
+      sourceCollectedAt "2026-12-20T11:49:09.363817+00:00"
     )
     (
       fullName "link-foundation/yachts"
@@ -32585,7 +32585,7 @@
         )
       )
       sourceSha "9ddce9d602828a8a2d5603d4ac7c0a8b47600738"
-      sourceCollectedAt "2026-12-20T10:19:45.736035+00:00"
+      sourceCollectedAt "2026-12-20T11:49:10.373604+00:00"
     )
     (
       fullName "konard/mui-nextjs-chonky"
@@ -32625,7 +32625,7 @@
         )
       )
       sourceSha "e455cf228338151866946b1850e03341105ca9e5"
-      sourceCollectedAt "2026-12-20T09:30:34.800488+00:00"
+      sourceCollectedAt "2026-12-20T11:15:42.421645+00:00"
     )
     (
       fullName "deep-foundation/deepmemo-app"
@@ -32732,7 +32732,7 @@
         )
       )
       sourceSha "f3c3f3aa05bcf0afc9145f0636603eea74a914ec"
-      sourceCollectedAt "2026-12-20T09:27:58.978201+00:00"
+      sourceCollectedAt "2026-12-20T11:14:11.097450+00:00"
     )
     (
       fullName "konard/ipa"
@@ -32769,7 +32769,7 @@
         )
       )
       sourceSha "dad2cd7874279432b28683a78d9755d20efc0fcf"
-      sourceCollectedAt "2026-12-20T09:29:37.434984+00:00"
+      sourceCollectedAt "2026-12-20T11:15:06.410127+00:00"
     )
     (
       fullName "konard/deep-foundation-js-docker-isolation-provider"
@@ -32822,7 +32822,7 @@
         )
       )
       sourceSha "a9fe4ee2b0deb8ee6fa610f684f801f44e0371cb"
-      sourceCollectedAt "2026-12-20T09:29:28.196782+00:00"
+      sourceCollectedAt "2026-12-20T11:15:01.593533+00:00"
     )
     (
       fullName "deep-foundation/deepmemo-imports"
@@ -32870,7 +32870,7 @@
         )
       )
       sourceSha "c91d6d8a57f57eb34e280ca9396b793f2cecacbb"
-      sourceCollectedAt "2026-12-20T09:27:57.411491+00:00"
+      sourceCollectedAt "2026-12-20T11:14:08.256473+00:00"
     )
     (
       fullName "konard/telegram-community-posts"
@@ -32911,7 +32911,7 @@
         )
       )
       sourceSha "29e3fe630d3703aedded040ef4bdd554dc0f0be9"
-      sourceCollectedAt "2026-12-20T09:31:00.175415+00:00"
+      sourceCollectedAt "2026-12-20T11:15:57.642294+00:00"
     )
     (
       fullName "deep-foundation/chatgpt-azure-discord-listener"
@@ -32964,7 +32964,7 @@
         )
       )
       sourceSha "f565a67be41028e4c85d551c2b46a4861cc06abd"
-      sourceCollectedAt "2026-12-20T09:27:42.667552+00:00"
+      sourceCollectedAt "2026-12-20T11:13:56.321102+00:00"
     )
     (
       fullName "styleschool/telegram-receiver-bot"
@@ -33006,7 +33006,7 @@
         )
       )
       sourceSha "e4f382d45c2aebc788564021df711c842c3921f2"
-      sourceCollectedAt "2026-12-20T10:21:25.570047+00:00"
+      sourceCollectedAt "2026-12-20T11:50:14.129891+00:00"
     )
     (
       fullName "konard/primes"
@@ -33046,7 +33046,7 @@
         )
       )
       sourceSha "3270fc357abb31b6c5e7c80f4ea6e7cc9e53579b"
-      sourceCollectedAt "2026-12-20T09:30:41.570706+00:00"
+      sourceCollectedAt "2026-12-20T11:15:46.138559+00:00"
     )
     (
       fullName "konard/disk-analyzer"
@@ -33082,7 +33082,7 @@
         )
       )
       sourceSha "4149b0e765364d27184e1b0274b14ed890cf9daf"
-      sourceCollectedAt "2026-12-20T09:29:28.038464+00:00"
+      sourceCollectedAt "2026-12-20T11:15:01.190294+00:00"
     )
     (
       fullName "deep-foundation/capacitor-haptics"
@@ -33118,7 +33118,7 @@
         )
       )
       sourceSha "9b347afc7e6cbd156a08c4b64e757c6c28d392cb"
-      sourceCollectedAt "2026-12-20T09:27:40.279713+00:00"
+      sourceCollectedAt "2026-12-20T11:13:55.163843+00:00"
     )
     (
       fullName "deep-foundation/deepmemo-links"
@@ -33148,7 +33148,7 @@
         )
       )
       sourceSha "d6c8332dc7e5d2c73fdff8703a346ff65ca483b1"
-      sourceCollectedAt "2026-12-20T09:27:58.280174+00:00"
+      sourceCollectedAt "2026-12-20T11:14:08.580446+00:00"
     )
     (
       fullName "deep-foundation/questions-and-answers"
@@ -33177,7 +33177,7 @@
         )
       )
       sourceSha "7a993da74249f8f7bc29eda18bbe66746453e3b7"
-      sourceCollectedAt "2026-12-20T09:28:08.783668+00:00"
+      sourceCollectedAt "2026-12-20T11:14:16.622686+00:00"
     )
     (
       fullName "deep-foundation/chatgpt-azure"
@@ -33212,7 +33212,7 @@
         )
       )
       sourceSha "e076835ebf296209d26f5846003bcf825512a504"
-      sourceCollectedAt "2026-12-20T09:27:41.906823+00:00"
+      sourceCollectedAt "2026-12-20T11:13:55.943472+00:00"
     )
     (
       fullName "deep-foundation/wisper-transcribation-telegram-bot"
@@ -33251,7 +33251,7 @@
         )
       )
       sourceSha "1303b3ccf52c6da2d1bc672db146ebaffce98e57"
-      sourceCollectedAt "2026-12-20T09:28:35.996367+00:00"
+      sourceCollectedAt "2026-12-20T11:14:31.916969+00:00"
     )
     (
       fullName "konard/golden-ratio"
@@ -33291,7 +33291,7 @@
         )
       )
       sourceSha "b0c2ff7ebd99fbd4ba21e8832f195ede44eec715"
-      sourceCollectedAt "2026-12-20T09:29:31.352063+00:00"
+      sourceCollectedAt "2026-12-20T11:15:03.116215+00:00"
     )
     (
       fullName "konard/bitcoin-puzzle"
@@ -33337,7 +33337,7 @@
         )
       )
       sourceSha "0509d4ba5f2c7c37f76314cf52abdb44166e0194"
-      sourceCollectedAt "2026-12-20T09:29:24.260714+00:00"
+      sourceCollectedAt "2026-12-20T11:14:58.564467+00:00"
     )
     (
       fullName "deep-foundation/chatgpt-telegram-bot"
@@ -33390,7 +33390,7 @@
         )
       )
       sourceSha "ff1db5418d77f650f77c2dbc8441a20bcca9385a"
-      sourceCollectedAt "2026-12-20T09:27:42.794368+00:00"
+      sourceCollectedAt "2026-12-20T11:13:56.501621+00:00"
     )
     (
       fullName "deep-foundation/payments-tinkoff-c2c"
@@ -33427,7 +33427,7 @@
         )
       )
       sourceSha "fc7fc546ea3735898c58198d8176d2d8887cb63d"
-      sourceCollectedAt "2026-12-20T09:28:05.712578+00:00"
+      sourceCollectedAt "2026-12-20T11:14:14.143589+00:00"
     )
     (
       fullName "deep-foundation/telegram-bot-listener"
@@ -33484,7 +33484,7 @@
         )
       )
       sourceSha "ffe34fb836759c3cbc35b5c38344ffa374765c84"
-      sourceCollectedAt "2026-12-20T09:28:35.472118+00:00"
+      sourceCollectedAt "2026-12-20T11:14:31.610978+00:00"
     )
     (
       fullName "deep-foundation/call-history"
@@ -33529,7 +33529,7 @@
         )
       )
       sourceSha "9e6f1f1f96f29b55d61763654edefd5cf87ca8ba"
-      sourceCollectedAt "2026-12-20T09:27:38.325906+00:00"
+      sourceCollectedAt "2026-12-20T11:13:54.244535+00:00"
     )
     (
       fullName "konard/distinct-colors"
@@ -33576,7 +33576,7 @@
         )
       )
       sourceSha "aa4fc95f81586ea7c14e4653cbea1aa34137cf20"
-      sourceCollectedAt "2026-12-20T09:29:28.582007+00:00"
+      sourceCollectedAt "2026-12-20T11:15:01.521204+00:00"
     )
     (
       fullName "konard/vector-search"
@@ -33618,7 +33618,7 @@
         )
       )
       sourceSha "99092900c418add7234b806c82105a71f4bb6c58"
-      sourceCollectedAt "2026-12-20T09:31:10.452631+00:00"
+      sourceCollectedAt "2026-12-20T11:16:03.174470+00:00"
     )
     (
       fullName "konard/laws-application"
@@ -33647,7 +33647,7 @@
         )
       )
       sourceSha "c4937a957f9915373bc5de6a7efc2b65d345b8bd"
-      sourceCollectedAt "2026-12-20T09:29:39.643099+00:00"
+      sourceCollectedAt "2026-12-20T11:15:07.825858+00:00"
     )
     (
       fullName "konard/verdicts"
@@ -33692,7 +33692,7 @@
         )
       )
       sourceSha "adf10a4b29a3a8b5d7a9064ea48cf7d112fc44c7"
-      sourceCollectedAt "2026-12-20T09:31:10.815412+00:00"
+      sourceCollectedAt "2026-12-20T11:16:03.368751+00:00"
     )
     (
       fullName "deep-foundation/news-analytics-demo"
@@ -33724,7 +33724,7 @@
         )
       )
       sourceSha "c270eecdbeaa02fc78c11087b494cd0ddd75946b"
-      sourceCollectedAt "2026-12-20T09:28:03.093171+00:00"
+      sourceCollectedAt "2026-12-20T11:14:12.645422+00:00"
     )
     (
       fullName "konard/sandbox"
@@ -33759,7 +33759,7 @@
         )
       )
       sourceSha "07f3af3c863a5802cfd2ce4b0a371ca2ad63299e"
-      sourceCollectedAt "2026-12-20T09:30:44.466432+00:00"
+      sourceCollectedAt "2026-12-20T11:15:47.650514+00:00"
     )
     (
       fullName "konard/words-experiments-recovery"
@@ -33795,7 +33795,7 @@
         )
       )
       sourceSha "3e481e441ff89ffaf31563641864c2f774236579"
-      sourceCollectedAt "2026-12-20T09:31:25.899497+00:00"
+      sourceCollectedAt "2026-12-20T11:16:12.656777+00:00"
     )
     (
       fullName "deep-foundation/loggify-js"
@@ -33841,7 +33841,7 @@
         )
       )
       sourceSha "a6c0565b7e760acf38fa65b0d3ecc6526d948205"
-      sourceCollectedAt "2026-12-20T09:28:02.884664+00:00"
+      sourceCollectedAt "2026-12-20T11:14:12.540558+00:00"
     )
     (
       fullName "deep-foundation/capacitor-dialog"
@@ -33877,7 +33877,7 @@
         )
       )
       sourceSha "831047f3b09f4f792fe9bdcc704f96f150a78099"
-      sourceCollectedAt "2026-12-20T09:27:39.697224+00:00"
+      sourceCollectedAt "2026-12-20T11:13:54.891813+00:00"
     )
     (
       fullName "deep-foundation/capacitor-clipboard"
@@ -33909,7 +33909,7 @@
         )
       )
       sourceSha "c5ae06d85902adf4511b5c9fd6eb753fe305f36a"
-      sourceCollectedAt "2026-12-20T09:27:38.998323+00:00"
+      sourceCollectedAt "2026-12-20T11:13:54.561419+00:00"
     )
     (
       fullName "konard/codespaces-test"
@@ -33951,7 +33951,7 @@
         )
       )
       sourceSha "25d87b046863ba75f725de7454bd4273ced3c856"
-      sourceCollectedAt "2026-12-20T09:29:25.871029+00:00"
+      sourceCollectedAt "2026-12-20T11:14:59.411064+00:00"
     )
     (
       fullName "konard/JSTojQueryExperiment"
@@ -33981,7 +33981,7 @@
         )
       )
       sourceSha "452a47d3a9775f50dbf7f1896e2e376c755a8588"
-      sourceCollectedAt "2026-12-20T09:28:40.838502+00:00"
+      sourceCollectedAt "2026-12-20T11:14:34.564564+00:00"
     )
     (
       fullName "konard/PegasusSignificantWhitespaceExample"
@@ -34033,7 +34033,7 @@
         )
       )
       sourceSha "572e80a13b13f51f8e0dc2544d97702baec3d728"
-      sourceCollectedAt "2026-12-20T09:28:51.474045+00:00"
+      sourceCollectedAt "2026-12-20T11:14:39.786450+00:00"
     )
     (
       fullName "linksplatform/IdClient"
@@ -34099,7 +34099,7 @@
         )
       )
       sourceSha "0bd5cb48523286b9db15cd64353af540c1f268cf"
-      sourceCollectedAt "2026-12-20T10:20:48.822817+00:00"
+      sourceCollectedAt "2026-12-20T11:49:51.543166+00:00"
     )
     (
       fullName "linksplatform/IdDistributorServer"
@@ -34166,7 +34166,7 @@
         )
       )
       sourceSha "c02be4e22ae4bcf023ed9610617c77c4003fbc37"
-      sourceCollectedAt "2026-12-20T10:20:49.402640+00:00"
+      sourceCollectedAt "2026-12-20T11:49:51.847066+00:00"
     )
     (
       fullName "linksplatform/platform-rs"
@@ -34217,7 +34217,7 @@
         )
       )
       sourceSha "a10d43b5e345691aafe1f00b281fccb8d79d0ba4"
-      sourceCollectedAt "2026-12-20T10:21:21.265570+00:00"
+      sourceCollectedAt "2026-12-20T11:50:12.133678+00:00"
     )
     (
       fullName "konard/3-ndfl"
@@ -34252,7 +34252,7 @@
         )
       )
       sourceSha "116301047704978aa908ac3ad259e77caa213798"
-      sourceCollectedAt "2026-12-20T09:28:36.675868+00:00"
+      sourceCollectedAt "2026-12-20T11:14:32.272047+00:00"
     )
     (
       fullName "konard/LongestCommonSubstringExample"
@@ -34298,7 +34298,7 @@
         )
       )
       sourceSha "4ecf068fca6a812797b2ec8adb57f729b83c2d50"
-      sourceCollectedAt "2026-12-20T09:28:44.140786+00:00"
+      sourceCollectedAt "2026-12-20T11:14:35.689536+00:00"
     )
     (
       fullName "konard/WindowsVirtualMachine"
@@ -34339,7 +34339,7 @@
         )
       )
       sourceSha "d856dd59727626ef419b68b73378aa0e1d0506bc"
-      sourceCollectedAt "2026-12-20T09:29:14.269342+00:00"
+      sourceCollectedAt "2026-12-20T11:14:52.927076+00:00"
     )
     (
       fullName "konard/DoubletsInnerStructureExplanation"
@@ -34386,7 +34386,7 @@
         )
       )
       sourceSha "6074c0ce5307201ade28e4d93dae5133c17097a8"
-      sourceCollectedAt "2026-12-20T09:28:38.748378+00:00"
+      sourceCollectedAt "2026-12-20T11:14:33.617521+00:00"
     )
     (
       fullName "konard/xmlstarlet_vs_nuspec"
@@ -34419,7 +34419,7 @@
         )
       )
       sourceSha "bd43bc285e24105ce19029b915d9973d04a558ad"
-      sourceCollectedAt "2026-12-20T09:32:15.097568+00:00"
+      sourceCollectedAt "2026-12-20T11:16:47.259684+00:00"
     )
     (
       fullName "konard/ManyToManyExample"
@@ -34465,7 +34465,7 @@
         )
       )
       sourceSha "7fcf47ccec8944ce861e00a4eed22a6a5698d070"
-      sourceCollectedAt "2026-12-20T09:28:45.349847+00:00"
+      sourceCollectedAt "2026-12-20T11:14:36.408655+00:00"
     )
     (
       fullName "konard/TasksAndSolutions"
@@ -34519,7 +34519,7 @@
         )
       )
       sourceSha "d99515f50fc95966d12f45e4b075e3f56be45335"
-      sourceCollectedAt "2026-12-20T09:28:58.995078+00:00"
+      sourceCollectedAt "2026-12-20T11:14:44.631215+00:00"
     )
     (
       fullName "konard/DramaticEndingShortVersion"
@@ -34547,7 +34547,7 @@
         )
       )
       sourceSha "20c873036bca4464855853ac33aae268e3b7758a"
-      sourceCollectedAt "2026-12-20T09:28:50.825149+00:00"
+      sourceCollectedAt "2026-12-20T11:14:34.177100+00:00"
     )
     (
       fullName "konard/DelegateImplementation"
@@ -34592,7 +34592,7 @@
         )
       )
       sourceSha "e3346d815ec0f3175610f955246003656e9a850b"
-      sourceCollectedAt "2026-12-20T09:28:38.201643+00:00"
+      sourceCollectedAt "2026-12-20T11:14:33.354898+00:00"
     )
     (
       fullName "konard/RegexInferer"
@@ -34637,7 +34637,7 @@
         )
       )
       sourceSha "fa21031babe6aeaeefb95c3faf4bad934a14c58f"
-      sourceCollectedAt "2026-12-20T09:28:58.285018+00:00"
+      sourceCollectedAt "2026-12-20T11:14:44.212030+00:00"
     )
     (
       fullName "konard/DelegateTests"
@@ -34686,7 +34686,7 @@
         )
       )
       sourceSha "7d8e28f9d0e85673716873c2d0f757c213cb1d1b"
-      sourceCollectedAt "2026-12-20T09:28:38.587509+00:00"
+      sourceCollectedAt "2026-12-20T11:14:33.573359+00:00"
     )
     (
       fullName "konard/qvinciy_design"
@@ -34714,7 +34714,7 @@
         )
       )
       sourceSha "5437d60d873c36f27503ba610d8fa32fe571a5a6"
-      sourceCollectedAt "2026-12-20T09:30:42.796695+00:00"
+      sourceCollectedAt "2026-12-20T11:15:46.890744+00:00"
     )
     (
       fullName "konard/DynamicTest"
@@ -34765,7 +34765,7 @@
         )
       )
       sourceSha "4327ef09c52811797d35b724f660443fce7a31ab"
-      sourceCollectedAt "2026-12-20T09:28:39.071396+00:00"
+      sourceCollectedAt "2026-12-20T11:14:33.785585+00:00"
     )
     (
       fullName "konard/cs2cpp-experiment"
@@ -34802,7 +34802,7 @@
         )
       )
       sourceSha "02c9cd0b50fba6663d1655ec5bf716676cc9f366"
-      sourceCollectedAt "2026-12-20T09:29:27.412734+00:00"
+      sourceCollectedAt "2026-12-20T11:15:00.903467+00:00"
     )
     (
       fullName "konard/CSharpRecompileExample"
@@ -34848,7 +34848,7 @@
         )
       )
       sourceSha "1289748ef6f5519222b7b0cb37402d0e8e6fc341"
-      sourceCollectedAt "2026-12-20T09:28:37.674518+00:00"
+      sourceCollectedAt "2026-12-20T11:14:33.497661+00:00"
     )
     (
       fullName "konard/RoslynBug"
@@ -34888,7 +34888,7 @@
         )
       )
       sourceSha "6806a64356def1539f280e75089e7f3cdb89f684"
-      sourceCollectedAt "2026-12-20T09:28:58.257958+00:00"
+      sourceCollectedAt "2026-12-20T11:14:44.181683+00:00"
     )
     (
       fullName "linksplatform/Reflection.Sigil"
@@ -34968,7 +34968,7 @@
         )
       )
       sourceSha "adc4455282a961e59e030f1a912ce77b615d511a"
-      sourceCollectedAt "2026-12-20T10:20:54.989707+00:00"
+      sourceCollectedAt "2026-12-20T11:49:55.022978+00:00"
     )
     (
       fullName "linksplatform/Helpers"
@@ -35014,7 +35014,7 @@
         )
       )
       sourceSha "9ef0d53b14996acef20181c5c023456ccd97f5b4"
-      sourceCollectedAt "2026-12-20T10:20:47.971117+00:00"
+      sourceCollectedAt "2026-12-20T11:49:51.234347+00:00"
     )
     (
       fullName "konard/texteditor"
@@ -35051,7 +35051,7 @@
         )
       )
       sourceSha "3910023e83969e3dbd68a539b90e6eff9def5bef"
-      sourceCollectedAt "2026-12-20T09:31:00.903938+00:00"
+      sourceCollectedAt "2026-12-20T11:15:58.096081+00:00"
     )
     (
       fullName "styleschool/meteor-ts-react-ssr-mui-blueprint"
@@ -35120,7 +35120,7 @@
         )
       )
       sourceSha "20f15cd7735767e6fc29894e130b91724f4875ee"
-      sourceCollectedAt "2026-12-20T10:21:25.092607+00:00"
+      sourceCollectedAt "2026-12-20T11:50:14.035715+00:00"
     )
     (
       fullName "styleschool/imagemaker"
@@ -35185,7 +35185,7 @@
         )
       )
       sourceSha "aafd227aaa676a947323f8ed280f0dbf50e207fe"
-      sourceCollectedAt "2026-12-20T10:21:24.753029+00:00"
+      sourceCollectedAt "2026-12-20T11:50:13.804040+00:00"
     )
     (
       fullName "konard/EdgeJSFailToUseNuGetPackageTest"
@@ -35237,7 +35237,7 @@
         )
       )
       sourceSha "fe99cd6415de63ba0fe0ed821f28f4a0856f81d7"
-      sourceCollectedAt "2026-12-20T09:28:39.232850+00:00"
+      sourceCollectedAt "2026-12-20T11:14:33.837728+00:00"
     )
     (
       fullName "konard/KonardTestLibrary"
@@ -35277,7 +35277,7 @@
         )
       )
       sourceSha "6e6d14b913100a490c72a16312258b948b397817"
-      sourceCollectedAt "2026-12-20T09:28:41.267719+00:00"
+      sourceCollectedAt "2026-12-20T11:14:34.843416+00:00"
     )
   )
 )

@@ -83,6 +83,16 @@ The collector needs the Git history and tracked files. Keeping the pointers avoi
 
 Compare the [regression](data/before-lfs.log), [13 passing tests](data/after-lfs.log) and [successful single-repository run](data/single-lfs.log). The missing repository contributed zero personal lines. The new inventory assertion had identified [55 missing entries](data/before-union.log) in the previous snapshot. After including the last repository and rebuilding the site, [168 data and page tests passed](data/data11.log).
 
+### Verifying the December snapshot
+
+The [second hosted census](https://github.com/konard/konard.github.io/actions/runs/50617674574/job/156188360806) used a fresh database and the [branch runner at 8234a02](https://github.com/konard/konard.github.io/blob/8234a02058ae122b604b33cb160fa7c46ca1bfc5/experiments/issue62-census.py). [Line 11926](data/ci-50617674574.log) records the successful checkout of the LFS repository. Lines 13474–13475 record 1,755 of 1,755 repositories and zero errors at 12:12. Lines 14570 and 14908–14909 explain the separate Firefox cancellation and skipped application tests discussed below. Commit 0bed3f1 removed the temporary runner and restored the normal workflow.
+
+The [checkpoint verifier](data/source-checkpoint-verification.json) compared every public measurement with its database entry. It independently grouped the unique original lines by language and checked the reported totals. Of 16,828,284 lines, the [existing pinned exclusion](../../../../../../src/data/source-lines-exclusions.lino) removes 2,235,588 imported lines, leaving **14,592,696** on the site. The rebuilt data passed [all 168 data and page tests](data/data-final.log).
+
+The two collections have the same repository order. Three heads advanced between them. The updated package-registry-manager contributed 496 more lines. The Flow3Pay mirror now matches its original and no longer adds 30 duplicate lines. The change to profitmaker did not affect the attributed count. The public snapshot records each measured revision separately from discovery time.
+
+For 22 unchanged revisions cloc 2.10 split some nonblank lines differently between code and comments. The per-language line totals, blank lines and personal credit agreed in each case. The published breakdown uses the second run throughout. The original quiet runs cannot identify which filter caused the variation. Use `--verbose` on the source collector to capture bounded cloc warnings alongside the repository progress. A [regression test](data/before-cloc-trace.log) covers timeout diagnostics mixed with a successful report. [All 14 collector tests](data/after-cloc-trace.log) passed with the pinned counter, including a comparison of quiet and verbose results.
+
 ## How to reproduce and verify
 
 1. Open `/cv/?lang=en` on ea2aec2 with empty site storage. The top-level home link says CV. The editor needs another click. Choose the Russian preset and compare its job order and descriptions with the two attachments. No US layout has the supplied continuation and earlier experience sections.

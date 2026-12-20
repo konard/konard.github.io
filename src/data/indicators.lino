@@ -2463,13 +2463,13 @@
     )
   )
   sourceLines (
-    collectedAt "2026-12-20T11:09:48.570940+00:00"
+    collectedAt "2026-12-20T12:12:04.745320+00:00"
     languages (
       HTML 825152
       CSS 189083
       TypeScript 1533681
-      JavaScript 6145686
-      Rust 2611248
+      JavaScript 6145945
+      Rust 2611455
       "Bourne Shell" 268941
       Dockerfile 7412
       Python 1081046
@@ -2736,8 +2736,8 @@
       )
       (
         fullName "link-foundation/package-registry-manager"
-        sha "75f10661b1e11a21e44c0e23f921eed217c16edb"
-        lines 101848
+        sha "9092a150918010986250eb9b430db7e1e0a4f02e"
+        lines 102344
       )
       (
         fullName "konard/vietnam-accomodation-search"
@@ -4916,7 +4916,7 @@
       )
       (
         fullName "suenot/profitmaker"
-        sha "73fd63240c0a090195bb801971463394b599776c"
+        sha "5ba3344d06399dc2aa8b79e4ce9ee3c30edb7bb2"
         lines 821
       )
       (
@@ -6330,11 +6330,6 @@
         lines 31
       )
       (
-        fullName "konard/Flow3Pay-pay3flow"
-        sha "553b67a035650e3fc2684c64cc1f24dab24ad3de"
-        lines 30
-      )
-      (
         fullName "link-foundation/deepclient"
         sha "2bf3055c82c5ea3b35456405da82713d5cc7223b"
         lines 30
@@ -6782,7 +6777,7 @@
         en "Public source-line measurements"
         ru "Измерения строк публичного кода"
       )
-      effectiveAt "2026-12-20T11:09:48.570940+00:00"
+      effectiveAt "2026-12-20T12:12:04.745320+00:00"
       url "https://github.com/konard/konard.github.io/tree/main/docs/case-studies/issue-33"
     )
     registries (
