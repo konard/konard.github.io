@@ -85,8 +85,7 @@ function Piece({ node, editor }) {
   const { editing, selected, select, write } = editor;
   const tag = node.url ? 'a' : elements[kind] || 'div';
   const Tag = tag;
-  const original = style.text ?? node.text;
-  const value = style.pattern == null ? original : style.pattern.replaceAll('{text}', () => original);
+  const value = node.displayText;
   const link = style.url ?? node.url;
   const editable = editing && !children && kind !== 'portrait';
   if (kind === 'portrait') {
@@ -126,7 +125,7 @@ function Piece({ node, editor }) {
             onFocus: () => select(id),
             onBlur: (event) => {
               const text = event.currentTarget.innerText ?? event.currentTarget.textContent;
-              if (text !== value) write(id, style.pattern == null ? { text } : { text, pattern: '{text}' });
+              if (text !== value) write(id, { text });
             },
           }
         : {})}

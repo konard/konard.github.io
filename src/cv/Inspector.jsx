@@ -201,7 +201,7 @@ export default function Inspector({ nodes, node, studio, change, select, write, 
             ) : (
               <label>
                 {t('content')}
-                <textarea value={local.text ?? node.text} onChange={(event) => apply({ text: event.target.value })} />
+                <textarea value={node.displayText} onChange={(event) => apply({ text: event.target.value })} />
               </label>
             ))}
           {!shared && node.url && (

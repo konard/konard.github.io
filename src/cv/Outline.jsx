@@ -5,7 +5,7 @@ function description(node, t) {
   const first =
     node.children?.find((child) => ['heading', 'company', 'degree', 'projectName', 'name'].includes(child.kind)) ??
     node.children?.[0];
-  const text = node.style.text ?? node.text ?? first?.style.text ?? first?.text;
+  const text = node.displayText ?? first?.displayText;
   return [node.style.hidden && t('hidden'), t(node.kind), node.parent && text?.slice(0, 60)]
     .filter(Boolean)
     .join(' · ');

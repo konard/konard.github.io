@@ -41,6 +41,10 @@ export default function Studio({ cv, config, update, showStandard }) {
   }
   function write(id, patch, target = 'blocks') {
     const updates = { [target]: { ...studio[target], [id]: { ...studio[target]?.[id], ...patch } } };
+    // Both text editors operate on the rendered string, including any template.
+    if (target === 'blocks' && patch.text != null && nodes.find((item) => item.id === id)?.style.pattern != null) {
+      updates.blocks[id].pattern = '{text}';
+    }
     // An explicit edit to all blocks replaces just that property on existing
     // instances. Subsequent local changes still take precedence.
     if (target === 'templates') {

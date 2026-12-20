@@ -50,6 +50,16 @@ test('the tree exposes nested and hidden blocks and can apply a template across 
   expect(outline.getByRole('treeitem', { name: /Hidden.*Heading.*My profile/ })).toBeInTheDocument();
   fireEvent.click(screen.getByText('Show'));
   expect(headings().length).toBeGreaterThan(3);
+  fireEvent.change(screen.getByLabelText('Text template'), { target: { value: 'Shared heading' } });
+  fireEvent.click(screen.getByText('This block'));
+  expect(screen.getByLabelText('Block text')).toHaveValue('Shared heading');
+  fireEvent.change(screen.getByLabelText('Block text'), { target: { value: 'Exception' } });
+  expect(headings()[0]).toHaveTextContent('Exception');
+  expect(headings()[1]).toHaveTextContent('Shared heading');
+  expect(outline.getByRole('treeitem', { name: /^Heading.*Exception/ })).toBeInTheDocument();
+  fireEvent.click(screen.getByText(/All · Heading/));
+  fireEvent.change(screen.getByLabelText('Text template'), { target: { value: '* {text} *' } });
+  expect(headings()[0]).toHaveTextContent('* Exception *');
 });
 
 test.each(['en', 'ru'])('HH includes the complete source in its own order in %s', (lang) => {

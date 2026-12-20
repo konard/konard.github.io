@@ -229,6 +229,9 @@ export function documentTree(cv, studio, facts) {
           rank(order, a.id) - rank(order, b.id) || rank(style.slots || [], a.kind) - rank(style.slots || [], b.kind),
       );
       result.children = sorted.map((child) => configure(child, result));
+    } else {
+      const text = style.text ?? node.text;
+      result.displayText = typeof style.pattern === 'string' ? style.pattern.replaceAll('{text}', () => text) : text;
     }
     return result;
   }
