@@ -21,6 +21,22 @@ it('rebuilds the website social fallback from the dated public archive', () => {
 });
 
 describe('public source-line snapshot coverage', () => {
+  it('measures the current union of public repositories and contributions without stale rows', () => {
+    const inventory = read('public-inventory').repositories;
+    const noise = new Set(inventory.filter((r) => r.generatedNoise).map((r) => r.fullName));
+    const requested = new Set([
+      ...read('repositories').map((r) => r.fullName),
+      ...Object.keys(read('author-heads').repositories),
+      ...read('contributed-repositories').repositories,
+    ]);
+    const expected = [...requested].filter(
+      (name) => !noise.has(name) && !/log-tmp-|solution-draft-log|^konard\/test$/i.test(name),
+    );
+    const measured = read('source-lines').repositories;
+    expect(expected.filter((name) => !measured[name])).toEqual([]);
+    expect(Object.keys(measured)).toHaveLength(expected.length);
+  });
+
   it('has a measured revision and every language for each displayed repository', () => {
     const measured = read('source-lines').repositories;
     const missing = repositories.items.filter(
