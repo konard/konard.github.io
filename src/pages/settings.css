@@ -471,10 +471,12 @@
   color: var(--accent);
 }
 
+:root:root .editor-find :is(input, button) {
+  min-height: max(2.75rem, var(--ui-control-height));
+}
 .editor-find input {
   flex: 1;
   min-width: 0;
-  min-height: 2.75rem;
   padding: 0.55rem 0.8rem;
   font: inherit;
   color: var(--text);
@@ -491,7 +493,6 @@
 }
 .editor-find button {
   width: 100%;
-  min-height: 2.75rem;
   padding: 0.5rem;
   text-align: left;
   overflow-wrap: anywhere;
@@ -517,14 +518,17 @@
     min-width: 0;
     overflow-wrap: anywhere;
   }
-  .settings__tab,
-  .setting__input input[type='range'],
-  .setting__input .ui-select {
+  .setting__input input[type='range'] {
     min-height: 2.5rem;
   }
+  /* Match the theme's control specificity and retain larger user sizes. */
+  :root:root button.settings__tab,
+  :root:root .setting__input .ui-select {
+    min-height: max(2.75rem, var(--ui-control-height));
+  }
   .setting__input input[type='checkbox'] {
-    width: 1.55rem;
-    height: 1.55rem;
+    min-width: 1.55rem;
+    min-height: 1.55rem;
   }
   .setting__reset,
   .setting__play {

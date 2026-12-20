@@ -37,7 +37,7 @@ export function FindControl({ sections, values, available, prefix }) {
           value={query}
           onChange={(event) => setQuery(event.target.value)}
           onKeyDown={(event) => {
-            if (event.key === 'Enter' && matches.length) {
+            if (event.key === 'Enter' && !event.nativeEvent.isComposing && matches.length) {
               event.preventDefault();
               jump(matches[0]);
             }

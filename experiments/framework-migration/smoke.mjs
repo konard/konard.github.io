@@ -110,6 +110,20 @@ try {
   assert.equal(await page.locator('h1').textContent(), 'Фон, оформление, звук и нотация');
   await select.and(page.getByRole('combobox', { name: 'Движение', exact: true })).waitFor();
   const find = page.locator('.editor-find input');
+  async function checkEditorTargets(toggle, menu) {
+    const checkbox = await page.locator(toggle).boundingBox();
+    assert.ok(checkbox.width >= 24 && checkbox.height >= 24, toggle + ' touch area');
+    for (const locator of [find, page.locator('.editor-find button').first(), page.locator(menu)]) {
+      assert.ok((await locator.boundingBox()).height >= 44, locator + ' target height');
+    }
+    // Enter accepts an IME candidate before it can activate a search result.
+    const accepted = await find.evaluate((input) =>
+      input.dispatchEvent(
+        new window.KeyboardEvent('keydown', { key: 'Enter', isComposing: true, bubbles: true, cancelable: true }),
+      ),
+    );
+    assert.ok(accepted, 'Search consumed the composition key');
+  }
   const fits = async () =>
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), page.url());
   await page.setViewportSize({ width: 320, height: 640 });
@@ -141,6 +155,8 @@ try {
   await checkLandscape('corner.buttonTlSize', '#setting-corner-buttonTlSize', '.level-preview');
   await page.setViewportSize({ width: 320, height: 640 });
   await find.fill('stars3.count');
+  assert.ok((await page.locator('#tab-stars1').boundingBox()).height >= 44);
+  await checkEditorTargets('#setting-rain-real', '#setting-motion-mode');
   await find.press('Enter');
   await page.locator('#setting-stars3-count:focus').waitFor();
   assert.equal(await page.locator('#tab-stars3').getAttribute('aria-selected'), 'true');
@@ -195,6 +211,8 @@ try {
   await checkLandscape('Line width', '#style-strokeWidth', '.network-compact-preview > div');
   await page.setViewportSize({ width: 390, height: 844 });
   await find.fill('Line width');
+  await checkEditorTargets('#style-balanceArrows', '#style-linecap');
+  results.push('Both editors preserve mobile target sizes and leave Enter available during text composition');
   await find.press('Enter');
   const width = page.locator('#style-strokeWidth:focus');
   await width.waitFor();
