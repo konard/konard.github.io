@@ -1,0 +1,86 @@
+// Run against the built site (npm run preview) so PDF.js and the ontology
+// WASM must actually load from their shipped URLs.
+import assert from 'node:assert/strict';
+import { mkdir } from 'node:fs/promises';
+import { chromium } from 'playwright';
+import { zipSync, strToU8 } from 'fflate';
+
+const base = process.argv[2] || 'http://127.0.0.1:4173';
+const out = 'experiments/out/cv-editor';
+await mkdir(out, { recursive: true });
+const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH });
+try {
+  const page = await browser.newPage({ viewport: { width: 1366, height: 920 } });
+  const errors = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  page.on('request', (req) => {
+    if (req.url().startsWith('http') && !req.url().startsWith(base)) errors.push(req.url());
+  });
+  const text = 'Rust Engineer\nRust, TradingView, Postgres and COBOL';
+  await page.setContent('<p>' + text.replace('\n', '</p><p>') + '</p>');
+  const pdf = await page.pdf();
+  const docx = Buffer.from(
+    zipSync({
+      'word/document.xml': strToU8(
+        '<w:document xmlns:w="urn:test"><w:p><w:r><w:t>' + text + '</w:t></w:r></w:p></w:document>',
+      ),
+    }),
+  );
+  await page.goto(base + '/cv/?role=backend&lang=en');
+  const click = (name) => page.getByText(name, { exact: true }).click();
+  await click('Edit CV');
+  await page.getByLabel('Market preset').selectOption('us');
+  await click('Vacancy');
+  await page.getByLabel('Hiring company').fill('Example Markets');
+  await page.getByLabel('Desired title').fill('Rust Engineer');
+  for (const [suffix, buffer] of [
+    ['txt', Buffer.from(text)],
+    ['md', Buffer.from('# ' + text)],
+    ['html', Buffer.from('<img src="https://invalid.invalid/never"><p>' + text + '</p>')],
+    ['docx', docx],
+    ['pdf', pdf],
+  ]) {
+    const file = page.locator('.studio-upload input');
+    await file.setInputFiles({ name: 'Position.' + suffix, mimeType: 'application/octet-stream', buffer });
+    await page
+      .locator('.studio-upload')
+      .filter({ hasText: 'Position.' + suffix })
+      .waitFor();
+    assert.match(await page.getByPlaceholder('Paste requirements here').inputValue(), /TradingView/);
+    console.log(suffix, 'read');
+  }
+  await click('Tailor CV');
+  await page.getByText(/Found in sources/).waitFor();
+  const paper = page.locator('.studio-paper');
+  assert.equal(await paper.locator('.sheet-company').first().textContent(), 'Capico LLC');
+  assert.doesNotMatch(await paper.innerText(), /cobol/i);
+  assert.match(await paper.innerText(), /PostgreSQL/);
+  const title = paper.locator('.sheet-name');
+  await title.fill('Example Name');
+  await title.blur();
+  await page.reload();
+  await title.waitFor();
+  assert.equal(await title.textContent(), 'Example Name');
+  assert.equal(await paper.locator('.sheet-company').first().textContent(), 'Capico LLC');
+  assert.ok(!(await page.evaluate(() => localStorage.getItem('cv.targets.v1.backend.classic.en'))).includes('COBOL'));
+  await page.emulateMedia({ media: 'print' });
+  assert.equal(await page.locator('.studio-panel').isVisible(), false);
+  await page.pdf({ preferCSSPageSize: true, path: out + '/custom.pdf' });
+  await page.emulateMedia({ media: 'screen' });
+  await page.setViewportSize({ width: 390, height: 844 });
+  for (const lang of ['en', 'ru']) {
+    if (lang === 'ru') {
+      await page.goto(base + '/cv/?lang=ru');
+      await click('Редактировать резюме');
+    }
+    await paper.waitFor();
+    for (const selector of ['.studio-panel', '.studio-paper', '.cv-targets']) {
+      const dimensions = await page.locator(selector).evaluate((el) => [el.clientWidth, el.scrollWidth]);
+      assert.ok(dimensions[1] <= dimensions[0] + 1, lang + ' ' + selector + ' ' + dimensions);
+    }
+    console.log(lang, 'mobile widths fit');
+  }
+  assert.deepEqual(errors, []);
+} finally {
+  await browser.close();
+}

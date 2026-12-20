@@ -11,6 +11,7 @@ const vocabulary = new Parser()
   .parseGroups(technology)
   .map((group) => [spelling(group), ...group.children.map(spelling)]);
 vocabulary.push(
+  ['TradingView'],
   ['AI', 'artificial intelligence', 'ИИ', 'искусственный интеллект'],
   ['leadership', 'team lead', 'led', 'руководство', 'руководил', 'управление командой'],
   ['architecture', 'architect', 'архитектура', 'архитектор'],
@@ -29,6 +30,14 @@ vocabulary.push(
   ['machine learning', 'ML', 'машинное обучение'],
   ['code review', 'проверка кода', 'ревью'],
   ['mentoring', 'mentorship', 'наставничество'],
+);
+const technical = new Set(
+  vocabulary
+    .slice(
+      0,
+      vocabulary.findIndex((names) => names[0] === 'leadership'),
+    )
+    .map((names) => names[0]),
 );
 const phrases = new Map();
 for (const names of vocabulary) for (const name of names) phrases.set(tokens(name).join(' '), names[0]);
@@ -66,11 +75,13 @@ export async function matchRequirements(text, facts) {
   const wanted = new Map(terms.map((term, i) => [term, 't' + i]));
   const sources = { site: [], hh: [], local: [] };
   const rows = [];
+  const skills = new Set();
   function evidence(source, id, body) {
     const hits = [...concepts(body)].filter((term) => wanted.has(term));
     if (!hits.length) return;
     const key = 'f' + rows.length;
     rows.push({ id, hits });
+    for (const term of hits) if (technical.has(term)) skills.add(term);
     sources[source].push(
       key + ': evidence ' + source + '\n' + hits.map((term) => '  supports ' + wanted.get(term)).join('\n'),
     );
@@ -100,8 +111,13 @@ export async function matchRequirements(text, facts) {
       const term = terms[Number(target.id.slice(1))];
       if (!row.hits.includes(term)) continue;
       matched.add(term);
-      scores[row.id] = (scores[row.id] || 0) + (vocabulary.some((names) => names[0] === term) ? 3 : 1);
+      scores[row.id] = (scores[row.id] || 0) + (technical.has(term) ? 3 : 1);
     }
   }
-  return { matched: terms.filter((t) => matched.has(t)), missing: terms.filter((t) => !matched.has(t)), scores };
+  return {
+    skills: terms.filter((t) => skills.has(t) && matched.has(t)),
+    matched: terms.filter((t) => matched.has(t)),
+    missing: terms.filter((t) => !matched.has(t)),
+    scores,
+  };
 }

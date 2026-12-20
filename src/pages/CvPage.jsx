@@ -2,7 +2,7 @@ import { localized } from '../i18n/localizer.js';
 import Select from '../components/Select';
 import TargetEditor from '../cv/TargetEditor';
 import { useTargets } from '../cv/useTargets';
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import Layout from '../components/Layout';
 import CvDocument from '../cv/CvDocument';
 import { STYLES, STYLE_NAMES, buildCv, pdfPath } from '../cv/buildCv';
@@ -10,6 +10,8 @@ import { positions } from '../data/positions';
 import { useLang } from '../i18n/prefs';
 import { useQueryParam } from './query';
 import './cv.css';
+
+const Studio = lazy(() => import('../cv/Studio'));
 
 const TEXT = {
   kicker: localized('m4d522dda41b0'),
@@ -64,7 +66,12 @@ export default function CvPage() {
               ))}
             </Select>
           </label>
-          {!config.targets.length && (
+          {!config.studio && (
+            <button type="button" className="button button--primary" onClick={() => update({ studio: {} })}>
+              {localized('cvOpen')[lang]}
+            </button>
+          )}
+          {!config.studio && !config.targets.length && (
             <a className="button button--primary" href={pdfPath({ role, style, lang })} download>
               {t(TEXT.pdf)}
             </a>
@@ -79,9 +86,15 @@ export default function CvPage() {
         <TargetEditor key={role + style + lang} lang={lang} config={config} update={update} />
         {failed && <p role="alert">{localized('cvSaveError')[lang]}</p>}
       </header>
-      <div className="cv-paper">
-        <CvDocument cv={cv} />
-      </div>
+      {config.studio ? (
+        <Suspense fallback={<p role="status">…</p>}>
+          <Studio key={role + style + lang} cv={cv} config={config} update={update} />
+        </Suspense>
+      ) : (
+        <div className="cv-paper">
+          <CvDocument cv={cv} />
+        </div>
+      )}
     </Layout>
   );
 }
