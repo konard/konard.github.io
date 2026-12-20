@@ -13,12 +13,23 @@ Its "Download PDF" button links to the PDF printed at deploy time, `/cv/pdf/kons
 
 ### Customize a CV
 
-On `/cv/`, choose the experience profile, style and language first. Use **Target position** to add one or more desired roles. The first is the headline. Other targets are listed separately. Removing all targets restores the standard download. Customization leaves all employment records intact.
+On `/cv/`, choose the experience profile, style and language first. Use **Target position** to add one or more desired roles. The first is the headline. Other targets are listed separately. Removing all targets outside the visual editor restores the standard download. Customization leaves all employment records intact.
 
 - Only verify names that genuinely describe the same work. Click **Suggested** to mark a name **Verified by me**, then **Include**. Clearing verification also clears inclusion. Each selected name appears once in the About me disclosure and once as a skills keyword. Prompt design is an optional skill.
 - Use **New synonym** to add a suggestion. The browser saves choices locally for each profile, style and language. Removing a target keeps its list for later use. The URL and the shared catalog contain no personal edits.
 - To merge harvested titles, open **Import from position-titles.lino** under the relevant target, enter the market or source and paste the harvested lines, for example `title 'Platform Engineer'` and `title SRE` on separate lines. Choose **Review**, then accept individual suggestions. The source and date added stay with each entry. Acceptance alone never publishes a title.
 - Use **Print / save as PDF** for a custom copy. Check pagination after adding text. The standard downloads retain their original page limits.
+
+Use **Search or type any job title** for a title outside the 120 bilingual pairs. The extension in `src/data/market-titles.lino` lists the English title, the Russian title and additional suggestions on each line.
+
+Choose **Edit CV** to make an application.
+
+1. In **Design**, choose a market preset, paper size and margins. Click text on the page to rewrite it. Select a block or its parent to change the order, hide it or adjust its appearance. Choose **All** to change the template for that kind of block. Individual overrides take priority.
+2. In **Vacancy**, enter the company and desired position. Paste the requirements or open a TXT, Markdown, HTML, selectable PDF or DOCX file. Choose **Tailor CV** and review the matches and gaps. Files stay in the browser. The limit is 10 MiB, 100 PDF pages and 60,000 extracted characters.
+3. In **Facts**, select work statements, switch between direct and business wording and add new facts. Pin an exception to keep it when changing vacancies. Reset a manually edited block to resume using the source wording.
+4. Save named versions in **Copies**. Edits and supported matches stay in this browser by profile, style and language. The original vacancy text is temporary. Use **Preview** and **Print / PDF** for the current copy. Discard edits and clear targets to restore the standard download.
+
+See the [case study and reproduction steps](dev/log/issues/58/pulls/61/README.md) for the source checks, matching rules, preset assumptions and tests.
 
 The version 1 dictionary in `src/data/position-synonyms.lino` follows the [automation project’s position rules](https://github.com/konard/hh-job-application-automation/pull/154). Pair each English rule with a Russian rule, using the translation as the first synonym. Keep `include_in_about false` for opt-in review. The site adds provenance and seniority metadata in `src/cv/targets.js` so the shared file needs no extra fields.
 
