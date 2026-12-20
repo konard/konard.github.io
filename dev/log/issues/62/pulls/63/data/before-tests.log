@@ -1,0 +1,9 @@
+FAIL  src/cv/issue62.test.jsx > Overview and CV are distinct and a fresh or legacy CV opens directly in the editor
+TestingLibraryElementError: Unable to find an element with the text: Overview. This could be because the text is broken up by multiple elements. In this case, y
+ FAIL  src/cv/issue62.test.jsx > the tree exposes nested and hidden blocks and can apply a template across local overrides
+TestingLibraryElementError: Unable to find role="tree"
+ FAIL  src/cv/issue62.test.jsx > HH includes the complete source in its own order in en
+ FAIL  src/cv/issue62.test.jsx > HH includes the complete source in its own order in ru
+AssertionError: expected [ 'evirma', 'link-assistant', …(13) ] to deeply equal [ 'evirma', 'capico', 'kaiten', …(9) ]
+ FAIL  src/cv/issue62.test.jsx > US two-page example keeps technical skills, dated work and earlier experience
+TypeError: Cannot read properties of undefined (reading 'order')

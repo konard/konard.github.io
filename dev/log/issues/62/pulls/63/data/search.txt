@@ -1,0 +1,5 @@
+konard/hh-job-application-automation:README.md: Edit [data/position-synonyms.lino](data/position-synonyms.lino). The example is disabled.
+konard/hh-job-application-automation:src/position-synonyms.mjs: export async function loadPositions(file = new URL('../data/position-synonyms.lino', import.meta.url)) {
+konard/hh-job-application-automation:src/cv-sync.mjs: positions               Draft About changes from data/position-synonyms.lino
+konard/konard.github.io:README.md: The version 1 dictionary in `src/data/position-synonyms.lino` follows the [automation project’s position rules](https://github.com/konard/hh-job-application-automation/pull/154). Pair each English rule with a Russian rule, using the translation as the first synonym. Keep `include_in_about false` for opt-in review. The site adds provenance and seniority metadata in `src/cv/targets.js` so the shared file needs no extra fields.
+konard/konard.github.io:src/cv/targets.js: import dictionary from '../data/position-synonyms.lino?raw';

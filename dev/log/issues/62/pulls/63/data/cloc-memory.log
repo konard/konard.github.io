@@ -1,0 +1,25 @@
+2.10 5000016 1 Out of memory in perl:util:safesysmalloc
+
+2.12 5000016 0  cond"   : 171.056443719413},
+"data.jsonl" :{
+  "blank": 0,
+  "comment": 0,
+  "code": 2,
+  "language": "JSON"},
+"SUM": {
+  "blank": 0,
+  "comment": 0,
+  "code": 2,
+  "nFiles": 1} }
+
+2.13 5000016 0  cond"   : 116.761427537442},
+"data.jsonl" :{
+  "blank": 0,
+  "comment": 0,
+  "code": 2,
+  "language": "JSON"},
+"SUM": {
+  "blank": 0,
+  "comment": 0,
+  "code": 2,
+  "nFiles": 1} }

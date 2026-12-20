@@ -13,7 +13,7 @@ Its "Download PDF" button links to the PDF printed at deploy time, `/cv/pdf/kons
 
 ### Customize a CV
 
-On `/cv/`, choose the experience profile, style and language first. Use **Target position** to add one or more desired roles. The first is the headline. Other targets are listed separately. Removing all targets outside the visual editor restores the standard download. Customization leaves all employment records intact.
+On `/cv/`, choose the experience profile, style and language first. Use **Target position** to add one or more desired roles. The first is the headline. Other targets are listed separately. Removing all targets restores the standard download. Customization leaves all employment records intact.
 
 - Only verify names that genuinely describe the same work. Click **Suggested** to mark a name **Verified by me**, then **Include**. Clearing verification also clears inclusion. Each selected name appears once in the About me disclosure and once as a skills keyword. Prompt design is an optional skill.
 - Use **New synonym** to add a suggestion. The browser saves choices locally for each profile, style and language. Removing a target keeps its list for later use. The URL and the shared catalog contain no personal edits.
@@ -22,9 +22,11 @@ On `/cv/`, choose the experience profile, style and language first. Use **Target
 
 Use **Search or type any job title** for a title outside the 120 bilingual pairs. The extension in `src/data/market-titles.lino` lists the English title, the Russian title and additional suggestions on each line.
 
-Choose **Edit CV** to make an application.
+**Overview** opens the site at `/`. **CV** opens the visual editor at `/cv/`, including for saved configurations. Choose **Standard CV** to view the original printable layout or use `/cv/?standard=1`. Its download is the unmodified copy.
 
-1. In **Design**, choose a market preset, paper size and margins. Click text on the page to rewrite it. Select a block or its parent to change the order, hide it or adjust its appearance. Choose **All** to change the template for that kind of block. Individual overrides take priority.
+For an application, start with **All** and **Classic**. Choose **Russia · HH experience** for the complete bilingual source in the selected language, including the photo, dates, descriptions, tools, skills and about section. The two-page US résumé uses a shorter selection on Letter paper. The original US preset is also available. Switch to the document root in the left tree to return to the market chooser. The [comparison and print checks](dev/log/issues/62/pulls/63/README.md) explain the privacy and attribution choices.
+
+1. In **Design**, choose a market preset, paper size and margins. Click text on the page to rewrite it. Select a block or its parent to change the order, hide it or adjust its appearance. Use the tree to select nested or hidden blocks. Choose **All** to change a property across that kind of block, including earlier overrides of that property. Include `{text}` in a shared text template to preserve each block’s wording. Switch back to a single block for exceptions.
 2. In **Vacancy**, enter the company and desired position. Paste the requirements or open a TXT, Markdown, HTML, selectable PDF or DOCX file. Choose **Tailor CV** and review the matches and gaps. Files stay in the browser. The limit is 10 MiB, 100 PDF pages and 60,000 extracted characters.
 3. In **Facts**, select work statements, switch between direct and business wording and add new facts. Pin an exception to keep it when changing vacancies. Reset a manually edited block to resume using the source wording.
 4. Save named versions in **Copies**. Edits and supported matches stay in this browser by profile, style and language. The original vacancy text is temporary. Use **Preview** and **Print / PDF** for the current copy. Discard edits and clear targets to restore the standard download.

@@ -1,0 +1,5 @@
+data/position-synonyms.lino
+data/technology-aliases.lino
+examples/cv.en.lino
+examples/cv.ru.lino
+tests/browser/cv-lino-metadata.mjs

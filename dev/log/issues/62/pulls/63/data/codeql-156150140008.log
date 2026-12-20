@@ -1,0 +1,4 @@
+2026-12-20T09:08:57.5694160Z ##[endgroup]
+2026-12-20T09:08:57.6140798Z CodeQL reported 1 unresolved finding(s):
+2026-12-20T09:08:57.6141341Z js/client-side-unvalidated-url-redirection at src/cv/Sheet.jsx:68
+2026-12-20T09:08:57.6202217Z ##[error]Process completed with exit code 1.
