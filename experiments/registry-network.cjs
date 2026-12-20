@@ -57,6 +57,15 @@ async function request(url, { method = 'GET', headers = {}, body, as = 'json', t
         } catch {
           data = null;
         }
+        // An HTTP 200 response may still be a gateway page or JSON null.
+        if (res.ok && data === null) {
+          if (process.argv.includes('--verbose')) console.error('Invalid JSON response', url, attempt);
+          if (attempt < tries) {
+            await sleep(2000 * attempt);
+            continue;
+          }
+          return { status: res.status, ok: false, data: null, error: 'Invalid registry JSON' };
+        }
       }
       return { status: res.status, ok: res.ok, data };
     } catch (error) {

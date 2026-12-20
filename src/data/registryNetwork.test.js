@@ -1,6 +1,6 @@
 import { createRequire } from 'node:module';
 
-const { manifestTree } = createRequire(import.meta.url)('../../experiments/registry-network.cjs');
+const { manifestTree, request } = createRequire(import.meta.url)('../../experiments/registry-network.cjs');
 
 test.each([
   [{ ok: false, error: 'HTTP 404' }, '', []],
@@ -35,3 +35,14 @@ test('preserves partial evidence when a tree fetch fails', async () => {
     ),
   ).toBe(response);
 });
+
+test.each(['null', '<html>gateway error</html>'])(
+  'an invalid registry JSON response cannot be a successful lookup (%s)',
+  async (text) => {
+    const fetchImpl = async () => ({ status: 200, ok: true, text: async () => text });
+    vi.stubGlobal('fetch', fetchImpl);
+    const reply = await request('https://registry.example.invalid/module/@latest', { tries: 1 });
+    vi.unstubAllGlobals();
+    expect(reply).toMatchObject({ ok: false, data: null, status: 200 });
+  },
+);
