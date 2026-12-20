@@ -1,0 +1,37 @@
+name: Measure public source for issue 62
+on:
+  push:
+    branches: [issue-62-847f75739809]
+    paths: [.github/workflows/issue-62.yml]
+permissions:
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Fetch pinned line counter
+        run: |
+          curl --fail --location --silent --show-error --retry 3 https://raw.githubusercontent.com/AlDanial/cloc/v2.10/cloc -o /tmp/cloc
+          echo 'bf59272455172108072a0a106379f7509fd4349bdcfd85203bac038ccd286d83  /tmp/cloc' | sha256sum --check
+      - name: Count public repositories and verify attribution
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GOMAXPROCS: '1'
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          mkdir -p /tmp/counts
+          python3 experiments/issue62-census.py /tmp/cloc
+          cp docs/case-studies/issue-33/data/source-lines.json /tmp/counts/
+          python3 experiments/verify-source-checkpoint.py > /tmp/counts/source-checkpoint-verification.json
+      - name: Save public totals only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-source-counts
+          path: /tmp/counts
+          retention-days: 2
+          if-no-files-found: error
