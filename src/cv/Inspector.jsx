@@ -78,7 +78,8 @@ function Formatting({ style, set, root, node, t }) {
       {field('textTransform', { none: t('normal'), uppercase: t('uppercase'), lowercase: t('lowercase') })}
       {field('divider', { none: t('none'), solid: t('solid'), dashed: t('dashed'), double: t('double') })}
       {!root && field('layout', { block: t('block'), inline: t('inline'), 'list-item': t('listItem') })}
-      {node.kind === 'bullet' && field('marker', { disc: '●', circle: '○', square: '▪', none: t('none') })}
+      {node.kind === 'bullet' &&
+        field('marker', { disc: t('disc'), circle: t('circle'), square: t('square'), none: t('none') })}
     </div>
   );
 }
@@ -125,7 +126,7 @@ export default function Inspector({ nodes, node, studio, change, select, write, 
         options={Object.fromEntries(
           nodes.map((n) => [
             n.id,
-            (n.style.hidden ? '× ' : '') +
+            (n.style.hidden ? t('hidden') + ' · ' : '') +
               t(n.kind) +
               (n.parent ? ' · ' + (n.style.text ?? n.text ?? n.children[0]?.text ?? '').slice(0, 40) : ''),
           ]),
@@ -141,7 +142,9 @@ export default function Inspector({ nodes, node, studio, change, select, write, 
       ) : (
         <>
           <div className="studio-actions">
-            <button onClick={() => select(node.parent.id)}>↑ {t(node.parent.kind)}</button>
+            <button onClick={() => select(node.parent.id)}>
+              <ArrowUp size={16} aria-hidden="true" /> {t(node.parent.kind)}
+            </button>
             <button onClick={() => select('document')}>{t('document')}</button>
           </div>
           <div className="studio-actions">

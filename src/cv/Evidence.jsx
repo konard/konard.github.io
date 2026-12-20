@@ -124,7 +124,7 @@ export default function Evidence({ studio, change, lang, facts, t, nodes }) {
               <small>
                 {experience.find((item) => item.id === fact.job).title[lang]} ·{' '}
                 {fact.source === 'hh' ? 'HH' : t(fact.source)}{' '}
-                {scores[fact.id] ? ' · ✓ ' + t('match') + ' · ' + studio.support[fact.id].join(', ') : ''}
+                {scores[fact.id] ? ' · ' + t('match') + ' · ' + studio.support[fact.id].join(', ') : ''}
               </small>
               <label>
                 <input
