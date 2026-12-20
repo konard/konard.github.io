@@ -128,6 +128,22 @@ test('reference layouts keep target aliases, optional skills and manually pinned
   }
 });
 
+test.each(['ru', 'usResume'])('%s uses the selected profile until All employers is checked', (market) => {
+  const cv = buildCv({ role: 'rust', lang: 'en' });
+  const nodes = (options) => flatten(documentTree(cv, { market, ...options }, factsFor('en')));
+  const employers = (options) =>
+    nodes(options)
+      .filter((n) => n.kind === 'job')
+      .map((n) => n.id);
+  expect(employers().sort()).toEqual(cv.jobs.map((j) => j.id).sort());
+  expect(nodes().find((n) => n.id === 'intro').text).toBe(cv.profile);
+  expect(employers({ full: true })).toHaveLength(15);
+  expect(employers({ choices: { 'artbridge.site0': true } })).toContain('artbridge');
+  const compact = buildCv({ style: 'compact', lang: 'en' });
+  const shortened = flatten(documentTree(compact, { market }, factsFor('en')));
+  expect(shortened.filter((n) => n.kind === 'job')).toHaveLength(compact.jobs.length);
+});
+
 test('stored portrait values cannot load remote images or invalid base64', async () => {
   for (const photo of ['https://example.invalid/photo.png', 'data:image/png;base64,abcde']) {
     const studio = { market: 'ru', blocks: { portrait: { photo } } };

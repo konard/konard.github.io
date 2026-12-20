@@ -15,6 +15,7 @@ function employment(cv, studio, facts) {
   const { scores = {}, choices = {}, tone, support = {} } = studio;
   const hh = studio.market === 'ru';
   const reference = hh || studio.market === 'usResume';
+  const useProfile = cv.tailored || cv.style === 'compact';
   const filter =
     studio.matchOnly && experience.some((job) => scores[job.id] || facts.some((f) => f.job === job.id && scores[f.id]));
   const resume = resumes[lang];
@@ -25,7 +26,10 @@ function employment(cv, studio, facts) {
       const saved = resume.jobs.find((entry) => entry.id === job.id);
       const candidates = facts.filter((fact) => fact.job === job.id);
       const score = Math.max(scores[job.id] || 0, ...candidates.map((fact) => scores[fact.id] || 0));
-      if (filter && !score && !candidates.some((f) => choices[f.id])) return null;
+      const pinned = candidates.filter((f) => choices[f.id]);
+      // Start from the example's employers unless the user chose a role or a short version.
+      const inSelection = reference && !useProfile ? saved : base;
+      if (!score && !pinned.length && (filter || (!studio.full && !inSelection))) return null;
       const selected = new Set(base?.bullets.map((text) => candidates.find((fact) => fact.direct[lang] === text)?.id));
       if (base && job.id === 'kaiten' && cv.style !== 'compact') selected.add('kaiten.hh0');
       const count = Math.max(cv.style === 'compact' ? 1 : 2, selected.size);
@@ -48,23 +52,33 @@ function employment(cv, studio, facts) {
         }
       }
       const title = job.id === 'linksplatform' ? job.role[lang] : saved?.position || job.role[lang];
-      if (reference && saved) {
-        const defaults = referenceFacts(saved, candidates, lang, hh);
-        const chosen = filter ? candidates.filter((f) => selected.has(f.id)) : defaults;
-        const pinned = candidates.filter((f) => choices[f.id] && !chosen.includes(f));
-        const lines = [...chosen, ...pinned]
+      if (reference) {
+        const entry = saved ?? {
+          id: job.id,
+          company: job.title[lang],
+          website: job.url?.replace(/^https:\/\//, ''),
+          industries: [],
+          start: job.start,
+          end: job.end || 'present',
+          toolsLabel: labels.stackLine + ':',
+          tools: job.tags.join(', '),
+        };
+        const chosen =
+          filter || (useProfile && base) || !saved
+            ? candidates.filter((f) => selected.has(f.id))
+            : referenceFacts(saved, candidates, lang, hh);
+        if (!chosen.length && !pinned.length) chosen.push(candidates[0]);
+        const lines = [...new Set([...chosen, ...pinned])]
           .filter((f) => choices[f.id] !== false)
           .map((f) => line(f.id, 'bullet', f.render(lang, studio.tones?.[f.id] || tone)));
         return {
-          start: saved.start,
-          end: saved.end,
+          start: entry.start,
+          end: entry.end,
           score,
-          node: referenceJob(saved, title, lines, studio.tools ?? hh, cv, hh),
+          node: referenceJob(entry, title, lines, studio.tools ?? hh, cv, hh),
         };
       }
       const included = candidates.filter((fact) => choices[fact.id] ?? selected.has(fact.id));
-      if (reference && !studio.full && !score && !candidates.some((f) => choices[f.id])) return null;
-      if (!base && !score && !included.length && !studio.full) return null;
       if (!base && !included.length && choices[candidates[0].id] !== false) included.push(candidates[0]);
       const period = formatPeriod(job.start, job.end, lang);
       const place = job.location?.[lang] || saved?.area;

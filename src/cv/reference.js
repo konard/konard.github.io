@@ -137,7 +137,7 @@ export function referenceSections(cv, studio, resume, header, profile, skills, h
     ]);
     const about = section('profile', t('Further information', 'Дополнительная информация'), [
       line('aboutLabel', 'paragraph', t('About me', 'Обо мне')),
-      ...profile.children.slice(2),
+      ...profile.children.slice(cv.tailored ? 1 : 2),
       ...(studio.about === false ? [] : resume.about.map((text, i) => line('hh.about' + i, 'item', text))),
     ]);
     return [
@@ -200,11 +200,17 @@ export function referenceSections(cv, studio, resume, header, profile, skills, h
   return [
     header,
     profile,
-    section('strengths', t('Technical skills', 'Технические навыки'), [
-      ...focus,
-      ...technical.map(([label, items], i) => line('technical' + i, 'skill', label + ': ' + items)),
-      skills.children.find((child) => child.id === 'hh.skills'),
-    ]),
+    section(
+      'strengths',
+      t('Technical skills', 'Технические навыки'),
+      cv.tailored
+        ? skills.children.slice(1)
+        : [
+            ...focus,
+            ...technical.map(([label, items], i) => line('technical' + i, 'skill', label + ': ' + items)),
+            skills.children.find((child) => child.id === 'hh.skills'),
+          ],
+    ),
     section('experience', t('Professional experience', 'Опыт работы'), jobs),
     ...(earlier.length ? [section('earlier', t('Earlier experience', 'Ранний опыт работы'), earlier)] : []),
     education,
