@@ -12,7 +12,7 @@
 // Usage: node experiments/collect-other-registries.cjs [output-dir]
 // Requires Node 22+ (global fetch) and an authenticated `gh` CLI.
 'use strict';
-const { ghRetry } = require('./registry-network.cjs');
+const { ghRetry, manifestTree } = require('./registry-network.cjs');
 const fs = require('fs');
 const path = require('path');
 
@@ -89,7 +89,7 @@ async function scan() {
   const errors = [];
   let truncated = 0;
   await pool(repos, 3, async (repo) => {
-    const res = await ghRetry(['api', `repos/${repo.fullName}/git/trees/HEAD?recursive=1`]);
+    const res = await manifestTree(repo.fullName);
     if (!res.ok || !Array.isArray(res.data?.tree)) {
       if (!/409|empty/i.test(res.error || '')) errors.push({ repo: repo.fullName, error: res.error || 'no tree' });
       return;

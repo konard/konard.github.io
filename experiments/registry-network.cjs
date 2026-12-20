@@ -1,6 +1,11 @@
 // Shared networking for the registry snapshot collector.
 'use strict';
 const { execFile } = require('node:child_process');
+const { mkdtemp, rm } = require('node:fs/promises');
+const { tmpdir } = require('node:os');
+const { join } = require('node:path');
+const { promisify } = require('node:util');
+const exec = promisify(execFile);
 const UA = 'konard.github.io data collector (https://github.com/konard/konard.github.io)';
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const hostGap = {
@@ -95,8 +100,49 @@ async function ghRetry(args, tries = 3) {
   }
 }
 
+// Recursive Trees API responses can be truncated. GitHub also returns 404
+// for a valid commit whose root tree is empty. Fetch just the tree in either
+// case, without checking out files, downloading blobs or following submodules.
+async function manifestTree(name, api = ghRetry, run = exec) {
+  if (!/^[a-zA-Z0-9-]+\/[a-zA-Z0-9_.-]+$/.test(name)) throw new Error('Invalid public repository name');
+  const response = await api(['api', `repos/${name}/git/trees/HEAD?recursive=1`]);
+  if (!response.data?.truncated && !/404|Not Found/i.test(response.error || '')) return response;
+  const dir = await mkdtemp(join(tmpdir(), 'manifest-tree-'));
+  try {
+    await run(
+      'git',
+      [
+        '-c',
+        'credential.helper=',
+        'clone',
+        '--bare',
+        '--depth=1',
+        '--filter=blob:none',
+        '--no-tags',
+        `https://github.com/${name}.git`,
+        dir,
+      ],
+      { env: { ...process.env, GIT_TERMINAL_PROMPT: '0' } },
+    );
+    const { stdout } = await run('git', ['-C', dir, 'ls-tree', '-rz', 'HEAD'], { maxBuffer: 64 * 1024 ** 2 });
+    const tree = stdout
+      .split('\0')
+      .filter((s) => /^\d+ blob /.test(s))
+      .map((s) => ({
+        type: 'blob',
+        path: s.slice(s.indexOf('\t') + 1),
+      }));
+    return { ok: true, data: { tree, truncated: false } };
+  } catch {
+    // Preserve partial coverage and its truncation flag on a transport failure.
+    return response;
+  } finally {
+    await rm(dir, { recursive: true });
+  }
+}
+
 function npmMetadataUrl(name) {
   return `https://registry.npmjs.org/${encodeURIComponent(name)}/latest`;
 }
 
-module.exports = { request, pool, gh, ghRetry, sleep, npmMetadataUrl };
+module.exports = { manifestTree, request, pool, gh, ghRetry, sleep, npmMetadataUrl };

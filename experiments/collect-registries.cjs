@@ -49,7 +49,7 @@ const NAMES = [USER, ...ORGS]; // generic account names probed on smaller regist
 const log = (...args) => console.error(`[${new Date().toISOString().slice(11, 19)}]`, ...args);
 
 // ---------------------------------------------------------------- networking
-const { request, pool, gh, ghRetry, sleep, npmMetadataUrl } = require('./registry-network.cjs');
+const { request, pool, gh, manifestTree, sleep, npmMetadataUrl } = require('./registry-network.cjs');
 
 // ------------------------------------------------------------------- helpers
 const repos = JSON.parse(fs.readFileSync(REPOS_FILE, 'utf8'));
@@ -143,7 +143,7 @@ async function discoverManifests() {
   const treeErrors = [];
   let truncated = 0;
   await pool(repos, 3, async (repo) => {
-    const res = await ghRetry(['api', `repos/${repo.fullName}/git/trees/HEAD?recursive=1`]);
+    const res = await manifestTree(repo.fullName);
     if (!res.ok || !res.data || !Array.isArray(res.data.tree)) {
       if (!/409|empty/i.test(res.error || '')) treeErrors.push({ repo: repo.fullName, error: res.error || 'no tree' });
       return;
