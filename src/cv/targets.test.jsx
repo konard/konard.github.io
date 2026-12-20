@@ -6,12 +6,12 @@ import { buildCv } from './buildCv';
 import CvDocument from './CvDocument';
 
 test('each dictionary rule has a reciprocal translation, seed provenance and an opt-in list', () => {
-  expect(catalog.length).toBeGreaterThanOrEqual(76);
+  expect(catalog.length).toBeGreaterThanOrEqual(240);
   for (const rule of catalog) {
     expect(
       catalog.find((other) => other.language !== rule.language && other.position === rule.synonyms[0])?.synonyms[0],
     ).toBe(rule.position);
-    expect(rule.source).toContain('#56');
+    expect(rule.source).toBe('konard/konard.github.io#' + (rule.version === 1 ? 56 : 58));
     expect(rule.date).toMatch(/^\d{4}-\d{2}-\d{2}$/);
   }
   expect(() => harvest("title 'Example'\nposition Wrong")).toThrow();
@@ -74,5 +74,18 @@ test('review, verify and include separately, persist locally and isolate variant
   expect(profile()).toHaveTextContent('Platform Engineer');
   fireEvent.click(row().getByLabelText('Verified by me'));
   expect(profile()).not.toHaveTextContent('Platform Engineer');
+  localStorage.removeItem('cv.targets.v1.all.classic.en');
+});
+
+test('custom roles outside the catalog persist and retain review controls', () => {
+  const view = render(<CvPage />);
+  const title = 'Distributed Storage Specialist';
+  const field = screen.getByLabelText('Search or type any job title');
+  fireEvent.change(field, { target: { value: title } });
+  fireEvent.submit(field.closest('form'));
+  view.unmount();
+  render(<CvPage />);
+  expect(document.querySelector('.cv__title')).toHaveTextContent(title);
+  expect(screen.getByLabelText('New synonym')).toBeInTheDocument();
   localStorage.removeItem('cv.targets.v1.all.classic.en');
 });

@@ -868,3 +868,5 @@ en:
   findControl "Find a setting"
   matchCount "Matches"
   livePreview "Live preview"
+  cvCustom "Search or type any job title"
+  cvOpen "Edit CV"
