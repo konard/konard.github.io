@@ -9,15 +9,9 @@ export function editorCurves(links, shape) {
   const options = {
     ...shape,
     geometryProfile: 'legacy',
-    // The callback supplies the ordered positions. Use the Cartesian profile
-    // so the gallery's circular tie-break cannot reverse a rotated lens.
-    layout: 'grid',
     frame: shape.frame ? shape.frame.split(' ').map(Number) : null,
     order: null,
   };
-  // The site's minimum is inclusive. Use the next representable scale
-  // at the provider's exclusive lower bound instead of losing the frame.
-  if (options.frame?.[0] === 1e-9) options.frame[0] *= 1 + Number.EPSILON;
   for (const end of ['start', 'end', 'middle']) {
     options[end + '.shape'] = shape[end];
     for (const key of ['size', 'offset', 'across'])
