@@ -18,6 +18,46 @@ spec.loader.exec_module(collector)
 
 
 class SourceLinesTests(unittest.TestCase):
+    def test_checkout_counts_tracked_pointers_without_requiring_external_lfs_objects(self):
+        with tempfile.TemporaryDirectory() as directory:
+            origin = Path(directory) / 'origin'
+            clone = Path(directory) / 'copy'
+            subprocess.check_call(['git', 'init', '-q', str(origin)])
+            (origin / '.gitattributes').write_text('perf.data filter=trace\n')
+            pointer = 'version https://git-lfs.github.com/spec/v1\noid sha256:' + '0' * 64 + '\nsize 12\n'
+            (origin / 'perf.data').write_text(pointer)
+            subprocess.check_call(['git', '-C', str(origin), 'add', '.'])
+            subprocess.check_call(
+                [
+                    'git',
+                    '-C',
+                    str(origin),
+                    '-c',
+                    'user.name=Fixture',
+                    '-c',
+                    'user.email=test@example.invalid',
+                    'commit',
+                    '-qm',
+                    'A trace stored outside Git',
+                ]
+            )
+            # Simulate an LFS client with no access to the binary trace.
+            with patch.dict(os.environ, {'GIT_LFS_SKIP_SMUDGE': '0'}):
+                collector.run(
+                    [
+                        'git',
+                        'clone',
+                        '-q',
+                        '--config',
+                        'filter.trace.required=true',
+                        '--config',
+                        'filter.trace.smudge=test "$GIT_LFS_SKIP_SMUDGE" = 1 && cat',
+                        str(origin),
+                        str(clone),
+                    ]
+                )
+            self.assertEqual((clone / 'perf.data').read_text(), pointer)
+
     @unittest.skipUnless(os.environ.get('CLOC_PATH'), 'Set CLOC_PATH to the pinned cloc 2.10 script')
     def test_zero_reported_repository_size_does_not_mean_an_empty_tree(self):
         with tempfile.TemporaryDirectory() as directory:

@@ -10,6 +10,7 @@ Public output retains counts and public SHAs, never commit emails or private met
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import resource
@@ -107,8 +108,11 @@ NON_CODE = {
 
 
 def run(args, cwd=None, input=None):
+    # Measure the tracked Git tree. A missing external LFS trace can otherwise
+    # prevent checkout of the source files in an entirely public repository.
+    env = {**os.environ, 'GIT_LFS_SKIP_SMUDGE': '1'} if args[0] == 'git' else None
     return subprocess.check_output(
-        args, cwd=cwd, input=input, text=True, encoding='utf-8', errors='replace', stderr=subprocess.PIPE
+        args, cwd=cwd, input=input, text=True, encoding='utf-8', errors='replace', stderr=subprocess.PIPE, env=env
     )
 
 
