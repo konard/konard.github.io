@@ -36,8 +36,9 @@ export default function CvPage() {
 
   useEffect(() => {
     // The browser uses the title as the file name of “Save as PDF”.
-    document.title = `${cv.name} — CV — ${cv.title}`;
-  }, [cv]);
+    const blocks = config.studio?.blocks;
+    document.title = `${blocks?.name?.text || cv.name} — CV — ${blocks?.title?.text || cv.title}`;
+  }, [cv, config.studio]);
 
   return (
     <Layout page="cv">

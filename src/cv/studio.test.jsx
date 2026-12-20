@@ -27,13 +27,28 @@ test('market presets set print dimensions and order and preserve destinations in
 });
 
 test('vacancy and pinned facts select from the complete history and never invent missing skills', async () => {
-  const { scores, skills } = await matchRequirements('TradingView, Rust, Postgres, COBOL', factsFor('en'));
+  const { scores, skills, support } = await matchRequirements('TradingView, Rust, Postgres, COBOL', factsFor('en'));
   const added = [{ id: 'local-1', job: 'artbridge', direct: 'Edited the catalogue', business: 'Kept pricing current' }];
-  const studio = { scores, focus: skills, added, choices: { 'local-1': true }, tone: 'business', relevant: true };
+  const studio = {
+    scores,
+    support,
+    matchOnly: true,
+    focus: skills,
+    added,
+    choices: { 'local-1': true },
+    tone: 'business',
+    relevant: true,
+  };
   const nodes = flatten(tree(readNotation(toNested(studio)).value));
   expect(nodes.find((n) => n.kind === 'job').id).toBe('capico');
+  expect(
+    nodes
+      .filter((n) => n.kind === 'job')
+      .every((n) => scores[n.id] || n.id === 'artbridge' || n.children.some((child) => scores[child.id])),
+  ).toBe(true);
   expect(nodes.find((n) => n.id === 'local-1').text).toBe('Kept pricing current');
   expect(nodes.find((n) => n.id === 'focus').text).toContain('PostgreSQL');
+  expect(nodes.find((n) => n.id === 'evirma.stack').text).toContain('PostgreSQL');
   expect(nodes.map((n) => n.text).join(' ')).not.toMatch(/cobol/i);
 });
 
@@ -89,4 +104,32 @@ test('a live Russian variant exposes business wording and academic content', () 
   const paper = within(container.querySelector('.studio-paper'));
   expect(paper.getByText('Исследования и публикации')).toBeInTheDocument();
   expect(paper.getByText(/Внедрил разработку сервисов/)).toBeInTheDocument();
+});
+
+test('a suggested position replaces manual wording everywhere, without changing past job titles', async () => {
+  render(<CvPage />);
+  fireEvent.click(screen.getByText('Edit CV'));
+  fireEvent.click(await screen.findByText('Vacancy'));
+  const paper = document.querySelector('.studio-paper');
+  const role = paper.querySelector('.sheet-role').textContent;
+  fireEvent.change(screen.getByLabelText('Desired title'), { target: { value: 'Programmer' } });
+  fireEvent.change(screen.getByPlaceholderText('Paste requirements here'), { target: { value: 'Rust Engineer' } });
+  fireEvent.click(screen.getByText('Tailor CV'));
+  fireEvent.click(await screen.findByRole('button', { name: 'Rust Developer' }));
+  expect(paper.querySelector('.sheet-title')).toHaveTextContent('Rust Developer');
+  expect(screen.getByLabelText('Desired title')).toHaveValue('Rust Developer');
+  fireEvent.click(screen.getByText('Show relevant jobs first'));
+  expect(paper.querySelector('.sheet-role').textContent).toBe(role);
+});
+
+test('overlapping sources add one line per distinct match unless pinned', () => {
+  const support = { 'evirma.site0': ['Go'], 'evirma.hh1': ['Go'] };
+  const draft = { scores: { 'evirma.site0': 3, 'evirma.hh1': 3 }, support, matchOnly: true };
+  const bullets = (doc) =>
+    flatten(doc)
+      .filter((n) => n.kind === 'bullet')
+      .map((n) => n.id);
+  expect(bullets(tree(draft))).toEqual(['evirma.site0']);
+  expect(bullets(tree({ ...draft, choices: { 'evirma.hh1': true } }))).toEqual(['evirma.site0', 'evirma.hh1']);
+  expect(flatten(tree({ matchOnly: true })).filter((n) => n.kind === 'job')).not.toHaveLength(0);
 });

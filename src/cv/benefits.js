@@ -411,3 +411,67 @@ export const hhBenefits = {
   ],
   artbridge: [2],
 };
+
+// A summary gives an alternative to selecting several detailed statements.
+export const summaryBenefits = {
+  artbridge: [
+    'Gave the gift store an automated way to refresh its online catalogue.',
+    'Автоматизировал для магазина подарков обновление онлайн-каталога.',
+  ],
+  asgardro: [
+    'Coordinated development of the game server, its player features and cheat protection.',
+    'Организовал разработку игрового сервера, игровых возможностей и защиты от читов.',
+  ],
+  alponline: [
+    'Enabled agencies to search hundreds of millions of tours across operators in one place.',
+    'Дал агентствам единый поиск по сотням миллионов туров разных операторов.',
+  ],
+  pegas: [
+    'Connected pricing, availability searches and booking in one multilingual system for the tour operator.',
+    'Объединил расчёт цен, поиск и бронирование в многоязычной системе туроператора.',
+  ],
+  linksplatform: [
+    'Worked with an international team to make associative storage, notation and code translation tools available as open source.',
+    'Вместе с международной командой открыл доступ к инструментам ассоциативного хранения, нотации и трансляции кода.',
+  ],
+  termika: [
+    'Supported production control and employee certification through development, load tests and maintenance.',
+    'Разрабатывал, поддерживал и проверял под нагрузкой системы производственного контроля и аттестации сотрудников.',
+  ],
+  elar: [
+    'Helped archives and patent specialists process documents through import, compression and classification tools.',
+    'Упростил обработку документов для архивов и патентных специалистов с помощью импорта, сжатия и классификации.',
+  ],
+  abracar: [
+    'Enabled users to access car and apartment sharing on the web and mobile devices.',
+    'Обеспечил доступ к сервису совместного использования автомобилей и квартир через браузер и мобильные приложения.',
+  ],
+  'deep-foundation': [
+    'Contributed to the open-source Deep platform from 2020 and took on full-time technical leadership in September 2022.',
+    'Участвовал в открытой разработке Deep с 2020 года, а в сентябре 2022 года перешёл к техническому руководству на полной ставке.',
+  ],
+  'deep-gpt': [
+    'Gave users access to several AI providers through Telegram and offered developers a single compatible API.',
+    'Обеспечил пользователям доступ к нескольким поставщикам ИИ через Telegram, а разработчикам — единый совместимый API.',
+  ],
+  kaiten: [
+    'Led five senior engineers delivering add-ons, mobile access, billing and internal developer tools.',
+    'Руководил пятью старшими разработчиками дополнений, мобильных приложений, биллинга и внутренних инструментов.',
+  ],
+  'link-foundation': [
+    'Helped developers work with links through a common notation and command-line tools.',
+    'Помог разработчикам работать со связями с помощью общей нотации и инструментов командной строки.',
+  ],
+  'link-assistant': [
+    'Enabled teams to coordinate AI agents and route work between models with Hive Mind.',
+    'Дал командам возможность координировать ИИ-агентов и распределять работу между моделями с помощью Hive Mind.',
+  ],
+  capico: [
+    'Enabled grid trading on ByBit and BitGet and improved the trading terminal.',
+    'Обеспечил сеточную торговлю на ByBit и BitGet и доработал торговый терминал.',
+  ],
+  evirma: [
+    'Equipped developers and agents with automated delivery, test environments, Sentry fixes and access to AI providers.',
+    'Обеспечил разработчиков и агентов автоматической доставкой изменений, тестовыми стендами, исправлением ошибок Sentry и доступом к поставщикам ИИ.',
+  ],
+};

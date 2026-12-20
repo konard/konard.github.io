@@ -51,6 +51,7 @@ try {
   }
   await click('Tailor CV');
   await page.getByText(/Found in sources/).waitFor();
+  await page.getByLabel('Only jobs with matches or pinned facts').check();
   const paper = page.locator('.studio-paper');
   assert.equal(await paper.locator('.sheet-company').first().textContent(), 'Capico LLC');
   assert.doesNotMatch(await paper.innerText(), /cobol/i);

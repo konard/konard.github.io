@@ -971,6 +971,7 @@ en:
   editor_matches "Found in sources"
   editor_missing "No evidence found"
   editor_relevant "Show relevant jobs first"
+  editor_matchOnly "Only jobs with matches or pinned facts"
   editor_voice "Wording"
   editor_direct "What I did"
   editor_business "Business value"

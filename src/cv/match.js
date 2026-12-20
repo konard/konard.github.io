@@ -87,20 +87,30 @@ export async function matchRequirements(text, facts) {
     );
   }
   for (const fact of facts) evidence(fact.source, fact.id, Object.values(fact.direct).join(' '));
-  for (const job of experience) evidence('site', job.id, job.tags.join(' '));
-  for (const job of resumes.en.jobs) evidence('hh', job.id, job.tools);
-  evidence('hh', 'skills', [...resumes.en.skills, ...resumes.en.about, ...resumes.ru.about].join(' '));
+  for (const job of experience)
+    evidence('site', job.id, [...job.tags, job.role.en, job.role.ru, job.title.en, job.title.ru].join(' '));
+  for (const resume of Object.values(resumes))
+    for (const job of resume.jobs) evidence('hh', job.id, [job.tools, job.position, job.company].join(' '));
+  evidence(
+    'hh',
+    'skills',
+    [...resumes.en.skills, ...resumes.ru.skills, ...resumes.en.about.slice(2), ...resumes.ru.about.slice(2)].join(' '),
+  );
   const inputs = Object.entries(sources)
     .filter(([, lines]) => lines.length)
     .map(([name, lines]) => ({ name, text: lines.join('\n') }));
   if (!inputs.length) return { matched: [], missing: terms, scores: {} };
   // Merge scoped evidence in the ontology kernel. Only synthetic identifiers
   // enter its notation. A requirement can never assert itself as a fact.
-  kernel ??= loadKernel();
+  kernel ??= loadKernel().catch((error) => {
+    kernel = undefined;
+    throw error;
+  });
   const result = (await kernel).run({ command: 'merge', inputs });
   if (!result.ok || result.conflicts.length || result.isolated.length) throw new Error('Evidence merge failed');
   const matched = new Set();
   const scores = {};
+  const support = {};
   for (const group of new Parser().parseGroups(result.lino)) {
     const key = group.element.id;
     if (!key?.startsWith('f')) continue;
@@ -109,7 +119,8 @@ export async function matchRequirements(text, facts) {
       const [edge, target] = child.element.values;
       if (edge.id !== 'supports') continue;
       const term = terms[Number(target.id.slice(1))];
-      if (!row.hits.includes(term)) continue;
+      if (!row.hits.includes(term) || support[row.id]?.includes(term)) continue;
+      (support[row.id] ??= []).push(term);
       matched.add(term);
       scores[row.id] = (scores[row.id] || 0) + (technical.has(term) ? 3 : 1);
     }
@@ -119,5 +130,6 @@ export async function matchRequirements(text, facts) {
     matched: terms.filter((t) => matched.has(t)),
     missing: terms.filter((t) => !matched.has(t)),
     scores,
+    support,
   };
 }

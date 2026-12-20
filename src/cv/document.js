@@ -14,7 +14,9 @@ const rank = (order, key) => (order.includes(key) ? order.indexOf(key) : order.l
 
 function employment(cv, studio, facts) {
   const { lang, labels } = cv;
-  const { scores = {}, choices = {}, tone } = studio;
+  const { scores = {}, choices = {}, tone, support = {} } = studio;
+  const filter =
+    studio.matchOnly && experience.some((job) => scores[job.id] || facts.some((f) => f.job === job.id && scores[f.id]));
   const resume = resumes[lang];
   const shown = new Map(cv.jobs.map((job) => [job.id, job]));
   const jobs = experience
@@ -23,15 +25,26 @@ function employment(cv, studio, facts) {
       const saved = resume.jobs.find((entry) => entry.id === job.id);
       const candidates = facts.filter((fact) => fact.job === job.id);
       const score = Math.max(scores[job.id] || 0, ...candidates.map((fact) => scores[fact.id] || 0));
+      if (filter && !score && !candidates.some((f) => choices[f.id])) return null;
       const selected = new Set(base?.bullets.map((text) => candidates.find((fact) => fact.direct[lang] === text)?.id));
       if (base && job.id === 'kaiten' && cv.style !== 'compact') selected.add('kaiten.hh0');
       const count = Math.max(cv.style === 'compact' ? 1 : 2, selected.size);
       if (score) {
-        const matches = candidates.filter((f) => scores[f.id]).sort((a, b) => scores[b.id] - scores[a.id]);
-        if (matches.length) {
+        const matches = candidates
+          .filter((f) => scores[f.id] && choices[f.id] !== false)
+          .sort((a, b) => scores[b.id] - scores[a.id]);
+        if (matches.length || filter) {
           selected.clear();
           // Prefer coverage over repeating a longer HH version of a site bullet.
-          for (const fact of matches.slice(0, count)) selected.add(fact.id);
+          const covered = new Set();
+          if (!matches.length) selected.add(candidates[0].id);
+          for (const fact of matches) {
+            const terms = support[fact.id] || [fact.id];
+            if (terms.every((term) => covered.has(term))) continue;
+            selected.add(fact.id);
+            terms.forEach((term) => covered.add(term));
+            if (selected.size === count) break;
+          }
         }
       }
       const included = candidates.filter((fact) => choices[fact.id] ?? selected.has(fact.id));
@@ -48,6 +61,12 @@ function employment(cv, studio, facts) {
       ];
       if (cv.style === 'technical' || studio.tools)
         items.push(line(job.id + '.stack', 'stack', labels.stackLine + ': ' + (saved?.tools || job.tags.join(', '))));
+      else if (filter) {
+        const tools = (support[job.id] || []).filter(
+          (term) => studio.focus?.includes(term) && !included.some((fact) => support[fact.id]?.includes(term)),
+        );
+        if (tools.length) items.push(line(job.id + '.stack', 'stack', labels.stackLine + ': ' + tools.join(', ')));
+      }
       return { start: job.start, end: job.end || '9999', score, node: block(job.id, 'job', items) };
     })
     .filter(Boolean)
@@ -56,7 +75,7 @@ function employment(cv, studio, facts) {
         (studio.relevant ? b.score - a.score : 0) || b.end.localeCompare(a.end) || b.start.localeCompare(a.start),
     );
   const content = jobs.map((job) => job.node);
-  if (cv.earlier) {
+  if (cv.earlier && !filter) {
     const earlier = cv.earlier
       .split(' · ')
       .filter(
@@ -70,13 +89,13 @@ function employment(cv, studio, facts) {
 
 export function documentTree(cv, studio, facts) {
   const { lang, labels, targets } = cv;
-  const { company, title, market = 'international', extra = [], matched = [] } = studio;
+  const { company, market = 'international', extra = [], matched = [] } = studio;
   const resume = resumes[lang];
   const preset = markets[market];
   const t = (en, ru) => (lang === 'en' ? en : ru);
   const header = block('header', 'header', [
     line('name', 'name', cv.name),
-    line('title', 'title', title || cv.title),
+    line('title', 'title', cv.title),
     company && line('company', 'application', t('Application to ', 'Отклик в ') + company),
     targets.length > 1 &&
       line(

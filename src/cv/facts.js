@@ -3,7 +3,7 @@ import { Parser } from 'links-notation';
 import en from '../data/hh/cv.en.lino?raw';
 import ru from '../data/hh/cv.ru.lino?raw';
 import { experience } from '../data/experience';
-import { benefits, hhBenefits } from './benefits';
+import { benefits, hhBenefits, summaryBenefits } from './benefits';
 
 const fields = (group) => group.element.values.map(({ id }) => id);
 const children = (node) => Object.fromEntries(node.children.map((child) => [fields(child)[0], child]));
@@ -59,6 +59,7 @@ function statement(job, source, index, direct, impact, topics = []) {
 const deepOrder = { 4: 5, 5: 7, 6: 4, 7: 8, 8: 6 };
 export const statements = experience.flatMap((job) => {
   const site = job.bullets.map((bullet, i) => statement(job.id, 'site', i, bullet, benefits[job.id][i], bullet.topics));
+  site.push(statement(job.id, 'site', 'Summary', job.summary, summaryBenefits[job.id]));
   const find = (resume) => resume.jobs.find((entry) => entry.id === job.id);
   const english = find(resumes.en);
   if (!english) return site;

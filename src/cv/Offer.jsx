@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useLayoutEffect, useRef, useState } from 'react';
 import { FileUp } from 'lucide-react';
 import { catalog } from './targets';
 import { maxText, readOffer } from './importOffer';
@@ -11,6 +11,16 @@ export default function Offer({ studio, change, facts, t, lang }) {
   const [missing, setMissing] = useState([]);
   const [suggestions, setSuggestions] = useState([]);
   const [label, setLabel] = useState('');
+  const latest = useRef(change);
+  useLayoutEffect(() => {
+    latest.current = change;
+    return () => {
+      latest.current = null;
+    };
+  }, [change]);
+  function headline(value) {
+    change({ blocks: { ...studio.blocks, title: { ...studio.blocks?.title, text: value || null } } });
+  }
   async function upload(e) {
     const file = e.target.files[0];
     e.target.value = '';
@@ -32,7 +42,7 @@ export default function Offer({ studio, change, facts, t, lang }) {
     setBusy(true);
     setError('');
     try {
-      const { matched, scores, missing, skills = [] } = await matchRequirements(text, facts);
+      const { matched, scores, support = {}, missing, skills = [] } = await matchRequirements(text, facts);
       const lower = text.toLowerCase();
       const names = catalog.filter(
         (rule) =>
@@ -41,7 +51,7 @@ export default function Offer({ studio, change, facts, t, lang }) {
       );
       setSuggestions(names.map((rule) => rule.position));
       setMissing(missing);
-      change({ matched, scores, focus: skills, relevant: true });
+      latest.current?.({ matched, scores, support, focus: skills, relevant: true });
     } catch {
       setError(t('matchFailed'));
     } finally {
@@ -53,19 +63,19 @@ export default function Offer({ studio, change, facts, t, lang }) {
       <p>{t('offerHelp')}</p>
       <label>
         {t('employer')}
-        <input value={studio.company || ''} onChange={(e) => change({ company: e.target.value })} />
-      </label>
-      <label>
-        {t('headline')}
         <input
-          value={studio.title || ''}
+          value={studio.company || ''}
           onChange={(e) =>
             change({
-              title: e.target.value,
-              blocks: { ...studio.blocks, title: { ...studio.blocks?.title, text: e.target.value || null } },
+              company: e.target.value,
+              blocks: { ...studio.blocks, company: { ...studio.blocks?.company, text: null } },
             })
           }
         />
+      </label>
+      <label>
+        {t('headline')}
+        <input value={studio.blocks?.title?.text ?? ''} onChange={(e) => headline(e.target.value)} />
       </label>
       <label className="studio-upload">
         <FileUp size={21} />
@@ -94,7 +104,7 @@ export default function Offer({ studio, change, facts, t, lang }) {
             setMissing([]);
             setSuggestions([]);
             setLabel('');
-            change({ matched: [], scores: {}, focus: [], relevant: false });
+            change({ matched: [], scores: {}, support: {}, focus: [], relevant: false, matchOnly: false });
           }}
         >
           {t('clear')}
@@ -105,7 +115,7 @@ export default function Offer({ studio, change, facts, t, lang }) {
         <div className="studio-actions">
           {t('suggestions')}
           {suggestions.map((name) => (
-            <button key={name} onClick={() => change({ title: name })}>
+            <button key={name} onClick={() => headline(name)}>
               {name}
             </button>
           ))}
@@ -133,6 +143,10 @@ export default function Offer({ studio, change, facts, t, lang }) {
       <label>
         <input type="checkbox" checked={!!studio.relevant} onChange={(e) => change({ relevant: e.target.checked })} />
         {t('relevant')}
+      </label>
+      <label>
+        <input type="checkbox" checked={!!studio.matchOnly} onChange={(e) => change({ matchOnly: e.target.checked })} />
+        {t('matchOnly')}
       </label>
     </>
   );

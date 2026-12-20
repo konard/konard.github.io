@@ -971,6 +971,7 @@ ru:
   editor_matches "Есть в источниках"
   editor_missing "Нет подтверждения"
   editor_relevant "Сначала подходящий опыт"
+  editor_matchOnly "Только места работы с совпадениями или закреплёнными фактами"
   editor_voice "Формулировка"
   editor_direct "Что я сделал"
   editor_business "Польза для компании"
