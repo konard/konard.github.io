@@ -23,8 +23,8 @@ try {
     await page.locator('.cv-targets').screenshot({ path: '/tmp/cv-' + lang + '.png' });
     await page.emulateMedia({ media: 'print' });
     assert.equal(await page.locator('.cv-targets').isVisible(), false);
-    assert.ok((await page.locator('.cv__section--profile').innerText()).includes(label + ': SRE'));
-    assert.ok((await page.locator('.cv__strengths').innerText()).includes('SRE'));
+    assert.ok((await page.locator('[data-piece="profile"]').innerText()).includes(label + ': SRE'));
+    assert.ok((await page.locator('[data-piece="strengths"]').innerText()).includes('SRE'));
     await page.pdf({ path: '/tmp/cv-' + lang + '.pdf', preferCSSPageSize: true });
     await page.emulateMedia({ media: 'screen' });
   }

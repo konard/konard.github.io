@@ -131,7 +131,7 @@ describe('buildCv', () => {
 
 describe('CV page', () => {
   test('choosing a position and a style updates the CV, the PDF link and the address', () => {
-    window.history.replaceState(null, '', '/cv/?role=backend');
+    window.history.replaceState(null, '', '/cv/?role=backend&standard=1');
     render(<CvPage />);
     expect(document.querySelector('.cv').dataset.cvRole).toBe('backend');
     expect(screen.getByRole('link', { name: 'Download PDF' })).toHaveAttribute(
@@ -140,17 +140,17 @@ describe('CV page', () => {
     );
     chooseSelect(screen.getByLabelText('Style'), 'compact');
     chooseSelect(screen.getByLabelText('Position'), 'rust');
-    expect(window.location.search).toBe('?role=rust&style=compact');
+    expect(window.location.search).toBe('?role=rust&standard=1&style=compact');
     expect(document.querySelector('.cv').dataset.cvStyle).toBe('compact');
     expect(screen.getByRole('heading', { level: 1, name: 'KONSTANTIN DIACHENKO' })).toBeInTheDocument();
     window.history.replaceState(null, '', '/');
   });
 
   test('the CV follows the language of the site', () => {
-    window.history.replaceState(null, '', '/cv/');
+    window.history.replaceState(null, '', '/cv/?standard=1');
     render(<CvPage />);
     act(() => setLang('ru', { save: false }));
-    expect(screen.getByRole('heading', { name: 'Скачать резюме' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Стандартное резюме' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Опыт работы' })).toBeInTheDocument();
     expect(document.querySelector('.cv')).toHaveAttribute('lang', 'ru');
     window.history.replaceState(null, '', '/');

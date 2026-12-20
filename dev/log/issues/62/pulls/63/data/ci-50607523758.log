@@ -1,0 +1,25 @@
+13856  FAIL  src/skins.issue-45.test.jsx > content, selection and transparency (issue #45) > cuts the content that does not fit at the frame of eve
+13913  FAIL  src/skins.issue-47.test.jsx > the corners of every framed panel are transparent (issue #47) > cuts every outer panel of the frame to i
+13935  FAIL  src/workflow.test.js > GitHub Actions best practices > issue-62.yml uses actions that run on Node.js 24
+13948  FAIL  src/workflow.test.js > GitHub Actions best practices > issue-62.yml has a terminal gate covering every job and no success overrides
+13960  FAIL  src/data/data.test.js > scripts/build-data.cjs > committed github.lino is up to date with the raw case-study data
+15312  FAIL  src/data/data.test.js > repositories that are not shown (issue #9) > the website shows exactly the repositories that pass the rules
+15472  FAIL  src/data/data.test.js > scripts/repositories.cjs (issue #7) > committed repositories.lino is up to date with the collected data
+29470  FAIL  src/data/indicators.test.js > public source-line snapshot coverage > covers every non-noise public catalog repository, including forks
+29524  FAIL  src/data/indicators.test.js > rebuilds the same indicator file from dated public evidence
+32841  FAIL  src/ui/framework.test.js > ships matching framework catalogs and reproducible generated data
+32860  FAIL  src/pages/feed.test.js > dedupe and pick > merges the translations and cross-posts of the archive
+32884 test	Run tests	2026-12-20T09:55:30.9094050Z ##[error]AssertionError: .studio-bar: expected '/* Cut corners. Charts are cut too: t' to contain '.studio-bar'
+32934 test	Run tests	2026-12-20T09:55:30.9100754Z ##[error]AssertionError: expected [ '.studio-bar', false ] to deeply equal [ '.studio-bar', true ]
+32949 test	Run tests	2026-12-20T09:55:30.9101811Z ##[error]AssertionError: expected 4 to be greater than or equal to 7
+32955 test	Run tests	2026-12-20T09:55:30.9102576Z ##[error]TypeError: Cannot read properties of undefined (reading 'needs')
+32960 test	Run tests	2026-12-20T09:55:30.9151281Z ##[error]AssertionError: expected { (10) } to deeply equal { (10) }
+33158 test	Run tests	2026-12-20T09:55:30.9168216Z ##[error]AssertionError: expected [ 'OSWS/Templates', (543) ] to deeply equal [ 'OSWS/Templates', (526) ]
+33274 test	Run tests	2026-12-20T09:55:30.9628577Z ##[error]AssertionError: expected { (4) } to deeply equal { (4) }
+33430 test	Run tests	2026-12-20T09:55:30.9635456Z ##[error]AssertionError: expected [ (34) ] to deeply equal []
+33477 test	Run tests	2026-12-20T09:55:30.9779538Z ##[error]AssertionError: expected { contributions: { (2) }, (2) } to deeply equal { contributions: { (2) }, (2) }
+33609 test	Run tests	2026-12-20T09:55:30.9781236Z ##[error]AssertionError: expected [ 'selectOptions', (1019) ] to have a length of 993 but got 1020
+33621 test	Run tests	2026-12-20T09:55:30.9782129Z ##[error]AssertionError: expected false to be true // Object.is equality
+33632 test	Run tests	2026-12-20T09:55:30.9786261Z ##[error]Process completed with exit code 1.
+33960 pipeline-status	Verify every required outcome	2026-12-20T09:55:56.2199303Z ##[error]Pipeline failed: test: failure
+33961 pipeline-status	Verify every required outcome	2026-12-20T09:55:56.2245827Z ##[error]Process completed with exit code 1.

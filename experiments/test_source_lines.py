@@ -18,6 +18,46 @@ spec.loader.exec_module(collector)
 
 
 class SourceLinesTests(unittest.TestCase):
+    def test_checkout_counts_tracked_pointers_without_requiring_external_lfs_objects(self):
+        with tempfile.TemporaryDirectory() as directory:
+            origin = Path(directory) / 'origin'
+            clone = Path(directory) / 'copy'
+            subprocess.check_call(['git', 'init', '-q', str(origin)])
+            (origin / '.gitattributes').write_text('perf.data filter=trace\n')
+            pointer = 'version https://git-lfs.github.com/spec/v1\noid sha256:' + '0' * 64 + '\nsize 12\n'
+            (origin / 'perf.data').write_text(pointer)
+            subprocess.check_call(['git', '-C', str(origin), 'add', '.'])
+            subprocess.check_call(
+                [
+                    'git',
+                    '-C',
+                    str(origin),
+                    '-c',
+                    'user.name=Fixture',
+                    '-c',
+                    'user.email=test@example.invalid',
+                    'commit',
+                    '-qm',
+                    'A trace stored outside Git',
+                ]
+            )
+            # Simulate an LFS client with no access to the binary trace.
+            with patch.dict(os.environ, {'GIT_LFS_SKIP_SMUDGE': '0'}):
+                collector.run(
+                    [
+                        'git',
+                        'clone',
+                        '-q',
+                        '--config',
+                        'filter.trace.required=true',
+                        '--config',
+                        'filter.trace.smudge=test "$GIT_LFS_SKIP_SMUDGE" = 1 && cat',
+                        str(origin),
+                        str(clone),
+                    ]
+                )
+            self.assertEqual((clone / 'perf.data').read_text(), pointer)
+
     @unittest.skipUnless(os.environ.get('CLOC_PATH'), 'Set CLOC_PATH to the pinned cloc 2.10 script')
     def test_zero_reported_repository_size_does_not_mean_an_empty_tree(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -166,11 +206,31 @@ class SourceLinesTests(unittest.TestCase):
             repo = Path(directory)
             subprocess.check_call(['git', 'init', '-q', directory])
             (repo / 'data.json').write_text('\n{"value":"' + 'x' * 2_000_000 + '"}\n \n{}')
+            (repo / 'data.jsonl').write_text('{"value":"' + 'x' * 1_100_000 + '"}\n{}\n')
             (repo / 'code.py').write_text('# Comment\nprint(1)\n\n')
             subprocess.check_call(['git', '-C', directory, 'add', '.'])
-            files = collector.count_files(repo, os.environ['CLOC_PATH'])
+            with patch.object(collector, 'json_line_counts', wraps=collector.json_line_counts) as count:
+                files = collector.count_files(repo, os.environ['CLOC_PATH'])
+            self.assertEqual({call.args[0].name for call in count.call_args_list}, {'data.json', 'data.jsonl'})
+            self.assertEqual(files['./data.jsonl'], {'language': 'JSON', 'code': 2, 'comment': 0, 'blank': 0})
             self.assertEqual(files['./data.json'], {'language': 'JSON', 'code': 2, 'comment': 0, 'blank': 2})
             self.assertEqual(files['./code.py'], {'language': 'Python', 'code': 1, 'comment': 1, 'blank': 1})
+            self.assertEqual(collector.count_files(repo, os.environ['CLOC_PATH'], trace=True), files)
+
+    def test_verbose_cloc_keeps_diagnostics_separate_from_counts(self):
+        def fake_cloc(args, **kwargs):
+            self.assertIn('--show-errors', args)
+            report = next(arg.split('=', 1)[1] for arg in args if arg.startswith('--report-file='))
+            Path(report).write_text('{"SUM": {}}')
+            return subprocess.CompletedProcess(args, 0, 'Try rerunning', 'Line count, exceeded timeout:  example.js')
+
+        with (
+            patch.object(collector, 'run', return_value=''),
+            patch.object(subprocess, 'run', side_effect=fake_cloc),
+            patch('builtins.print') as output,
+        ):
+            self.assertEqual(collector.count_files(Path('.'), 'cloc', trace=True), {})
+            self.assertIn('exceeded timeout:  example.js', str(output.call_args))
 
     def test_large_json_uses_bounded_physical_line_count_without_dropping_data(self):
         with tempfile.TemporaryDirectory() as directory:

@@ -1,0 +1,124 @@
+2026-12-20T11:38:59.245Z pw:api => browserType.launch started
+2026-12-20T11:38:59.430Z pw:api <= browserType.launch succeeded
+2026-12-20T11:38:59.430Z pw:api => browser.newPage started
+2026-12-20T11:38:59.808Z pw:api   navigated to "about:blank"
+2026-12-20T11:38:59.809Z pw:api <= browser.newPage succeeded
+2026-12-20T11:38:59.810Z pw:api => page.setContent started
+2026-12-20T11:38:59.810Z pw:api setting frame content, waiting until "load"
+2026-12-20T11:38:59.831Z pw:api   navigated to "about:blank"
+2026-12-20T11:38:59.859Z pw:api <= page.setContent succeeded
+2026-12-20T11:38:59.859Z pw:api => page.evaluate started
+2026-12-20T11:38:59.888Z pw:api <= page.evaluate succeeded
+2026-12-20T11:38:59.889Z pw:api => locator.click started
+2026-12-20T11:38:59.890Z pw:api waiting for getByRole('button', { name: 'PNG', exact: true })
+2026-12-20T11:38:59.910Z pw:api   locator resolved to <button>PNG</button>
+2026-12-20T11:38:59.913Z pw:api attempting click action
+2026-12-20T11:38:59.914Z pw:api   waiting for element to be visible, enabled and stable
+2026-12-20T11:38:59.924Z pw:api   element is visible, enabled and stable
+2026-12-20T11:38:59.924Z pw:api   scrolling into view if needed
+2026-12-20T11:38:59.928Z pw:api   done scrolling
+2026-12-20T11:38:59.940Z pw:api   performing click action
+2026-12-20T11:39:00.000Z pw:api   click action done
+2026-12-20T11:39:00.000Z pw:api   waiting for scheduled navigations to finish
+2026-12-20T11:39:00.003Z pw:api <= page.waitForEvent succeeded
+2026-12-20T11:39:00.004Z pw:api   navigations have finished
+2026-12-20T11:39:00.004Z pw:api <= locator.click succeeded
+firefox PNG bytes verified 570
+2026-12-20T11:39:00.016Z pw:api => locator.click started
+2026-12-20T11:39:00.016Z pw:api waiting for getByRole('button', { name: 'WebP', exact: true })
+2026-12-20T11:39:00.023Z pw:api   locator resolved to <button>WebP</button>
+2026-12-20T11:39:00.025Z pw:api attempting click action
+2026-12-20T11:39:00.025Z pw:api   waiting for element to be visible, enabled and stable
+2026-12-20T11:39:00.139Z pw:api   element is visible, enabled and stable
+2026-12-20T11:39:00.139Z pw:api   scrolling into view if needed
+2026-12-20T11:39:00.139Z pw:api   done scrolling
+2026-12-20T11:39:00.144Z pw:api   performing click action
+2026-12-20T11:39:00.158Z pw:api   click action done
+2026-12-20T11:39:00.158Z pw:api   waiting for scheduled navigations to finish
+2026-12-20T11:39:00.158Z pw:api   navigations have finished
+2026-12-20T11:39:00.158Z pw:api <= locator.click succeeded
+2026-12-20T11:39:00.162Z pw:api <= page.waitForEvent succeeded
+firefox WebP bytes verified 192
+2026-12-20T11:39:00.172Z pw:api => page.setViewportSize started
+2026-12-20T11:39:00.196Z pw:api <= page.setViewportSize succeeded
+2026-12-20T11:39:00.196Z pw:api => page.goto started
+2026-12-20T11:39:00.197Z pw:api navigating to "data:text/html,en", waiting until "load"
+2026-12-20T11:39:00.206Z pw:api   "commit" event fired
+2026-12-20T11:39:00.206Z pw:api   navigated to "data:text/html,en"
+2026-12-20T11:39:00.207Z pw:api   "domcontentloaded" event fired
+2026-12-20T11:39:00.207Z pw:api   "load" event fired
+2026-12-20T11:39:00.207Z pw:api <= page.goto succeeded
+2026-12-20T11:39:00.207Z pw:api => page.goto started
+2026-12-20T11:39:00.207Z pw:api navigating to "data:text/html,ru", waiting until "load"
+2026-12-20T11:39:00.217Z pw:api   "commit" event fired
+2026-12-20T11:39:00.217Z pw:api   navigated to "data:text/html,ru"
+2026-12-20T11:39:00.217Z pw:api   "domcontentloaded" event fired
+2026-12-20T11:39:00.217Z pw:api   "load" event fired
+2026-12-20T11:39:00.217Z pw:api <= page.goto succeeded
+2026-12-20T11:39:00.217Z pw:api => page.setViewportSize started
+2026-12-20T11:39:00.243Z pw:api <= page.setViewportSize succeeded
+2026-12-20T11:39:00.243Z pw:api => page.goto started
+2026-12-20T11:39:00.243Z pw:api navigating to "data:text/html,en", waiting until "load"
+2026-12-20T11:39:00.249Z pw:api   "commit" event fired
+2026-12-20T11:39:00.249Z pw:api   navigated to "data:text/html,en"
+2026-12-20T11:39:00.249Z pw:api   "domcontentloaded" event fired
+2026-12-20T11:39:00.249Z pw:api   "load" event fired
+2026-12-20T11:39:00.249Z pw:api <= page.goto succeeded
+2026-12-20T11:39:00.249Z pw:api => page.goto started
+2026-12-20T11:39:00.250Z pw:api navigating to "data:text/html,ru", waiting until "load"
+2026-12-20T11:39:00.255Z pw:api   "commit" event fired
+2026-12-20T11:39:00.255Z pw:api   navigated to "data:text/html,ru"
+2026-12-20T11:39:00.255Z pw:api   "domcontentloaded" event fired
+2026-12-20T11:39:00.255Z pw:api   "load" event fired
+2026-12-20T11:39:00.255Z pw:api <= page.goto succeeded
+2026-12-20T11:39:00.255Z pw:api => page.setViewportSize started
+2026-12-20T11:39:00.275Z pw:api <= page.setViewportSize succeeded
+2026-12-20T11:39:00.275Z pw:api => page.goto started
+2026-12-20T11:39:00.275Z pw:api navigating to "data:text/html,en", waiting until "load"
+2026-12-20T11:39:00.281Z pw:api   "commit" event fired
+2026-12-20T11:39:00.281Z pw:api   navigated to "data:text/html,en"
+2026-12-20T11:39:00.281Z pw:api   "domcontentloaded" event fired
+2026-12-20T11:39:00.281Z pw:api   "load" event fired
+2026-12-20T11:39:00.281Z pw:api <= page.goto succeeded
+2026-12-20T11:39:00.281Z pw:api => page.goto started
+2026-12-20T11:39:00.282Z pw:api navigating to "data:text/html,ru", waiting until "load"
+2026-12-20T11:39:00.287Z pw:api   "commit" event fired
+2026-12-20T11:39:00.287Z pw:api   navigated to "data:text/html,ru"
+2026-12-20T11:39:00.287Z pw:api   "domcontentloaded" event fired
+2026-12-20T11:39:00.287Z pw:api   "load" event fired
+2026-12-20T11:39:00.287Z pw:api <= page.goto succeeded
+2026-12-20T11:39:00.287Z pw:api => page.setViewportSize started
+2026-12-20T11:39:00.312Z pw:api <= page.setViewportSize succeeded
+2026-12-20T11:39:00.312Z pw:api => page.goto started
+2026-12-20T11:39:00.312Z pw:api navigating to "data:text/html,en", waiting until "load"
+2026-12-20T11:39:00.317Z pw:api   "commit" event fired
+2026-12-20T11:39:00.317Z pw:api   navigated to "data:text/html,en"
+2026-12-20T11:39:00.318Z pw:api   "domcontentloaded" event fired
+2026-12-20T11:39:00.318Z pw:api   "load" event fired
+2026-12-20T11:39:00.318Z pw:api <= page.goto succeeded
+2026-12-20T11:39:00.318Z pw:api => page.goto started
+2026-12-20T11:39:00.318Z pw:api navigating to "data:text/html,ru", waiting until "load"
+2026-12-20T11:39:00.322Z pw:api   "commit" event fired
+2026-12-20T11:39:00.322Z pw:api   navigated to "data:text/html,ru"
+2026-12-20T11:39:00.322Z pw:api   "domcontentloaded" event fired
+2026-12-20T11:39:00.323Z pw:api   "load" event fired
+2026-12-20T11:39:00.323Z pw:api <= page.goto succeeded
+2026-12-20T11:39:00.323Z pw:api => page.setViewportSize started
+2026-12-20T11:39:00.348Z pw:api <= page.setViewportSize succeeded
+2026-12-20T11:39:00.348Z pw:api => page.goto started
+2026-12-20T11:39:00.348Z pw:api navigating to "data:text/html,en", waiting until "load"
+2026-12-20T11:39:00.354Z pw:api   "commit" event fired
+2026-12-20T11:39:00.354Z pw:api   navigated to "data:text/html,en"
+2026-12-20T11:39:00.354Z pw:api   "domcontentloaded" event fired
+2026-12-20T11:39:00.354Z pw:api   "load" event fired
+2026-12-20T11:39:00.354Z pw:api <= page.goto succeeded
+2026-12-20T11:39:00.355Z pw:api => page.goto started
+2026-12-20T11:39:00.355Z pw:api navigating to "data:text/html,ru", waiting until "load"
+2026-12-20T11:39:00.361Z pw:api   "commit" event fired
+2026-12-20T11:39:00.361Z pw:api   navigated to "data:text/html,ru"
+2026-12-20T11:39:00.362Z pw:api   "domcontentloaded" event fired
+2026-12-20T11:39:00.362Z pw:api   "load" event fired
+2026-12-20T11:39:00.362Z pw:api <= page.goto succeeded
+firefox two download events, ten navigations, no extra viewer
+2026-12-20T11:39:00.362Z pw:api => browser.close started
+2026-12-20T11:39:00.629Z pw:api <= browser.close succeeded

@@ -5,9 +5,7 @@ import { formatPeriod } from './paths';
 import { markets } from './markets';
 import { resumes } from './facts';
 
-const line = (id, kind, text, url) => ({ id, kind, text, url });
-const block = (id, kind, children) => ({ id, kind, children: children.filter(Boolean) });
-const section = (id, title, items) => block(id, 'section', [line(id + '.heading', 'heading', title), ...items]);
+import { line, block, section, referenceFacts, referenceJob, referenceSections } from './reference';
 const list = (id, items) => items.map((item, i) => line(id + i, 'item', item));
 const urlLabel = (url) => url.replace(/^https:\/\/(www\.)?/, '').replace(/\/$/, '');
 const rank = (order, key) => (order.includes(key) ? order.indexOf(key) : order.length);
@@ -15,6 +13,9 @@ const rank = (order, key) => (order.includes(key) ? order.indexOf(key) : order.l
 function employment(cv, studio, facts) {
   const { lang, labels } = cv;
   const { scores = {}, choices = {}, tone, support = {} } = studio;
+  const hh = studio.market === 'ru';
+  const reference = hh || studio.market === 'usResume';
+  const useProfile = cv.tailored || cv.style === 'compact';
   const filter =
     studio.matchOnly && experience.some((job) => scores[job.id] || facts.some((f) => f.job === job.id && scores[f.id]));
   const resume = resumes[lang];
@@ -25,7 +26,10 @@ function employment(cv, studio, facts) {
       const saved = resume.jobs.find((entry) => entry.id === job.id);
       const candidates = facts.filter((fact) => fact.job === job.id);
       const score = Math.max(scores[job.id] || 0, ...candidates.map((fact) => scores[fact.id] || 0));
-      if (filter && !score && !candidates.some((f) => choices[f.id])) return null;
+      const pinned = candidates.filter((f) => choices[f.id]);
+      // Start from the example's employers unless the user chose a role or a short version.
+      const inSelection = reference && !useProfile ? saved : base;
+      if (!score && !pinned.length && (filter || (!studio.full && !inSelection))) return null;
       const selected = new Set(base?.bullets.map((text) => candidates.find((fact) => fact.direct[lang] === text)?.id));
       if (base && job.id === 'kaiten' && cv.style !== 'compact') selected.add('kaiten.hh0');
       const count = Math.max(cv.style === 'compact' ? 1 : 2, selected.size);
@@ -47,10 +51,35 @@ function employment(cv, studio, facts) {
           }
         }
       }
-      const included = candidates.filter((fact) => choices[fact.id] ?? selected.has(fact.id));
-      if (!base && !score && !included.length && !studio.full) return null;
-      if (!base && !included.length && choices[candidates[0].id] !== false) included.push(candidates[0]);
       const title = job.id === 'linksplatform' ? job.role[lang] : saved?.position || job.role[lang];
+      if (reference) {
+        const entry = saved ?? {
+          id: job.id,
+          company: job.title[lang],
+          website: job.url?.replace(/^https:\/\//, ''),
+          industries: [],
+          start: job.start,
+          end: job.end || 'present',
+          toolsLabel: labels.stackLine + ':',
+          tools: job.tags.join(', '),
+        };
+        const chosen =
+          filter || (useProfile && base) || !saved
+            ? candidates.filter((f) => selected.has(f.id))
+            : referenceFacts(saved, candidates, lang, hh);
+        if (!chosen.length && !pinned.length) chosen.push(candidates[0]);
+        const lines = [...new Set([...chosen, ...pinned])]
+          .filter((f) => choices[f.id] !== false)
+          .map((f) => line(f.id, 'bullet', f.render(lang, studio.tones?.[f.id] || tone)));
+        return {
+          start: entry.start,
+          end: entry.end,
+          score,
+          node: referenceJob(entry, title, lines, studio.tools ?? hh, cv, hh),
+        };
+      }
+      const included = candidates.filter((fact) => choices[fact.id] ?? selected.has(fact.id));
+      if (!base && !included.length && choices[candidates[0].id] !== false) included.push(candidates[0]);
       const period = formatPeriod(job.start, job.end, lang);
       const place = job.location?.[lang] || saved?.area;
       const items = [
@@ -75,7 +104,7 @@ function employment(cv, studio, facts) {
         (studio.relevant ? b.score - a.score : 0) || b.end.localeCompare(a.end) || b.start.localeCompare(a.start),
     );
   const content = jobs.map((job) => job.node);
-  if (cv.earlier && !filter) {
+  if (cv.earlier && !filter && !reference) {
     const earlier = cv.earlier
       .split(' · ')
       .filter(
@@ -117,7 +146,7 @@ export function documentTree(cv, studio, facts) {
   const summary =
     market === 'vn'
       ? t('Career objective', 'Карьерная цель')
-      : market === 'us'
+      : market === 'us' || market === 'usResume'
         ? t('Professional summary', 'Профессиональное резюме')
         : labels.profile;
   const profile = section('profile', targets.length ? localized('cvAbout')[lang] : summary, [
@@ -133,7 +162,7 @@ export function documentTree(cv, studio, facts) {
       ),
     ),
     aliases.length && line('disclosure', 'paragraph', localized('cvDisclosure')[lang]),
-    ...(studio.about ? list('about', resume.about) : []),
+    ...(studio.about && market !== 'ru' ? list('about', resume.about) : []),
   ]);
   const skills = section('strengths', cv.style === 'technical' || market === 'in' ? labels.stack : labels.strengths, [
     studio.focus?.length &&
@@ -141,7 +170,7 @@ export function documentTree(cv, studio, facts) {
     ...(studio.skills ? [line('hh.skills', 'skill', resume.skills.join(', '))] : []),
     ...cv.strengths
       .map((s, i) => ({
-        ...line('strength' + i, 'skill', s.label + ': ' + s.items.join(', ')),
+        ...line(s.id || 'strength' + i, 'skill', s.label + ': ' + s.items.join(', ')),
         score: matched.filter((term) => s.items.some((item) => item.toLowerCase() === term.toLowerCase())).length,
       }))
       .sort((a, b) => b.score - a.score),
@@ -171,8 +200,13 @@ export function documentTree(cv, studio, facts) {
     ),
     line('languages', 'paragraph', labels.languages + ': ' + cv.languages.join('; ')),
   ]);
-  const sections = [header, profile, skills, employment(cv, studio, facts), projects, education];
-  if (cv.practices.length) sections.push(section('practices', labels.practices, list('practice', cv.practices)));
+  const history = employment(cv, studio, facts);
+  const reference = market === 'ru' || market === 'usResume';
+  const sections = reference
+    ? referenceSections(cv, studio, resume, header, profile, skills, history, t)
+    : [header, profile, skills, history, projects, education];
+  if (!reference && cv.practices.length)
+    sections.push(section('practices', labels.practices, list('practice', cv.practices)));
   if (cv.style === 'academic' || market === 'academic' || studio.research)
     sections.push(
       section('research', labels.research, [
@@ -194,7 +228,12 @@ export function documentTree(cv, studio, facts) {
 
   function configure(node, parent) {
     const { templates = {}, blocks = {} } = studio;
-    const style = { ...(node.id === 'document' ? preset.style : {}), ...templates[node.kind], ...blocks[node.id] };
+    const style = {
+      ...(node.id === 'document' ? preset.style : {}),
+      ...node.defaults,
+      ...templates[node.kind],
+      ...blocks[node.id],
+    };
     const result = { ...node, style, parent };
     if (node.children) {
       const children = [...node.children, ...extra.filter((item) => item.parent === node.id)];
@@ -204,8 +243,11 @@ export function documentTree(cv, studio, facts) {
           rank(order, a.id) - rank(order, b.id) || rank(style.slots || [], a.kind) - rank(style.slots || [], b.kind),
       );
       result.children = sorted.map((child) => configure(child, result));
+    } else {
+      const text = style.text ?? node.text;
+      result.displayText = typeof style.pattern === 'string' ? style.pattern.replaceAll('{text}', () => text) : text;
     }
     return result;
   }
-  return configure(block('document', 'document', sections));
+  return configure({ ...block('document', 'document', sections), market });
 }

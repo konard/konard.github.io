@@ -333,6 +333,9 @@
     .field-card,
     .stack__layer,
     .symbols__grid li,
+    .studio-bar,
+    .studio-panel,
+    .cv-aliases,
     .settings__group
   ) {
   --fx-sweep-pos: 0% 0;
@@ -394,6 +397,9 @@
     .repo,
     .field-card,
     .stack__layer,
+    .studio-bar,
+    .studio-panel,
+    .cv-aliases,
     .settings__group,
     .psd,
     .version,
@@ -451,6 +457,9 @@
     .repo,
     .field-card,
     .stack__layer,
+    .studio-bar,
+    .studio-panel,
+    .cv-aliases,
     .settings__group
   ):hover {
   border-color: rgb(var(--accent-rgb) / 0.6);
@@ -479,6 +488,9 @@
     .repo,
     .field-card,
     .stack__layer,
+    .studio-bar,
+    .studio-panel,
+    .cv-aliases,
     .settings__group
   ):hover {
   border-color: rgb(var(--accent-rgb) / 0.5);
@@ -509,6 +521,9 @@
     .repo,
     .field-card,
     .stack__layer,
+    .studio-bar,
+    .studio-panel,
+    .cv-aliases,
     .settings__group
   ):hover {
   --fx-sweep-pos: 100% 0;

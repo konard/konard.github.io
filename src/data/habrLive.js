@@ -2,7 +2,7 @@
 // `Access-Control-Allow-Origin: *`, so the browser refreshes the committed
 // snapshot (src/data/habr.lino, made by experiments/collect-habr.cjs) in place.
 export const HABR_API = 'https://habr.com/kek/v2';
-const FILTERS = ['company=deepfoundation', 'user=Konard'];
+export const FILTERS = ['company=deepfoundation&queryType=companies', 'user=Konard&queryType=users'];
 
 export const statisticsOf = (s) => ({
   views: s.readingCount,

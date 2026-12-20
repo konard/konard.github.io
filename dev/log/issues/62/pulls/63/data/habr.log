@@ -1,0 +1,6 @@
+Error: 400 https://habr.com/kek/v2/articles/?company=deepfoundation&fl=ru,en&hl=ru&page=1
+    at get (./experiments/collect-habr.cjs:15:29)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async list (./experiments/collect-habr.cjs:31:18)
+    at async Promise.all (index 2)
+    at async main (./experiments/collect-habr.cjs:39:58)

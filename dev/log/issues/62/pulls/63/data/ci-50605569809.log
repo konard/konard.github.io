@@ -1,0 +1,19 @@
+2026-12-20T09:08:57.5693924Z   SARIF_DIR: /home/runner/work/_temp/codeql-results
+2026-12-20T09:08:57.5694158Z ##[endgroup]
+2026-12-20T09:08:57.6140756Z CodeQL reported 1 unresolved finding(s):
+2026-12-20T09:08:57.6141303Z js/client-side-unvalidated-url-redirection at src/cv/Sheet.jsx:68
+2026-12-20T09:08:57.6202197Z ##[error]Process completed with exit code 1.
+2026-12-20T09:10:26.6500890Z AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+2026-12-20T09:10:26.6519430Z
+2026-12-20T09:10:26.6541070Z false !== true
+2026-12-20T09:10:26.6544480Z
+2026-12-20T09:10:26.6565300Z     at file:///Users/runner/work/konard.github.io/konard.github.io/experiments/network-e2e.mjs:69:10 {
+2026-12-20T09:10:26.6668930Z   generatedMessage: true,
+2026-12-20T09:10:26.6703250Z   code: 'ERR_ASSERTION',
+2026-12-20T09:15:53.2651410Z
+2026-12-20T09:15:53.2657660Z AssertionError [ERR_ASSERTION]: worker must keep the page responsive: 68,503,2,19,11,2,3,74,13
+2026-12-20T09:15:53.2871360Z     at file:///Users/runner/work/konard.github.io/konard.github.io/experiments/issue-37-browser.mjs:99:3 {
+2026-12-20T09:15:53.2890550Z   generatedMessage: false,
+2026-12-20T09:15:53.2918050Z   code: 'ERR_ASSERTION',
+2026-12-20T09:15:53.2923170Z   actual: false,
+2026-12-20T09:24:58.5260219Z ##[error]Pipeline failed: test: skipped; network-browsers: failure; codeql: failure

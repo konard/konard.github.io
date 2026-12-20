@@ -1,3 +1,4 @@
+import Select from '../components/Select';
 import { useState } from 'react';
 import { experience } from '../data/experience';
 import { resumes } from './facts';
@@ -48,10 +49,10 @@ export default function Evidence({ studio, change, lang, facts, t, nodes }) {
     <>
       <label>
         {t('voice')}
-        <select value={studio.tone || 'direct'} onChange={(e) => change({ tone: e.target.value })}>
+        <Select value={studio.tone || 'direct'} onChange={(e) => change({ tone: e.target.value })}>
           <option value="direct">{t('direct')}</option>
           <option value="business">{t('business')}</option>
-        </select>
+        </Select>
       </label>
       <details>
         <summary>{t('sourceOptions')}</summary>
@@ -60,7 +61,7 @@ export default function Evidence({ studio, change, lang, facts, t, nodes }) {
           <label key={option}>
             <input
               type="checkbox"
-              checked={!!studio[option]}
+              checked={studio[option] ?? (studio.market === 'ru' && ['tools', 'skills', 'about'].includes(option))}
               onChange={(e) => change({ [option]: e.target.checked })}
             />
             {t(option)}
@@ -69,7 +70,7 @@ export default function Evidence({ studio, change, lang, facts, t, nodes }) {
       </details>
       <label>
         {t('job')}
-        <select
+        <Select
           value={job}
           onChange={(e) => {
             setJob(e.target.value);
@@ -81,7 +82,7 @@ export default function Evidence({ studio, change, lang, facts, t, nodes }) {
               {item.title[lang]}
             </option>
           ))}
-        </select>
+        </Select>
       </label>
       {saved && (
         <details>
@@ -139,7 +140,7 @@ export default function Evidence({ studio, change, lang, facts, t, nodes }) {
                 />
                 {fact.render(lang, tones[fact.id] || studio.tone)}
               </label>
-              <select
+              <Select
                 aria-label={t('voice') + ' · ' + fact.id}
                 value={tones[fact.id] || ''}
                 onChange={(e) => change({ tones: { ...tones, [fact.id]: e.target.value } })}
@@ -147,7 +148,7 @@ export default function Evidence({ studio, change, lang, facts, t, nodes }) {
                 <option value="">{t('default')}</option>
                 <option value="direct">{t('direct')}</option>
                 <option value="business">{t('business')}</option>
-              </select>
+              </Select>
               {fact.source === 'local' && <button onClick={() => remove(fact.id)}>{t('delete')}</button>}
             </div>
           );

@@ -105,6 +105,26 @@ describe('readerLanguage', () => {
 });
 
 describe('archive', () => {
+  it('keeps exact time, links and pictures when X only returns a date-only embed', async () => {
+    const { fetchTweet } = require('../../experiments/archive-posts.cjs');
+    const previous = {
+      ...enX,
+      id: 'x:1',
+      media: [{ type: 'photo', file: '/archive/media/example.jpg' }],
+      unavailableAt: '2026-01-03T00:00:00.000Z',
+    };
+    const request = async (url) =>
+      url.includes('oembed')
+        ? { status: 200, body: { html: '<blockquote><p>Short link</p><a href="#">January 1, 2026</a></blockquote>' } }
+        : { status: 503 };
+    const { post } = await fetchTweet('1', previous, request);
+    expect(post).toMatchObject({ publishedAt: enX.publishedAt, text: enX.text, media: previous.media });
+    expect(post.unavailableAt).toBeUndefined();
+    expect(isDuplicate(post, enVk)).toBe(true);
+    const fresh = await fetchTweet('2', undefined, request);
+    expect(fresh.post.text).toBe('Short link');
+  });
+
   it('keeps a copy of every picture, so a deleted post keeps its media', () => {
     const media = archive.posts.flatMap((p) => p.media).filter((m) => m.type === 'photo' || m.poster);
     // A picture the CDN no longer serves is marked, never silently skipped.

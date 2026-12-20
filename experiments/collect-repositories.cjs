@@ -52,16 +52,23 @@ function gql(q, vars) {
   for (const [k, v] of Object.entries(vars)) if (v != null) args.push('-F', `${k}=${v}`);
   for (let attempt = 1; ; attempt++) {
     try {
-      return JSON.parse(execFileSync('gh', args, { encoding: 'utf8', maxBuffer: 1 << 28 }));
+      return JSON.parse(execFileSync('gh', args, { encoding: 'utf8', maxBuffer: 1 << 28, stdio: 'pipe' }));
     } catch (error) {
+      // Missing upstream names are normal in a batch. Network errors are
+      // not evidence that a repository is original work.
+      if (error.stdout?.startsWith('{"data"')) {
+        const response = JSON.parse(error.stdout);
+        if (response.errors?.every((e) => e.type === 'NOT_FOUND')) return response;
+      }
       if (attempt >= 4) throw error;
       execFileSync('sleep', [String(attempt * 5)]);
     }
   }
 }
 
-const all = [];
-for (const [login, kind] of OWNERS) {
+const refreshCopies = process.argv.includes('--copies-only');
+const all = refreshCopies ? JSON.parse(fs.readFileSync(path.join(OUT, 'repositories.json'), 'utf8')) : [];
+for (const [login, kind] of refreshCopies ? [] : OWNERS) {
   let after = null;
   let count = 0;
   do {
@@ -95,27 +102,31 @@ for (const [login, kind] of OWNERS) {
 }
 all.sort((a, b) => a.fullName.localeCompare(b.fullName));
 fs.mkdirSync(OUT, { recursive: true });
-fs.writeFileSync(path.join(OUT, 'repositories.json'), JSON.stringify(all, null, 1) + '\n');
 console.error(`total: ${all.length}`);
 
 // konard/<user>-<repo> repositories are non-fork copies of other people's
 // projects (imported for paid or AI-assisted work). Detect them by checking
 // whether <user>/<repo> exists on GitHub, so they are not counted as original work.
-const exists = (fullName) => {
-  try {
-    execFileSync('gh', ['api', `repos/${fullName}`, '--jq', '.full_name'], { stdio: 'pipe' });
-    return true;
-  } catch {
-    return false;
-  }
-};
+const candidates = [];
 for (const repo of all.filter((r) => r.owner === 'konard' && r.name.includes('-'))) {
+  delete repo.copyOf;
   const parts = repo.name.split('-');
-  for (let k = 1; k < parts.length && !repo.copyOf; k++) {
-    const candidate = `${parts.slice(0, k).join('-')}/${parts.slice(k).join('-')}`;
-    if (candidate.toLowerCase().startsWith('konard/')) continue;
-    if (exists(candidate)) repo.copyOf = candidate;
+  for (let k = 1; k < parts.length; k++) {
+    const owner = parts.slice(0, k).join('-');
+    const name = parts.slice(k).join('-');
+    if (!name || !owner || owner.toLowerCase() === 'konard') continue;
+    candidates.push({ repo, owner, name });
   }
+}
+for (let i = 0; i < candidates.length; i += 40) {
+  const batch = candidates.slice(i, i + 40);
+  const fields = batch.map(
+    ({ owner, name }, j) => `r${j}:repository(owner:${JSON.stringify(owner)},name:${JSON.stringify(name)}){visibility}`,
+  );
+  const { data } = gql(`query { ${fields.join(' ')} }`, {});
+  batch.forEach(({ repo, owner, name }, j) => {
+    if (data['r' + j]?.visibility === 'PUBLIC') repo.copyOf ??= owner + '/' + name;
+  });
 }
 // link-foundation re-hosts the deep-foundation repositories with the same names.
 const deepNames = new Set(all.filter((r) => r.owner === 'deep-foundation').map((r) => r.name.toLowerCase()));

@@ -153,15 +153,9 @@ export default function TargetEditor({ lang, config, update }) {
       >
         <label>
           {localized('cvCustom')[lang]}{' '}
-          <input value={custom} list="cv-custom-list" onChange={(event) => setCustom(event.target.value)} />
+          <input value={custom} autoComplete="off" onChange={(event) => setCustom(event.target.value)} />
         </label>
-        <datalist id="cv-custom-list">
-          {rules
-            .flatMap((rule) => [rule.position, ...rule.synonyms])
-            .map((name, i) => (
-              <option key={i} value={name} />
-            ))}
-        </datalist>
+        {clean(custom) && <Suggestions rules={rules} custom={custom} lang={lang} choose={setCustom} />}
         <button className="button" disabled={!clean(custom)}>
           {localized('cvAddPosition')[lang]}
         </button>
@@ -196,5 +190,25 @@ export default function TargetEditor({ lang, config, update }) {
         </>
       )}
     </div>
+  );
+}
+
+function Suggestions({ rules, custom, lang, choose }) {
+  const query = clean(custom).toLowerCase();
+  const names = [...new Set(rules.flatMap((rule) => [rule.position, ...rule.synonyms]))].filter(
+    (name) => name.toLowerCase().includes(query) && name !== custom,
+  );
+  if (!names.length) return null;
+  return (
+    <Select aria-label={localized('cvSuggested')[lang]} value="" onChange={(event) => choose(event.target.value)}>
+      <option value="" disabled>
+        {localized('cvSuggested')[lang]} ({names.length})
+      </option>
+      {names.map((name) => (
+        <option key={name} value={name}>
+          {name}
+        </option>
+      ))}
+    </Select>
   );
 }

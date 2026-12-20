@@ -39,10 +39,13 @@ try {
     );
     if (i) assert.equal(+new Date(d.date) - +new Date(data.days[i - 1].date), 86400000);
   }
-  assert.equal(
-    data.days.reduce((sum, d) => sum + d.count, 0),
-    parseInt(data.heading.replaceAll(',', ''), 10),
-  );
+  // GitHub's yearly heading can cover more activity than the visible
+  // cells, even on the anonymous profile. Preserve both, as the site
+  // displays a dated range and must use the exact sum of that range.
+  const headingTotal = parseInt(data.heading.replaceAll(',', ''), 10);
+  assert.ok(Number.isSafeInteger(headingTotal), 'Missing contribution heading');
+  const cellTotal = data.days.reduce((sum, d) => sum + d.count, 0);
+  if (cellTotal !== headingTotal) console.warn('GitHub heading and visible dates differ', { headingTotal, cellTotal });
   await writeFile(output, JSON.stringify(data, null, 2) + '\n');
   console.log(`Saved ${data.days.length} days from the public GitHub profile.`);
 } finally {

@@ -49,7 +49,7 @@ const NAMES = [USER, ...ORGS]; // generic account names probed on smaller regist
 const log = (...args) => console.error(`[${new Date().toISOString().slice(11, 19)}]`, ...args);
 
 // ---------------------------------------------------------------- networking
-const { request, pool, gh, ghRetry, sleep, npmMetadataUrl } = require('./registry-network.cjs');
+const { request, pool, gh, manifestTree, sleep, npmMetadataUrl } = require('./registry-network.cjs');
 
 // ------------------------------------------------------------------- helpers
 const repos = JSON.parse(fs.readFileSync(REPOS_FILE, 'utf8'));
@@ -142,8 +142,8 @@ async function discoverManifests() {
   };
   const treeErrors = [];
   let truncated = 0;
-  await pool(repos, 8, async (repo) => {
-    const res = await ghRetry(['api', `repos/${repo.fullName}/git/trees/HEAD?recursive=1`]);
+  await pool(repos, 3, async (repo) => {
+    const res = await manifestTree(repo.fullName);
     if (!res.ok || !res.data || !Array.isArray(res.data.tree)) {
       if (!/409|empty/i.test(res.error || '')) treeErrors.push({ repo: repo.fullName, error: res.error || 'no tree' });
       return;
@@ -798,16 +798,23 @@ async function collectGo(manifest) {
     }
     const list = await request(`https://proxy.golang.org/${goEscape(mod.name)}/@v/list`, { as: 'text' });
     const latest = await request(`https://proxy.golang.org/${goEscape(mod.name)}/@latest`);
-    if (!latest.ok) continue;
-    const tags = list.ok ? String(list.data).split('\n').filter(Boolean) : [];
+    if (!latest.ok || !latest.data?.Version) {
+      if (latest.status !== 404 && latest.status !== 410) {
+        reg.status = 'blocked';
+        reg.blocker = 'Incomplete Go proxy metadata. See discovery for affected modules.';
+        reg.discovery.push(`No version for ${mod.name} (HTTP ${latest.status})`);
+      }
+      continue;
+    }
+    const tags = list.ok ? String(list.data).split('\n').filter(Boolean) : null;
     reg.packages.push({
       name: mod.name,
       version: latest.data.Version,
       description: null,
       url: `https://pkg.go.dev/${mod.name}`,
       repository: `https://github.com/${mod.repo}`,
-      taggedVersions: tags.length,
-      pseudoVersionOnly: tags.length === 0,
+      taggedVersions: tags?.length ?? null,
+      pseudoVersionOnly: tags ? tags.length === 0 : null,
       publishedAt: latest.data.Time,
       downloads: null,
       downloadsPeriod: 'not published by the Go proxy',
@@ -821,7 +828,7 @@ async function collectGo(manifest) {
   });
   reg.discovery.push(`${modules.length} go.mod module paths found in repos`);
   reg.note =
-    'The Go proxy serves any public module on demand; pseudoVersionOnly=true means no semver tag was ever published. Go has no public download counts.';
+    'The Go proxy serves any public module on demand; pseudoVersionOnly=true means the current version list has no semver tags. Go has no public download counts.';
   return finish(reg, { downloadsPeriod: null });
 }
 

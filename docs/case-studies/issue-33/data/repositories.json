@@ -1094,7 +1094,7 @@
   },
   "colors": {
    "Coq": "#d0b68c",
-   "Lean": null,
+   "Lean": "#3d6ac9",
    "C++": "#f34b7d"
   }
  },
@@ -3124,8 +3124,7 @@
    "TypeScript": "#3178c6",
    "CSS": "#663399",
    "HTML": "#e34c26"
-  },
-  "copyOf": "asaraeva/footbool2026"
+  }
  },
  {
   "owner": "konard",
@@ -3390,19 +3389,17 @@
   "stars": 1,
   "forks": 1,
   "createdAt": "2025-08-23T09:20:06Z",
-  "pushedAt": "2026-05-01T07:52:22Z",
+  "pushedAt": "2026-11-11T16:04:41Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 77918,
-   "HTML": 72993,
-   "TypeScript": 13077
+   "JavaScript": 107696,
+   "HTML": 72993
   },
   "colors": {
    "JavaScript": "#f1e05a",
-   "HTML": "#e34c26",
-   "TypeScript": "#3178c6"
+   "HTML": "#e34c26"
   }
  },
  {
@@ -3429,6 +3426,28 @@
  },
  {
   "owner": "konard",
+  "name": "CEHR2005-python-yellka",
+  "fullName": "konard/CEHR2005-python-yellka",
+  "description": null,
+  "homepage": null,
+  "url": "https://github.com/konard/CEHR2005-python-yellka",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-05-10T18:49:23Z",
+  "pushedAt": "2026-05-10T23:25:31Z",
+  "language": "Python",
+  "license": null,
+  "topics": [],
+  "languages": {
+   "Python": 93148
+  },
+  "colors": {
+   "Python": "#3572A5"
+  }
+ },
+ {
+  "owner": "konard",
   "name": "check-telegram-user-reaction",
   "fullName": "konard/check-telegram-user-reaction",
   "description": "An example to check did user set a reaction on post in Telegram channel",
@@ -3449,6 +3468,28 @@
   "colors": {
    "Shell": "#89e051",
    "JavaScript": "#f1e05a"
+  }
+ },
+ {
+  "owner": "konard",
+  "name": "codec",
+  "fullName": "konard/codec",
+  "description": "Go serializer/unserializer",
+  "homepage": null,
+  "url": "https://github.com/konard/codec",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2025-11-11T07:32:36Z",
+  "pushedAt": "2025-11-14T10:44:48Z",
+  "language": "Go",
+  "license": "MIT",
+  "topics": [],
+  "languages": {
+   "Go": 172979
+  },
+  "colors": {
+   "Go": "#00ADD8"
   }
  },
  {
@@ -3706,6 +3747,28 @@
    "Dockerfile": "#384d54"
   },
   "copyOf": "deep-foundation/js-docker-isolation-provider"
+ },
+ {
+  "owner": "konard",
+  "name": "deepcore",
+  "fullName": "konard/deepcore",
+  "description": null,
+  "homepage": null,
+  "url": "https://github.com/konard/deepcore",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2025-09-28T06:40:32Z",
+  "pushedAt": "2025-09-28T12:44:17Z",
+  "language": "Python",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "Python": 8924
+  },
+  "colors": {
+   "Python": "#3572A5"
+  }
  },
  {
   "owner": "konard",
@@ -4020,17 +4083,15 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-09-20T02:51:59Z",
-  "pushedAt": "2025-11-24T04:33:00Z",
+  "pushedAt": "2026-11-11T16:13:59Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 130865,
-   "TypeScript": 12044
+   "JavaScript": 144381
   },
   "colors": {
-   "JavaScript": "#f1e05a",
-   "TypeScript": "#3178c6"
+   "JavaScript": "#f1e05a"
   }
  },
  {
@@ -4135,8 +4196,8 @@
   "homepage": null,
   "url": "https://github.com/konard/github-pages-telegram-mini-app",
   "archived": false,
-  "stars": 0,
-  "forks": 0,
+  "stars": 1,
+  "forks": 1,
   "createdAt": "2025-10-25T07:59:22Z",
   "pushedAt": "2026-05-01T08:02:44Z",
   "language": "JavaScript",
@@ -4337,15 +4398,15 @@
   "homepage": null,
   "url": "https://github.com/konard/hh-job-application-automation",
   "archived": false,
-  "stars": 3,
+  "stars": 5,
   "forks": 3,
   "createdAt": "2025-11-01T09:42:17Z",
-  "pushedAt": "2026-10-28T13:57:58Z",
+  "pushedAt": "2026-12-16T00:27:24Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 1855201,
+   "JavaScript": 2309157,
    "Shell": 8404,
    "Swift": 3952
   },
@@ -4418,6 +4479,32 @@
   "topics": [],
   "languages": {},
   "colors": {}
+ },
+ {
+  "owner": "konard",
+  "name": "ideav-crm",
+  "fullName": "konard/ideav-crm",
+  "description": null,
+  "homepage": null,
+  "url": "https://github.com/konard/ideav-crm",
+  "archived": false,
+  "stars": 0,
+  "forks": 4,
+  "createdAt": "2026-02-01T19:19:24Z",
+  "pushedAt": "2026-02-06T15:05:58Z",
+  "language": "HTML",
+  "license": null,
+  "topics": [],
+  "languages": {
+   "HTML": 218192,
+   "JavaScript": 193786,
+   "CSS": 35338
+  },
+  "colors": {
+   "HTML": "#e34c26",
+   "JavaScript": "#f1e05a",
+   "CSS": "#663399"
+  }
  },
  {
   "owner": "konard",
@@ -4551,8 +4638,7 @@
   },
   "colors": {
    "PHP": "#4F5D95"
-  },
-  "copyOf": "ideav/sportzania"
+  }
  },
  {
   "owner": "konard",
@@ -4604,6 +4690,102 @@
    "CSS": "#663399",
    "HTML": "#e34c26",
    "JavaScript": "#f1e05a"
+  }
+ },
+ {
+  "owner": "konard",
+  "name": "IlyaElevrin-aboard_reserve",
+  "fullName": "konard/IlyaElevrin-aboard_reserve",
+  "description": null,
+  "homepage": null,
+  "url": "https://github.com/konard/IlyaElevrin-aboard_reserve",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2025-12-12T17:06:43Z",
+  "pushedAt": "2025-12-30T13:16:56Z",
+  "language": "Python",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "Python": 36274
+  },
+  "colors": {
+   "Python": "#3572A5"
+  }
+ },
+ {
+  "owner": "konard",
+  "name": "IlyaElevrin-fenrir_da_ml",
+  "fullName": "konard/IlyaElevrin-fenrir_da_ml",
+  "description": null,
+  "homepage": null,
+  "url": "https://github.com/konard/IlyaElevrin-fenrir_da_ml",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-05-10T06:11:09Z",
+  "pushedAt": "2026-05-19T09:01:53Z",
+  "language": "Python",
+  "license": "MIT",
+  "topics": [],
+  "languages": {
+   "Python": 122316
+  },
+  "colors": {
+   "Python": "#3572A5"
+  }
+ },
+ {
+  "owner": "konard",
+  "name": "IlyaElevrin-fenrir_website",
+  "fullName": "konard/IlyaElevrin-fenrir_website",
+  "description": null,
+  "homepage": null,
+  "url": "https://github.com/konard/IlyaElevrin-fenrir_website",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-05-08T13:19:55Z",
+  "pushedAt": "2026-05-08T13:26:44Z",
+  "language": "CSS",
+  "license": "MIT",
+  "topics": [],
+  "languages": {
+   "CSS": 5607,
+   "HTML": 4068,
+   "JavaScript": 2610
+  },
+  "colors": {
+   "CSS": "#663399",
+   "HTML": "#e34c26",
+   "JavaScript": "#f1e05a"
+  }
+ },
+ {
+  "owner": "konard",
+  "name": "IlyaElevrin-FreePLC",
+  "fullName": "konard/IlyaElevrin-FreePLC",
+  "description": null,
+  "homepage": null,
+  "url": "https://github.com/konard/IlyaElevrin-FreePLC",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-03-05T11:32:27Z",
+  "pushedAt": "2026-03-05T16:51:22Z",
+  "language": "Python",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "Python": 100111,
+   "C++": 31942,
+   "CMake": 471
+  },
+  "colors": {
+   "Python": "#3572A5",
+   "C++": "#f34b7d",
+   "CMake": "#DA3434"
   }
  },
  {
@@ -4951,16 +5133,16 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-02-07T05:18:36Z",
-  "pushedAt": "2026-10-28T15:46:05Z",
+  "pushedAt": "2026-12-20T08:34:58Z",
   "language": "JavaScript",
   "license": null,
   "topics": [],
   "languages": {
-   "JavaScript": 1674684,
-   "CSS": 142796,
-   "Python": 138232,
-   "Shell": 92394,
-   "HTML": 19664
+   "JavaScript": 2591599,
+   "CSS": 356018,
+   "Python": 188930,
+   "Shell": 97070,
+   "HTML": 19698
   },
   "colors": {
    "JavaScript": "#f1e05a",
@@ -4990,6 +5172,42 @@
   },
   "colors": {
    "C#": "#7355dd"
+  }
+ },
+ {
+  "owner": "konard",
+  "name": "Krol-X-NiceMusicLibrary",
+  "fullName": "konard/Krol-X-NiceMusicLibrary",
+  "description": "Personal music library with some nice features",
+  "homepage": null,
+  "url": "https://github.com/konard/Krol-X-NiceMusicLibrary",
+  "archived": false,
+  "stars": 0,
+  "forks": 1,
+  "createdAt": "2025-12-28T01:53:21Z",
+  "pushedAt": "2025-12-28T18:35:59Z",
+  "language": "Python",
+  "license": "MIT",
+  "topics": [],
+  "languages": {
+   "Python": 439081,
+   "Vue": 417579,
+   "TypeScript": 215988,
+   "CSS": 3881,
+   "JavaScript": 3251,
+   "Dockerfile": 2727,
+   "Mako": 634,
+   "HTML": 339
+  },
+  "colors": {
+   "Python": "#3572A5",
+   "Vue": "#41b883",
+   "TypeScript": "#3178c6",
+   "CSS": "#663399",
+   "JavaScript": "#f1e05a",
+   "Dockerfile": "#384d54",
+   "Mako": "#7e858d",
+   "HTML": "#e34c26"
   }
  },
  {
@@ -5076,8 +5294,43 @@
    "JavaScript": "#f1e05a",
    "Dockerfile": "#384d54",
    "Makefile": "#427819"
-  },
-  "copyOf": "lefinepro/kefine"
+  }
+ },
+ {
+  "owner": "konard",
+  "name": "levi-akkaman-fenrir-library",
+  "fullName": "konard/levi-akkaman-fenrir-library",
+  "description": null,
+  "homepage": null,
+  "url": "https://github.com/konard/levi-akkaman-fenrir-library",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-06-20T19:47:32Z",
+  "pushedAt": "2026-06-20T20:26:49Z",
+  "language": null,
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {},
+  "colors": {}
+ },
+ {
+  "owner": "konard",
+  "name": "levi-akkaman-philoso",
+  "fullName": "konard/levi-akkaman-philoso",
+  "description": null,
+  "homepage": null,
+  "url": "https://github.com/konard/levi-akkaman-philoso",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-07-08T23:18:22Z",
+  "pushedAt": "2026-07-08T23:30:20Z",
+  "language": null,
+  "license": null,
+  "topics": [],
+  "languages": {},
+  "colors": {}
  },
  {
   "owner": "konard",
@@ -5645,21 +5898,51 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-10-14T09:06:25Z",
-  "pushedAt": "2026-10-20T13:49:06Z",
+  "pushedAt": "2026-12-14T11:26:39Z",
   "language": "Python",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Python": 1064923,
-   "Shell": 101596,
-   "HCL": 37311,
+   "Python": 1093369,
+   "Shell": 103097,
+   "Ruby": 55284,
+   "HCL": 37261,
+   "TypeScript": 5355,
    "Jinja": 515
   },
   "colors": {
    "Python": "#3572A5",
    "Shell": "#89e051",
+   "Ruby": "#701516",
    "HCL": "#844FBA",
+   "TypeScript": "#3178c6",
    "Jinja": "#a52a22"
+  }
+ },
+ {
+  "owner": "konard",
+  "name": "medical-speech-to-text",
+  "fullName": "konard/medical-speech-to-text",
+  "description": "A research on what methods for Speech to Text exit to work well in dental care of Australia",
+  "homepage": "https://konard.github.io/medical-speech-to-text/",
+  "url": "https://github.com/konard/medical-speech-to-text",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-10-30T14:50:42Z",
+  "pushedAt": "2026-10-31T23:11:13Z",
+  "language": "JavaScript",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "JavaScript": 875046,
+   "Shell": 54642,
+   "Python": 6999
+  },
+  "colors": {
+   "JavaScript": "#f1e05a",
+   "Shell": "#89e051",
+   "Python": "#3572A5"
   }
  },
  {
@@ -5770,8 +6053,7 @@
    "Shell": "#89e051",
    "JavaScript": "#f1e05a",
    "Kotlin": "#A97BFF"
-  },
-  "copyOf": "medmancifra/taxi_cab"
+  }
  },
  {
   "owner": "konard",
@@ -6095,21 +6377,25 @@
   "name": "money-machine",
   "fullName": "konard/money-machine",
   "description": "I need more money.",
-  "homepage": null,
+  "homepage": "https://konard.github.io/money-machine/",
   "url": "https://github.com/konard/money-machine",
   "archived": false,
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-12-16T17:20:20Z",
-  "pushedAt": "2026-03-08T12:07:21Z",
+  "pushedAt": "2026-11-23T22:54:04Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 117632
+   "JavaScript": 184059,
+   "CSS": 7288,
+   "HTML": 4759
   },
   "colors": {
-   "JavaScript": "#f1e05a"
+   "JavaScript": "#f1e05a",
+   "CSS": "#663399",
+   "HTML": "#e34c26"
   }
  },
  {
@@ -6334,6 +6620,32 @@
  },
  {
   "owner": "konard",
+  "name": "OpenProducer",
+  "fullName": "konard/OpenProducer",
+  "description": "Bot for opening issues",
+  "homepage": null,
+  "url": "https://github.com/konard/OpenProducer",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2025-10-15T10:38:12Z",
+  "pushedAt": "2025-10-21T17:26:12Z",
+  "language": "PHP",
+  "license": "MIT",
+  "topics": [],
+  "languages": {
+   "PHP": 175688,
+   "Dockerfile": 3828,
+   "JavaScript": 331
+  },
+  "colors": {
+   "PHP": "#4F5D95",
+   "Dockerfile": "#384d54",
+   "JavaScript": "#f1e05a"
+  }
+ },
+ {
+  "owner": "konard",
   "name": "openproject-tools",
   "fullName": "konard/openproject-tools",
   "description": "Tools to install and uninstall openproject",
@@ -6398,10 +6710,10 @@
   "homepage": null,
   "url": "https://github.com/konard/p-vs-np",
   "archived": false,
-  "stars": 3,
+  "stars": 4,
   "forks": 0,
   "createdAt": "2025-10-13T00:56:39Z",
-  "pushedAt": "2026-10-07T15:33:19Z",
+  "pushedAt": "2026-11-03T21:33:17Z",
   "language": "Rocq Prover",
   "license": "Unlicense",
   "topics": [],
@@ -6417,7 +6729,7 @@
   },
   "colors": {
    "Rocq Prover": "#d0b68c",
-   "Lean": null,
+   "Lean": "#3d6ac9",
    "Isabelle": "#FEFE00",
    "Python": "#3572A5",
    "HTML": "#e34c26",
@@ -6572,19 +6884,21 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-01-28T19:54:46Z",
-  "pushedAt": "2026-03-19T09:31:59Z",
-  "language": "Shell",
+  "pushedAt": "2026-11-27T19:58:58Z",
+  "language": "Lean",
   "license": "Unlicense",
   "topics": [],
   "languages": {
+   "Lean": 108464,
    "Shell": 86837,
-   "Lean": 16811,
-   "Rocq Prover": 13754
+   "Rocq Prover": 81926,
+   "Python": 19128
   },
   "colors": {
+   "Lean": "#3d6ac9",
    "Shell": "#89e051",
-   "Lean": null,
-   "Rocq Prover": "#d0b68c"
+   "Rocq Prover": "#d0b68c",
+   "Python": "#3572A5"
   }
  },
  {
@@ -6769,7 +7083,7 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-04-25T09:28:09Z",
-  "pushedAt": "2026-10-28T00:51:03Z",
+  "pushedAt": "2026-12-18T15:08:08Z",
   "language": null,
   "license": null,
   "topics": [],
@@ -7296,6 +7610,36 @@
  },
  {
   "owner": "konard",
+  "name": "solar-distilling-dryer",
+  "fullName": "konard/solar-distilling-dryer",
+  "description": "A solar salt dryer that also doing distilling",
+  "homepage": null,
+  "url": "https://github.com/konard/solar-distilling-dryer",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-10-29T16:50:41Z",
+  "pushedAt": "2026-10-29T18:10:11Z",
+  "language": "JavaScript",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "JavaScript": 829667,
+   "Shell": 54931,
+   "CSS": 15150,
+   "HTML": 14901,
+   "OpenSCAD": 356
+  },
+  "colors": {
+   "JavaScript": "#f1e05a",
+   "Shell": "#89e051",
+   "CSS": "#663399",
+   "HTML": "#e34c26",
+   "OpenSCAD": "#e5cd45"
+  }
+ },
+ {
+  "owner": "konard",
   "name": "solar-thermophotovoltaic-cell",
   "fullName": "konard/solar-thermophotovoltaic-cell",
   "description": "An explanation of an idea of solar thermophotovoltaic cell for the most efficient possible conversion of solar or other enegry to electricity",
@@ -7432,7 +7776,7 @@
    "Rust": "#dea584",
    "JavaScript": "#f1e05a",
    "Rocq Prover": "#d0b68c",
-   "Lean": null,
+   "Lean": "#3d6ac9",
    "Shell": "#89e051"
   }
  },
@@ -7552,16 +7896,14 @@
   "stars": 0,
   "forks": 1,
   "createdAt": "2025-05-18T17:24:52Z",
-  "pushedAt": "2026-05-08T13:13:29Z",
-  "language": "TypeScript",
+  "pushedAt": "2026-11-11T16:12:36Z",
+  "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "TypeScript": 85978,
-   "JavaScript": 25180
+   "JavaScript": 125617
   },
   "colors": {
-   "TypeScript": "#3178c6",
    "JavaScript": "#f1e05a"
   }
  },
@@ -8002,7 +8344,7 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-07-30T13:21:37Z",
-  "pushedAt": "2026-09-16T10:00:59Z",
+  "pushedAt": "2026-11-10T08:23:31Z",
   "language": null,
   "license": null,
   "topics": [],
@@ -8020,7 +8362,7 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-07-30T13:22:40Z",
-  "pushedAt": "2026-10-20T14:17:19Z",
+  "pushedAt": "2026-11-10T09:21:28Z",
   "language": null,
   "license": null,
   "topics": [],
@@ -8038,7 +8380,7 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-07-30T13:23:31Z",
-  "pushedAt": "2026-10-20T22:35:59Z",
+  "pushedAt": "2026-11-10T09:25:37Z",
   "language": null,
   "license": null,
   "topics": [],
@@ -8319,8 +8661,8 @@
   "homepage": "https://konard.github.io/twittermatrix/messages.html",
   "url": "https://github.com/konard/twittermatrix",
   "archived": false,
-  "stars": 81,
-  "forks": 42,
+  "stars": 83,
+  "forks": 40,
   "createdAt": "2016-08-04T00:26:10Z",
   "pushedAt": "2025-10-17T16:02:31Z",
   "language": "JavaScript",
@@ -8798,6 +9140,66 @@
   "topics": [],
   "languages": {},
   "colors": {}
+ },
+ {
+  "owner": "konard",
+  "name": "VanillaCRM",
+  "fullName": "konard/VanillaCRM",
+  "description": "The VanillaCRM",
+  "homepage": null,
+  "url": "https://github.com/konard/VanillaCRM",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2025-10-19T16:33:11Z",
+  "pushedAt": "2025-10-19T19:47:43Z",
+  "language": "PHP",
+  "license": "NOASSERTION",
+  "topics": [],
+  "languages": {
+   "PHP": 316856,
+   "Blade": 280290,
+   "JavaScript": 5653,
+   "Shell": 5227,
+   "Dockerfile": 2511,
+   "Bru": 1303,
+   "SCSS": 933
+  },
+  "colors": {
+   "PHP": "#4F5D95",
+   "Blade": "#f7523f",
+   "JavaScript": "#f1e05a",
+   "Shell": "#89e051",
+   "Dockerfile": "#384d54",
+   "Bru": "#F4AA41",
+   "SCSS": "#c6538c"
+  }
+ },
+ {
+  "owner": "konard",
+  "name": "VanillaFlowTelegramBot",
+  "fullName": "konard/VanillaFlowTelegramBot",
+  "description": "Vanilla Flow Telegram Bot",
+  "homepage": null,
+  "url": "https://github.com/konard/VanillaFlowTelegramBot",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2025-10-09T14:22:53Z",
+  "pushedAt": "2025-10-10T20:45:23Z",
+  "language": "PHP",
+  "license": "NOASSERTION",
+  "topics": [],
+  "languages": {
+   "PHP": 377491,
+   "Dockerfile": 4324,
+   "JavaScript": 331
+  },
+  "colors": {
+   "PHP": "#4F5D95",
+   "Dockerfile": "#384d54",
+   "JavaScript": "#f1e05a"
+  }
  },
  {
   "owner": "konard",
@@ -9594,13 +9996,12 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-05-09T11:29:18Z",
-  "pushedAt": "2026-05-16T15:14:22Z",
+  "pushedAt": "2026-12-04T00:32:08Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 473279,
-   "TypeScript": 77188,
+   "JavaScript": 553377,
    "CSS": 19287,
    "Shell": 5389,
    "PowerShell": 3032,
@@ -9608,7 +10009,6 @@
   },
   "colors": {
    "JavaScript": "#f1e05a",
-   "TypeScript": "#3178c6",
    "CSS": "#663399",
    "Shell": "#89e051",
    "PowerShell": "#012456",
@@ -9669,25 +10069,29 @@
   "homepage": "https://konard.github.io/voice-simulator/",
   "url": "https://github.com/konard/voice-simulator",
   "archived": false,
-  "stars": 0,
+  "stars": 2,
   "forks": 0,
   "createdAt": "2026-10-16T17:47:20Z",
-  "pushedAt": "2026-10-18T17:39:33Z",
+  "pushedAt": "2026-11-28T19:59:39Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 2204163,
-   "Shell": 56170,
-   "Python": 10230,
+   "JavaScript": 8078326,
+   "Rust": 887074,
+   "Shell": 81874,
+   "Python": 34044,
    "WebAssembly": 3121,
+   "TypeScript": 1710,
    "Dockerfile": 748
   },
   "colors": {
    "JavaScript": "#f1e05a",
+   "Rust": "#dea584",
    "Shell": "#89e051",
    "Python": "#3572A5",
    "WebAssembly": "#04133b",
+   "TypeScript": "#3178c6",
    "Dockerfile": "#384d54"
   }
  },
@@ -9810,7 +10214,7 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-10-23T20:26:15Z",
-  "pushedAt": "2026-10-24T05:52:55Z",
+  "pushedAt": "2026-12-13T22:33:32Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
@@ -9919,6 +10323,24 @@
  },
  {
   "owner": "konard",
+  "name": "xierongchuan-analysis_tools",
+  "fullName": "konard/xierongchuan-analysis_tools",
+  "description": "Аналитика рынка строительных инструментов.",
+  "homepage": null,
+  "url": "https://github.com/konard/xierongchuan-analysis_tools",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2025-12-22T09:24:57Z",
+  "pushedAt": "2025-12-22T09:39:25Z",
+  "language": null,
+  "license": "GPL-3.0",
+  "topics": [],
+  "languages": {},
+  "colors": {}
+ },
+ {
+  "owner": "konard",
   "name": "xierongchuan-Fractal",
   "fullName": "konard/xierongchuan-Fractal",
   "description": "Fractal 14.1 Android Build",
@@ -9950,6 +10372,178 @@
    "HTML": "#e34c26",
    "C": "#555555"
   }
+ },
+ {
+  "owner": "konard",
+  "name": "xierongchuan-ibus-smartpinyin",
+  "fullName": "konard/xierongchuan-ibus-smartpinyin",
+  "description": "Smart Pinyin engine based on libpinyin for IBus — fork with SQLite-based user phrase learning",
+  "homepage": null,
+  "url": "https://github.com/konard/xierongchuan-ibus-smartpinyin",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-07-26T02:22:44Z",
+  "pushedAt": "2026-07-26T03:08:31Z",
+  "language": "C++",
+  "license": "GPL-3.0",
+  "topics": [],
+  "languages": {
+   "C++": 548131,
+   "Python": 268291,
+   "C": 261805,
+   "M4": 65918,
+   "Makefile": 18483,
+   "Lua": 7398,
+   "Dockerfile": 4044,
+   "Shell": 2346,
+   "Awk": 1486,
+   "PHP": 567
+  },
+  "colors": {
+   "C++": "#f34b7d",
+   "Python": "#3572A5",
+   "C": "#555555",
+   "M4": null,
+   "Makefile": "#427819",
+   "Lua": "#000080",
+   "Dockerfile": "#384d54",
+   "Shell": "#89e051",
+   "Awk": "#c30e9b",
+   "PHP": "#4F5D95"
+  }
+ },
+ {
+  "owner": "konard",
+  "name": "xierongchuan-karpender",
+  "fullName": "konard/xierongchuan-karpender",
+  "description": "Voice privacy tool for PipeWire with anonymization DSP and a virtual microphone",
+  "homepage": "https://github.com/xierongchuan/karpender",
+  "url": "https://github.com/konard/xierongchuan-karpender",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-07-26T13:52:14Z",
+  "pushedAt": "2026-07-26T14:50:45Z",
+  "language": "Rust",
+  "license": "LGPL-3.0",
+  "topics": [],
+  "languages": {
+   "Rust": 100954,
+   "Shell": 7469,
+   "Python": 3413
+  },
+  "colors": {
+   "Rust": "#dea584",
+   "Shell": "#89e051",
+   "Python": "#3572A5"
+  }
+ },
+ {
+  "owner": "konard",
+  "name": "xierongchuan-TaskMateClient",
+  "fullName": "konard/xierongchuan-TaskMateClient",
+  "description": "TaskMate Client",
+  "homepage": null,
+  "url": "https://github.com/konard/xierongchuan-TaskMateClient",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-04-18T15:18:20Z",
+  "pushedAt": "2026-04-18T15:24:07Z",
+  "language": "TypeScript",
+  "license": "NOASSERTION",
+  "topics": [],
+  "languages": {
+   "TypeScript": 1283904,
+   "CSS": 7925,
+   "JavaScript": 2091,
+   "Java": 1294,
+   "Dockerfile": 988,
+   "HTML": 901
+  },
+  "colors": {
+   "TypeScript": "#3178c6",
+   "CSS": "#663399",
+   "JavaScript": "#f1e05a",
+   "Java": "#b07219",
+   "Dockerfile": "#384d54",
+   "HTML": "#e34c26"
+  }
+ },
+ {
+  "owner": "konard",
+  "name": "xierongchuan-TaskMateServer",
+  "fullName": "konard/xierongchuan-TaskMateServer",
+  "description": "TaskMate Server",
+  "homepage": null,
+  "url": "https://github.com/konard/xierongchuan-TaskMateServer",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-04-18T14:15:19Z",
+  "pushedAt": "2026-04-18T15:09:10Z",
+  "language": "PHP",
+  "license": "NOASSERTION",
+  "topics": [],
+  "languages": {
+   "PHP": 1850587,
+   "Dockerfile": 3669,
+   "Shell": 889,
+   "JavaScript": 331
+  },
+  "colors": {
+   "PHP": "#4F5D95",
+   "Dockerfile": "#384d54",
+   "Shell": "#89e051",
+   "JavaScript": "#f1e05a"
+  }
+ },
+ {
+  "owner": "konard",
+  "name": "xierongchuan-vippr-landing",
+  "fullName": "konard/xierongchuan-vippr-landing",
+  "description": null,
+  "homepage": null,
+  "url": "https://github.com/konard/xierongchuan-vippr-landing",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-04-29T17:47:49Z",
+  "pushedAt": "2026-04-29T19:07:18Z",
+  "language": "JavaScript",
+  "license": "GPL-3.0",
+  "topics": [],
+  "languages": {
+   "JavaScript": 8039,
+   "PHP": 2408,
+   "HTML": 139,
+   "Blade": 72
+  },
+  "colors": {
+   "JavaScript": "#f1e05a",
+   "PHP": "#4F5D95",
+   "HTML": "#e34c26",
+   "Blade": "#f7523f"
+  }
+ },
+ {
+  "owner": "konard",
+  "name": "xierongchuan-yuriy-avto",
+  "fullName": "konard/xierongchuan-yuriy-avto",
+  "description": null,
+  "homepage": null,
+  "url": "https://github.com/konard/xierongchuan-yuriy-avto",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-04-29T17:20:04Z",
+  "pushedAt": "2026-04-29T17:55:53Z",
+  "language": null,
+  "license": "GPL-3.0",
+  "topics": [],
+  "languages": {},
+  "colors": {}
  },
  {
   "owner": "konard",
@@ -10030,23 +10624,31 @@
   "stars": 9,
   "forks": 0,
   "createdAt": "2025-11-18T18:30:53Z",
-  "pushedAt": "2026-10-22T23:25:39Z",
-  "language": "TypeScript",
+  "pushedAt": "2026-12-20T01:49:40Z",
+  "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "TypeScript": 1574611,
-   "JavaScript": 872473,
-   "Rust": 372815,
-   "Shell": 36590,
-   "Python": 1564
+   "JavaScript": 2071990,
+   "TypeScript": 1940722,
+   "Rust": 1095390,
+   "Python": 503148,
+   "Shell": 194337,
+   "CSS": 3051,
+   "HTML": 2265,
+   "Jinja": 515,
+   "Dockerfile": 367
   },
   "colors": {
-   "TypeScript": "#3178c6",
    "JavaScript": "#f1e05a",
+   "TypeScript": "#3178c6",
    "Rust": "#dea584",
+   "Python": "#3572A5",
    "Shell": "#89e051",
-   "Python": "#3572A5"
+   "CSS": "#663399",
+   "HTML": "#e34c26",
+   "Jinja": "#a52a22",
+   "Dockerfile": "#384d54"
   }
  },
  {
@@ -10060,20 +10662,46 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-11-11T07:39:54Z",
-  "pushedAt": "2026-10-22T17:31:38Z",
+  "pushedAt": "2026-12-19T19:45:14Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 611928,
-   "Rust": 608993,
-   "Python": 14916,
-   "Shell": 1282
+   "JavaScript": 916640,
+   "Rust": 844566,
+   "Python": 116787,
+   "Shell": 6013,
+   "Ruby": 1152
   },
   "colors": {
    "JavaScript": "#f1e05a",
    "Rust": "#dea584",
    "Python": "#3572A5",
+   "Shell": "#89e051",
+   "Ruby": "#701516"
+  }
+ },
+ {
+  "owner": "link-assistant",
+  "name": "any-ai-api",
+  "fullName": "link-assistant/any-ai-api",
+  "description": "Sometimes you need programmatic access to any AI",
+  "homepage": null,
+  "url": "https://github.com/link-assistant/any-ai-api",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-12-10T09:02:41Z",
+  "pushedAt": "2026-12-17T18:15:11Z",
+  "language": "JavaScript",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "JavaScript": 1417542,
+   "Shell": 67186
+  },
+  "colors": {
+   "JavaScript": "#f1e05a",
    "Shell": "#89e051"
   }
  },
@@ -10110,16 +10738,16 @@
   "url": "https://github.com/link-assistant/calculator",
   "archived": false,
   "stars": 0,
-  "forks": 1,
+  "forks": 0,
   "createdAt": "2026-01-25T12:55:28Z",
-  "pushedAt": "2026-10-27T21:08:29Z",
+  "pushedAt": "2026-12-18T20:57:20Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 1205506,
-   "JavaScript": 367216,
-   "TypeScript": 297419,
+   "Rust": 1217097,
+   "JavaScript": 367614,
+   "TypeScript": 297340,
    "Python": 70953,
    "CSS": 20596,
    "Shell": 17160,
@@ -10148,12 +10776,12 @@
   "stars": 4,
   "forks": 2,
   "createdAt": "2025-09-04T08:30:16Z",
-  "pushedAt": "2025-12-21T17:37:40Z",
+  "pushedAt": "2026-12-06T00:57:35Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 126835
+   "JavaScript": 128841
   },
   "colors": {
    "JavaScript": "#f1e05a"
@@ -10192,19 +10820,21 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-09-26T02:44:03Z",
-  "pushedAt": "2026-09-28T06:48:51Z",
+  "pushedAt": "2026-12-19T12:54:24Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 627815,
-   "Shell": 44963,
-   "Rust": 35073
+   "JavaScript": 757321,
+   "Rust": 61993,
+   "Shell": 52669,
+   "Python": 6168
   },
   "colors": {
    "JavaScript": "#f1e05a",
+   "Rust": "#dea584",
    "Shell": "#89e051",
-   "Rust": "#dea584"
+   "Python": "#3572A5"
   }
  },
  {
@@ -10237,30 +10867,32 @@
   "homepage": "https://link-assistant.github.io/formal-ai/",
   "url": "https://github.com/link-assistant/formal-ai",
   "archived": false,
-  "stars": 9,
+  "stars": 8,
   "forks": 2,
   "createdAt": "2026-05-12T10:09:02Z",
-  "pushedAt": "2026-10-28T15:43:35Z",
+  "pushedAt": "2026-12-20T03:55:10Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 28171059,
-   "JavaScript": 19935151,
-   "TypeScript": 6873343,
-   "Python": 1372884,
-   "HTML": 1274775,
-   "Shell": 1164042,
-   "PHP": 183472,
-   "CSS": 165131,
-   "PowerShell": 13559,
-   "Dockerfile": 7617,
+   "Rust": 30578177,
+   "JavaScript": 25155625,
+   "TypeScript": 8002877,
+   "Python": 2042612,
+   "Shell": 1366705,
+   "HTML": 1277480,
+   "PHP": 222219,
+   "CSS": 165223,
+   "PowerShell": 16107,
+   "Dockerfile": 7915,
    "Slim": 7607,
    "C#": 4355,
    "Vim Snippet": 3722,
    "Jinja": 2575,
+   "C": 2143,
+   "CodeQL": 2121,
+   "Java": 1715,
    "Ruby": 1440,
-   "Java": 119,
    "C++": 97,
    "Erlang": 77,
    "Go": 74,
@@ -10280,8 +10912,8 @@
    "JavaScript": "#f1e05a",
    "TypeScript": "#3178c6",
    "Python": "#3572A5",
-   "HTML": "#e34c26",
    "Shell": "#89e051",
+   "HTML": "#e34c26",
    "PHP": "#4F5D95",
    "CSS": "#663399",
    "PowerShell": "#012456",
@@ -10290,8 +10922,10 @@
    "C#": "#7355dd",
    "Vim Snippet": "#199f4b",
    "Jinja": "#a52a22",
-   "Ruby": "#701516",
+   "C": "#555555",
+   "CodeQL": "#140f46",
    "Java": "#b07219",
+   "Ruby": "#701516",
    "C++": "#f34b7d",
    "Erlang": "#B83998",
    "Go": "#00ADD8",
@@ -10301,10 +10935,34 @@
    "OCaml": "#ef7a08",
    "Clojure": "#db5855",
    "Julia": "#a270ba",
-   "Elixir": "#6e4a7e",
+   "Elixir": "#8847B9",
    "R": "#198CE7",
    "F#": "#b845fc",
    "Swift": "#F05138"
+  }
+ },
+ {
+  "owner": "link-assistant",
+  "name": "hive-agents",
+  "fullName": "link-assistant/hive-agents",
+  "description": "Proactive autonomous AI agents, which live in background are accessible as Telegram Bots",
+  "homepage": null,
+  "url": "https://github.com/link-assistant/hive-agents",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-12-13T12:27:14Z",
+  "pushedAt": "2026-12-13T12:29:06Z",
+  "language": "JavaScript",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "JavaScript": 1037242,
+   "Shell": 67186
+  },
+  "colors": {
+   "JavaScript": "#f1e05a",
+   "Shell": "#89e051"
   }
  },
  {
@@ -10315,28 +10973,94 @@
   "homepage": null,
   "url": "https://github.com/link-assistant/hive-mind",
   "archived": false,
-  "stars": 92,
+  "stars": 93,
   "forks": 16,
   "createdAt": "2025-07-28T19:19:18Z",
-  "pushedAt": "2026-10-28T13:03:59Z",
+  "pushedAt": "2026-12-20T03:59:00Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 17184912,
-   "Shell": 418864,
-   "Dockerfile": 49585,
-   "Python": 42466,
+   "JavaScript": 22238045,
+   "Python": 1183922,
+   "Shell": 675318,
+   "Rust": 157852,
+   "Dockerfile": 65373,
+   "C": 52759,
+   "TypeScript": 10235,
    "Go Template": 1802,
    "HTML": 1145
   },
   "colors": {
    "JavaScript": "#f1e05a",
-   "Shell": "#89e051",
-   "Dockerfile": "#384d54",
    "Python": "#3572A5",
+   "Shell": "#89e051",
+   "Rust": "#dea584",
+   "Dockerfile": "#384d54",
+   "C": "#555555",
+   "TypeScript": "#3178c6",
    "Go Template": "#00ADD8",
    "HTML": "#e34c26"
+  }
+ },
+ {
+  "owner": "link-assistant",
+  "name": "hive-mind-control-center",
+  "fullName": "link-assistant/hive-mind-control-center",
+  "description": "Scripts to manage the Hive Mind deployment",
+  "homepage": null,
+  "url": "https://github.com/link-assistant/hive-mind-control-center",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-11-08T10:07:52Z",
+  "pushedAt": "2026-12-19T23:22:21Z",
+  "language": "JavaScript",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "JavaScript": 1932860,
+   "Shell": 60014,
+   "Python": 51993
+  },
+  "colors": {
+   "JavaScript": "#f1e05a",
+   "Shell": "#89e051",
+   "Python": "#3572A5"
+  }
+ },
+ {
+  "owner": "link-assistant",
+  "name": "hive-runners",
+  "fullName": "link-assistant/hive-runners",
+  "description": "Orchestrator and deployment manager for GitHub Actions Runners and GitLab Runners",
+  "homepage": null,
+  "url": "https://github.com/link-assistant/hive-runners",
+  "archived": false,
+  "stars": 0,
+  "forks": 1,
+  "createdAt": "2026-11-19T19:03:22Z",
+  "pushedAt": "2026-12-19T13:10:24Z",
+  "language": "JavaScript",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "JavaScript": 1523079,
+   "Shell": 73929,
+   "Python": 50461,
+   "CSS": 5193,
+   "Go": 1880,
+   "Jinja": 1541,
+   "Dockerfile": 1489
+  },
+  "colors": {
+   "JavaScript": "#f1e05a",
+   "Shell": "#89e051",
+   "Python": "#3572A5",
+   "CSS": "#663399",
+   "Go": "#00ADD8",
+   "Jinja": "#a52a22",
+   "Dockerfile": "#384d54"
   }
  },
  {
@@ -10382,12 +11106,12 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-11-07T07:39:41Z",
-  "pushedAt": "2026-06-10T00:47:35Z",
+  "pushedAt": "2026-11-16T00:32:13Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 34646,
+   "JavaScript": 38112,
    "Shell": 1444
   },
   "colors": {
@@ -10406,14 +11130,14 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-10-24T06:57:53Z",
-  "pushedAt": "2026-10-24T15:13:55Z",
+  "pushedAt": "2026-12-04T23:14:23Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 897977,
-   "Shell": 47480,
-   "CSS": 1794
+   "JavaScript": 938616,
+   "Shell": 47608,
+   "CSS": 1969
   },
   "colors": {
    "JavaScript": "#f1e05a",
@@ -10432,13 +11156,13 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-10-18T13:52:31Z",
-  "pushedAt": "2026-10-18T18:12:59Z",
+  "pushedAt": "2026-11-16T00:45:57Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 920836,
-   "Shell": 47480,
+   "JavaScript": 1246578,
+   "Shell": 62996,
    "CSS": 5604,
    "HTML": 4149,
    "Python": 2494,
@@ -10500,14 +11224,13 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-04-26T09:14:45Z",
-  "pushedAt": "2026-06-07T00:37:43Z",
+  "pushedAt": "2026-11-02T23:23:42Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 1613352,
-   "Rust": 247324,
-   "TypeScript": 65646,
+   "JavaScript": 1679368,
+   "Rust": 247327,
    "HTML": 43080,
    "CSS": 33719,
    "Shell": 5460
@@ -10515,7 +11238,6 @@
   "colors": {
    "JavaScript": "#f1e05a",
    "Rust": "#dea584",
-   "TypeScript": "#3178c6",
    "HTML": "#e34c26",
    "CSS": "#663399",
    "Shell": "#89e051"
@@ -10532,14 +11254,14 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-12-29T12:42:24Z",
-  "pushedAt": "2026-07-26T20:34:26Z",
+  "pushedAt": "2026-11-01T22:18:38Z",
   "language": "TypeScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
    "TypeScript": 173803,
    "JavaScript": 38093,
-   "Rust": 19987,
+   "Rust": 19982,
    "CSS": 19329,
    "Shell": 971,
    "HTML": 588
@@ -10564,7 +11286,7 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-11-02T02:59:20Z",
-  "pushedAt": "2026-10-26T09:02:27Z",
+  "pushedAt": "2026-12-14T19:28:52Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
@@ -10594,13 +11316,13 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-02-24T23:35:35Z",
-  "pushedAt": "2026-06-09T22:55:03Z",
+  "pushedAt": "2026-12-04T22:04:06Z",
   "language": "HTML",
   "license": "Unlicense",
   "topics": [],
   "languages": {
    "HTML": 151137,
-   "JavaScript": 105253,
+   "JavaScript": 110295,
    "CSS": 8324
   },
   "colors": {
@@ -10669,38 +11391,40 @@
   "homepage": null,
   "url": "https://github.com/link-assistant/router",
   "archived": false,
-  "stars": 1,
+  "stars": 2,
   "forks": 2,
   "createdAt": "2026-03-19T04:00:07Z",
-  "pushedAt": "2026-10-28T14:18:09Z",
+  "pushedAt": "2026-12-18T13:40:58Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 37685481,
-   "TypeScript": 19378978,
-   "Rust": 9927592,
-   "Python": 1114036,
-   "Shell": 146566,
-   "Nix": 4791,
-   "Dockerfile": 4397,
+   "JavaScript": 73654489,
+   "TypeScript": 19608364,
+   "Rust": 11826988,
+   "Python": 3607918,
+   "HTML": 356537,
+   "Shell": 182236,
+   "Nix": 20226,
+   "Dockerfile": 4490,
+   "Java": 3589,
    "Go": 1094,
-   "Java": 1007,
-   "HTML": 975,
-   "PHP": 644
+   "PHP": 644,
+   "CodeQL": 555
   },
   "colors": {
    "JavaScript": "#f1e05a",
    "TypeScript": "#3178c6",
    "Rust": "#dea584",
    "Python": "#3572A5",
+   "HTML": "#e34c26",
    "Shell": "#89e051",
    "Nix": "#7e7eff",
    "Dockerfile": "#384d54",
-   "Go": "#00ADD8",
    "Java": "#b07219",
-   "HTML": "#e34c26",
-   "PHP": "#4F5D95"
+   "Go": "#00ADD8",
+   "PHP": "#4F5D95",
+   "CodeQL": "#140f46"
   }
  },
  {
@@ -10760,12 +11484,12 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-12-14T19:50:32Z",
-  "pushedAt": "2026-05-12T20:36:46Z",
+  "pushedAt": "2026-12-04T21:17:48Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 73102,
+   "JavaScript": 80134,
    "Python": 35089,
    "Dockerfile": 1600
   },
@@ -10804,17 +11528,21 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-12-29T12:54:24Z",
-  "pushedAt": "2026-10-13T16:14:42Z",
+  "pushedAt": "2026-12-13T23:02:36Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 367277,
-   "JavaScript": 30772
+   "Rust": 601110,
+   "JavaScript": 96062,
+   "CSS": 4304,
+   "HTML": 1547
   },
   "colors": {
    "Rust": "#dea584",
-   "JavaScript": "#f1e05a"
+   "JavaScript": "#f1e05a",
+   "CSS": "#663399",
+   "HTML": "#e34c26"
   }
  },
  {
@@ -10828,17 +11556,17 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-05-06T21:59:30Z",
-  "pushedAt": "2026-10-22T12:52:18Z",
+  "pushedAt": "2026-12-17T12:44:18Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 917535,
-   "Rust": 631766,
-   "Python": 30232,
+   "JavaScript": 929929,
+   "Rust": 631955,
+   "Python": 34663,
    "HTML": 7909,
    "Dockerfile": 3580,
-   "Shell": 2355
+   "Shell": 3126
   },
   "colors": {
    "JavaScript": "#f1e05a",
@@ -10857,7 +11585,7 @@
   "homepage": null,
   "url": "https://github.com/link-assistant/web-search",
   "archived": false,
-  "stars": 0,
+  "stars": 1,
   "forks": 0,
   "createdAt": "2026-01-26T12:14:35Z",
   "pushedAt": "2026-10-13T16:13:31Z",
@@ -10923,6 +11651,32 @@
  },
  {
   "owner": "link-foundation",
+  "name": "any-api",
+  "fullName": "link-foundation/any-api",
+  "description": "Use any page or resource in the internet as an API",
+  "homepage": null,
+  "url": "https://github.com/link-foundation/any-api",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-12-13T08:42:39Z",
+  "pushedAt": "2026-12-17T22:21:22Z",
+  "language": "JavaScript",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "JavaScript": 1129280,
+   "Shell": 67186,
+   "Dockerfile": 505
+  },
+  "colors": {
+   "JavaScript": "#f1e05a",
+   "Shell": "#89e051",
+   "Dockerfile": "#384d54"
+  }
+ },
+ {
+  "owner": "link-foundation",
   "name": "anygram",
   "fullName": "link-foundation/anygram",
   "description": "A telegram library, to use best practices of telegram bots",
@@ -10932,17 +11686,19 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-02-02T16:37:25Z",
-  "pushedAt": "2026-02-02T16:37:29Z",
-  "language": "TypeScript",
+  "pushedAt": "2026-10-30T11:50:17Z",
+  "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "TypeScript": 66368,
-   "JavaScript": 34361
+   "JavaScript": 2324367,
+   "TypeScript": 147162,
+   "Python": 18634
   },
   "colors": {
+   "JavaScript": "#f1e05a",
    "TypeScript": "#3178c6",
-   "JavaScript": "#f1e05a"
+   "Python": "#3572A5"
   }
  },
  {
@@ -11005,21 +11761,21 @@
   "homepage": null,
   "url": "https://github.com/link-foundation/box",
   "archived": false,
-  "stars": 2,
-  "forks": 0,
+  "stars": 3,
+  "forks": 1,
   "createdAt": "2026-01-09T23:15:29Z",
-  "pushedAt": "2026-10-14T22:22:23Z",
+  "pushedAt": "2026-12-19T15:29:41Z",
   "language": "Shell",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Shell": 2209971,
-   "JavaScript": 1739817,
+   "Shell": 2307625,
+   "JavaScript": 1746680,
    "Rust": 474662,
-   "Python": 457339,
+   "Python": 462920,
    "HTML": 295640,
    "PHP": 189446,
-   "Dockerfile": 46942
+   "Dockerfile": 48317
   },
   "colors": {
    "Shell": "#89e051",
@@ -11061,20 +11817,21 @@
   "homepage": null,
   "url": "https://github.com/link-foundation/browser-commander",
   "archived": false,
-  "stars": 0,
-  "forks": 0,
+  "stars": 1,
+  "forks": 1,
   "createdAt": "2025-11-18T18:17:29Z",
-  "pushedAt": "2026-10-23T05:48:15Z",
+  "pushedAt": "2026-12-18T13:08:00Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 3483432,
-   "Rust": 2721461,
-   "Python": 2341936,
-   "Shell": 68789,
+   "JavaScript": 3683400,
+   "Rust": 2781332,
+   "Python": 2434015,
+   "HTML": 1091546,
+   "Shell": 79755,
+   "TypeScript": 9554,
    "CSS": 4565,
-   "HTML": 622,
    "C": 511,
    "Jinja": 182
   },
@@ -11082,9 +11839,10 @@
    "JavaScript": "#f1e05a",
    "Rust": "#dea584",
    "Python": "#3572A5",
-   "Shell": "#89e051",
-   "CSS": "#663399",
    "HTML": "#e34c26",
+   "Shell": "#89e051",
+   "TypeScript": "#3178c6",
+   "CSS": "#663399",
    "C": "#555555",
    "Jinja": "#a52a22"
   }
@@ -11553,6 +12311,30 @@
  },
  {
   "owner": "link-foundation",
+  "name": "ci-cd",
+  "fullName": "link-foundation/ci-cd",
+  "description": "Just another CI/CD tool and library",
+  "homepage": null,
+  "url": "https://github.com/link-foundation/ci-cd",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-12-16T08:04:48Z",
+  "pushedAt": "2026-12-16T10:18:53Z",
+  "language": "JavaScript",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "JavaScript": 1054854,
+   "Shell": 68085
+  },
+  "colors": {
+   "JavaScript": "#f1e05a",
+   "Shell": "#89e051"
+  }
+ },
+ {
+  "owner": "link-foundation",
   "name": "code-architecture-principles",
   "fullName": "link-foundation/code-architecture-principles",
   "description": "Architecture principles for code design",
@@ -11595,6 +12377,58 @@
  },
  {
   "owner": "link-foundation",
+  "name": "code-evolution",
+  "fullName": "link-foundation/code-evolution",
+  "description": "A tool to track and extract code evolution from version control systems",
+  "homepage": null,
+  "url": "https://github.com/link-foundation/code-evolution",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-11-17T13:55:05Z",
+  "pushedAt": "2026-11-18T07:38:46Z",
+  "language": "JavaScript",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "JavaScript": 1041110,
+   "Shell": 61121
+  },
+  "colors": {
+   "JavaScript": "#f1e05a",
+   "Shell": "#89e051"
+  }
+ },
+ {
+  "owner": "link-foundation",
+  "name": "code-quality",
+  "fullName": "link-foundation/code-quality",
+  "description": "A tool to score code quality",
+  "homepage": null,
+  "url": "https://github.com/link-foundation/code-quality",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-11-17T13:49:05Z",
+  "pushedAt": "2026-11-18T08:24:36Z",
+  "language": "JavaScript",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "JavaScript": 1568474,
+   "Shell": 61121,
+   "TypeScript": 5653,
+   "Dockerfile": 754
+  },
+  "colors": {
+   "JavaScript": "#f1e05a",
+   "Shell": "#89e051",
+   "TypeScript": "#3178c6",
+   "Dockerfile": "#384d54"
+  }
+ },
+ {
+  "owner": "link-foundation",
   "name": "command-stream",
   "fullName": "link-foundation/command-stream",
   "description": "$treamable commands executor",
@@ -11602,18 +12436,18 @@
   "url": "https://github.com/link-foundation/command-stream",
   "archived": false,
   "stars": 4,
-  "forks": 1,
+  "forks": 2,
   "createdAt": "2025-08-12T22:30:25Z",
-  "pushedAt": "2026-10-25T08:53:44Z",
+  "pushedAt": "2026-12-14T00:12:11Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 3621685,
-   "Rust": 1967142,
-   "TypeScript": 224458,
+   "JavaScript": 3703869,
+   "Rust": 2004530,
+   "TypeScript": 227118,
    "HTML": 104521,
-   "Shell": 55741,
+   "Shell": 58445,
    "Python": 40517
   },
   "colors": {
@@ -11636,21 +12470,23 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-09-27T12:46:58Z",
-  "pushedAt": "2026-10-25T08:34:10Z",
+  "pushedAt": "2026-12-20T08:34:44Z",
   "language": "Python",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Python": 280260,
-   "Shell": 48260,
-   "CMake": 13388,
-   "C++": 7285
+   "Python": 437792,
+   "Shell": 49881,
+   "CMake": 14856,
+   "C++": 7363,
+   "JavaScript": 5014
   },
   "colors": {
    "Python": "#3572A5",
    "Shell": "#89e051",
    "CMake": "#DA3434",
-   "C++": "#f34b7d"
+   "C++": "#f34b7d",
+   "JavaScript": "#f1e05a"
   }
  },
  {
@@ -11720,17 +12556,21 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-12-27T21:08:32Z",
-  "pushedAt": "2026-10-07T01:53:09Z",
+  "pushedAt": "2026-12-18T19:34:54Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 285038,
-   "Shell": 10814,
-   "C#": 6585
+   "JavaScript": 445711,
+   "HTML": 34020,
+   "Python": 21858,
+   "Shell": 17487,
+   "C#": 9056
   },
   "colors": {
    "JavaScript": "#f1e05a",
+   "HTML": "#e34c26",
+   "Python": "#3572A5",
    "Shell": "#89e051",
    "C#": "#7355dd"
   }
@@ -11746,15 +12586,17 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-02-17T18:30:52Z",
-  "pushedAt": "2025-02-17T18:46:23Z",
+  "pushedAt": "2026-10-30T13:28:38Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 24138
+   "Rust": 24138,
+   "Python": 678
   },
   "colors": {
-   "Rust": "#dea584"
+   "Rust": "#dea584",
+   "Python": "#3572A5"
   }
  },
  {
@@ -12059,7 +12901,7 @@
   },
   "colors": {
    "Coq": "#d0b68c",
-   "Lean": null,
+   "Lean": "#3d6ac9",
    "C++": "#f34b7d"
   },
   "copyOf": "deep-foundation/deep-theory"
@@ -12396,17 +13238,21 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-09-25T15:24:13Z",
-  "pushedAt": "2026-10-24T15:54:29Z",
+  "pushedAt": "2026-12-19T20:21:59Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 1547237,
-   "Shell": 48894
+   "JavaScript": 1891040,
+   "Shell": 48954,
+   "HTML": 13152,
+   "Python": 1373
   },
   "colors": {
    "JavaScript": "#f1e05a",
-   "Shell": "#89e051"
+   "Shell": "#89e051",
+   "HTML": "#e34c26",
+   "Python": "#3572A5"
   }
  },
  {
@@ -12455,6 +13301,30 @@
  },
  {
   "owner": "link-foundation",
+  "name": "file-converter",
+  "fullName": "link-foundation/file-converter",
+  "description": "Converter of files",
+  "homepage": null,
+  "url": "https://github.com/link-foundation/file-converter",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-12-07T17:09:51Z",
+  "pushedAt": "2026-12-07T17:12:52Z",
+  "language": "JavaScript",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "JavaScript": 1037242,
+   "Shell": 67186
+  },
+  "colors": {
+   "JavaScript": "#f1e05a",
+   "Shell": "#89e051"
+  }
+ },
+ {
+  "owner": "link-foundation",
   "name": "firebase-push-notification",
   "fullName": "link-foundation/firebase-push-notification",
   "description": "Provides links for working with @firebase/messaging and typescript library to simplify integration with this deep package",
@@ -12487,13 +13357,13 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-12-14T21:04:49Z",
-  "pushedAt": "2025-12-16T21:20:49Z",
+  "pushedAt": "2026-11-19T16:17:17Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 43987,
-   "Shell": 16303
+   "JavaScript": 54283,
+   "Shell": 8567
   },
   "colors": {
    "JavaScript": "#f1e05a",
@@ -12511,15 +13381,17 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-10-23T22:35:21Z",
-  "pushedAt": "2026-10-07T02:25:01Z",
+  "pushedAt": "2026-11-27T07:47:50Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 125764
+   "JavaScript": 113881,
+   "Shell": 1566
   },
   "colors": {
-   "JavaScript": "#f1e05a"
+   "JavaScript": "#f1e05a",
+   "Shell": "#89e051"
   }
  },
  {
@@ -12557,14 +13429,14 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-09-06T20:16:31Z",
-  "pushedAt": "2026-10-25T10:30:09Z",
+  "pushedAt": "2026-11-06T05:43:33Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 1083286,
+   "JavaScript": 1272851,
    "Shell": 17998,
-   "TypeScript": 2803
+   "TypeScript": 6680
   },
   "colors": {
    "JavaScript": "#f1e05a",
@@ -12583,13 +13455,13 @@
   "stars": 2,
   "forks": 1,
   "createdAt": "2025-07-24T19:23:21Z",
-  "pushedAt": "2026-08-17T09:48:03Z",
+  "pushedAt": "2026-11-06T05:58:01Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 304848,
-   "Shell": 66659
+   "JavaScript": 323298,
+   "Shell": 68856
   },
   "colors": {
    "JavaScript": "#f1e05a",
@@ -12604,20 +13476,22 @@
   "homepage": null,
   "url": "https://github.com/link-foundation/gh-setup-git-identity",
   "archived": false,
-  "stars": 0,
+  "stars": 1,
   "forks": 0,
   "createdAt": "2025-12-05T22:04:20Z",
-  "pushedAt": "2026-10-23T08:44:36Z",
+  "pushedAt": "2026-12-19T15:58:57Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 93463,
-   "Shell": 2555
+   "JavaScript": 250341,
+   "Shell": 18998,
+   "C": 1353
   },
   "colors": {
    "JavaScript": "#f1e05a",
-   "Shell": "#89e051"
+   "Shell": "#89e051",
+   "C": "#555555"
   }
  },
  {
@@ -12653,15 +13527,17 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-11-13T19:14:58Z",
-  "pushedAt": "2026-07-12T12:20:19Z",
+  "pushedAt": "2026-11-19T16:39:46Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 13727
+   "JavaScript": 12372,
+   "TypeScript": 2624
   },
   "colors": {
-   "JavaScript": "#f1e05a"
+   "JavaScript": "#f1e05a",
+   "TypeScript": "#3178c6"
   }
  },
  {
@@ -12675,16 +13551,14 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-12-30T11:18:24Z",
-  "pushedAt": "2025-12-30T12:05:12Z",
-  "language": "TypeScript",
+  "pushedAt": "2026-11-15T22:33:13Z",
+  "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "TypeScript": 55401,
-   "JavaScript": 44223
+   "JavaScript": 101994
   },
   "colors": {
-   "TypeScript": "#3178c6",
    "JavaScript": "#f1e05a"
   }
  },
@@ -12699,12 +13573,12 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-11-13T08:55:12Z",
-  "pushedAt": "2026-10-25T10:06:21Z",
+  "pushedAt": "2026-12-03T01:10:37Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 590232,
+   "JavaScript": 661334,
    "Shell": 25990
   },
   "colors": {
@@ -12723,16 +13597,18 @@
   "stars": 1,
   "forks": 1,
   "createdAt": "2026-03-24T07:40:03Z",
-  "pushedAt": "2026-10-13T16:13:37Z",
+  "pushedAt": "2026-10-30T01:16:25Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 170867,
+   "Rust": 171418,
+   "Python": 4767,
    "Shell": 3483
   },
   "colors": {
    "Rust": "#dea584",
+   "Python": "#3572A5",
    "Shell": "#89e051"
   }
  },
@@ -12771,17 +13647,19 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-12-27T20:59:02Z",
-  "pushedAt": "2026-10-07T07:32:18Z",
+  "pushedAt": "2026-12-16T09:33:35Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 71652,
-   "Go": 4318
+   "JavaScript": 129800,
+   "Go": 4318,
+   "Shell": 691
   },
   "colors": {
    "JavaScript": "#f1e05a",
-   "Go": "#00ADD8"
+   "Go": "#00ADD8",
+   "Shell": "#89e051"
   }
  },
  {
@@ -12820,18 +13698,20 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-12-11T12:46:36Z",
-  "pushedAt": "2026-05-09T08:50:46Z",
+  "pushedAt": "2026-10-30T11:51:55Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
    "Rust": 26570,
    "JavaScript": 24093,
+   "Python": 5064,
    "Shell": 2076
   },
   "colors": {
    "Rust": "#dea584",
    "JavaScript": "#f1e05a",
+   "Python": "#3572A5",
    "Shell": "#89e051"
   }
  },
@@ -12919,16 +13799,18 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-12-27T21:04:21Z",
-  "pushedAt": "2026-10-07T07:14:13Z",
+  "pushedAt": "2026-12-16T01:03:56Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 84980,
-   "Java": 10153
+   "JavaScript": 141747,
+   "Python": 18066,
+   "Java": 11060
   },
   "colors": {
    "JavaScript": "#f1e05a",
+   "Python": "#3572A5",
    "Java": "#b07219"
   }
  },
@@ -12939,11 +13821,11 @@
   "description": "A rule based translator for translation of JavaScript to Rust",
   "homepage": null,
   "url": "https://github.com/link-foundation/javascript-to-rust-translator",
-  "archived": false,
+  "archived": true,
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-12-12T15:20:21Z",
-  "pushedAt": "2025-12-12T15:20:21Z",
+  "pushedAt": "2026-12-13T22:17:21Z",
   "language": null,
   "license": "Unlicense",
   "topics": [],
@@ -12961,13 +13843,13 @@
   "stars": 2,
   "forks": 0,
   "createdAt": "2025-12-10T23:00:43Z",
-  "pushedAt": "2026-10-24T15:48:32Z",
+  "pushedAt": "2026-12-19T19:14:38Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 763807,
-   "Shell": 54931
+   "JavaScript": 1063975,
+   "Shell": 68541
   },
   "colors": {
    "JavaScript": "#f1e05a",
@@ -13019,6 +13901,34 @@
  },
  {
   "owner": "link-foundation",
+  "name": "kotlin-ai-driven-development-pipeline-template",
+  "fullName": "link-foundation/kotlin-ai-driven-development-pipeline-template",
+  "description": "A template for AI driven development pipeline for Kotlin",
+  "homepage": null,
+  "url": "https://github.com/link-foundation/kotlin-ai-driven-development-pipeline-template",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-11-20T07:08:24Z",
+  "pushedAt": "2026-12-18T10:17:24Z",
+  "language": "Python",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "Python": 53847,
+   "Shell": 4861,
+   "Kotlin": 667,
+   "Dockerfile": 215
+  },
+  "colors": {
+   "Python": "#3572A5",
+   "Shell": "#89e051",
+   "Kotlin": "#A97BFF",
+   "Dockerfile": "#384d54"
+  }
+ },
+ {
+  "owner": "link-foundation",
   "name": "kotlin-docker-isolation-provider",
   "fullName": "link-foundation/kotlin-docker-isolation-provider",
   "description": null,
@@ -13053,21 +13963,25 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-10-21T17:55:50Z",
-  "pushedAt": "2026-10-22T10:50:46Z",
+  "pushedAt": "2026-12-03T03:01:43Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 1110844,
-   "Shell": 58479,
-   "JavaScript": 49396,
-   "Python": 31185
+   "Rust": 1139795,
+   "JavaScript": 67013,
+   "Shell": 61051,
+   "Python": 31185,
+   "C#": 17818,
+   "C": 1194
   },
   "colors": {
    "Rust": "#dea584",
-   "Shell": "#89e051",
    "JavaScript": "#f1e05a",
-   "Python": "#3572A5"
+   "Shell": "#89e051",
+   "Python": "#3572A5",
+   "C#": "#7355dd",
+   "C": "#555555"
   }
  },
  {
@@ -13079,31 +13993,35 @@
   "url": "https://github.com/link-foundation/link-cli",
   "archived": false,
   "stars": 8,
-  "forks": 2,
+  "forks": 4,
   "createdAt": "2024-11-30T17:46:38Z",
-  "pushedAt": "2026-10-28T15:40:06Z",
+  "pushedAt": "2026-12-19T20:19:57Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 1003062,
-   "C#": 727008,
-   "JavaScript": 438395,
-   "Shell": 84447,
-   "Python": 19045,
-   "CSS": 7661,
-   "TypeScript": 931,
-   "HTML": 522
+   "Rust": 5466259,
+   "JavaScript": 5052626,
+   "C#": 4658030,
+   "Python": 686216,
+   "Shell": 419870,
+   "TypeScript": 154178,
+   "Java": 143120,
+   "CSS": 7669,
+   "HTML": 522,
+   "C": 477
   },
   "colors": {
    "Rust": "#dea584",
-   "C#": "#7355dd",
    "JavaScript": "#f1e05a",
-   "Shell": "#89e051",
+   "C#": "#7355dd",
    "Python": "#3572A5",
-   "CSS": "#663399",
+   "Shell": "#89e051",
    "TypeScript": "#3178c6",
-   "HTML": "#e34c26"
+   "Java": "#b07219",
+   "CSS": "#663399",
+   "HTML": "#e34c26",
+   "C": "#555555"
   }
  },
  {
@@ -13117,20 +14035,22 @@
   "stars": 0,
   "forks": 1,
   "createdAt": "2025-11-08T06:55:47Z",
-  "pushedAt": "2026-07-12T12:22:34Z",
-  "language": "JavaScript",
+  "pushedAt": "2026-12-03T07:44:42Z",
+  "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 164154,
-   "Python": 92928,
-   "Rust": 44040,
-   "TypeScript": 908
+   "Rust": 329591,
+   "JavaScript": 259495,
+   "Python": 249779,
+   "Shell": 12986,
+   "TypeScript": 1983
   },
   "colors": {
+   "Rust": "#dea584",
    "JavaScript": "#f1e05a",
    "Python": "#3572A5",
-   "Rust": "#dea584",
+   "Shell": "#89e051",
    "TypeScript": "#3178c6"
   }
  },
@@ -13145,12 +14065,12 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-06-15T08:55:09Z",
-  "pushedAt": "2026-10-13T16:13:43Z",
+  "pushedAt": "2026-10-30T01:09:21Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 253883,
+   "Rust": 257653,
    "Shell": 10863
   },
   "colors": {
@@ -13169,38 +14089,44 @@
   "stars": 5,
   "forks": 2,
   "createdAt": "2019-11-03T17:39:56Z",
-  "pushedAt": "2026-10-26T22:49:49Z",
+  "pushedAt": "2026-12-18T23:19:09Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 1106032,
-   "Rust": 834629,
-   "Python": 461281,
-   "C#": 351077,
-   "C++": 330551,
-   "PHP": 325394,
-   "Shell": 187254,
-   "Java": 183395,
-   "Go": 154843,
-   "PEG.js": 15020,
-   "CMake": 8599,
-   "TypeScript": 2542,
+   "JavaScript": 2278964,
+   "HTML": 1844721,
+   "Rust": 1203665,
+   "Python": 1202870,
+   "PHP": 563641,
+   "C#": 432543,
+   "C++": 396907,
+   "Shell": 390795,
+   "Swift": 324016,
+   "Kotlin": 285416,
+   "Java": 251112,
+   "Go": 213993,
+   "PEG.js": 16689,
+   "TypeScript": 12734,
+   "CMake": 11843,
    "Dockerfile": 936
   },
   "colors": {
    "JavaScript": "#f1e05a",
+   "HTML": "#e34c26",
    "Rust": "#dea584",
    "Python": "#3572A5",
+   "PHP": "#4F5D95",
    "C#": "#7355dd",
    "C++": "#f34b7d",
-   "PHP": "#4F5D95",
    "Shell": "#89e051",
+   "Swift": "#F05138",
+   "Kotlin": "#A97BFF",
    "Java": "#b07219",
    "Go": "#00ADD8",
    "PEG.js": "#234d6b",
-   "CMake": "#DA3434",
    "TypeScript": "#3178c6",
+   "CMake": "#DA3434",
    "Dockerfile": "#384d54"
   }
  },
@@ -13215,17 +14141,17 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-12-22T13:38:35Z",
-  "pushedAt": "2026-10-23T08:00:58Z",
+  "pushedAt": "2026-11-16T01:15:04Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 1095839,
+   "JavaScript": 1102258,
    "Rust": 952845,
    "TypeScript": 57401,
    "Dockerfile": 4165,
    "Go Template": 2062,
-   "Shell": 837
+   "Shell": 1469
   },
   "colors": {
    "JavaScript": "#f1e05a",
@@ -13247,15 +14173,15 @@
   "stars": 1,
   "forks": 0,
   "createdAt": "2026-05-29T23:37:31Z",
-  "pushedAt": "2026-10-13T16:14:07Z",
+  "pushedAt": "2026-11-16T00:46:12Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 160493,
+   "JavaScript": 163282,
    "C#": 116145,
-   "Rust": 91601,
-   "Python": 75662,
+   "Rust": 91628,
+   "Python": 78596,
    "Shell": 4055,
    "CSS": 3051,
    "HTML": 560
@@ -13281,13 +14207,13 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-11-02T02:16:17Z",
-  "pushedAt": "2026-10-23T06:09:19Z",
+  "pushedAt": "2026-12-19T16:38:33Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 271409,
-   "Rust": 76234,
+   "JavaScript": 276622,
+   "Rust": 78848,
    "Shell": 342
   },
   "colors": {
@@ -13307,12 +14233,12 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-12-21T18:54:07Z",
-  "pushedAt": "2026-07-27T05:55:17Z",
+  "pushedAt": "2026-11-16T01:07:57Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 89947
+   "JavaScript": 90068
   },
   "colors": {
    "JavaScript": "#f1e05a"
@@ -13355,13 +14281,13 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-10-05T23:30:28Z",
-  "pushedAt": "2026-10-23T03:03:26Z",
+  "pushedAt": "2026-10-29T23:20:02Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 95746,
-   "Rust": 20813
+   "JavaScript": 109869,
+   "Rust": 23955
   },
   "colors": {
    "JavaScript": "#f1e05a",
@@ -13379,25 +14305,25 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-05-16T16:23:50Z",
-  "pushedAt": "2026-10-28T13:14:56Z",
+  "pushedAt": "2026-12-17T16:27:02Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 641865,
-   "Rust": 208187,
-   "Python": 115397,
+   "JavaScript": 649835,
+   "Rust": 208103,
+   "Python": 148099,
+   "TypeScript": 30447,
    "Ruby": 23959,
-   "TypeScript": 14608,
    "HTML": 7431,
-   "Shell": 2737
+   "Shell": 3493
   },
   "colors": {
    "JavaScript": "#f1e05a",
    "Rust": "#dea584",
    "Python": "#3572A5",
-   "Ruby": "#701516",
    "TypeScript": "#3178c6",
+   "Ruby": "#701516",
    "HTML": "#e34c26",
    "Shell": "#89e051"
   }
@@ -13413,16 +14339,17 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-11-16T10:43:07Z",
-  "pushedAt": "2026-10-23T06:31:58Z",
+  "pushedAt": "2026-12-17T10:06:43Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 474708,
-   "Python": 279284,
-   "Rust": 177851,
-   "C#": 154104,
-   "Shell": 10425,
+   "JavaScript": 596722,
+   "Python": 339648,
+   "Rust": 188155,
+   "C#": 167004,
+   "Shell": 13498,
+   "HTML": 2057,
    "Jinja": 515
   },
   "colors": {
@@ -13431,6 +14358,7 @@
    "Rust": "#dea584",
    "C#": "#7355dd",
    "Shell": "#89e051",
+   "HTML": "#e34c26",
    "Jinja": "#a52a22"
   }
  },
@@ -13445,14 +14373,14 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-12-13T08:01:55Z",
-  "pushedAt": "2026-10-23T02:01:46Z",
+  "pushedAt": "2026-11-15T18:10:55Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 280618,
-   "JavaScript": 235306,
-   "Python": 209343
+   "Rust": 296955,
+   "JavaScript": 244935,
+   "Python": 222587
   },
   "colors": {
    "Rust": "#dea584",
@@ -13492,23 +14420,25 @@
   "homepage": null,
   "url": "https://github.com/link-foundation/log-lazy",
   "archived": false,
-  "stars": 0,
+  "stars": 1,
   "forks": 0,
   "createdAt": "2025-09-20T03:51:12Z",
-  "pushedAt": "2026-10-13T16:13:50Z",
+  "pushedAt": "2026-12-20T03:36:35Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
    "JavaScript": 121390,
-   "Rust": 57906,
+   "Rust": 59938,
    "Shell": 7525,
+   "Python": 6652,
    "TypeScript": 3773
   },
   "colors": {
    "JavaScript": "#f1e05a",
    "Rust": "#dea584",
    "Shell": "#89e051",
+   "Python": "#3572A5",
    "TypeScript": "#3178c6"
   }
  },
@@ -13616,16 +14546,16 @@
   "homepage": "https://link-foundation.github.io/meta-language/",
   "url": "https://github.com/link-foundation/meta-language",
   "archived": false,
-  "stars": 2,
-  "forks": 0,
+  "stars": 1,
+  "forks": 1,
   "createdAt": "2026-06-05T13:33:23Z",
-  "pushedAt": "2026-10-28T11:37:13Z",
+  "pushedAt": "2026-12-17T04:33:21Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 23381550,
-   "Rust": 14156150,
+   "JavaScript": 23861186,
+   "Rust": 14493391,
    "Shell": 30390,
    "Python": 30090,
    "Lean": 19995,
@@ -13642,12 +14572,12 @@
    "Rust": "#dea584",
    "Shell": "#89e051",
    "Python": "#3572A5",
-   "Lean": null,
+   "Lean": "#3d6ac9",
    "C": "#555555",
    "Rocq Prover": "#d0b68c",
    "Euphoria": "#FF790B",
    "TypeScript": "#3178c6",
-   "Elixir": "#6e4a7e",
+   "Elixir": "#8847B9",
    "Lex": "#DBCA00",
    "sed": "#64b970"
   }
@@ -13663,18 +14593,20 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-11-15T09:03:42Z",
-  "pushedAt": "2026-10-13T16:14:36Z",
+  "pushedAt": "2026-11-16T00:11:51Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
    "Rust": 40633,
    "TypeScript": 35231,
+   "Python": 8102,
    "PEG.js": 1103
   },
   "colors": {
    "Rust": "#dea584",
    "TypeScript": "#3178c6",
+   "Python": "#3572A5",
    "PEG.js": "#234d6b"
   }
  },
@@ -13689,17 +14621,31 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-04-27T06:26:24Z",
-  "pushedAt": "2026-10-13T16:14:30Z",
+  "pushedAt": "2026-12-14T00:45:50Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 217806,
-   "Shell": 5378
+   "Rust": 1184481,
+   "JavaScript": 189802,
+   "Python": 87301,
+   "Shell": 33126,
+   "CSS": 15115,
+   "Dockerfile": 2563,
+   "Ruby": 1390,
+   "HTML": 821,
+   "Go Template": 268
   },
   "colors": {
    "Rust": "#dea584",
-   "Shell": "#89e051"
+   "JavaScript": "#f1e05a",
+   "Python": "#3572A5",
+   "Shell": "#89e051",
+   "CSS": "#663399",
+   "Dockerfile": "#384d54",
+   "Ruby": "#701516",
+   "HTML": "#e34c26",
+   "Go Template": "#00ADD8"
   }
  },
  {
@@ -13713,29 +14659,35 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-05-01T07:23:57Z",
-  "pushedAt": "2026-10-28T15:39:27Z",
+  "pushedAt": "2026-12-16T18:55:18Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 12825520,
-   "CSS": 276412,
-   "Rust": 156752,
-   "Python": 24470,
-   "Swift": 7074,
-   "Shell": 6107,
-   "HTML": 3256,
-   "Dockerfile": 997
+   "JavaScript": 30526398,
+   "Python": 2387464,
+   "Rust": 335855,
+   "CSS": 294567,
+   "Shell": 57225,
+   "Swift": 21193,
+   "Java": 13467,
+   "HTML": 8707,
+   "PowerShell": 4445,
+   "Dockerfile": 1461,
+   "Ruby": 1330
   },
   "colors": {
    "JavaScript": "#f1e05a",
-   "CSS": "#663399",
-   "Rust": "#dea584",
    "Python": "#3572A5",
-   "Swift": "#F05138",
+   "Rust": "#dea584",
+   "CSS": "#663399",
    "Shell": "#89e051",
+   "Swift": "#F05138",
+   "Java": "#b07219",
    "HTML": "#e34c26",
-   "Dockerfile": "#384d54"
+   "PowerShell": "#012456",
+   "Dockerfile": "#384d54",
+   "Ruby": "#701516"
   }
  },
  {
@@ -13763,7 +14715,7 @@
   "colors": {
    "JavaScript": "#f1e05a",
    "Rocq Prover": "#d0b68c",
-   "Lean": null,
+   "Lean": "#3d6ac9",
    "HTML": "#e34c26",
    "CSS": "#663399"
   }
@@ -13798,6 +14750,30 @@
  },
  {
   "owner": "link-foundation",
+  "name": "net-probe",
+  "fullName": "link-foundation/net-probe",
+  "description": "All in one tool to get diagnostics data about network",
+  "homepage": null,
+  "url": "https://github.com/link-foundation/net-probe",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-12-19T16:33:50Z",
+  "pushedAt": "2026-12-20T01:42:04Z",
+  "language": "JavaScript",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "JavaScript": 1054854,
+   "Shell": 68085
+  },
+  "colors": {
+   "JavaScript": "#f1e05a",
+   "Shell": "#89e051"
+  }
+ },
+ {
+  "owner": "link-foundation",
   "name": "network-isomorphism-solver",
   "fullName": "link-foundation/network-isomorphism-solver",
   "description": null,
@@ -13807,12 +14783,12 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-01-08T14:31:09Z",
-  "pushedAt": "2026-10-13T16:14:19Z",
+  "pushedAt": "2026-10-30T00:37:24Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 62033,
+   "Rust": 62028,
    "JavaScript": 31313
   },
   "colors": {
@@ -13975,23 +14951,23 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-09-20T02:46:18Z",
-  "pushedAt": "2026-10-23T23:24:33Z",
+  "pushedAt": "2026-12-20T04:10:39Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 1325276,
-   "JavaScript": 807162,
-   "Shell": 56972,
-   "HTML": 2678,
-   "Python": 917
+   "Rust": 1865017,
+   "JavaScript": 1641200,
+   "Shell": 62020,
+   "Python": 18303,
+   "HTML": 2678
   },
   "colors": {
    "Rust": "#dea584",
    "JavaScript": "#f1e05a",
    "Shell": "#89e051",
-   "HTML": "#e34c26",
-   "Python": "#3572A5"
+   "Python": "#3572A5",
+   "HTML": "#e34c26"
   }
  },
  {
@@ -14201,17 +15177,23 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-06-08T22:32:27Z",
-  "pushedAt": "2026-10-08T07:23:36Z",
+  "pushedAt": "2026-12-16T08:56:31Z",
   "language": "PHP",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "PHP": 201247,
-   "Shell": 14775
+   "PHP": 283068,
+   "Python": 53188,
+   "Shell": 14775,
+   "JavaScript": 4950,
+   "C#": 1860
   },
   "colors": {
    "PHP": "#4F5D95",
-   "Shell": "#89e051"
+   "Python": "#3572A5",
+   "Shell": "#89e051",
+   "JavaScript": "#f1e05a",
+   "C#": "#7355dd"
   }
  },
  {
@@ -14307,18 +15289,20 @@
   "stars": 1,
   "forks": 0,
   "createdAt": "2025-12-14T20:07:42Z",
-  "pushedAt": "2026-10-24T06:31:44Z",
+  "pushedAt": "2026-12-20T06:47:36Z",
   "language": "Python",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Python": 333709,
-   "Shell": 36600,
+   "Python": 546842,
+   "Shell": 46350,
+   "JavaScript": 41818,
    "Jinja": 515
   },
   "colors": {
    "Python": "#3572A5",
    "Shell": "#89e051",
+   "JavaScript": "#f1e05a",
    "Jinja": "#a52a22"
   }
  },
@@ -14354,11 +15338,11 @@
   "description": "A rule based Python to JavaScript translator",
   "homepage": null,
   "url": "https://github.com/link-foundation/python-to-javascript-translator",
-  "archived": false,
+  "archived": true,
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-12-12T15:19:20Z",
-  "pushedAt": "2025-12-12T15:19:21Z",
+  "pushedAt": "2026-12-13T22:16:40Z",
   "language": null,
   "license": "Unlicense",
   "topics": [],
@@ -14464,17 +15448,19 @@
   "stars": 0,
   "forks": 1,
   "createdAt": "2025-10-07T04:27:07Z",
-  "pushedAt": "2026-10-13T20:40:56Z",
+  "pushedAt": "2026-11-21T20:07:55Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 1185152,
-   "JavaScript": 1075246
+   "Rust": 1207200,
+   "JavaScript": 1109725,
+   "Shell": 955
   },
   "colors": {
    "Rust": "#dea584",
-   "JavaScript": "#f1e05a"
+   "JavaScript": "#f1e05a",
+   "Shell": "#89e051"
   }
  },
  {
@@ -14585,21 +15571,21 @@
   "stars": 2,
   "forks": 0,
   "createdAt": "2025-12-26T15:04:17Z",
-  "pushedAt": "2026-10-26T22:18:35Z",
+  "pushedAt": "2026-12-19T18:33:30Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 457338,
-   "Shell": 54321,
-   "JavaScript": 53308,
-   "Python": 43705
+   "Rust": 518048,
+   "Python": 184335,
+   "JavaScript": 136778,
+   "Shell": 56874
   },
   "colors": {
    "Rust": "#dea584",
-   "Shell": "#89e051",
+   "Python": "#3572A5",
    "JavaScript": "#f1e05a",
-   "Python": "#3572A5"
+   "Shell": "#89e051"
   }
  },
  {
@@ -14638,13 +15624,13 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-04-28T20:53:09Z",
-  "pushedAt": "2026-07-03T07:13:25Z",
+  "pushedAt": "2026-11-16T00:28:42Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 574624,
-   "Rust": 107763,
+   "JavaScript": 576356,
+   "Rust": 107173,
    "Shell": 25059,
    "HTML": 15535,
    "CSS": 1155
@@ -14719,22 +15705,26 @@
   "homepage": null,
   "url": "https://github.com/link-foundation/sensitive-data-sanitizer",
   "archived": false,
-  "stars": 0,
+  "stars": 1,
   "forks": 0,
   "createdAt": "2026-10-07T08:22:58Z",
-  "pushedAt": "2026-10-24T06:20:51Z",
+  "pushedAt": "2026-12-16T00:46:38Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 1202617,
-   "Shell": 47480,
-   "Python": 5430
+   "JavaScript": 2910585,
+   "Python": 103933,
+   "HTML": 93026,
+   "Shell": 74126,
+   "TypeScript": 37960
   },
   "colors": {
    "JavaScript": "#f1e05a",
+   "Python": "#3572A5",
+   "HTML": "#e34c26",
    "Shell": "#89e051",
-   "Python": "#3572A5"
+   "TypeScript": "#3178c6"
   }
  },
  {
@@ -14748,16 +15738,14 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-02-13T21:25:44Z",
-  "pushedAt": "2026-02-13T22:46:34Z",
-  "language": "TypeScript",
+  "pushedAt": "2026-11-15T22:31:00Z",
+  "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "TypeScript": 66392,
-   "JavaScript": 49706
+   "JavaScript": 118593
   },
   "colors": {
-   "TypeScript": "#3178c6",
    "JavaScript": "#f1e05a"
   }
  },
@@ -14796,15 +15784,15 @@
   "stars": 1,
   "forks": 0,
   "createdAt": "2025-10-06T02:06:10Z",
-  "pushedAt": "2026-10-24T21:06:24Z",
+  "pushedAt": "2026-12-20T03:49:02Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 2052053,
-   "Rust": 1642133,
-   "Shell": 77562,
-   "Python": 53576
+   "JavaScript": 2726104,
+   "Rust": 2315977,
+   "Shell": 98110,
+   "Python": 76287
   },
   "colors": {
    "JavaScript": "#f1e05a",
@@ -14838,6 +15826,34 @@
  },
  {
   "owner": "link-foundation",
+  "name": "swift-ai-driven-development-pipeline-template",
+  "fullName": "link-foundation/swift-ai-driven-development-pipeline-template",
+  "description": "A template for AI driven development pipeline for Swift",
+  "homepage": null,
+  "url": "https://github.com/link-foundation/swift-ai-driven-development-pipeline-template",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-11-20T07:07:39Z",
+  "pushedAt": "2026-12-18T06:34:26Z",
+  "language": "Python",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "Python": 44624,
+   "Shell": 3536,
+   "Swift": 892,
+   "Dockerfile": 686
+  },
+  "colors": {
+   "Python": "#3572A5",
+   "Shell": "#89e051",
+   "Swift": "#F05138",
+   "Dockerfile": "#384d54"
+  }
+ },
+ {
+  "owner": "link-foundation",
   "name": "sync-auth",
   "fullName": "link-foundation/sync-auth",
   "description": "A CLI tool to sync authentication for CLI tools",
@@ -14847,13 +15863,13 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-03-16T20:42:15Z",
-  "pushedAt": "2026-10-13T16:13:55Z",
+  "pushedAt": "2026-10-30T00:59:30Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 127406,
-   "Shell": 2232
+   "Rust": 130843,
+   "Shell": 2543
   },
   "colors": {
    "Rust": "#dea584",
@@ -14940,17 +15956,19 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-10-15T02:50:55Z",
-  "pushedAt": "2025-12-19T10:02:25Z",
+  "pushedAt": "2026-10-30T13:38:09Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 208035,
-   "Shell": 11582
+   "JavaScript": 228797,
+   "Shell": 11582,
+   "TypeScript": 1177
   },
   "colors": {
    "JavaScript": "#f1e05a",
-   "Shell": "#89e051"
+   "Shell": "#89e051",
+   "TypeScript": "#3178c6"
   }
  },
  {
@@ -14964,15 +15982,41 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-12-11T12:41:33Z",
-  "pushedAt": "2026-07-13T00:20:03Z",
+  "pushedAt": "2026-10-30T01:13:56Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 78615
+   "Rust": 78615,
+   "Python": 4181
   },
   "colors": {
-   "Rust": "#dea584"
+   "Rust": "#dea584",
+   "Python": "#3572A5"
+  }
+ },
+ {
+  "owner": "link-foundation",
+  "name": "tunnelink",
+  "fullName": "link-foundation/tunnelink",
+  "description": "Networking tool",
+  "homepage": null,
+  "url": "https://github.com/link-foundation/tunnelink",
+  "archived": false,
+  "stars": 0,
+  "forks": 0,
+  "createdAt": "2026-12-14T20:07:38Z",
+  "pushedAt": "2026-12-20T05:27:43Z",
+  "language": "JavaScript",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "JavaScript": 1037242,
+   "Shell": 67186
+  },
+  "colors": {
+   "JavaScript": "#f1e05a",
+   "Shell": "#89e051"
   }
  },
  {
@@ -15000,26 +16044,140 @@
  },
  {
   "owner": "link-foundation",
+  "name": "ui",
+  "fullName": "link-foundation/ui",
+  "description": "Just another associative UI framework",
+  "homepage": null,
+  "url": "https://github.com/link-foundation/ui",
+  "archived": false,
+  "stars": 0,
+  "forks": 2,
+  "createdAt": "2026-11-01T10:56:34Z",
+  "pushedAt": "2026-12-20T08:36:47Z",
+  "language": "JavaScript",
+  "license": "Unlicense",
+  "topics": [],
+  "languages": {
+   "JavaScript": 6970393,
+   "Swift": 187698,
+   "HTML": 152660,
+   "Kotlin": 106572,
+   "CSS": 103530,
+   "Shell": 72529,
+   "Python": 38193,
+   "Vue": 4082,
+   "TypeScript": 3845,
+   "PowerShell": 3694,
+   "Mermaid": 106
+  },
+  "colors": {
+   "JavaScript": "#f1e05a",
+   "Swift": "#F05138",
+   "HTML": "#e34c26",
+   "Kotlin": "#A97BFF",
+   "CSS": "#663399",
+   "Shell": "#89e051",
+   "Python": "#3572A5",
+   "Vue": "#41b883",
+   "TypeScript": "#3178c6",
+   "PowerShell": "#012456",
+   "Mermaid": "#ff3670"
+  }
+ },
+ {
+  "owner": "link-foundation",
   "name": "universal-translator",
   "fullName": "link-foundation/universal-translator",
   "description": "Just another universal translation ",
-  "homepage": null,
+  "homepage": "https://link-foundation.github.io/universal-translator/",
   "url": "https://github.com/link-foundation/universal-translator",
   "archived": false,
   "stars": 0,
   "forks": 0,
   "createdAt": "2026-10-14T18:22:11Z",
-  "pushedAt": "2026-10-14T18:22:17Z",
+  "pushedAt": "2026-12-20T08:33:35Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 709054,
-   "Shell": 47480
+   "JavaScript": 3331596,
+   "Rust": 2686544,
+   "Python": 91426,
+   "Shell": 72126,
+   "C": 49416,
+   "Rocq Prover": 10680,
+   "Java": 3930,
+   "C#": 3458,
+   "IL Assembly": 3264,
+   "Jasmin": 2778,
+   "TypeScript": 2143,
+   "Ruby": 1487,
+   "WebAssembly": 1281,
+   "Lean": 1243,
+   "OCaml": 1234,
+   "Fortran": 889,
+   "Ada": 877,
+   "Zig": 865,
+   "Objective-C": 788,
+   "Dockerfile": 786,
+   "Game Maker Language": 591,
+   "Visual Basic .NET": 585,
+   "Pascal": 510,
+   "Lua": 434,
+   "C++": 384,
+   "Scala": 384,
+   "Groovy": 366,
+   "MATLAB": 357,
+   "PHP": 319,
+   "Swift": 291,
+   "Go": 286,
+   "Dart": 286,
+   "R": 285,
+   "Perl": 284,
+   "D": 279,
+   "Kotlin": 259,
+   "Nim": 240,
+   "Julia": 199
   },
   "colors": {
    "JavaScript": "#f1e05a",
-   "Shell": "#89e051"
+   "Rust": "#dea584",
+   "Python": "#3572A5",
+   "Shell": "#89e051",
+   "C": "#555555",
+   "Rocq Prover": "#d0b68c",
+   "Java": "#b07219",
+   "C#": "#7355dd",
+   "IL Assembly": "#512BD4",
+   "Jasmin": "#d03600",
+   "TypeScript": "#3178c6",
+   "Ruby": "#701516",
+   "WebAssembly": "#04133b",
+   "Lean": "#3d6ac9",
+   "OCaml": "#ef7a08",
+   "Fortran": "#4d41b1",
+   "Ada": "#02f88c",
+   "Zig": "#ec915c",
+   "Objective-C": "#438eff",
+   "Dockerfile": "#384d54",
+   "Game Maker Language": "#71b417",
+   "Visual Basic .NET": "#945db7",
+   "Pascal": "#E3F171",
+   "Lua": "#000080",
+   "C++": "#f34b7d",
+   "Scala": "#c22d40",
+   "Groovy": "#4298b8",
+   "MATLAB": "#e16737",
+   "PHP": "#4F5D95",
+   "Swift": "#F05138",
+   "Go": "#00ADD8",
+   "Dart": "#00B4AB",
+   "R": "#198CE7",
+   "Perl": "#0298c3",
+   "D": "#ba595e",
+   "Kotlin": "#A97BFF",
+   "Nim": "#ffc200",
+   "Julia": "#a270ba"
   }
  },
  {
@@ -15033,12 +16191,12 @@
   "stars": 14,
   "forks": 1,
   "createdAt": "2024-11-03T17:43:18Z",
-  "pushedAt": "2026-09-24T20:14:12Z",
+  "pushedAt": "2026-11-21T15:39:50Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "JavaScript": 854482,
+   "JavaScript": 1300100,
    "HTML": 20857,
    "Shell": 4487
   },
@@ -15383,7 +16541,7 @@
   "stars": 1,
   "forks": 1,
   "createdAt": "2019-07-21T18:25:44Z",
-  "pushedAt": "2025-09-14T09:06:33Z",
+  "pushedAt": "2026-12-17T09:10:39Z",
   "language": "C#",
   "license": "Unlicense",
   "topics": [
@@ -15395,18 +16553,22 @@
    "class-library"
   ],
   "languages": {
-   "C#": 130457,
-   "C++": 85100,
-   "CMake": 1498,
-   "C": 583,
-   "Shell": 152
+   "C#": 1428335,
+   "C++": 721786,
+   "Python": 134263,
+   "Shell": 28567,
+   "JavaScript": 11598,
+   "CMake": 5654,
+   "C": 946
   },
   "colors": {
    "C#": "#7355dd",
    "C++": "#f34b7d",
+   "Python": "#3572A5",
+   "Shell": "#89e051",
+   "JavaScript": "#f1e05a",
    "CMake": "#DA3434",
-   "C": "#555555",
-   "Shell": "#89e051"
+   "C": "#555555"
   }
  },
  {
@@ -15475,7 +16637,7 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2025-12-22T11:38:40Z",
-  "pushedAt": "2026-10-06T20:27:46Z",
+  "pushedAt": "2026-11-02T11:12:12Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
@@ -15531,7 +16693,7 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2021-08-27T13:35:57Z",
-  "pushedAt": "2026-10-24T08:22:54Z",
+  "pushedAt": "2026-12-17T23:54:14Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
@@ -15591,15 +16753,15 @@
   "stars": 4,
   "forks": 0,
   "createdAt": "2019-07-31T12:51:52Z",
-  "pushedAt": "2026-10-22T17:24:43Z",
+  "pushedAt": "2026-12-17T17:24:39Z",
   "language": "Python",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Python": 112525,
+   "Python": 115706,
    "C#": 72816,
    "Rust": 61551,
-   "Shell": 2347
+   "Shell": 3623
   },
   "colors": {
    "Python": "#3572A5",
@@ -15650,11 +16812,11 @@
   "description": "A specific translator for LinksPlatform's libraries.",
   "homepage": null,
   "url": "https://github.com/linksplatform/CSharpToCppTranslator",
-  "archived": false,
+  "archived": true,
   "stars": 0,
   "forks": 0,
   "createdAt": "2019-11-25T16:43:05Z",
-  "pushedAt": "2025-09-13T02:43:21Z",
+  "pushedAt": "2026-12-13T22:24:36Z",
   "language": "C#",
   "license": "Unlicense",
   "topics": [],
@@ -15674,11 +16836,11 @@
   "description": "Test solution for CSharpToCppTranslator",
   "homepage": null,
   "url": "https://github.com/linksplatform/CSharpToCppTranslatorTestSolution",
-  "archived": false,
+  "archived": true,
   "stars": 0,
   "forks": 0,
   "createdAt": "2020-03-07T03:00:49Z",
-  "pushedAt": "2025-09-13T20:37:55Z",
+  "pushedAt": "2026-12-13T22:25:02Z",
   "language": null,
   "license": "Unlicense",
   "topics": [],
@@ -15733,12 +16895,12 @@
   "stars": 1,
   "forks": 0,
   "createdAt": "2022-07-27T13:33:30Z",
-  "pushedAt": "2026-04-14T13:22:08Z",
+  "pushedAt": "2026-10-30T13:52:36Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 128161
+   "Rust": 132649
   },
   "colors": {
    "Rust": "#dea584"
@@ -15755,7 +16917,7 @@
   "stars": 14,
   "forks": 6,
   "createdAt": "2019-07-29T18:41:30Z",
-  "pushedAt": "2026-10-28T10:21:37Z",
+  "pushedAt": "2026-12-17T15:25:20Z",
   "language": "C#",
   "license": "Unlicense",
   "topics": [
@@ -15763,18 +16925,26 @@
    "associative-model"
   ],
   "languages": {
-   "C#": 718173,
-   "C++": 375176,
-   "Shell": 7628,
-   "C": 6553,
-   "CMake": 2992
+   "C#": 861948,
+   "C++": 457246,
+   "Python": 267471,
+   "Shell": 22011,
+   "Rust": 13896,
+   "C": 7713,
+   "CMake": 4159,
+   "Dockerfile": 1252,
+   "JavaScript": 1022
   },
   "colors": {
    "C#": "#7355dd",
    "C++": "#f34b7d",
+   "Python": "#3572A5",
    "Shell": "#89e051",
+   "Rust": "#dea584",
    "C": "#555555",
-   "CMake": "#DA3434"
+   "CMake": "#DA3434",
+   "Dockerfile": "#384d54",
+   "JavaScript": "#f1e05a"
   }
  },
  {
@@ -15786,7 +16956,7 @@
   "url": "https://github.com/linksplatform/Data.Doublets.Gql",
   "archived": false,
   "stars": 9,
-  "forks": 4,
+  "forks": 3,
   "createdAt": "2021-06-19T16:55:25Z",
   "pushedAt": "2025-09-13T05:49:14Z",
   "language": "Rust",
@@ -16170,7 +17340,7 @@
   "stars": 6,
   "forks": 0,
   "createdAt": "2022-07-29T08:08:39Z",
-  "pushedAt": "2026-10-28T12:26:38Z",
+  "pushedAt": "2026-11-29T06:53:14Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [
@@ -16180,14 +17350,16 @@
    "rust"
   ],
   "languages": {
-   "Rust": 626144,
-   "Shell": 6850,
+   "Rust": 755697,
+   "Shell": 27885,
+   "Python": 10630,
    "C#": 5788,
    "RenderScript": 1
   },
   "colors": {
    "Rust": "#dea584",
    "Shell": "#89e051",
+   "Python": "#3572A5",
    "C#": "#7355dd",
    "RenderScript": null
   }
@@ -16203,14 +17375,15 @@
   "stars": 0,
   "forks": 1,
   "createdAt": "2021-12-09T17:19:56Z",
-  "pushedAt": "2026-08-05T16:42:44Z",
+  "pushedAt": "2026-11-15T23:07:27Z",
   "language": "TypeScript",
   "license": "Unlicense",
   "topics": [],
   "languages": {
    "TypeScript": 27023,
-   "Rust": 12521,
+   "Rust": 12508,
    "CSS": 8408,
+   "Python": 3847,
    "JavaScript": 1356,
    "HTML": 842
   },
@@ -16218,6 +17391,7 @@
    "TypeScript": "#3178c6",
    "Rust": "#dea584",
    "CSS": "#663399",
+   "Python": "#3572A5",
    "JavaScript": "#f1e05a",
    "HTML": "#e34c26"
   }
@@ -16525,7 +17699,7 @@
   "stars": 3,
   "forks": 2,
   "createdAt": "2019-07-13T11:48:33Z",
-  "pushedAt": "2026-10-22T23:44:53Z",
+  "pushedAt": "2026-12-04T00:01:22Z",
   "language": "C++",
   "license": "Unlicense",
   "topics": [
@@ -16622,19 +17796,21 @@
   "homepage": null,
   "url": "https://github.com/linksplatform/mem-rs",
   "archived": false,
-  "stars": 1,
+  "stars": 2,
   "forks": 0,
   "createdAt": "2022-07-27T10:06:20Z",
-  "pushedAt": "2026-10-28T11:42:40Z",
+  "pushedAt": "2026-12-04T19:39:31Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 181361,
+   "Rust": 407329,
+   "Python": 6007,
    "JavaScript": 1941
   },
   "colors": {
    "Rust": "#dea584",
+   "Python": "#3572A5",
    "JavaScript": "#f1e05a"
   }
  },
@@ -16647,9 +17823,9 @@
   "url": "https://github.com/linksplatform/Memory",
   "archived": false,
   "stars": 1,
-  "forks": 1,
+  "forks": 2,
   "createdAt": "2019-07-20T17:47:59Z",
-  "pushedAt": "2025-09-14T10:18:21Z",
+  "pushedAt": "2026-12-16T16:15:03Z",
   "language": "C#",
   "license": "Unlicense",
   "topics": [
@@ -16661,18 +17837,20 @@
    "class-library"
   ],
   "languages": {
-   "C#": 35096,
-   "C++": 26664,
-   "CMake": 1049,
-   "C": 686,
-   "Shell": 576
+   "C#": 328293,
+   "C++": 194672,
+   "Python": 25634,
+   "Shell": 25380,
+   "CMake": 2666,
+   "C": 827
   },
   "colors": {
    "C#": "#7355dd",
    "C++": "#f34b7d",
+   "Python": "#3572A5",
+   "Shell": "#89e051",
    "CMake": "#DA3434",
-   "C": "#555555",
-   "Shell": "#89e051"
+   "C": "#555555"
   }
  },
  {
@@ -16959,11 +18137,11 @@
   "description": "LinksPlatform's Platform.RegularExpressions.Transformer Class Library",
   "homepage": "https://linksplatform.github.io/RegularExpressions.Transformer",
   "url": "https://github.com/linksplatform/RegularExpressions.Transformer",
-  "archived": false,
+  "archived": true,
   "stars": 4,
   "forks": 1,
   "createdAt": "2019-10-06T21:10:39Z",
-  "pushedAt": "2025-09-14T06:15:50Z",
+  "pushedAt": "2026-12-13T22:33:03Z",
   "language": "C#",
   "license": "Unlicense",
   "topics": [],
@@ -16985,11 +18163,11 @@
   "description": "LinksPlatform's Platform.RegularExpressions.Transformer.CppToJava Class Library",
   "homepage": null,
   "url": "https://github.com/linksplatform/RegularExpressions.Transformer.CppToJava",
-  "archived": false,
+  "archived": true,
   "stars": 2,
   "forks": 0,
   "createdAt": "2020-01-08T15:45:44Z",
-  "pushedAt": "2025-09-14T04:09:52Z",
+  "pushedAt": "2026-12-13T22:32:36Z",
   "language": "Python",
   "license": "Unlicense",
   "topics": [],
@@ -17013,11 +18191,11 @@
   "description": "LinksPlatform's Platform.RegularExpressions.Transformer.CSharpToCpp Class Library",
   "homepage": "https://linksplatform.github.io/RegularExpressions.Transformer.CSharpToCpp",
   "url": "https://github.com/linksplatform/RegularExpressions.Transformer.CSharpToCpp",
-  "archived": false,
+  "archived": true,
   "stars": 10,
   "forks": 1,
   "createdAt": "2019-10-07T08:33:00Z",
-  "pushedAt": "2025-10-30T04:37:00Z",
+  "pushedAt": "2026-12-13T22:32:28Z",
   "language": "Python",
   "license": "Unlicense",
   "topics": [],
@@ -17037,11 +18215,11 @@
   "description": "LinksPlatform's Platform.RegularExpressions.Transformer.CSharpToPython Class Library",
   "homepage": null,
   "url": "https://github.com/linksplatform/RegularExpressions.Transformer.CSharpToPython",
-  "archived": false,
+  "archived": true,
   "stars": 2,
   "forks": 1,
   "createdAt": "2020-01-09T09:58:58Z",
-  "pushedAt": "2025-07-19T16:02:12Z",
+  "pushedAt": "2026-12-13T22:33:14Z",
   "language": "C#",
   "license": "Unlicense",
   "topics": [],
@@ -17059,11 +18237,11 @@
   "description": "LinksPlatform's Platform.RegularExpressions.Transformer.HasuraSQLSimplifier Class Library, with a command line tool to simplify SQL generated by Hasura.",
   "homepage": "https://linksplatform.github.io/RegularExpressions.Transformer.HasuraSQLSimplifier",
   "url": "https://github.com/linksplatform/RegularExpressions.Transformer.HasuraSQLSimplifier",
-  "archived": false,
+  "archived": true,
   "stars": 0,
   "forks": 0,
   "createdAt": "2020-09-23T10:03:02Z",
-  "pushedAt": "2025-09-13T20:02:42Z",
+  "pushedAt": "2026-12-13T22:32:47Z",
   "language": "C#",
   "license": "Unlicense",
   "topics": [],
@@ -17081,11 +18259,11 @@
   "description": "LinksPlatform's Platform.RegularExpressions.Transformer.PythonToNim Class Library.",
   "homepage": null,
   "url": "https://github.com/linksplatform/RegularExpressions.Transformer.PythonToNim",
-  "archived": false,
+  "archived": true,
   "stars": 4,
   "forks": 0,
   "createdAt": "2020-01-27T08:24:27Z",
-  "pushedAt": "2022-11-05T07:50:35Z",
+  "pushedAt": "2026-12-13T22:33:31Z",
   "language": "Python",
   "license": "Unlicense",
   "topics": [],
@@ -17362,12 +18540,12 @@
   "stars": 0,
   "forks": 0,
   "createdAt": "2022-07-27T13:42:05Z",
-  "pushedAt": "2026-04-14T13:19:33Z",
+  "pushedAt": "2026-12-04T18:33:43Z",
   "language": "Rust",
   "license": "Unlicense",
   "topics": [],
   "languages": {
-   "Rust": 177735,
+   "Rust": 214925,
    "Shell": 2451
   },
   "colors": {
@@ -18171,7 +19349,7 @@
   "stars": 0,
   "forks": 1,
   "createdAt": "2026-05-06T14:28:30Z",
-  "pushedAt": "2026-10-26T08:47:48Z",
+  "pushedAt": "2026-12-14T18:20:17Z",
   "language": "JavaScript",
   "license": "Unlicense",
   "topics": [],

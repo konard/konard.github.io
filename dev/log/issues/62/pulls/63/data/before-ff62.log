@@ -1,0 +1,63 @@
+2026-12-20T11:38:57.801Z pw:api => browserType.launch started
+2026-12-20T11:38:58.041Z pw:api <= browserType.launch succeeded
+2026-12-20T11:38:58.041Z pw:api => browser.newPage started
+2026-12-20T11:38:58.439Z pw:api   navigated to "about:blank"
+2026-12-20T11:38:58.441Z pw:api <= browser.newPage succeeded
+2026-12-20T11:38:58.441Z pw:api => page.setContent started
+2026-12-20T11:38:58.442Z pw:api setting frame content, waiting until "load"
+2026-12-20T11:38:58.462Z pw:api   navigated to "about:blank"
+2026-12-20T11:38:58.490Z pw:api <= page.setContent succeeded
+2026-12-20T11:38:58.491Z pw:api => page.evaluate started
+2026-12-20T11:38:58.538Z pw:api <= page.evaluate succeeded
+2026-12-20T11:38:58.539Z pw:api => locator.click started
+2026-12-20T11:38:58.540Z pw:api waiting for getByRole('button', { name: 'PNG', exact: true })
+2026-12-20T11:38:58.565Z pw:api   locator resolved to <button>PNG</button>
+2026-12-20T11:38:58.590Z pw:api attempting click action
+2026-12-20T11:38:58.591Z pw:api   waiting for element to be visible, enabled and stable
+2026-12-20T11:38:58.610Z pw:api   element is visible, enabled and stable
+2026-12-20T11:38:58.610Z pw:api   scrolling into view if needed
+2026-12-20T11:38:58.612Z pw:api   done scrolling
+2026-12-20T11:38:58.617Z pw:api   performing click action
+2026-12-20T11:38:58.659Z pw:api   click action done
+2026-12-20T11:38:58.659Z pw:api   waiting for scheduled navigations to finish
+2026-12-20T11:38:58.663Z pw:api   navigations have finished
+2026-12-20T11:38:58.663Z pw:api <= locator.click succeeded
+firefox PNG bytes verified 570
+2026-12-20T11:38:58.664Z pw:api => locator.click started
+2026-12-20T11:38:58.664Z pw:api waiting for getByRole('button', { name: 'WebP', exact: true })
+2026-12-20T11:38:58.669Z pw:api   locator resolved to <button>WebP</button>
+2026-12-20T11:38:58.672Z pw:api attempting click action
+2026-12-20T11:38:58.672Z pw:api   waiting for element to be visible, enabled and stable
+2026-12-20T11:38:58.700Z pw:api   element is visible, enabled and stable
+2026-12-20T11:38:58.700Z pw:api   scrolling into view if needed
+2026-12-20T11:38:58.701Z pw:api   done scrolling
+2026-12-20T11:38:58.704Z pw:api   performing click action
+2026-12-20T11:38:58.713Z pw:api   click action done
+2026-12-20T11:38:58.713Z pw:api   waiting for scheduled navigations to finish
+2026-12-20T11:38:58.713Z pw:api   navigations have finished
+2026-12-20T11:38:58.713Z pw:api <= locator.click succeeded
+firefox WebP bytes verified 192
+2026-12-20T11:38:58.816Z pw:api => browser.close started
+2026-12-20T11:38:59.056Z pw:api <= browser.close succeeded
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+    'probe.png',
+-   'probe.webp'
+  ]
+
+    at file://./experiments/out/firefox-export-check.mjs:31:10 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [ 'probe.png' ],
+  expected: [ 'probe.png', 'probe.webp' ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.15.1

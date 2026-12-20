@@ -1,0 +1,37 @@
+RUN  v5.1.2 .
+
+ ❯ src/data/registryNetwork.test.js (5 tests | 2 failed) 15ms
+   × an invalid registry JSON response cannot be a successful lookup (null) 5ms
+   × an invalid registry JSON response cannot be a successful lookup (<html>gateway error</html>) 1ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/data/registryNetwork.test.js > an invalid registry JSON response cannot be a successful lookup (null)
+ FAIL  src/data/registryNetwork.test.js > an invalid registry JSON response cannot be a successful lookup (<html>gateway error</html>)
+AssertionError: expected { status: 200, ok: true, data: null } to match object { ok: false, data: null, status: 200 }
+
+- Expected
++ Received
+
+  {
+    "data": null,
+-   "ok": false,
++   "ok": true,
+    "status": 200,
+  }
+
+ ❯ src/data/registryNetwork.test.js:44:17
+     42|   const reply = await request('https://registry.example.invalid/module…
+     43|   vi.unstubAllGlobals();
+     44|   expect(reply).toMatchObject({ ok: false, data: null, status: 200 });
+       |                 ^
+     45| });
+     46|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 3 passed (5)
+   Start at  09:36:47
+   Duration  458ms (environment 54%, setup 32%, transform 9%, tests 4%, import 1%, worker 1%)

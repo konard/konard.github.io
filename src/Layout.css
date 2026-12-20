@@ -886,3 +886,27 @@ svg [data-link='3'] {
 svg [data-link='4'] {
   stroke: var(--link-4);
 }
+
+.nav .page-outline-toggle {
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  flex: none;
+}
+.page-outline:popover-open {
+  display: grid;
+  inset: auto;
+  top: min(8rem, 24dvh);
+  left: max(0.7rem, (100% - 1180px) / 2);
+  width: min(18rem, 90vw);
+  max-height: min(var(--ui-menu-height, 70dvh), 70dvh);
+  padding: 1rem;
+}
+.page-outline a {
+  border-inline-start: var(--ui-control-border) var(--ui-border-style, solid) var(--ui-control-edge);
+  padding: 0.6em 1em;
+  color: var(--text);
+}
+.page-outline a:hover {
+  background: var(--ui-hover);
+}

@@ -1,0 +1,20 @@
+{
+  "objects": [
+    {
+      "oid": "8754c0610cfafc00272c6f0305133c7b3df7bd6a46463e20cb0cabd82c4df9dd",
+      "size": 45330816,
+      "error": {
+        "code": 404,
+        "message": "Object does not exist on the server"
+      }
+    },
+    {
+      "oid": "f92cbe15301d8d1ba3592f75254866bae498783358d1e0c5ac4ab1426ffd1030",
+      "size": 144714263,
+      "error": {
+        "code": 404,
+        "message": "Object does not exist on the server"
+      }
+    }
+  ]
+}

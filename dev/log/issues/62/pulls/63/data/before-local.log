@@ -1,0 +1,30 @@
+
+ RUN  v5.1.2 .
+
+ ❯ src/cv/issue62.test.jsx (7 tests | 1 failed | 6 skipped) 677ms
+   × the tree exposes nested and hidden blocks and can apply a template across local overrides 676ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/cv/issue62.test.jsx > the tree exposes nested and hidden blocks and can apply a template across local overrides
+Error: expect(element).toHaveValue(Shared heading)
+
+Expected the element to have value:
+  Shared heading
+Received:
+  My profile
+ ❯ src/cv/issue62.test.jsx:55:47
+     53|   fireEvent.change(screen.getByLabelText('Text template'), { target: {…
+     54|   fireEvent.click(screen.getByText('This block'));
+     55|   expect(screen.getByLabelText('Block text')).toHaveValue('Shared head…
+       |                                               ^
+     56|   fireEvent.change(screen.getByLabelText('Block text'), { target: { va…
+     57|   expect(headings()[0]).toHaveTextContent('Exception');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 6 skipped (7)
+   Start at  09:45:09
+   Duration  1.71s (tests 41%, environment 27%, import 14%, setup 10%, transform 7%)

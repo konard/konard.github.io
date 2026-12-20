@@ -155,18 +155,25 @@ function detectLang(text, fallback = 'en') {
 }
 
 // ---------- X ----------
-async function fetchTweet(id) {
-  const r = await get(`https://cdn.syndication.twimg.com/tweet-result?id=${id}&token=x&lang=en`, { json: true });
+async function fetchTweet(id, previous, request = get) {
+  const r = await request(`https://cdn.syndication.twimg.com/tweet-result?id=${id}&token=x&lang=en`, { json: true });
   const t = r.body;
   if (r.status === 404 || t?.__typename === 'TweetTombstone') return { gone: true };
   if (r.status === 200 && t?.id_str) return { post: normalizeTweet(t) };
   // Fallback: oEmbed blockquote (text + date only).
-  const o = await get(
+  const o = await request(
     `https://publish.x.com/oembed?url=${encodeURIComponent(`https://x.com/i/status/${id}`)}&omit_script=1&dnt=1`,
     { json: true },
   );
   if (o.status === 404) return { gone: true };
   if (o.status !== 200 || !o.body?.html) return { error: `tweet-result ${r.status}, oembed ${o.status}` };
+  // oEmbed confirms availability but omits the time, expanded URLs and
+  // attachments. Replacing a detailed copy would also break cross-post matching.
+  if (previous?.publishedAt || previous?.media.length) {
+    const post = { ...previous };
+    delete post.unavailableAt;
+    return { post };
+  }
   const bq = o.body.html;
   const p = (bq.match(/<p[^>]*>([\s\S]*?)<\/p>/) || [])[1] || '';
   const html = sanitize(p);
@@ -521,7 +528,7 @@ async function main() {
   if (FETCH) for (const p of byId.values()) if (p.network === 'x') targets.x.add(p.embed.id);
 
   for (const id of targets.x) {
-    await handle('x', `x:${id}`, () => fetchTweet(id));
+    await handle('x', `x:${id}`, () => fetchTweet(id, byId.get(`x:${id}`)));
     await sleep(300);
   }
 
@@ -575,7 +582,7 @@ async function main() {
   log(JSON.stringify({ out: OUT, changed, counts: output.counts, report }, null, 2));
 }
 
-module.exports = { sanitize, htmlToText, findElements, innerOf, attr, decodeEntities, escapeHtml };
+module.exports = { sanitize, htmlToText, findElements, innerOf, attr, decodeEntities, escapeHtml, fetchTweet };
 
 if (require.main === module)
   main().catch((e) => {

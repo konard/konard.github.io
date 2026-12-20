@@ -1,0 +1,89 @@
+
+ RUN  v5.1.2 .
+
+ ❯ src/data/indicators.test.js (8 tests | 1 failed | 7 skipped) 20ms
+   ❯ public source-line snapshot coverage (4)
+     × measures the current union of public repositories and contributions without stale rows 18ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/data/indicators.test.js > public source-line snapshot coverage > measures the current union of public repositories and contributions without stale rows
+AssertionError: expected [ …(55) ] to deeply equal []
+
+- Expected
++ Received
+
+- []
++ [
++   "konard/medical-speech-to-text",
++   "konard/solar-distilling-dryer",
++   "link-assistant/any-ai-api",
++   "link-assistant/hive-agents",
++   "link-assistant/hive-mind-control-center",
++   "link-assistant/hive-runners",
++   "link-foundation/any-api",
++   "link-foundation/ci-cd",
++   "link-foundation/code-evolution",
++   "link-foundation/code-quality",
++   "link-foundation/file-converter",
++   "link-foundation/kotlin-ai-driven-development-pipeline-template",
++   "link-foundation/net-probe",
++   "link-foundation/swift-ai-driven-development-pipeline-template",
++   "link-foundation/tunnelink",
++   "link-foundation/ui",
++   "konard/Advanced-Digital-Agency-tg_clients_parser",
++   "konard/izumitellur-link-cli",
++   "konard/judas-priest-hive-mind",
++   "konard/link-cli-benchmark",
++   "konard/openface",
++   "konard/PavelChurkin-trading_bot_v0.2",
++   "konard/t3code",
++   "konard/ui-issue-64-forms-preview",
++   "konard/veb86-ACadHotKey",
++   "konard/veb86-ACadMenu",
++   "konard/veb86-ACadSmartLeader",
++   "konard/veb86-ANCADLandscape",
++   "konard/veb86-ANCADVelecCableRouter",
++   "konard/veb86-ANCAD_Latex2CAD",
++   "konard/veb86-ANCAD_SQLite",
++   "konard/veb86-ANCAD_XLSX",
++   "konard/veb86-ZCAD_MCP_PYTHON",
++   "konard/veb86-ZCAD_MCP_SERVER",
++   "Advanced-Digital-Agency/tg_clients_parser",
++   "G-Ivan-A/aether-orbis-gra",
++   "PavelChurkin/trading_bot_v0.2",
++   "Payel-git-ol/Octra",
++   "glsfull/barbax",
++   "glsfull/local-pf",
++   "glsfull/potolok",
++   "glsfull/shashlykdostavka",
++   "n1kol27/GiftsWebApp",
++   "n1kol27/SchoolProject",
++   "opensource-findings/forward_bot",
++   "veb86/ACadHotKey",
++   "veb86/ACadMenu",
++   "veb86/ACadSmartLeader",
++   "veb86/ANCADLandscape",
++   "veb86/ANCADVelecCableRouter",
++   "veb86/ANCAD_Latex2CAD",
++   "veb86/ANCAD_SQLite",
++   "veb86/ANCAD_XLSX",
++   "veb86/ZCAD_MCP_PYTHON",
++   "veb86/ZCAD_MCP_SERVER",
++ ]
+
+ ❯ src/data/indicators.test.js:36:56
+     34|     );
+     35|     const measured = read('source-lines').repositories;
+     36|     expect(expected.filter((name) => !measured[name])).toEqual([]);
+       |                                                        ^
+     37|     expect(Object.keys(measured)).toHaveLength(expected.length);
+     38|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 7 skipped (8)
+   Start at  09:51:54
+   Duration  514ms (environment 53%, setup 28%, transform 11%, tests 4%, import 3%, worker 1%)

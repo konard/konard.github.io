@@ -1,0 +1,16 @@
+test_cloc_keeps_large_json_and_code_comment_blank_counts (__main__.SourceLinesTests.test_cloc_keeps_large_json_and_code_comment_blank_counts) ... FAIL
+
+======================================================================
+FAIL: test_cloc_keeps_large_json_and_code_comment_blank_counts (__main__.SourceLinesTests.test_cloc_keeps_large_json_and_code_comment_blank_counts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "./experiments/test_source_lines.py", line 174, in test_cloc_keeps_large_json_and_code_comment_blank_counts
+    self.assertEqual({call.args[0].name for call in count.call_args_list}, {'data.json', 'data.jsonl'})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the second set but not the first:
+'data.jsonl'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.264s
+
+FAILED (failures=1)

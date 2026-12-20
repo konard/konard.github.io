@@ -25,14 +25,14 @@ async function shoot({ name, url, theme = 'dark', colorScheme = 'dark', locale =
 for (const style of ['classic', 'compact', 'technical', 'academic']) {
   await shoot({
     name: `cv-${style}-en`,
-    url: `/cv/?role=techlead&style=${style}&lang=en`,
+    url: `/cv/?standard=1&role=techlead&style=${style}&lang=en`,
     element: '.cv-paper',
     theme: 'light',
   });
 }
-await shoot({ name: 'cv-classic-ru', url: '/cv/?role=rust&lang=ru', element: '.cv-paper', theme: 'light' });
-await shoot({ name: 'cv-page-dark', url: '/cv/?role=ml&lang=en' });
-await shoot({ name: 'cv-page-light', url: '/cv/?role=ml&lang=en', theme: 'light' });
+await shoot({ name: 'cv-classic-ru', url: '/cv/?standard=1&role=rust&lang=ru', element: '.cv-paper', theme: 'light' });
+await shoot({ name: 'cv-page-dark', url: '/cv/?standard=1&role=ml&lang=en' });
+await shoot({ name: 'cv-page-light', url: '/cv/?standard=1&role=ml&lang=en', theme: 'light' });
 await shoot({ name: 'experience-cv-buttons-light', url: '/experience/?role=devops&lang=en', theme: 'light' });
 await shoot({ name: 'experience-cv-buttons-ru-dark', url: '/experience/?role=rust&lang=ru' });
 // No saved choice: the theme and the language come from the system.

@@ -1,0 +1,48 @@
+
+ RUN  v5.1.2 .
+
+ ❯ src/cv/issue62.test.jsx (9 tests | 2 failed | 7 skipped) 23ms
+   × ru uses the selected profile until All employers is checked 17ms
+   × usResume uses the selected profile until All employers is checked 3ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/cv/issue62.test.jsx > ru uses the selected profile until All employers is checked
+ FAIL  src/cv/issue62.test.jsx > usResume uses the selected profile until All employers is checked
+AssertionError: expected [ 'abracar', 'alponline', …(10) ] to deeply equal [ 'capico', 'deep-foundation', …(3) ]
+
+- Expected
++ Received
+
+  [
++   "abracar",
++   "alponline",
++   "artbridge",
++   "asgardro",
+    "capico",
+    "deep-foundation",
+-   "link-assistant",
+-   "link-foundation",
++   "elar",
++   "evirma",
++   "kaiten",
+    "linksplatform",
++   "pegas",
++   "termika",
+  ]
+
+ ❯ src/cv/issue62.test.jsx:135:30
+    133|   const nodes = (options) => flatten(documentTree(cv, { market, ...opt…
+    134|   const employers = (options) => nodes(options).filter((n) => n.kind =…
+    135|   expect(employers().sort()).toEqual(cv.jobs.map((j) => j.id).sort());
+       |                              ^
+    136|   expect(nodes().find((n) => n.id === 'intro').text).toBe(cv.profile);
+    137|   expect(employers({ full: true })).toHaveLength(15);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 7 skipped (9)
+   Start at  09:48:47
+   Duration  1.33s (environment 36%, import 31%, setup 16%, transform 15%, tests 2%)

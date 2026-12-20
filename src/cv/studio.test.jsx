@@ -16,9 +16,13 @@ test('market presets set print dimensions and order and preserve destinations in
   for (const market of Object.keys(markets)) {
     for (const lang of ['en', 'ru']) {
       const doc = tree({ market }, lang, 'technical');
-      expect(doc.style.paper).toBe(['us', 'ca'].includes(market) ? 'Letter' : 'A4');
+      expect(doc.style.paper).toBe(['us', 'ca', 'usResume'].includes(market) ? 'Letter' : 'A4');
       const nodes = flatten(doc);
-      expect(new Set(nodes.map((n) => n.id)).size).toBe(nodes.length);
+      const ids = nodes.map((n) => n.id);
+      expect(
+        ids.filter((id, i) => ids.indexOf(id) !== i),
+        market + ' ' + lang,
+      ).toEqual([]);
       expect(nodes.filter((n) => n.url).length).toBeGreaterThan(3);
       expect(nodes.filter((n) => !n.children).every((n) => !!n.text)).toBe(true);
       expect(doc.children[2].id).toBe(markets[market].order[2]);
@@ -71,15 +75,15 @@ test('individual overrides win over template settings and follow stable IDs afte
 
 test('visual edits persist, undo, redo, save a copy and return to the original download', async () => {
   const view = render(<CvPage />);
-  fireEvent.click(screen.getByText('Edit CV'));
   const paper = () => document.querySelector('.studio-paper');
-  await screen.findByText('CV editor');
-  expect(screen.queryByText('Download PDF')).toBeNull();
+  await screen.findByText('Vacancy');
+  expect(screen.getByText('Download standard PDF')).toBeInTheDocument();
   const heading = paper().querySelector('h2');
   fireEvent.focus(heading);
   heading.textContent = 'Expertise';
   fireEvent.blur(heading);
   expect(paper().querySelector('h2')).toHaveTextContent('Expertise');
+  expect(screen.getByText('Download standard PDF')).toBeInTheDocument();
   fireEvent.click(screen.getByLabelText('Undo'));
   expect(paper().querySelector('h2')).toHaveTextContent('Profile');
   fireEvent.click(screen.getByLabelText('Redo'));
@@ -95,6 +99,9 @@ test('visual edits persist, undo, redo, save a copy and return to the original d
   fireEvent.click(screen.getByText('Copies'));
   fireEvent.click(screen.getByText('Discard edits and use standard CV'));
   expect(screen.getByText('Download PDF')).toBeInTheDocument();
+  expect(screen.getByText('Back to editor')).toBeInTheDocument();
+  fireEvent.click(screen.getByText('Back to editor'));
+  expect(await screen.findByRole('tree')).toBeInTheDocument();
 });
 
 test('a live Russian variant exposes business wording and academic content', () => {
@@ -108,7 +115,6 @@ test('a live Russian variant exposes business wording and academic content', () 
 
 test('a suggested position replaces manual wording everywhere, without changing past job titles', async () => {
   render(<CvPage />);
-  fireEvent.click(screen.getByText('Edit CV'));
   fireEvent.click(await screen.findByText('Vacancy'));
   const paper = document.querySelector('.studio-paper');
   const role = paper.querySelector('.sheet-role').textContent;
@@ -137,7 +143,6 @@ test('overlapping sources add one line per distinct match unless pinned', () => 
 test('deleting local evidence drops only the terms it alone supported and reset forgets the vacancy', async () => {
   localStorage.clear();
   render(<CvPage />);
-  fireEvent.click(screen.getByText('Edit CV'));
   fireEvent.click(await screen.findByText('Facts'));
   fireEvent.change(screen.getByLabelText('What I did'), { target: { value: 'Used Svelte and Rust' } });
   fireEvent.click(screen.getByText('Add to CV'));

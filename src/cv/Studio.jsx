@@ -3,6 +3,7 @@ import { Undo2, Redo2, Printer, SlidersHorizontal, BookOpen, BriefcaseBusiness, 
 import { localized } from '../i18n/localizer';
 import { documentTree } from './document';
 import { factsFor } from './facts';
+import Outline from './Outline';
 import Inspector from './Inspector';
 import Evidence from './Evidence';
 import Offer from './Offer';
@@ -12,10 +13,11 @@ import './studio.css';
 const flatten = (node) => [node, ...(node.children || []).flatMap(flatten)];
 const tabs = { design: SlidersHorizontal, offer: BriefcaseBusiness, facts: BookOpen, versions: Copy };
 
-export default function Studio({ cv, config, update }) {
+export default function Studio({ cv, config, update, showStandard }) {
   const { lang } = cv;
   const t = (key) => localized('editor_' + key)[lang];
-  const { studio, versions = [] } = config;
+  const { versions = [] } = config;
+  const studio = config.studio ?? {};
   const [selected, setSelected] = useState('document');
   const [tab, setTab] = useState('design');
   const [past, setPast] = useState([]);
@@ -38,14 +40,34 @@ export default function Studio({ cv, config, update }) {
     setTab('design');
   }
   function write(id, patch, target = 'blocks') {
-    change({ [target]: { ...studio[target], [id]: { ...studio[target]?.[id], ...patch } } });
+    const updates = { [target]: { ...studio[target], [id]: { ...studio[target]?.[id], ...patch } } };
+    // Both text editors operate on the rendered string, including any template.
+    if (target === 'blocks' && patch.text != null && nodes.find((item) => item.id === id)?.style.pattern != null) {
+      updates.blocks[id].pattern = '{text}';
+    }
+    // An explicit edit to all blocks replaces just that property on existing
+    // instances. Subsequent local changes still take precedence.
+    if (target === 'templates') {
+      updates.blocks = { ...studio.blocks };
+      for (const item of nodes.filter((n) => n.kind === id)) {
+        const local = updates.blocks[item.id];
+        if (!local) continue;
+        const next = { ...local };
+        for (const property of Object.keys(patch)) {
+          delete next[property];
+          if (property === 'slots') delete next.order;
+        }
+        updates.blocks[item.id] = next;
+      }
+    }
+    change(updates);
   }
   const editor = { editing, select, write, t, selected: node.id };
   const common = { studio, t, lang, change, facts, nodes };
   return (
     <div className={'cv-studio' + (editing ? '' : ' cv-studio--preview')}>
       <div className="studio-bar studio-actions">
-        <strong>{editing ? t('workspace') : t('preview')}</strong>
+        <strong>{editing ? t('designTitle') : t('preview')}</strong>
         <button
           disabled={!past.length}
           aria-label={t('undo')}
@@ -68,7 +90,7 @@ export default function Studio({ cv, config, update }) {
         >
           <Redo2 size={17} />
         </button>
-        <button onClick={() => setEditing(!editing)}>{editing ? t('preview') : localized('cvOpen')[lang]}</button>
+        <button onClick={() => setEditing(!editing)}>{editing ? t('preview') : localized('cvBack')[lang]}</button>
         <button className="studio-primary" onClick={() => window.print()}>
           <Printer size={16} /> {t('print')}
         </button>
@@ -83,7 +105,8 @@ export default function Studio({ cv, config, update }) {
           ))}
         </div>
         <div className="studio-fields" hidden={tab !== 'design'}>
-          <Inspector {...common} node={node} select={select} write={write} />
+          <Outline root={tree} node={node} select={select} t={t} />
+          <Inspector key={node.id} {...common} node={node} select={select} write={write} />
         </div>
         <div className="studio-fields" hidden={tab !== 'offer'}>
           <Offer key={session} {...common} entries={config.entries} />
@@ -143,7 +166,17 @@ export default function Studio({ cv, config, update }) {
             </div>
           ))}
           <button onClick={() => change({}, true)}>{t('reset')}</button>
-          <button onClick={() => update({ studio: null })}>{t('standard')}</button>
+          <button
+            onClick={() => {
+              update({ studio: null });
+              setPast([]);
+              setFuture([]);
+              setSession(session + 1);
+              showStandard();
+            }}
+          >
+            {t('standard')}
+          </button>
         </div>
       </aside>
       <Sheet tree={tree} editor={editor} lang={lang} />

@@ -1,12 +1,12 @@
 {
-  "collectedAt": "2026-10-28T15:53:16.147Z",
+  "collectedAt": "2026-12-20T08:49:48.933Z",
   "user": {
     "login": "konard",
     "createdAt": "2012-02-13T00:19:39Z",
-    "publicRepos": 1461,
-    "publicGists": 23568,
+    "publicRepos": 1476,
+    "publicGists": 25375,
     "followers": 376,
-    "following": 924
+    "following": 944
   },
   "organizations": [
     {
@@ -62,8 +62,8 @@
       "blog": null,
       "url": "https://github.com/link-assistant",
       "createdAt": "2025-11-21T09:35:14Z",
-      "publicRepos": 30,
-      "followers": 3
+      "publicRepos": 34,
+      "followers": 2
     },
     {
       "login": "link-foundation",
@@ -72,7 +72,7 @@
       "blog": null,
       "url": "https://github.com/link-foundation",
       "createdAt": "2024-07-20T19:06:38Z",
-      "publicRepos": 172,
+      "publicRepos": 182,
       "followers": 7
     },
     {
@@ -92,7 +92,7 @@
       "url": "https://github.com/linksplatform",
       "createdAt": "2015-10-14T01:12:20Z",
       "publicRepos": 87,
-      "followers": 30
+      "followers": 29
     },
     {
       "login": "meteor-shuttler",

@@ -7,12 +7,17 @@ const fs = require('fs');
 const path = require('path');
 
 const OUT = process.argv[2] || 'docs/case-studies/issue-7/data';
-const API = 'https://habr.com/kek/v2';
+const { HABR_API: API, FILTERS } = require('../src/data/habrLive.js');
 const get = async (url) => {
   for (let attempt = 1; ; attempt++) {
-    const response = await fetch(url, { headers: { 'user-agent': 'konard.github.io data collector' } });
-    if (response.ok) return response.json();
-    if (attempt >= 4) throw new Error(`${response.status} ${url}`);
+    try {
+      const response = await fetch(url, { headers: { 'user-agent': 'konard.github.io data collector' } });
+      if (response.ok) return await response.json();
+      throw new Error(`${response.status} ${url}`);
+    } catch (error) {
+      if (attempt >= 4) throw error;
+      if (process.argv.includes('--verbose')) console.error(url, attempt, error.message);
+    }
     await new Promise((resolve) => setTimeout(resolve, attempt * 3000));
   }
 };
@@ -39,8 +44,7 @@ async function main() {
   const [company, user, companyArticles, userArticles] = await Promise.all([
     get(`${API}/companies/deepfoundation/card?fl=ru&hl=ru`),
     get(`${API}/users/Konard/card?fl=ru&hl=ru`),
-    list('company=deepfoundation'),
-    list('user=Konard'),
+    ...FILTERS.map(list),
   ]);
   const byId = new Map();
   for (const a of [...companyArticles, ...userArticles]) {

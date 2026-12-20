@@ -3,7 +3,7 @@
 // /experience/?role=<id> shows one of them and /cv/?role=<id> prints its CV;
 // without a role both show all experience (the `all` entry below).
 import { experience, yearsText } from './experience';
-import { crateCount, crateDownloads, npmMonthly } from './figures';
+import { crateCount, crateDownloads, npmMonthly, linksNuget } from './figures';
 
 // Professional experience at build time: 18 years in October 2026.
 const YEARS = yearsText();
@@ -51,8 +51,8 @@ export const products = [
       ['crates.io', 'https://crates.io/crates/doublets'],
     ],
     summary: {
-      en: 'The associative database engine of LinksPlatform in C#, C++ and Rust; LinksPlatform libraries have ~1.9M NuGet downloads.',
-      ru: 'Движок ассоциативной базы данных LinksPlatform на C#, C++ и Rust; библиотеки LinksPlatform загружены из NuGet около 1,9 млн раз.',
+      en: `The associative database engine of LinksPlatform in C#, C++ and Rust; LinksPlatform libraries have ${linksNuget.en} NuGet downloads.`,
+      ru: `Движок ассоциативной базы данных LinksPlatform на C#, C++ и Rust; библиотеки LinksPlatform загружены из NuGet ${linksNuget.ru} раз.`,
     },
   },
   {
@@ -539,8 +539,8 @@ export const positions = [
       ru: 'C# с 2008 года: ASP.NET, WPF, WinForms, WCF и библиотеки LinksPlatform.',
     },
     profile: {
-      en: `C# developer since 2008: travel search and booking systems, the Production Control system for Rosneft, document management for ELAR, and the LinksPlatform libraries with ~1.9M NuGet downloads, including C# → C++ and C# → Python translators. ${YEARS.en} of professional experience.`,
-      ru: `Разработчик на C# с 2008 года: системы поиска и бронирования туров, система «Производственный контроль» для «Роснефти», документооборот для ЭЛАР и библиотеки LinksPlatform с 1,9 млн загрузок из NuGet, включая трансляторы C# → C++ и C# → Python. Профессиональный опыт — ${YEARS.ru}.`,
+      en: `C# developer since 2008: travel search and booking systems, the Production Control system for Rosneft, document management for ELAR, and the LinksPlatform libraries with ${linksNuget.en} NuGet downloads, including C# → C++ and C# → Python translators. ${YEARS.en} of professional experience.`,
+      ru: `Разработчик на C# с 2008 года: системы поиска и бронирования туров, система «Производственный контроль» для «Роснефти», документооборот для ЭЛАР и библиотеки LinksPlatform (${linksNuget.ru} загрузок из NuGet), включая трансляторы C# → C++ и C# → Python. Профессиональный опыт — ${YEARS.ru}.`,
     },
     jobs: ['alponline', 'pegas', 'termika', 'elar', 'linksplatform'],
     topics: ['dotnet', 'backend', 'data', 'architecture'],

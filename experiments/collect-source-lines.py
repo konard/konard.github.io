@@ -10,6 +10,7 @@ Public output retains counts and public SHAs, never commit emails or private met
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import resource
@@ -32,6 +33,7 @@ GIT_CONFIG = {
 }
 NON_SOURCE_SUFFIXES = {
     '.json',
+    '.jsonl',
     '.md',
     '.markdown',
     '.yaml',
@@ -106,8 +108,11 @@ NON_CODE = {
 
 
 def run(args, cwd=None, input=None):
+    # Measure the tracked Git tree. A missing external LFS trace can otherwise
+    # prevent checkout of the source files in an entirely public repository.
+    env = {**os.environ, 'GIT_LFS_SKIP_SMUDGE': '1'} if args[0] == 'git' else None
     return subprocess.check_output(
-        args, cwd=cwd, input=input, text=True, encoding='utf-8', errors='replace', stderr=subprocess.PIPE
+        args, cwd=cwd, input=input, text=True, encoding='utf-8', errors='replace', stderr=subprocess.PIPE, env=env
     )
 
 
@@ -320,13 +325,13 @@ def prefetch_authored_history(repo, source_paths, candidates):
     prefetch_blame_history(repo, historical | set(source_paths))
 
 
-def count_files(repo, cloc):
+def count_files(repo, cloc, trace=False):
     tracked = run(['git', 'ls-files', '-z'], repo).split('\0')
     excluded = set(EXCLUDED.split(','))
     large_json = [
         name
         for name in tracked
-        if name.lower().endswith('.json')
+        if name.lower().endswith(('.json', '.jsonl'))
         and not excluded.intersection(Path(name).parts[:-1])
         and (repo / name).is_file()
         and (repo / name).stat().st_size > 1024**2
@@ -334,23 +339,34 @@ def count_files(repo, cloc):
     with tempfile.NamedTemporaryFile(mode='w', suffix='.txt') as exclusions:
         exclusions.write('\n'.join(str(repo / name) for name in large_json))
         exclusions.flush()
-        stats = json.loads(
-            run(
-                [
-                    'perl',
-                    cloc,
-                    '--vcs=git',
-                    '--by-file',
-                    '--json',
-                    '--quiet',
-                    '--skip-uniqueness',
-                    f'--exclude-dir={EXCLUDED}',
-                    f'--exclude-list-file={exclusions.name}',
-                    '.',
-                ],
-                repo,
-            )
-        )
+        args = [
+            'perl',
+            cloc,
+            '--vcs=git',
+            '--by-file',
+            '--json',
+            '--quiet',
+            '--skip-uniqueness',
+            f'--exclude-dir={EXCLUDED}',
+            f'--exclude-list-file={exclusions.name}',
+        ]
+        if trace:
+            # cloc 2.10 can write diagnostics on both streams even on success.
+            # Keep its JSON separate and limit output from untrusted filenames.
+            with tempfile.NamedTemporaryFile(suffix='.json') as report:
+                result = subprocess.run(
+                    [*args, '--show-errors', f'--report-file={report.name}', '.'],
+                    cwd=repo,
+                    check=True,
+                    capture_output=True,
+                    text=True,
+                    errors='replace',
+                )
+                if result.stderr or result.stdout:
+                    print(f'cloc diagnostics: {result.stderr[:1500]!r} {result.stdout[:500]!r}', flush=True)
+                stats = json.loads(Path(report.name).read_text(errors='replace'))
+        else:
+            stats = json.loads(run([*args, '.'], repo))
     files = {k: v for k, v in stats.items() if k not in {'header', 'SUM'}}
     for name in large_json:
         files[f'./{name}'] = json_line_counts(repo / name)
@@ -443,7 +459,7 @@ def collect(name, cloc, database, identities, whole_repository=True, author_head
             candidates = checkout_candidates(repo, candidates)
         # cloc's --vcs=git avoids untracked/generated dependencies, --skip-uniqueness
         # counts each tracked path; repository totals describe the actual snapshot.
-        files = count_files(repo, cloc) if whole_repository or candidates else {}
+        files = count_files(repo, cloc, trace=trace) if whole_repository or candidates else {}
         totals = {}
         for stat in files.values():
             language = stat['language']

@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-10-28T16:16:42.466Z",
+ "collectedAt": "2026-12-20T09:19:08.620Z",
  "repositories": {
   "correlation-center/communicator": {
    "diskUsage": 2,
@@ -1072,7 +1072,7 @@
    "commits": 30,
    "root": {
     "at": "2025-04-17T12:53:49Z",
-    "author": "levi-akkaman"
+    "author": "elijah-aurelius"
    }
   },
   "deep-foundation/deepcase": {
@@ -1369,7 +1369,7 @@
    "commits": 38,
    "root": {
     "at": "2025-05-07T13:05:51Z",
-    "author": "levi-akkaman"
+    "author": "elijah-aurelius"
    }
   },
   "deep-foundation/dev": {
@@ -3369,26 +3369,26 @@
    }
   },
   "konard/broadcast": {
-   "diskUsage": 184,
+   "diskUsage": 205,
    "isEmpty": false,
    "fileCount": 14,
    "files": {
-    ".env.example": 2116,
+    ".env.example": 2029,
     ".gitignore": 2213,
-    "broadcast.mjs": 6900,
+    "broadcast.mjs": 10706,
     "bun.lock": 16129,
     "experiments": null,
     "html": null,
     "LICENSE": 1211,
     "logger.mjs": 586,
-    "package.json": 735,
-    "README.md": 21683,
+    "package.json": 800,
+    "README.md": 22496,
     "telegram.mjs": 19814,
     "tests": null,
     "vk.mjs": 4743,
-    "x.mjs": 16748
+    "x.mjs": 19546
    },
-   "commits": 37,
+   "commits": 41,
    "root": {
     "at": "2025-08-23T09:20:07Z",
     "author": "konard"
@@ -3414,6 +3414,26 @@
     "author": "konard"
    }
   },
+  "konard/CEHR2005-python-yellka": {
+   "diskUsage": 55,
+   "isEmpty": false,
+   "fileCount": 8,
+   "files": {
+    ".github": null,
+    ".gitignore": 139,
+    "pyproject.toml": 456,
+    "readme.md": 4723,
+    "src": null,
+    "tests": null,
+    "Гемплей Партии Елки (Секретно).xlsx": 11869,
+    "Гемплей Партии Елки (Секретно).xlsx:Zone.Identifier": 25
+   },
+   "commits": 8,
+   "root": {
+    "at": "2026-05-10T18:43:23Z",
+    "author": "CEHR2005"
+   }
+  },
   "konard/check-telegram-user-reaction": {
    "diskUsage": 41,
    "isEmpty": false,
@@ -3428,6 +3448,42 @@
    "root": {
     "at": "2025-02-09T14:10:36Z",
     "author": "konard"
+   }
+  },
+  "konard/codec": {
+   "diskUsage": 351,
+   "isEmpty": false,
+   "fileCount": 24,
+   "files": {
+    ".gitignore": 308,
+    "bits.go": 2070,
+    "CHANGELOG.md": 57,
+    "codec_test.go": 39750,
+    "format.md": 3842,
+    "go.mod": 101,
+    "go.sum": 555,
+    "graph_test.go": 3814,
+    "graph.go": 5984,
+    "init.go": 141,
+    "interface.go": 101,
+    "LICENSE": 1061,
+    "README.md": 2399,
+    "reflect.go": 1016,
+    "serializer_old.go": 9864,
+    "serializer_test.go": 22071,
+    "serializer.go": 11128,
+    "tstpkg": null,
+    "types_old.go": 15075,
+    "types_test_old.go": 9761,
+    "types_test.go": 2326,
+    "types.go": 4408,
+    "unserializer_test.go": 19301,
+    "unserializer.go": 25771
+   },
+   "commits": 70,
+   "root": {
+    "at": "2022-07-03T13:28:57Z",
+    "author": "AlephTav"
    }
   },
   "konard/codespaces-test": {
@@ -3650,6 +3706,23 @@
    "upstream": {
     "fullName": "deep-foundation/js-docker-isolation-provider",
     "public": true
+   }
+  },
+  "konard/deepcore": {
+   "diskUsage": 16103,
+   "isEmpty": false,
+   "fileCount": 5,
+   "files": {
+    "deepcore": null,
+    "doc": null,
+    "LICENSE": 1211,
+    "README.md": 329,
+    "setup.py": 428
+   },
+   "commits": 16,
+   "root": {
+    "at": "2025-04-16T13:31:35Z",
+    "author": "elijah-aurelius"
    }
   },
   "konard/DelegateImplementation": {
@@ -3931,9 +4004,9 @@
    }
   },
   "konard/follow": {
-   "diskUsage": 137,
+   "diskUsage": 144,
    "isEmpty": false,
-   "fileCount": 19,
+   "fileCount": 21,
    "files": {
     ".env.example": 293,
     ".gitignore": 2152,
@@ -3949,13 +4022,15 @@
     "README.md": 5989,
     "telegram-follow.mjs": 27592,
     "telegram-join-group.mjs": 7048,
+    "telegram-links.lib.mjs": 1576,
+    "telegram-links.lib.test.mjs": 997,
     "telegram.lib.mjs": 12244,
-    "vk-extract-telegram-links.mjs": 10438,
+    "vk-extract-telegram-links.mjs": 9337,
     "vk-list-chats.mjs": 7577,
     "vk-send-telegram-link-to-chats.mjs": 14126,
     "vk.lib.mjs": 2817
    },
-   "commits": 69,
+   "commits": 72,
    "root": {
     "at": "2025-09-20T02:51:59Z",
     "author": "konard"
@@ -4256,13 +4331,13 @@
    }
   },
   "konard/hh-job-application-automation": {
-   "diskUsage": 6229,
+   "diskUsage": 4329,
    "isEmpty": false,
    "fileCount": 17,
    "files": {
     ".github": null,
-    ".gitignore": 2835,
-    ".lenv.example": 5503,
+    ".gitignore": 2926,
+    ".lenv.example": 8603,
     "ARCHITECTURE.md": 21919,
     "bun.lock": 44645,
     "data": null,
@@ -4273,12 +4348,12 @@
     "init.sh": 5923,
     "LICENSE": 1211,
     "package-lock.json": 96620,
-    "package.json": 1619,
-    "README.md": 67032,
+    "package.json": 1666,
+    "README.md": 81385,
     "src": null,
     "tests": null
    },
-   "commits": 1005,
+   "commits": 1119,
    "root": {
     "at": "2025-11-01T09:42:17Z",
     "author": "konard"
@@ -4348,6 +4423,31 @@
    "root": {
     "at": "2025-11-13T08:48:15Z",
     "author": "konard"
+   }
+  },
+  "konard/ideav-crm": {
+   "diskUsage": 592,
+   "isEmpty": false,
+   "fileCount": 10,
+   "files": {
+    "assets": null,
+    "ASSETS_DEPLOYMENT.md": 2798,
+    "CLAUDE.md": 1499,
+    "CRM_OVERVIEW_SCENARIO.md": 11477,
+    "experiments": null,
+    "issue-screenshot.png": 24685,
+    "README.md": 5,
+    "TABLE_COMPONENT_README.md": 52449,
+    "templates": null,
+    "ОБЗОРНЫЙ_СЦЕНАРИЙ.md": 21505
+   },
+   "commits": 306,
+   "root": {
+    "at": "2026-01-30T09:58:55Z",
+    "author": "ideav"
+   },
+   "upstream": {
+    "public": false
    }
   },
   "konard/ideav-integram-land": {
@@ -4556,6 +4656,98 @@
     "public": false
    }
   },
+  "konard/IlyaElevrin-aboard_reserve": {
+   "diskUsage": 34,
+   "isEmpty": false,
+   "fileCount": 5,
+   "files": {
+    "img": null,
+    "LICENSE": 1211,
+    "logo.svg": 1432,
+    "main.py": 36274,
+    "README.md": 42
+   },
+   "commits": 12,
+   "root": {
+    "at": "2025-12-12T16:06:04Z",
+    "author": "elijah-aurelius"
+   },
+   "upstream": {
+    "public": false
+   }
+  },
+  "konard/IlyaElevrin-fenrir_da_ml": {
+   "diskUsage": 1389,
+   "isEmpty": false,
+   "fileCount": 11,
+   "files": {
+    ".gitignore": 83,
+    "assets": null,
+    "docs": null,
+    "experiments": null,
+    "func": null,
+    "LICENSE": 1064,
+    "main.py": 71228,
+    "README.md": 2943,
+    "requirements-dev.txt": 32,
+    "requirements.txt": 163,
+    "tests": null
+   },
+   "commits": 18,
+   "root": {
+    "at": "2026-05-09T22:45:32Z",
+    "author": "elijah-aurelius"
+   },
+   "upstream": {
+    "public": false
+   }
+  },
+  "konard/IlyaElevrin-fenrir_website": {
+   "diskUsage": 652,
+   "isEmpty": false,
+   "fileCount": 6,
+   "files": {
+    "index.html": 4068,
+    "LICENSE": 1076,
+    "README.md": 11,
+    "script.js": 2610,
+    "src": null,
+    "style.css": 5607
+   },
+   "commits": 1,
+   "root": {
+    "at": "2026-05-08T13:03:34Z",
+    "author": "elijah-aurelius"
+   },
+   "upstream": {
+    "public": false
+   }
+  },
+  "konard/IlyaElevrin-FreePLC": {
+   "diskUsage": 60,
+   "isEmpty": false,
+   "fileCount": 10,
+   "files": {
+    ".gitignore": 63,
+    "CMakeLists.txt": 471,
+    "experiments": null,
+    "freeplc_gui_gtk.py": 53294,
+    "freeplc_gui.py": 35786,
+    "include": null,
+    "LICENSE": 1211,
+    "main.cpp": 116,
+    "README.md": 4794,
+    "src": null
+   },
+   "commits": 14,
+   "root": {
+    "at": "2026-03-05T10:58:47Z",
+    "author": "elijah-aurelius"
+   },
+   "upstream": {
+    "public": false
+   }
+  },
   "konard/IlyaElevrin-ricer": {
    "diskUsage": 13,
    "isEmpty": false,
@@ -4567,7 +4759,7 @@
    "commits": 1,
    "root": {
     "at": "2026-03-19T14:49:14Z",
-    "author": "levi-akkaman"
+    "author": "elijah-aurelius"
    },
    "upstream": {
     "public": false
@@ -4842,14 +5034,15 @@
    }
   },
   "konard/konard.github.io": {
-   "diskUsage": 309951,
+   "diskUsage": 414970,
    "isEmpty": false,
-   "fileCount": 30,
+   "fileCount": 31,
    "files": {
+    ".gitattributes": 121,
     ".github": null,
     ".gitignore": 541,
     ".husky": null,
-    ".prettierignore": 163,
+    ".prettierignore": 323,
     ".prettierrc": 47,
     ".ruff.toml": 251,
     ".secretlintrc.json": 92,
@@ -4863,21 +5056,21 @@
     "eslint.config.js": 1271,
     "experience": null,
     "experiments": null,
-    "index.html": 1935,
+    "index.html": 1969,
     "lychee.toml": 398,
     "network": null,
-    "package-lock.json": 279928,
-    "package.json": 2718,
+    "package-lock.json": 290747,
+    "package.json": 4373,
     "public": null,
-    "README.md": 7921,
+    "README.md": 15311,
     "repositories": null,
     "research": null,
     "scripts": null,
     "settings": null,
     "src": null,
-    "vite.config.js": 3159
+    "vite.config.js": 5910
    },
-   "commits": 159,
+   "commits": 407,
    "root": {
     "at": "2025-02-07T05:22:46Z",
     "author": "konard"
@@ -4898,6 +5091,30 @@
    "root": {
     "at": "2016-07-06T23:34:38Z",
     "author": "konard"
+   }
+  },
+  "konard/Krol-X-NiceMusicLibrary": {
+   "diskUsage": 516,
+   "isEmpty": false,
+   "fileCount": 12,
+   "files": {
+    ".editorconfig": 418,
+    ".env.example": 410,
+    ".github": null,
+    ".gitignore": 1260,
+    ".pre-commit-config.yaml": 1466,
+    "backend": null,
+    "docker-compose.prod.yml": 1940,
+    "docker-compose.yml": 2109,
+    "docs": null,
+    "frontend": null,
+    "LICENSE": 1066,
+    "README.md": 3053
+   },
+   "commits": 101,
+   "root": {
+    "at": "2025-11-27T18:10:15Z",
+    "author": "Krol-X"
    }
   },
   "konard/laws-application": {
@@ -4994,6 +5211,33 @@
    },
    "upstream": {
     "public": false
+   }
+  },
+  "konard/levi-akkaman-fenrir-library": {
+   "diskUsage": 2110,
+   "isEmpty": false,
+   "fileCount": 2,
+   "files": {
+    "LICENSE": 1211,
+    "README.md": 16
+   },
+   "commits": 1,
+   "root": {
+    "at": "2026-06-20T19:34:55Z",
+    "author": "elijah-aurelius"
+   }
+  },
+  "konard/levi-akkaman-philoso": {
+   "diskUsage": 2886,
+   "isEmpty": false,
+   "fileCount": 1,
+   "files": {
+    "src": null
+   },
+   "commits": 1,
+   "root": {
+    "at": "2026-07-08T20:09:00Z",
+    "author": "elijah-aurelius"
    }
   },
   "konard/links-animation": {
@@ -5175,7 +5419,7 @@
    "commits": 11,
    "root": {
     "at": "2026-02-28T12:33:36Z",
-    "author": "LPN1KoL"
+    "author": "n1kol27"
    },
    "upstream": {
     "public": false
@@ -5277,7 +5521,7 @@
    "commits": 522,
    "root": {
     "at": "2026-04-13T06:54:19Z",
-    "author": "LPN1KoL"
+    "author": "n1kol27"
    },
    "upstream": {
     "public": false
@@ -5296,7 +5540,7 @@
    "commits": 6,
    "root": {
     "at": "2026-01-15T09:05:12Z",
-    "author": "LPN1KoL"
+    "author": "n1kol27"
    },
    "upstream": {
     "public": false
@@ -5527,14 +5771,14 @@
    }
   },
   "konard/medical-neural-network-ml": {
-   "diskUsage": 1550,
+   "diskUsage": 2748,
    "isEmpty": false,
    "fileCount": 23,
    "files": {
     ".github": null,
-    ".gitignore": 4907,
+    ".gitignore": 4990,
     ".lycheeignore": 162,
-    ".pre-commit-config.yaml": 1576,
+    ".pre-commit-config.yaml": 1835,
     ".ruff.toml": 172,
     ".secretlintrc.json": 92,
     "changelog.d": null,
@@ -5548,16 +5792,57 @@
     "infra": null,
     "LICENSE": 1211,
     "lychee.toml": 137,
-    "pyproject.toml": 7044,
+    "pyproject.toml": 7051,
     "README.md": 8374,
     "scripts": null,
     "src": null,
     "tests": null,
     "THIRD_PARTY_NOTICES.md": 4410
    },
-   "commits": 133,
+   "commits": 149,
    "root": {
     "at": "2026-10-14T09:06:31Z",
+    "author": "konard"
+   }
+  },
+  "konard/medical-speech-to-text": {
+   "diskUsage": 15089,
+   "isEmpty": false,
+   "fileCount": 29,
+   "files": {
+    ".changeset": null,
+    ".gitattributes": 99,
+    ".github": null,
+    ".gitignore": 2290,
+    ".husky": null,
+    ".jscpd.json": 481,
+    ".lycheeignore": 721,
+    ".prettierignore": 248,
+    ".prettierrc": 173,
+    ".secretlintrc.json": 92,
+    "AGENTS.md": 890,
+    "bin": null,
+    "bunfig.toml": 83,
+    "CHANGELOG.md": 22252,
+    "deno.json": 181,
+    "deno.lock": 45697,
+    "dev": null,
+    "docs": null,
+    "eslint-rules": null,
+    "eslint.config.js": 4356,
+    "examples": null,
+    "experiments": null,
+    "LICENSE": 1211,
+    "package-lock.json": 101244,
+    "package.json": 3008,
+    "README.md": 19943,
+    "scripts": null,
+    "src": null,
+    "tests": null
+   },
+   "commits": 27,
+   "root": {
+    "at": "2026-10-30T14:50:48Z",
     "author": "konard"
    }
   },
@@ -6007,18 +6292,19 @@
    }
   },
   "konard/money-machine": {
-   "diskUsage": 126,
+   "diskUsage": 111270,
    "isEmpty": false,
-   "fileCount": 24,
+   "fileCount": 26,
    "files": {
     ".changeset": null,
     ".github": null,
-    ".gitignore": 2152,
+    ".gitignore": 2318,
     ".husky": null,
-    ".prettierignore": 67,
+    ".prettierignore": 250,
     ".prettierrc": 173,
     "bunfig.toml": 136,
-    "CHANGELOG.md": 3851,
+    "CHANGELOG.md": 5332,
+    "data": null,
     "deno.json": 121,
     "docs": null,
     "eslint.config.js": 2042,
@@ -6026,17 +6312,18 @@
     "experiments": null,
     "issue-details.json": 6252,
     "LICENSE": 1211,
-    "package-lock.json": 100259,
-    "package.json": 1680,
+    "package-lock.json": 100705,
+    "package.json": 2273,
     "pr-details.json": 8270,
     "pr-diff.txt": 0,
-    "README.md": 6045,
+    "README.md": 7068,
     "REQUIREMENTS.md": 4665,
     "scripts": null,
     "src": null,
-    "tests": null
+    "tests": null,
+    "website": null
    },
-   "commits": 17,
+   "commits": 31,
    "root": {
     "at": "2025-12-16T17:20:22Z",
     "author": "konard"
@@ -6253,6 +6540,45 @@
     "author": "konard"
    }
   },
+  "konard/OpenProducer": {
+   "diskUsage": 321,
+   "isEmpty": false,
+   "fileCount": 27,
+   "files": {
+    ".editorconfig": 252,
+    ".env.example": 1663,
+    ".gitattributes": 186,
+    ".gitignore": 297,
+    ".php-cs-fixer.dist.php": 809,
+    "app": null,
+    "artisan": 425,
+    "bootstrap": null,
+    "CLAUDE.md": 5635,
+    "composer.json": 3152,
+    "composer.lock": 341967,
+    "config": null,
+    "database": null,
+    "docker-compose.yml": 1702,
+    "Dockerfile": 3828,
+    "examples": null,
+    "experiments": null,
+    "LICENSE": 1066,
+    "package.json": 415,
+    "phpcs.xml": 809,
+    "phpunit.xml": 1228,
+    "public": null,
+    "README.md": 13363,
+    "routes": null,
+    "storage": null,
+    "tests": null,
+    "vite.config.js": 331
+   },
+   "commits": 28,
+   "root": {
+    "at": "2025-10-15T10:16:54Z",
+    "author": "xierongchuan"
+   }
+  },
   "konard/openproject-tools": {
    "diskUsage": 10,
    "isEmpty": false,
@@ -6302,7 +6628,7 @@
    }
   },
   "konard/p-vs-np": {
-   "diskUsage": 18740,
+   "diskUsage": 20042,
    "isEmpty": false,
    "fileCount": 30,
    "files": {
@@ -6402,7 +6728,8 @@
     "author": null
    },
    "upstream": {
-    "public": false
+    "fullName": "Payel-git-ol/Octra",
+    "public": true
    }
   },
   "konard/payplay-api": {
@@ -6463,26 +6790,28 @@
    }
   },
   "konard/physical-unified-theory": {
-   "diskUsage": 225,
+   "diskUsage": 355,
    "isEmpty": false,
-   "fileCount": 14,
+   "fileCount": 16,
    "files": {
     ".github": null,
-    ".gitignore": 374,
+    ".gitignore": 387,
     "add_dependencies.sh": 7142,
-    "CONTRIBUTING.md": 4660,
+    "CONTRIBUTING.md": 4969,
     "create_issues.sh": 79695,
     "docs": null,
+    "experiments": null,
     "issue_map.txt": 729,
     "lean": null,
     "LICENSE": 1211,
     "plan": null,
-    "README.md": 5865,
+    "README.md": 6085,
     "ROADMAP": null,
-    "ROADMAP.md": 17010,
-    "rocq": null
+    "ROADMAP.md": 17109,
+    "rocq": null,
+    "scripts": null
    },
-   "commits": 26,
+   "commits": 80,
    "root": {
     "at": "2026-01-28T19:54:46Z",
     "author": "konard"
@@ -6640,9 +6969,9 @@
    }
   },
   "konard/public-logs": {
-   "diskUsage": 5479246,
+   "diskUsage": 6368338,
    "isEmpty": false,
-   "fileCount": 2170,
+   "fileCount": 2280,
    "files": {
     "log-tmp-hive-mind-log-upload-05OgEp-sanitized": null,
     "log-tmp-hive-mind-log-upload-0BoslM-sanitized": null,
@@ -6705,7 +7034,7 @@
     "log-tmp-hive-mind-log-upload-R8lFQt-sanitized": null,
     "log-tmp-hive-mind-log-upload-rjHJ2F-sanitized": null
    },
-   "commits": 2177,
+   "commits": 2296,
    "root": {
     "at": "2026-04-25T09:28:11Z",
     "author": "konard"
@@ -7176,6 +7505,48 @@
     "author": "Ethosa"
    }
   },
+  "konard/solar-distilling-dryer": {
+   "diskUsage": 4474,
+   "isEmpty": false,
+   "fileCount": 30,
+   "files": {
+    ".changeset": null,
+    ".gitattributes": 99,
+    ".github": null,
+    ".gitignore": 2204,
+    ".husky": null,
+    ".jscpd.json": 460,
+    ".lycheeignore": 721,
+    ".prettierignore": 186,
+    ".prettierrc": 173,
+    ".secretlintrc.json": 92,
+    "AGENTS.md": 890,
+    "assets": null,
+    "bin": null,
+    "bunfig.toml": 136,
+    "CHANGELOG.md": 22252,
+    "deno.json": 121,
+    "deno.lock": 45617,
+    "docs": null,
+    "eslint-rules": null,
+    "eslint.config.js": 4136,
+    "examples": null,
+    "experiments": null,
+    "index.html": 14901,
+    "LICENSE": 1211,
+    "package-lock.json": 101208,
+    "package.json": 2929,
+    "README.md": 19222,
+    "scripts": null,
+    "src": null,
+    "tests": null
+   },
+   "commits": 7,
+   "root": {
+    "at": "2026-10-29T16:50:47Z",
+    "author": "konard"
+   }
+  },
   "konard/solar-thermophotovoltaic-cell": {
    "diskUsage": 5,
    "isEmpty": false,
@@ -7478,7 +7849,7 @@
    }
   },
   "konard/telegram-bot": {
-   "diskUsage": 110,
+   "diskUsage": 132,
    "isEmpty": false,
    "fileCount": 15,
    "files": {
@@ -7489,16 +7860,16 @@
     "chat-users.mjs": 19248,
     "docs": null,
     "experiments": null,
-    "history-to-markdown.mjs": 27720,
+    "history-to-markdown.mjs": 32652,
     "LICENSE": 1211,
     "message-members.mjs": 6325,
     "README.md": 5118,
-    "send-greeting-sticker.mjs": 6129,
+    "send-greeting-sticker.mjs": 8179,
     "send-start.mjs": 373,
     "tests": null,
     "utils.mjs": 2389
    },
-   "commits": 67,
+   "commits": 70,
    "root": {
     "at": "2025-05-18T17:24:52Z",
     "author": "konard"
@@ -7812,7 +8183,7 @@
    }
   },
   "konard/test-hello-world-019fb330-00e1-73b9-955e-f357a1600d5b": {
-   "diskUsage": 3,
+   "diskUsage": 388,
    "isEmpty": false,
    "fileCount": 1,
    "files": {
@@ -7825,7 +8196,7 @@
    }
   },
   "konard/test-hello-world-019fb330-fa49-7c9d-a664-b7ea33bb698a": {
-   "diskUsage": 4944,
+   "diskUsage": 4954,
    "isEmpty": false,
    "fileCount": 1,
    "files": {
@@ -7838,7 +8209,7 @@
    }
   },
   "konard/test-hello-world-019fb331-c107-78c7-8ff6-9f127a3c593c": {
-   "diskUsage": 1135,
+   "diskUsage": 1137,
    "isEmpty": false,
    "fileCount": 1,
    "files": {
@@ -8613,6 +8984,92 @@
    },
    "upstream": {
     "public": false
+   }
+  },
+  "konard/VanillaCRM": {
+   "diskUsage": 763,
+   "isEmpty": false,
+   "fileCount": 35,
+   "files": {
+    ".editorconfig": 1290,
+    ".env.example": 1172,
+    ".env.testing": 500,
+    ".env.testing.example": 449,
+    ".gitattributes": 186,
+    ".gitignore": 302,
+    ".htaccess": 552,
+    ".kilocodeignore": 71,
+    ".php-cs-fixer.dist.php": 809,
+    "app": null,
+    "ARCHITECTURE.md": 9297,
+    "artisan": 1686,
+    "bootstrap": null,
+    "BrunoCollection": null,
+    "CLAUDE.md": 3210,
+    "composer.json": 1974,
+    "composer.lock": 415851,
+    "config": null,
+    "database": null,
+    "docker-compose.yml.example": 3015,
+    "Dockerfile": 2511,
+    "LICENSE.md": 2523,
+    "nginx.conf.example": 3181,
+    "package-lock.json": 89276,
+    "package.json": 610,
+    "phpcs.xml": 809,
+    "phpunit.xml": 1261,
+    "public": null,
+    "README.md": 430,
+    "resources": null,
+    "routes": null,
+    "storage": null,
+    "tests": null,
+    "vite.config.js": 440,
+    "wait-for-it.sh": 5227
+   },
+   "commits": 298,
+   "root": {
+    "at": "2023-09-16T18:11:23Z",
+    "author": "xierongchuan"
+   }
+  },
+  "konard/VanillaFlowTelegramBot": {
+   "diskUsage": 242,
+   "isEmpty": false,
+   "fileCount": 27,
+   "files": {
+    ".editorconfig": 1290,
+    ".env.example": 1254,
+    ".gitattributes": 186,
+    ".github": null,
+    ".gitignore": 283,
+    ".php-cs-fixer.dist.php": 784,
+    "API_DOCUMENTATION.md": 4811,
+    "app": null,
+    "artisan": 425,
+    "bootstrap": null,
+    "composer.json": 2677,
+    "composer.lock": 397892,
+    "config": null,
+    "database": null,
+    "Dockerfile": 4324,
+    "LICENSE.md": 1892,
+    "package.json": 414,
+    "phpcs.xml": 809,
+    "phpunit.xml": 1228,
+    "public": null,
+    "README.md": 55,
+    "routes": null,
+    "storage": null,
+    "swagger.json": 30442,
+    "swagger.yaml": 20751,
+    "tests": null,
+    "vite.config.js": 331
+   },
+   "commits": 54,
+   "root": {
+    "at": "2025-09-04T21:46:22Z",
+    "author": "xierongchuan"
    }
   },
   "konard/vector-search": {
@@ -9558,7 +10015,7 @@
    }
   },
   "konard/vk-bot-desktop": {
-   "diskUsage": 21860,
+   "diskUsage": 21866,
    "isEmpty": false,
    "fileCount": 27,
    "files": {
@@ -9574,7 +10031,7 @@
     ".secretlintrc.json": 92,
     "build": null,
     "bunfig.toml": 136,
-    "CHANGELOG.md": 24851,
+    "CHANGELOG.md": 25042,
     "deno.json": 121,
     "docs": null,
     "electron": null,
@@ -9590,7 +10047,7 @@
     "src": null,
     "tests": null
    },
-   "commits": 193,
+   "commits": 197,
    "root": {
     "at": "2026-05-09T11:29:21Z",
     "author": "konard"
@@ -9634,41 +10091,52 @@
    }
   },
   "konard/voice-simulator": {
-   "diskUsage": 18864,
+   "diskUsage": 53251,
    "isEmpty": false,
-   "fileCount": 29,
+   "fileCount": 40,
    "files": {
     ".changeset": null,
     ".dockerignore": 48,
+    ".gitattributes": 238,
     ".github": null,
-    ".gitignore": 2294,
+    ".gitignore": 3120,
     ".husky": null,
-    ".jscpd.json": 489,
-    ".lycheeignore": 721,
-    ".prettierignore": 268,
+    ".jscpd.json": 510,
+    ".lycheeignore": 797,
+    ".prettierignore": 1048,
     ".prettierrc": 173,
     ".secretlintrc.json": 92,
     "bin": null,
-    "bunfig.toml": 136,
+    "bunfig.toml": 204,
+    "Cargo.lock": 1977,
+    "Cargo.toml": 581,
     "CHANGELOG.md": 22252,
-    "deno.json": 121,
-    "deno.lock": 35780,
+    "crates": null,
+    "data": null,
+    "datasets": null,
+    "deno.heavy.json": 148,
+    "deno.json": 219,
+    "deno.lock": 46728,
     "dev": null,
     "Dockerfile": 748,
     "docs": null,
     "eslint-rules": null,
-    "eslint.config.js": 4553,
+    "eslint.config.js": 5169,
     "examples": null,
     "experiments": null,
     "LICENSE": 1211,
-    "package-lock.json": 79274,
-    "package.json": 3092,
-    "README.md": 34282,
+    "package-lock.json": 103111,
+    "package.json": 4222,
+    "README.md": 102377,
+    "reports": null,
+    "ruff.toml": 232,
+    "rust-toolchain.toml": 330,
+    "schemas": null,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 174,
+   "commits": 1872,
    "root": {
     "at": "2026-10-16T17:47:26Z",
     "author": "konard"
@@ -9779,7 +10247,7 @@
    }
   },
   "konard/wavy-physics": {
-   "diskUsage": 10575,
+   "diskUsage": 10653,
    "isEmpty": false,
    "fileCount": 26,
    "files": {
@@ -9876,7 +10344,7 @@
    "commits": 9,
    "root": {
     "at": "2025-11-12T00:25:38Z",
-    "author": "levi-akkaman"
+    "author": "elijah-aurelius"
    }
   },
   "konard/words-experiments-recovery": {
@@ -9897,6 +10365,22 @@
    "root": {
     "at": "2023-10-03T14:55:30Z",
     "author": "konard"
+   }
+  },
+  "konard/xierongchuan-analysis_tools": {
+   "diskUsage": 36,
+   "isEmpty": false,
+   "fileCount": 1,
+   "files": {
+    "LICENSE": 35149
+   },
+   "commits": 1,
+   "root": {
+    "at": "2025-12-22T09:22:01Z",
+    "author": "xierongchuan"
+   },
+   "upstream": {
+    "public": false
    }
   },
   "konard/xierongchuan-Fractal": {
@@ -9939,6 +10423,211 @@
    "commits": 12,
    "root": {
     "at": "2026-07-24T23:01:58Z",
+    "author": "xierongchuan"
+   },
+   "upstream": {
+    "public": false
+   }
+  },
+  "konard/xierongchuan-ibus-smartpinyin": {
+   "diskUsage": 5693,
+   "isEmpty": false,
+   "fileCount": 20,
+   "files": {
+    ".github": null,
+    ".gitignore": 341,
+    "AUTHORS": 256,
+    "autogen.sh": 1195,
+    "CLAUDE.md": 4968,
+    "configure.ac": 7971,
+    "Containerfile": 4044,
+    "COPYING": 35147,
+    "data": null,
+    "docs": null,
+    "ibus-smartpinyin.spec.in": 1643,
+    "lua": null,
+    "m4": null,
+    "Makefile.am": 2676,
+    "NEWS": 3223,
+    "po": null,
+    "README.md": 2338,
+    "scripts": null,
+    "setup": null,
+    "src": null
+   },
+   "commits": 1855,
+   "root": {
+    "at": "2008-06-29T07:57:07Z",
+    "author": "phuang"
+   },
+   "upstream": {
+    "public": false
+   }
+  },
+  "konard/xierongchuan-karpender": {
+   "diskUsage": 697,
+   "isEmpty": false,
+   "fileCount": 11,
+   "files": {
+    ".gitignore": 14,
+    "AGENTS.md": 2828,
+    "Cargo.lock": 24764,
+    "Cargo.toml": 635,
+    "data": null,
+    "LICENSE": 7651,
+    "packaging": null,
+    "README.md": 4356,
+    "scripts": null,
+    "src": null,
+    "vendor": null
+   },
+   "commits": 23,
+   "root": {
+    "at": "2026-06-02T13:30:29Z",
+    "author": "xierongchuan"
+   },
+   "upstream": {
+    "public": false
+   }
+  },
+  "konard/xierongchuan-TaskMateClient": {
+   "diskUsage": 1007,
+   "isEmpty": false,
+   "fileCount": 26,
+   "files": {
+    ".dockerignore": 120,
+    ".env.example": 49,
+    ".gitignore": 535,
+    "AGENTS.md": 1711,
+    "android": null,
+    "capacitor.config.ts": 317,
+    "CLAUDE.md": 7484,
+    "Dockerfile": 988,
+    "eslint.config.js": 621,
+    "GEMINI.md": 7484,
+    "index.html": 901,
+    "LICENSE.md": 1914,
+    "nginx.conf": 2121,
+    "package-lock.json": 192212,
+    "package.json": 1343,
+    "playwright.config.ts": 2099,
+    "postcss.config.js": 80,
+    "public": null,
+    "README.md": 13263,
+    "src": null,
+    "tailwind.config.js": 1390,
+    "tests": null,
+    "tsconfig.app.json": 732,
+    "tsconfig.json": 119,
+    "tsconfig.node.json": 676,
+    "vite.config.ts": 894
+   },
+   "commits": 424,
+   "root": {
+    "at": "2025-03-05T18:03:25Z",
+    "author": "xierongchuan"
+   },
+   "upstream": {
+    "public": false
+   }
+  },
+  "konard/xierongchuan-TaskMateServer": {
+   "diskUsage": 740,
+   "isEmpty": false,
+   "fileCount": 37,
+   "files": {
+    ".dockerignore": 640,
+    ".editorconfig": 1290,
+    ".env.example": 1894,
+    ".env.testing": 780,
+    ".gitattributes": 186,
+    ".github": null,
+    ".gitignore": 316,
+    ".php-cs-fixer.dist.php": 784,
+    "AGENTS.md": 1880,
+    "app": null,
+    "artisan": 425,
+    "bootstrap": null,
+    "Caddyfile": 1467,
+    "check-scheduler.md": 3117,
+    "CLAUDE.md": 6388,
+    "composer.json": 2821,
+    "composer.lock": 432458,
+    "config": null,
+    "database": null,
+    "docker": null,
+    "Dockerfile": 3669,
+    "docs": null,
+    "GEMINI.md": 6351,
+    "LICENSE.md": 1916,
+    "package.json": 414,
+    "pest.php": 159,
+    "phpcs.xml": 809,
+    "phpunit.xml": 1592,
+    "public": null,
+    "README.md": 3476,
+    "routes": null,
+    "storage": null,
+    "supervisor.conf": 824,
+    "swagger.yaml": 239751,
+    "sync-scheduler.sh": 889,
+    "tests": null,
+    "vite.config.js": 331
+   },
+   "commits": 242,
+   "root": {
+    "at": "2025-02-26T07:37:45Z",
+    "author": "xierongchuan"
+   },
+   "upstream": {
+    "public": false
+   }
+  },
+  "konard/xierongchuan-vippr-landing": {
+   "diskUsage": 3040,
+   "isEmpty": false,
+   "fileCount": 19,
+   "files": {
+    ".env.example": 269,
+    ".github": null,
+    ".gitignore": 421,
+    "app": null,
+    "compose.yaml": 370,
+    "composer.json": 584,
+    "database": null,
+    "docs": null,
+    "eslint.config.js": 650,
+    "index.html": 139,
+    "LICENSE": 35149,
+    "package-lock.json": 133520,
+    "package.json": 565,
+    "phpunit.xml": 289,
+    "public": null,
+    "resources": null,
+    "routes": null,
+    "tests": null,
+    "vite.config.js": 244
+   },
+   "commits": 5,
+   "root": {
+    "at": "2026-04-29T17:45:32Z",
+    "author": "xierongchuan"
+   },
+   "upstream": {
+    "public": false
+   }
+  },
+  "konard/xierongchuan-yuriy-avto": {
+   "diskUsage": 21134,
+   "isEmpty": false,
+   "fileCount": 2,
+   "files": {
+    ".gitignore": 421,
+    "LICENSE": 35149
+   },
+   "commits": 1,
+   "root": {
+    "at": "2026-04-29T17:11:01Z",
     "author": "xierongchuan"
    },
    "upstream": {
@@ -10014,30 +10703,31 @@
    }
   },
   "link-assistant/agent": {
-   "diskUsage": 14902,
+   "diskUsage": 27078,
    "isEmpty": false,
-   "fileCount": 29,
+   "fileCount": 30,
    "files": {
     ".DS_Store": 6148,
+    ".gitattributes": 39,
     ".github": null,
     ".gitignore": 2636,
     ".gitmodules": 462,
     ".husky": null,
     ".lycheeignore": 921,
-    ".prettierignore": 313,
+    ".prettierignore": 394,
     ".prettierrc": 173,
     ".secretlintrc.json": 92,
-    "CHANGELOG.md": 17747,
+    "CHANGELOG.md": 17783,
     "data": null,
     "dev": null,
     "docs": null,
     "examples": null,
     "EXAMPLES.md": 12800,
     "experiments": null,
-    "FREE_MODELS.md": 6684,
+    "FREE_MODELS.md": 7072,
     "js": null,
     "LICENSE": 1211,
-    "MODELS.md": 19240,
+    "MODELS.md": 19325,
     "original-opencode": null,
     "README.md": 11291,
     "reference-gemini-cli": null,
@@ -10046,37 +10736,80 @@
     "rust": null,
     "scripts": null,
     "TESTING.md": 9782,
-    "TOOLS.md": 7560
+    "TOOLS.md": 7927
    },
-   "commits": 1374,
+   "commits": 1524,
    "root": {
     "at": "2025-11-18T18:30:54Z",
     "author": "konard"
    }
   },
   "link-assistant/agent-commander": {
-   "diskUsage": 3696,
+   "diskUsage": 8451,
    "isEmpty": false,
-   "fileCount": 14,
+   "fileCount": 16,
    "files": {
     ".gitattributes": 33,
     ".github": null,
     ".gitignore": 2384,
-    ".pre-commit-config.yaml": 932,
-    "CONTRIBUTING.md": 6371,
+    ".gitleaks.toml": 290,
+    ".pre-commit-config.yaml": 1342,
+    "CONTRIBUTING.md": 7887,
+    "dev": null,
     "docs": null,
     "examples": null,
     "experiments": null,
     "js": null,
     "LICENSE": 1211,
-    "package.json": 821,
-    "README.md": 35940,
+    "package.json": 1241,
+    "README.md": 50854,
     "rust": null,
     "scripts": null
    },
-   "commits": 247,
+   "commits": 380,
    "root": {
     "at": "2025-11-11T07:39:54Z",
+    "author": "konard"
+   }
+  },
+  "link-assistant/any-ai-api": {
+   "diskUsage": 2790,
+   "isEmpty": false,
+   "fileCount": 29,
+   "files": {
+    ".changeset": null,
+    ".env.example": 2714,
+    ".gitattributes": 99,
+    ".github": null,
+    ".gitignore": 2195,
+    ".husky": null,
+    ".jscpd.json": 481,
+    ".lycheeignore": 820,
+    ".prettierignore": 192,
+    ".prettierrc": 173,
+    ".secretlintrc.json": 92,
+    "AGENTS.md": 1079,
+    "bin": null,
+    "bunfig.toml": 83,
+    "CHANGELOG.md": 22252,
+    "deno.json": 181,
+    "deno.lock": 46302,
+    "docs": null,
+    "eslint-rules": null,
+    "eslint.config.js": 4542,
+    "examples": null,
+    "experiments": null,
+    "LICENSE": 1211,
+    "package-lock.json": 102151,
+    "package.json": 3372,
+    "README.md": 51401,
+    "scripts": null,
+    "src": null,
+    "tests": null
+   },
+   "commits": 47,
+   "root": {
+    "at": "2026-12-10T09:02:47Z",
     "author": "konard"
    }
   },
@@ -10102,7 +10835,7 @@
    }
   },
   "link-assistant/calculator": {
-   "diskUsage": 60528,
+   "diskUsage": 62363,
    "isEmpty": false,
    "fileCount": 27,
    "files": {
@@ -10113,10 +10846,10 @@
     ".secretlintrc.json": 92,
     "ARCHITECTURE.md": 14260,
     "build.rs": 4103,
-    "Cargo.lock": 25438,
+    "Cargo.lock": 25161,
     "Cargo.toml": 2845,
     "changelog.d": null,
-    "CHANGELOG.md": 59226,
+    "CHANGELOG.md": 59998,
     "CONTRIBUTING.md": 9350,
     "data": null,
     "dev": null,
@@ -10126,7 +10859,7 @@
     "LICENSE": 1211,
     "lychee.toml": 219,
     "Makefile": 463,
-    "README.md": 10899,
+    "README.md": 11427,
     "ruff.toml": 343,
     "screenshots": null,
     "scripts": null,
@@ -10134,32 +10867,33 @@
     "tests": null,
     "web": null
    },
-   "commits": 958,
+   "commits": 1004,
    "root": {
     "at": "2026-01-25T12:55:31Z",
     "author": "konard"
    }
   },
   "link-assistant/claude-profiles": {
-   "diskUsage": 142,
+   "diskUsage": 201,
    "isEmpty": false,
-   "fileCount": 13,
+   "fileCount": 14,
    "files": {
     ".changeset": null,
     ".github": null,
     ".gitignore": 2171,
     ".gitpod.Dockerfile": 306,
     ".gitpod.yml": 34,
-    "CHANGELOG.md": 1054,
+    "CHANGELOG.md": 1274,
     "claude-profiles.mjs": 97550,
     "examples": null,
+    "experiments": null,
     "LICENSE": 1211,
-    "package-lock.json": 45587,
-    "package.json": 1375,
-    "README.md": 17970,
+    "package-lock.json": 46424,
+    "package.json": 1442,
+    "README.md": 22290,
     "scripts": null
    },
-   "commits": 88,
+   "commits": 99,
    "root": {
     "at": "2025-09-04T08:30:17Z",
     "author": "konard"
@@ -10184,11 +10918,12 @@
    }
   },
   "link-assistant/conversation": {
-   "diskUsage": 1516,
+   "diskUsage": 2354,
    "isEmpty": false,
-   "fileCount": 27,
+   "fileCount": 28,
    "files": {
     ".changeset": null,
+    ".gitattributes": 99,
     ".github": null,
     ".gitignore": 2217,
     ".husky": null,
@@ -10200,23 +10935,23 @@
     "bin": null,
     "bunfig.toml": 136,
     "CHANGELOG.md": 21048,
-    "deno.json": 121,
-    "deno.lock": 64498,
+    "deno.json": 181,
+    "deno.lock": 74957,
     "docs": null,
     "eslint-rules": null,
     "eslint.config.js": 4139,
     "examples": null,
     "experiments": null,
     "LICENSE": 1211,
-    "package-lock.json": 146217,
-    "package.json": 3031,
-    "README.md": 19567,
+    "package-lock.json": 173096,
+    "package.json": 3345,
+    "README.md": 22921,
     "rust": null,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 6,
+   "commits": 51,
    "root": {
     "at": "2026-09-26T02:44:06Z",
     "author": "konard"
@@ -10246,124 +10981,253 @@
    }
   },
   "link-assistant/formal-ai": {
-   "diskUsage": 1040547,
+   "diskUsage": 1830586,
    "isEmpty": false,
-   "fileCount": 45,
+   "fileCount": 47,
    "files": {
     ".bun-version": 6,
     ".cargo": null,
-    ".dockerignore": 594,
+    ".dockerignore": 683,
     ".formal-ai": null,
-    ".gitattributes": 3464,
+    ".gitattributes": 3491,
     ".githooks": null,
     ".github": null,
-    ".gitignore": 5542,
-    ".gitkeep": 174,
-    ".lycheeignore": 3726,
+    ".gitignore": 5370,
+    ".gitkeep": 354,
+    ".lycheeignore": 4115,
     ".pre-commit-config.yaml": 2977,
     ".secretlintrc.json": 92,
+    "AGENTS.md": 4591,
     "analysis": null,
-    "ARCHITECTURE.md": 7687,
-    "bun.lock": 99128,
+    "ARCHITECTURE.md": 7762,
+    "bun.lock": 100192,
     "changelog.d": null,
-    "CHANGELOG.md": 39640,
+    "CHANGELOG.md": 88953,
+    "CLAUDE.md": 640,
     "clippy.toml": 256,
-    "compose.yaml": 2922,
-    "CONTRIBUTING.md": 83848,
+    "compose.yaml": 3284,
+    "CONTRIBUTING.md": 82008,
     "coverage": null,
     "data": null,
     "desktop": null,
     "dev": null,
     "docker": null,
-    "Dockerfile": 7617,
+    "Dockerfile": 7915,
     "Dockerfile.slim": 7607,
     "docs": null,
     "experiments": null,
-    "GOALS.md": 15088,
+    "GOALS.md": 16931,
     "js": null,
     "LEGAL-COMPLIANCE.md": 19210,
     "LICENSE": 1211,
     "NON-GOALS.md": 5034,
-    "package.json": 2081,
+    "package.json": 2122,
     "packages": null,
-    "README.md": 69792,
-    "REQUIREMENTS.md": 10568,
-    "ROADMAP.md": 66220,
+    "README.md": 75450,
+    "REQUIREMENTS.md": 10982,
+    "ROADMAP.md": 77352,
     "rust": null,
     "scripts": null,
     "ts": null,
     "tsconfig.json": 620,
-    "VISION.md": 55666,
+    "VISION.md": 65972,
     "vscode": null
    },
-   "commits": 7156,
+   "commits": 9408,
    "root": {
     "at": "2026-05-12T10:09:06Z",
     "author": "konard"
    }
   },
-  "link-assistant/hive-mind": {
-   "diskUsage": 541326,
+  "link-assistant/hive-agents": {
+   "diskUsage": 2152,
    "isEmpty": false,
-   "fileCount": 53,
+   "fileCount": 28,
+   "files": {
+    ".changeset": null,
+    ".gitattributes": 99,
+    ".github": null,
+    ".gitignore": 2195,
+    ".husky": null,
+    ".jscpd.json": 481,
+    ".lycheeignore": 721,
+    ".prettierignore": 192,
+    ".prettierrc": 173,
+    ".secretlintrc.json": 92,
+    "AGENTS.md": 1079,
+    "bin": null,
+    "bunfig.toml": 83,
+    "CHANGELOG.md": 22252,
+    "deno.json": 181,
+    "deno.lock": 46035,
+    "docs": null,
+    "eslint-rules": null,
+    "eslint.config.js": 4135,
+    "examples": null,
+    "experiments": null,
+    "LICENSE": 1211,
+    "package-lock.json": 101656,
+    "package.json": 3156,
+    "README.md": 19108,
+    "scripts": null,
+    "src": null,
+    "tests": null
+   },
+   "commits": 1,
+   "root": {
+    "at": "2026-12-13T12:27:19Z",
+    "author": "konard"
+   }
+  },
+  "link-assistant/hive-mind": {
+   "diskUsage": 669378,
+   "isEmpty": false,
+   "fileCount": 54,
    "files": {
     ".changeset": null,
     ".dockerignore": 526,
-    ".env.example": 4179,
-    ".gitattributes": 622,
+    ".env.example": 5337,
+    ".gitattributes": 676,
     ".github": null,
-    ".gitignore": 2695,
-    ".gitpod.Dockerfile": 878,
+    ".gitignore": 2922,
+    ".gitpod.Dockerfile": 942,
     ".gitpod.yml": 119,
     ".husky": null,
     ".jscpd.json": 465,
-    ".lenv.example": 1351,
+    ".lenv.example": 2730,
     ".lycheeignore": 1858,
     ".npmrc": 573,
-    ".prettierignore": 3122,
+    ".prettierignore": 3313,
     ".prettierrc": 153,
     ".secretlintignore": 1279,
     ".secretlintrc.json": 92,
     "analyze-issue.md": 2391,
     "case-studies": null,
-    "CHANGELOG.md": 543209,
+    "CHANGELOG.md": 636235,
     "claude-runtime.mjs": 4907,
-    "cleanup-test-repos.mjs": 11811,
+    "cleanup-test-repos.mjs": 10823,
     "coolify": null,
-    "create-test-repo.mjs": 14318,
+    "create-test-repo.mjs": 15136,
     "cspell.json": 78,
     "data": null,
     "dev": null,
     "do.mjs": 1744,
-    "docker-compose.yml": 3562,
+    "docker-compose.yml": 3666,
     "docker-restore-auth.sh": 2617,
     "docker-solve.sh": 1824,
-    "Dockerfile": 26511,
-    "Dockerfile.dind": 27068,
-    "Dockerfile.e2e": 788,
-    "Dockerfile.formal-ai": 2165,
+    "Dockerfile": 33548,
+    "Dockerfile.dind": 34479,
+    "Dockerfile.e2e": 1440,
+    "Dockerfile.formal-ai": 2606,
     "docs": null,
     "eslint-rules": null,
-    "eslint.config.mjs": 11606,
+    "eslint.config.mjs": 12094,
     "examples": null,
     "experiments": null,
-    "gitpod-backup-auth.sh": 843,
-    "gitpod-restore-auth.sh": 1118,
+    "gitpod-backup-auth.sh": 863,
+    "gitpod-restore-auth.sh": 1138,
     "helm": null,
     "LICENSE": 1211,
-    "package-lock.json": 180092,
-    "package.json": 3854,
-    "README.hi.md": 85616,
-    "README.md": 54115,
-    "README.ru.md": 76071,
-    "README.zh.md": 49953,
+    "locales": null,
+    "package-lock.json": 215474,
+    "package.json": 4854,
+    "README.hi.md": 95387,
+    "README.md": 55669,
+    "README.ru.md": 83008,
+    "README.zh.md": 51715,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 8725,
+   "commits": 10848,
    "root": {
     "at": "2025-07-28T19:19:18Z",
+    "author": "konard"
+   }
+  },
+  "link-assistant/hive-mind-control-center": {
+   "diskUsage": 2555,
+   "isEmpty": false,
+   "fileCount": 28,
+   "files": {
+    ".changeset": null,
+    ".gitattributes": 99,
+    ".github": null,
+    ".gitignore": 2482,
+    ".husky": null,
+    ".jscpd.json": 518,
+    ".lycheeignore": 721,
+    ".prettierignore": 327,
+    ".prettierrc": 173,
+    ".secretlintrc.json": 92,
+    "AGENTS.md": 890,
+    "bin": null,
+    "bunfig.toml": 83,
+    "CHANGELOG.md": 22252,
+    "deno.json": 181,
+    "deno.lock": 51384,
+    "docs": null,
+    "eslint-rules": null,
+    "eslint.config.js": 4244,
+    "examples": null,
+    "experiments": null,
+    "LICENSE": 1211,
+    "package-lock.json": 112859,
+    "package.json": 3107,
+    "README.md": 19080,
+    "scripts": null,
+    "src": null,
+    "tests": null
+   },
+   "commits": 62,
+   "root": {
+    "at": "2026-11-08T10:07:56Z",
+    "author": "konard"
+   }
+  },
+  "link-assistant/hive-runners": {
+   "diskUsage": 7167,
+   "isEmpty": false,
+   "fileCount": 34,
+   "files": {
+    ".changeset": null,
+    ".dockerignore": 115,
+    ".gitattributes": 202,
+    ".github": null,
+    ".gitignore": 2351,
+    ".husky": null,
+    ".jscpd.json": 481,
+    ".lycheeignore": 721,
+    ".prettierignore": 220,
+    ".prettierrc": 173,
+    ".secretlintrc.json": 92,
+    "AGENTS.md": 1079,
+    "bin": null,
+    "bunfig.toml": 83,
+    "CHANGELOG.md": 22252,
+    "charts": null,
+    "compose.yaml": 1535,
+    "deno.json": 181,
+    "deno.lock": 48255,
+    "dev": null,
+    "Dockerfile": 703,
+    "docs": null,
+    "eslint-rules": null,
+    "eslint.config.js": 4135,
+    "examples": null,
+    "experiments": null,
+    "LICENSE": 1211,
+    "monitoring": null,
+    "package-lock.json": 105656,
+    "package.json": 3720,
+    "README.md": 20396,
+    "scripts": null,
+    "src": null,
+    "tests": null
+   },
+   "commits": 58,
+   "root": {
+    "at": "2026-11-19T19:03:27Z",
     "author": "konard"
    }
   },
@@ -10412,7 +11276,7 @@
    }
   },
   "link-assistant/image-to-number": {
-   "diskUsage": 147,
+   "diskUsage": 161,
    "isEmpty": false,
    "fileCount": 20,
    "files": {
@@ -10427,24 +11291,24 @@
     "docs": null,
     "eslint.config.js": 2667,
     "experiments": null,
-    "image-to-number.mjs": 13029,
+    "image-to-number.mjs": 13527,
     "image-to-number.sh": 1444,
     "images": null,
     "LICENSE": 1211,
     "package-lock.json": 147400,
-    "package.json": 2425,
-    "README.md": 6128,
+    "package.json": 2528,
+    "README.md": 6788,
     "test-image-to-number.mjs": 2806,
     "tests": null
    },
-   "commits": 15,
+   "commits": 19,
    "root": {
     "at": "2025-11-07T07:39:41Z",
     "author": "konard"
    }
   },
   "link-assistant/law": {
-   "diskUsage": 2652,
+   "diskUsage": 3254,
    "isEmpty": false,
    "fileCount": 27,
    "files": {
@@ -10462,65 +11326,67 @@
     "CHANGELOG.md": 22252,
     "data": null,
     "deno.json": 121,
-    "deno.lock": 45699,
+    "deno.lock": 45929,
     "docs": null,
     "eslint-rules": null,
     "eslint.config.js": 4736,
     "examples": null,
     "experiments": null,
     "LICENSE": 1211,
-    "package-lock.json": 101800,
-    "package.json": 3130,
-    "README.md": 20800,
+    "package-lock.json": 102258,
+    "package.json": 3171,
+    "README.md": 21406,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 27,
+   "commits": 61,
    "root": {
     "at": "2026-10-24T06:57:57Z",
     "author": "konard"
    }
   },
   "link-assistant/legal": {
-   "diskUsage": 18688,
+   "diskUsage": 19552,
    "isEmpty": false,
-   "fileCount": 32,
+   "fileCount": 34,
    "files": {
     ".changeset": null,
     ".dockerignore": 117,
+    ".gitattributes": 99,
     ".github": null,
     ".gitignore": 2556,
     ".husky": null,
-    ".jscpd.json": 567,
+    ".jscpd.json": 588,
     ".lycheeignore": 721,
-    ".prettierignore": 242,
+    ".prettierignore": 251,
     ".prettierrc": 173,
     ".secretlintrc.json": 92,
     "bin": null,
-    "bunfig.toml": 136,
+    "bunfig.toml": 83,
     "CHANGELOG.md": 22252,
     "data": null,
-    "deno.json": 121,
-    "deno.lock": 55187,
+    "deno.json": 218,
+    "deno.lock": 64056,
+    "dev": null,
     "Dockerfile": 994,
     "docs": null,
     "eslint-rules": null,
-    "eslint.config.js": 4743,
+    "eslint.config.js": 4763,
     "examples": null,
     "experiments": null,
     "LICENSE": 1211,
-    "package-lock.json": 123083,
-    "package.json": 3918,
+    "package-lock.json": 141701,
+    "package.json": 4510,
     "patches": null,
     "playwright.config.js": 463,
-    "README.md": 20930,
+    "README.md": 23252,
     "scripts": null,
     "src": null,
     "tests": null,
     "web": null
    },
-   "commits": 43,
+   "commits": 69,
    "root": {
     "at": "2026-10-18T13:52:36Z",
     "author": "konard"
@@ -10564,7 +11430,7 @@
    }
   },
   "link-assistant/meta-expression": {
-   "diskUsage": 19647,
+   "diskUsage": 19717,
    "isEmpty": false,
    "fileCount": 27,
    "files": {
@@ -10580,7 +11446,7 @@
     "bunfig.toml": 136,
     "Cargo.lock": 16270,
     "Cargo.toml": 46,
-    "CHANGELOG.md": 28003,
+    "CHANGELOG.md": 28221,
     "ci-logs": null,
     "deno.json": 146,
     "docs": null,
@@ -10591,19 +11457,19 @@
     "LICENSE": 1211,
     "package-lock.json": 157914,
     "package.json": 3942,
-    "README.md": 13513,
+    "README.md": 13676,
     "rust": null,
     "scripts": null,
     "web": null
    },
-   "commits": 360,
+   "commits": 366,
    "root": {
     "at": "2026-04-26T09:14:48Z",
     "author": "konard"
    }
   },
   "link-assistant/model-in-browser": {
-   "diskUsage": 7734,
+   "diskUsage": 7740,
    "isEmpty": false,
    "fileCount": 19,
    "files": {
@@ -10611,7 +11477,7 @@
     ".gitignore": 1253,
     ".pre-commit-config.yaml": 836,
     "Cargo.lock": 24375,
-    "Cargo.toml": 1285,
+    "Cargo.toml": 1301,
     "changelog.d": null,
     "CHANGELOG.md": 678,
     "CONTRIBUTING.md": 7122,
@@ -10627,14 +11493,14 @@
     "wasm": null,
     "web": null
    },
-   "commits": 69,
+   "commits": 74,
    "root": {
     "at": "2025-12-29T12:42:26Z",
     "author": "konard"
    }
   },
   "link-assistant/models": {
-   "diskUsage": 3383,
+   "diskUsage": 3482,
    "isEmpty": false,
    "fileCount": 9,
    "files": {
@@ -10655,7 +11521,7 @@
    }
   },
   "link-assistant/money-making-machines": {
-   "diskUsage": 2049,
+   "diskUsage": 2110,
    "isEmpty": false,
    "fileCount": 26,
    "files": {
@@ -10667,7 +11533,7 @@
     ".prettierignore": 166,
     ".prettierrc": 173,
     "bunfig.toml": 136,
-    "CHANGELOG.md": 8006,
+    "CHANGELOG.md": 8221,
     "deno.json": 121,
     "docs": null,
     "eslint.config.js": 3350,
@@ -10677,16 +11543,16 @@
     "LICENSE": 1211,
     "MARKET-RESEARCH.md": 40679,
     "MISSION.md": 1000,
-    "package-lock.json": 144505,
-    "package.json": 1700,
-    "README.md": 7445,
+    "package-lock.json": 144559,
+    "package.json": 1834,
+    "README.md": 7669,
     "ROADMAP.md": 3532,
     "scripts": null,
     "src": null,
     "tests": null,
     "website": null
    },
-   "commits": 14,
+   "commits": 18,
    "root": {
     "at": "2026-02-24T23:35:39Z",
     "author": "konard"
@@ -10757,50 +11623,60 @@
    }
   },
   "link-assistant/router": {
-   "diskUsage": 1484126,
+   "diskUsage": 3884032,
    "isEmpty": false,
-   "fileCount": 38,
+   "fileCount": 48,
    "files": {
     ".cargo": null,
     ".changes": null,
     ".dockerignore": 212,
-    ".gitattributes": 1547,
+    ".gitattributes": 1929,
     ".github": null,
     ".gitignore": 1869,
-    ".pre-commit-config.yaml": 499,
-    "AGENTS.md": 9213,
-    "Cargo.lock": 124800,
-    "Cargo.toml": 220,
+    ".gitleaks.toml": 1095,
+    ".gitleaksignore": 263,
+    ".lycheeignore": 234,
+    ".pre-commit-config.yaml": 637,
+    "AGENTS.md": 15951,
+    "Cargo.lock": 126191,
+    "Cargo.toml": 485,
     "changelog.d": null,
-    "CHANGELOG.md": 6404597,
-    "CONTRIBUTING.md": 44454,
+    "CHANGELOG.md": 7365205,
+    "ci-logs": null,
+    "CODE_OF_CONDUCT.md": 1049,
+    "CONTRIBUTING.md": 79736,
     "coverage-baseline.txt": 10,
+    "deny.toml": 630,
     "deploy": null,
     "dev": null,
     "docker": null,
-    "Dockerfile": 3335,
+    "Dockerfile": 3396,
     "docs": null,
+    "examples": null,
     "experiments": null,
-    "flake.lock": 567,
-    "flake.nix": 4791,
+    "flake.lock": 1620,
+    "flake.nix": 6407,
     "js": null,
     "LICENSE": 1211,
+    "lychee.toml": 219,
     "openapi": null,
     "packages": null,
     "parity": null,
     "profiles": null,
-    "README.md": 132123,
+    "README.md": 3498,
     "reports": null,
     "research_notes": null,
     "rust": null,
     "schemas": null,
     "scripts": null,
+    "SECURITY.md": 847,
     "templates": null,
     "tools": null,
+    "translation": null,
     "ts": null,
     "ui": null
    },
-   "commits": 3500,
+   "commits": 5805,
    "root": {
     "at": "2026-03-19T04:00:08Z",
     "author": "konard"
@@ -10849,9 +11725,9 @@
    }
   },
   "link-assistant/speech-to-text": {
-   "diskUsage": 136,
+   "diskUsage": 166,
    "isEmpty": false,
-   "fileCount": 20,
+   "fileCount": 22,
    "files": {
     ".changeset": null,
     ".github": null,
@@ -10860,21 +11736,23 @@
     ".prettierignore": 67,
     ".prettierrc": 173,
     "bunfig.toml": 136,
-    "CHANGELOG.md": 1456,
+    "CHANGELOG.md": 1694,
     "deno.json": 121,
     "Dockerfile": 760,
+    "docs": null,
     "eslint.config.js": 2124,
     "examples": null,
+    "experiments": null,
     "LICENSE": 1211,
     "package-lock.json": 156403,
-    "package.json": 2028,
+    "package.json": 2098,
     "python": null,
-    "README.md": 4579,
+    "README.md": 4674,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 12,
+   "commits": 17,
    "root": {
     "at": "2025-12-14T19:50:34Z",
     "author": "konard"
@@ -10896,39 +11774,40 @@
    }
   },
   "link-assistant/trader-bot": {
-   "diskUsage": 188,
+   "diskUsage": 722,
    "isEmpty": false,
-   "fileCount": 15,
+   "fileCount": 16,
    "files": {
     ".github": null,
-    ".gitignore": 850,
+    ".gitignore": 904,
     ".pre-commit-config.yaml": 836,
-    "Cargo.lock": 30325,
-    "Cargo.toml": 2304,
+    "Cargo.lock": 56885,
+    "Cargo.toml": 2544,
     "changelog.d": null,
     "CHANGELOG.md": 678,
-    "CONTRIBUTING.md": 7020,
+    "CONTRIBUTING.md": 8705,
+    "docs": null,
     "examples": null,
-    "lib": null,
     "LICENSE": 1211,
-    "README.md": 7977,
+    "README.md": 12283,
     "scripts": null,
     "src": null,
-    "tests": null
+    "tests": null,
+    "web": null
    },
-   "commits": 32,
+   "commits": 67,
    "root": {
     "at": "2025-12-29T12:54:27Z",
     "author": "konard"
    }
   },
   "link-assistant/web-capture": {
-   "diskUsage": 8658,
+   "diskUsage": 8945,
    "isEmpty": false,
-   "fileCount": 23,
+   "fileCount": 24,
    "files": {
     ".github": null,
-    ".gitignore": 2513,
+    ".gitignore": 2557,
     ".node-version": 8,
     ".python-version": 7,
     "apply.sh": 2355,
@@ -10940,18 +11819,19 @@
     "experiments": null,
     "js": null,
     "LICENSE": 1211,
+    "MANIFEST.in": 44,
     "package-lock.json": 16916,
     "package.json": 312,
-    "pyproject.toml": 204,
-    "README.md": 23637,
-    "requirements.txt": 8430,
+    "pyproject.toml": 853,
+    "README.md": 24030,
+    "requirements.txt": 8449,
     "rust": null,
     "rust-toolchain.toml": 86,
     "scripts": null,
     "tests": null,
-    "uv.lock": 75854
+    "uv.lock": 75855
    },
-   "commits": 705,
+   "commits": 727,
    "root": {
     "at": "2025-05-06T21:59:30Z",
     "author": "konard"
@@ -11033,34 +11913,80 @@
     "public": true
    }
   },
-  "link-foundation/anygram": {
-   "diskUsage": 170,
+  "link-foundation/any-api": {
+   "diskUsage": 2374,
    "isEmpty": false,
-   "fileCount": 21,
+   "fileCount": 31,
    "files": {
     ".changeset": null,
+    ".dockerignore": 68,
+    ".gitattributes": 99,
     ".github": null,
-    ".gitignore": 2178,
+    ".gitignore": 2195,
     ".husky": null,
-    ".jscpd.json": 390,
-    ".prettierignore": 166,
+    ".jscpd.json": 481,
+    ".lycheeignore": 721,
+    ".prettierignore": 192,
     ".prettierrc": 173,
-    "bunfig.toml": 136,
-    "CHANGELOG.md": 5289,
-    "deno.json": 121,
+    ".secretlintrc.json": 92,
+    "AGENTS.md": 1079,
+    "bin": null,
+    "bunfig.toml": 83,
+    "CHANGELOG.md": 22252,
+    "deno.json": 181,
+    "deno.lock": 66850,
+    "dev": null,
+    "Dockerfile": 505,
     "docs": null,
-    "eslint.config.js": 2813,
+    "eslint-rules": null,
+    "eslint.config.js": 4135,
     "examples": null,
     "experiments": null,
     "LICENSE": 1211,
-    "package-lock.json": 144505,
-    "package.json": 1700,
-    "README.md": 7003,
+    "package-lock.json": 148001,
+    "package.json": 3354,
+    "README.md": 29523,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 1,
+   "commits": 17,
+   "root": {
+    "at": "2026-12-13T08:42:44Z",
+    "author": "konard"
+   }
+  },
+  "link-foundation/anygram": {
+   "diskUsage": 9701,
+   "isEmpty": false,
+   "fileCount": 24,
+   "files": {
+    ".changeset": null,
+    ".gitattributes": 228,
+    ".github": null,
+    ".gitignore": 2367,
+    ".husky": null,
+    ".jscpd.json": 512,
+    ".prettierignore": 200,
+    ".prettierrc": 173,
+    "bunfig.toml": 136,
+    "CHANGELOG.md": 5289,
+    "deno.json": 121,
+    "deno.lock": 92226,
+    "docs": null,
+    "eslint.config.js": 2893,
+    "examples": null,
+    "experiments": null,
+    "LICENSE": 1211,
+    "package-lock.json": 205565,
+    "package.json": 4372,
+    "README.md": 62735,
+    "scripts": null,
+    "src": null,
+    "tests": null,
+    "tsconfig.json": 309
+   },
+   "commits": 137,
    "root": {
     "at": "2026-02-02T16:37:28Z",
     "author": "konard"
@@ -11111,7 +12037,7 @@
    }
   },
   "link-foundation/box": {
-   "diskUsage": 30078,
+   "diskUsage": 76557,
    "isEmpty": false,
    "fileCount": 22,
    "files": {
@@ -11127,18 +12053,18 @@
     "ci-logs": null,
     "data": null,
     "dev": null,
-    "Dockerfile": 10186,
+    "Dockerfile": 10256,
     "docs": null,
     "experiments": null,
     "LICENSE": 1211,
-    "README.md": 29433,
+    "README.md": 30355,
     "REQUIREMENTS.md": 6531,
     "scripts": null,
     "tests": null,
     "ubuntu": null,
     "VERSION": 7
    },
-   "commits": 537,
+   "commits": 627,
    "root": {
     "at": "2026-01-09T23:15:29Z",
     "author": "konard"
@@ -11166,17 +12092,18 @@
    }
   },
   "link-foundation/browser-commander": {
-   "diskUsage": 10989,
+   "diskUsage": 35956,
    "isEmpty": false,
-   "fileCount": 20,
+   "fileCount": 21,
    "files": {
     ".gitattributes": 1094,
     ".github": null,
-    ".gitignore": 2668,
+    ".gitignore": 2681,
     ".lycheeignore": 939,
-    ".pre-commit-config.yaml": 5261,
+    ".node-version": 8,
+    ".pre-commit-config.yaml": 5672,
     ".prettierrc": 173,
-    ".secretlintrc.json": 92,
+    ".secretlintrc.json": 368,
     "CLAUDE.md": 201,
     "dev": null,
     "docs": null,
@@ -11186,12 +12113,12 @@
     "js": null,
     "LICENSE": 1211,
     "python": null,
-    "README.md": 18199,
+    "README.md": 18507,
     "rust": null,
     "scripts": null,
     "tests": null
    },
-   "commits": 876,
+   "commits": 1040,
    "root": {
     "at": "2025-11-18T18:17:30Z",
     "author": "konard"
@@ -11695,6 +12622,46 @@
     "public": true
    }
   },
+  "link-foundation/ci-cd": {
+   "diskUsage": 2239,
+   "isEmpty": false,
+   "fileCount": 28,
+   "files": {
+    ".changeset": null,
+    ".gitattributes": 99,
+    ".github": null,
+    ".gitignore": 2195,
+    ".husky": null,
+    ".jscpd.json": 481,
+    ".lycheeignore": 721,
+    ".prettierignore": 192,
+    ".prettierrc": 173,
+    ".secretlintrc.json": 92,
+    "AGENTS.md": 1079,
+    "bin": null,
+    "bunfig.toml": 83,
+    "CHANGELOG.md": 22252,
+    "deno.json": 181,
+    "deno.lock": 46035,
+    "docs": null,
+    "eslint-rules": null,
+    "eslint.config.js": 4135,
+    "examples": null,
+    "experiments": null,
+    "LICENSE": 1211,
+    "package-lock.json": 101656,
+    "package.json": 3156,
+    "README.md": 19108,
+    "scripts": null,
+    "src": null,
+    "tests": null
+   },
+   "commits": 1,
+   "root": {
+    "at": "2026-12-16T08:04:53Z",
+    "author": "konard"
+   }
+  },
   "link-foundation/code-architecture-principles": {
    "diskUsage": 51,
    "isEmpty": false,
@@ -11738,16 +12705,101 @@
     "author": "konard"
    }
   },
-  "link-foundation/command-stream": {
-   "diskUsage": 42687,
+  "link-foundation/code-evolution": {
+   "diskUsage": 2601,
+   "isEmpty": false,
+   "fileCount": 29,
+   "files": {
+    ".changeset": null,
+    ".gitattributes": 99,
+    ".github": null,
+    ".gitignore": 2195,
+    ".husky": null,
+    ".jscpd.json": 481,
+    ".lycheeignore": 721,
+    ".prettierignore": 192,
+    ".prettierrc": 173,
+    ".secretlintrc.json": 92,
+    "AGENTS.md": 1079,
+    "bin": null,
+    "bunfig.toml": 83,
+    "CHANGELOG.md": 22252,
+    "deno.json": 181,
+    "deno.lock": 46757,
+    "docs": null,
+    "eslint-rules": null,
+    "eslint.config.js": 4198,
+    "examples": null,
+    "experiments": null,
+    "LICENSE": 1211,
+    "package-lock.json": 102586,
+    "package.json": 3496,
+    "README.md": 19625,
+    "scripts": null,
+    "src": null,
+    "tests": null,
+    "THIRD-PARTY-NOTICES.md": 16518
+   },
+   "commits": 11,
+   "root": {
+    "at": "2026-11-17T13:55:10Z",
+    "author": "konard"
+   }
+  },
+  "link-foundation/code-quality": {
+   "diskUsage": 8945,
    "isEmpty": false,
    "fileCount": 33,
    "files": {
+    ".changeset": null,
+    ".dockerignore": 108,
+    ".gitattributes": 99,
+    ".github": null,
+    ".gitignore": 2212,
+    ".husky": null,
+    ".jscpd.json": 481,
+    ".lycheeignore": 721,
+    ".prettierignore": 192,
+    ".prettierrc": 173,
+    ".secretlintrc.json": 92,
+    "action.yml": 2596,
+    "AGENTS.md": 1079,
+    "bin": null,
+    "bunfig.toml": 83,
+    "CHANGELOG.md": 22252,
+    "deno.json": 181,
+    "deno.lock": 47897,
+    "dev": null,
+    "Dockerfile": 754,
+    "docs": null,
+    "eslint-rules": null,
+    "eslint.config.js": 4135,
+    "examples": null,
+    "experiments": null,
+    "LICENSE": 1211,
+    "package-lock.json": 105015,
+    "package.json": 3869,
+    "README.md": 32205,
+    "scripts": null,
+    "src": null,
+    "tests": null,
+    "THIRD-PARTY-NOTICES.md": 29456
+   },
+   "commits": 39,
+   "root": {
+    "at": "2026-11-17T13:49:09Z",
+    "author": "konard"
+   }
+  },
+  "link-foundation/command-stream": {
+   "diskUsage": 50998,
+   "isEmpty": false,
+   "fileCount": 32,
+   "files": {
     ".claude": null,
-    ".gitattributes": 358,
+    ".gitattributes": 461,
     ".github": null,
     ".gitignore": 2871,
-    ".gitkeep": 178,
     ".gitpod.Dockerfile": 305,
     ".gitpod.yml": 80,
     ".husky": null,
@@ -11777,48 +12829,55 @@
     "rust": null,
     "scripts": null
    },
-   "commits": 1164,
+   "commits": 1287,
    "root": {
     "at": "2025-08-12T22:30:25Z",
     "author": "konard"
    }
   },
   "link-foundation/cpp-ai-driven-development-pipeline-template": {
-   "diskUsage": 499,
+   "diskUsage": 1482,
    "isEmpty": false,
-   "fileCount": 29,
+   "fileCount": 36,
    "files": {
-    ".clang-format": 919,
+    ".clang-format": 935,
     ".clang-tidy": 1666,
     ".editorconfig": 478,
     ".github": null,
-    ".gitignore": 995,
+    ".gitignore": 1078,
     ".lycheeignore": 620,
-    ".pre-commit-config.yaml": 1043,
+    ".node-version": 8,
+    ".pre-commit-config.yaml": 1579,
+    ".python-version": 7,
     ".secretlintrc.json": 92,
     "benchmarks": null,
     "changelog.d": null,
-    "CHANGELOG.md": 2132,
+    "CHANGELOG.md": 6353,
     "cmake": null,
-    "CMakeLists.txt": 3204,
+    "CMakeLists.txt": 3211,
     "CMakePresets.json": 4423,
-    "conanfile.py": 3051,
-    "CONTRIBUTING.md": 5038,
+    "conanfile.py": 3054,
+    "CONTRIBUTING.md": 5249,
+    "dev": null,
     "docs": null,
     "Doxyfile": 2578,
     "examples": null,
     "experiments": null,
     "gcovr.cfg": 427,
+    "global.json": 105,
     "include": null,
     "LICENSE": 1211,
+    "package-lock.json": 35936,
+    "package.json": 880,
     "packaging": null,
-    "README.md": 11214,
+    "README.md": 12041,
     "scripts": null,
     "test_package": null,
     "tests": null,
-    "vcpkg.json": 662
+    "vcpkg-configuration.json": 60,
+    "vcpkg.json": 695
    },
-   "commits": 42,
+   "commits": 119,
    "root": {
     "at": "2026-09-27T12:46:59Z",
     "author": "konard"
@@ -11886,55 +12945,70 @@
    }
   },
   "link-foundation/csharp-ai-driven-development-pipeline-template": {
-   "diskUsage": 349,
+   "diskUsage": 2618,
    "isEmpty": false,
-   "fileCount": 21,
+   "fileCount": 34,
    "files": {
     ".changeset": null,
+    ".config": null,
     ".editorconfig": 9714,
     ".github": null,
     ".gitignore": 1224,
     ".lycheeignore": 173,
-    ".pre-commit-config.yaml": 890,
+    ".node-version": 8,
+    ".pre-commit-config.yaml": 1173,
+    ".prettierrc.json": 63,
+    ".python-version": 7,
+    "bun.lock": 23245,
     "CHANGELOG.md": 6791,
     "ci-logs": null,
-    "CONTRIBUTING.md": 8407,
-    "Directory.Build.props": 551,
+    "CONTRIBUTING.md": 10814,
+    "dev": null,
+    "Directory.Build.props": 725,
     "docfx.json": 939,
     "docs": null,
+    "Doxyfile": 697,
+    "eslint.config.mjs": 694,
     "examples": null,
     "experiments": null,
+    "global.json": 81,
+    "jsconfig.json": 330,
     "LICENSE": 1211,
     "lychee.toml": 220,
-    "MyPackage.sln": 1480,
-    "README.md": 14715,
+    "MyPackage.sln": 4327,
+    "package.json": 857,
+    "README.md": 19914,
+    "requirements-dev.in": 94,
+    "requirements-dev.txt": 8942,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 132,
+   "commits": 230,
    "root": {
     "at": "2025-12-27T21:08:32Z",
     "author": "konard"
    }
   },
   "link-foundation/cw-deep": {
-   "diskUsage": 20,
+   "diskUsage": 23,
    "isEmpty": false,
-   "fileCount": 10,
+   "fileCount": 12,
    "files": {
     ".cargo": null,
     ".editorconfig": 154,
+    ".github": null,
     ".gitignore": 232,
     "Cargo.lock": 26224,
     "Cargo.toml": 158,
     "contracts": null,
+    "experiments": null,
     "LICENSE": 1209,
     "README.md": 60,
     "rustfmt.toml": 395,
     "schema": null
    },
-   "commits": 1,
+   "commits": 4,
    "root": {
     "at": "2024-10-25T07:33:42Z",
     "author": "cyborgshead"
@@ -12661,10 +13735,11 @@
    }
   },
   "link-foundation/disk-space-saviour": {
-   "diskUsage": 5704,
+   "diskUsage": 6473,
    "isEmpty": false,
-   "fileCount": 27,
+   "fileCount": 29,
    "files": {
+    ".bun-version": 6,
     ".changeset": null,
     ".github": null,
     ".gitignore": 2195,
@@ -12675,10 +13750,11 @@
     ".prettierrc": 173,
     ".secretlintrc.json": 92,
     "bin": null,
-    "bunfig.toml": 136,
-    "CHANGELOG.md": 35791,
-    "deno.json": 121,
-    "deno.lock": 36898,
+    "bun.lock": 54701,
+    "bunfig.toml": 220,
+    "CHANGELOG.md": 44438,
+    "deno.json": 199,
+    "deno.lock": 52930,
     "dev": null,
     "docs": null,
     "eslint-rules": null,
@@ -12686,14 +13762,14 @@
     "examples": null,
     "experiments": null,
     "LICENSE": 1211,
-    "package-lock.json": 82886,
-    "package.json": 2862,
-    "README.md": 45935,
+    "package-lock.json": 118876,
+    "package.json": 3993,
+    "README.md": 61704,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 193,
+   "commits": 303,
    "root": {
     "at": "2026-09-25T15:24:17Z",
     "author": "konard"
@@ -12743,6 +13819,46 @@
     "public": true
    }
   },
+  "link-foundation/file-converter": {
+   "diskUsage": 2151,
+   "isEmpty": false,
+   "fileCount": 28,
+   "files": {
+    ".changeset": null,
+    ".gitattributes": 99,
+    ".github": null,
+    ".gitignore": 2195,
+    ".husky": null,
+    ".jscpd.json": 481,
+    ".lycheeignore": 721,
+    ".prettierignore": 192,
+    ".prettierrc": 173,
+    ".secretlintrc.json": 92,
+    "AGENTS.md": 1079,
+    "bin": null,
+    "bunfig.toml": 83,
+    "CHANGELOG.md": 22252,
+    "deno.json": 181,
+    "deno.lock": 46035,
+    "docs": null,
+    "eslint-rules": null,
+    "eslint.config.js": 4135,
+    "examples": null,
+    "experiments": null,
+    "LICENSE": 1211,
+    "package-lock.json": 101656,
+    "package.json": 3156,
+    "README.md": 19108,
+    "scripts": null,
+    "src": null,
+    "tests": null
+   },
+   "commits": 1,
+   "root": {
+    "at": "2026-12-07T17:09:56Z",
+    "author": "konard"
+   }
+  },
   "link-foundation/firebase-push-notification": {
    "diskUsage": 1267,
    "isEmpty": false,
@@ -12770,9 +13886,9 @@
    }
   },
   "link-foundation/gh-download-gist": {
-   "diskUsage": 87,
+   "diskUsage": 250,
    "isEmpty": false,
-   "fileCount": 18,
+   "fileCount": 19,
    "files": {
     ".changeset": null,
     ".github": null,
@@ -12781,52 +13897,55 @@
     ".prettierignore": 67,
     ".prettierrc": 173,
     "bunfig.toml": 136,
-    "CHANGELOG.md": 840,
+    "CHANGELOG.md": 1376,
     "deno.json": 121,
     "eslint.config.js": 2042,
     "examples": null,
+    "experiments": null,
     "LICENSE": 1211,
-    "package-lock.json": 118656,
-    "package.json": 1920,
-    "README.md": 6208,
+    "package-lock.json": 118690,
+    "package.json": 2051,
+    "README.md": 7623,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 15,
+   "commits": 28,
    "root": {
     "at": "2025-12-14T21:04:51Z",
     "author": "konard"
    }
   },
   "link-foundation/gh-load-issue": {
-   "diskUsage": 206,
+   "diskUsage": 2059,
    "isEmpty": false,
-   "fileCount": 21,
+   "fileCount": 23,
    "files": {
     ".changeset": null,
     ".github": null,
     ".gitignore": 2176,
     ".husky": null,
-    ".jscpd.json": 389,
-    ".prettierignore": 67,
+    ".jscpd.json": 390,
+    ".prettierignore": 163,
     ".prettierrc": 173,
-    "bun.lock": 73843,
+    ".secretlintrc.json": 74,
+    "bun.lock": 80417,
     "bunfig.toml": 136,
     "CHANGELOG.md": 2504,
-    "eslint.config.js": 2618,
+    "dev": null,
+    "eslint.config.js": 2552,
     "examples": null,
     "experiments": null,
     "gh-load-issue.mjs": 30016,
     "LICENSE": 1211,
-    "package-lock.json": 158604,
-    "package.json": 2075,
-    "README.md": 7943,
+    "package-lock.json": 173691,
+    "package.json": 2188,
+    "README.md": 9434,
     "REQUIREMENTS.md": 4323,
     "scripts": null,
     "tests": null
    },
-   "commits": 63,
+   "commits": 74,
    "root": {
     "at": "2025-10-23T22:35:21Z",
     "author": "konard"
@@ -12864,7 +13983,7 @@
    }
   },
   "link-foundation/gh-manager": {
-   "diskUsage": 2166,
+   "diskUsage": 2606,
    "isEmpty": false,
    "fileCount": 26,
    "files": {
@@ -12879,7 +13998,7 @@
     ".secretlintrc.json": 92,
     "bin": null,
     "bunfig.toml": 136,
-    "CHANGELOG.md": 29093,
+    "CHANGELOG.md": 31136,
     "deno.json": 121,
     "deno.lock": 50317,
     "docs": null,
@@ -12890,19 +14009,19 @@
     "LICENSE": 1211,
     "package-lock.json": 112985,
     "package.json": 3139,
-    "README.md": 54294,
+    "README.md": 60550,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 74,
+   "commits": 99,
    "root": {
     "at": "2026-09-06T20:16:34Z",
     "author": "konard"
    }
   },
   "link-foundation/gh-pull-all": {
-   "diskUsage": 1498,
+   "diskUsage": 1732,
    "isEmpty": false,
    "fileCount": 27,
    "files": {
@@ -12914,53 +14033,53 @@
     ".gitpod.yml": 34,
     "auto-detect.mjs": 9604,
     "bunfig.toml": 216,
-    "CHANGELOG.md": 1627,
+    "CHANGELOG.md": 2272,
     "ci-logs": null,
     "demos": null,
     "docs": null,
     "experiments": null,
     "fork-sync.mjs": 8946,
-    "gh-pull-all.mjs": 37381,
+    "gh-pull-all.mjs": 37913,
     "git-worktrees.mjs": 8965,
     "github-repositories.mjs": 4652,
     "help-text.mjs": 2657,
     "LICENSE": 1211,
-    "load-use-m.mjs": 4308,
+    "load-use-m.mjs": 10346,
     "package-lock.json": 45318,
     "package.json": 2077,
-    "README.md": 13177,
+    "README.md": 13840,
     "scripts": null,
     "status-display.mjs": 19559,
     "tests": null,
-    "version.mjs": 4142
+    "version.mjs": 4331
    },
-   "commits": 160,
+   "commits": 168,
    "root": {
     "at": "2025-07-24T19:23:21Z",
     "author": "konard"
    }
   },
   "link-foundation/gh-setup-git-identity": {
-   "diskUsage": 240,
+   "diskUsage": 674,
    "isEmpty": false,
    "fileCount": 14,
    "files": {
     ".changeset": null,
     ".github": null,
     ".gitignore": 2152,
-    "bun.lock": 25875,
-    "CHANGELOG.md": 6560,
+    "bun.lock": 25904,
+    "CHANGELOG.md": 8745,
     "docs": null,
     "experiments": null,
     "LICENSE": 1211,
-    "package-lock.json": 53887,
-    "package.json": 1218,
-    "README.md": 14697,
+    "package-lock.json": 53880,
+    "package.json": 1244,
+    "README.md": 29392,
     "scripts": null,
     "src": null,
     "test": null
    },
-   "commits": 88,
+   "commits": 156,
    "root": {
     "at": "2025-12-05T22:04:20Z",
     "author": "konard"
@@ -12990,29 +14109,30 @@
    }
   },
   "link-foundation/gh-uncommitted": {
-   "diskUsage": 20,
+   "diskUsage": 30,
    "isEmpty": false,
-   "fileCount": 10,
+   "fileCount": 11,
    "files": {
     ".github": null,
     ".gitignore": 2192,
     "docs": null,
     "gh-uncommitted": 2624,
     "LICENSE": 1211,
-    "package-lock.json": 339,
-    "package.json": 575,
-    "README.md": 1902,
+    "package-lock.json": 373,
+    "package.json": 635,
+    "README.md": 2346,
+    "scripts": null,
     "src": null,
     "test": null
    },
-   "commits": 8,
+   "commits": 15,
    "root": {
     "at": "2025-11-13T19:14:59Z",
     "author": "konard"
    }
   },
   "link-foundation/gh-upload-image": {
-   "diskUsage": 131,
+   "diskUsage": 137,
    "isEmpty": false,
    "fileCount": 21,
    "files": {
@@ -13024,7 +14144,7 @@
     ".prettierignore": 77,
     ".prettierrc": 173,
     "bunfig.toml": 136,
-    "CHANGELOG.md": 4181,
+    "CHANGELOG.md": 4348,
     "deno.json": 121,
     "docs": null,
     "eslint.config.js": 2799,
@@ -13032,20 +14152,20 @@
     "experiments": null,
     "LICENSE": 1211,
     "package-lock.json": 144579,
-    "package.json": 1857,
+    "package.json": 1972,
     "README.md": 5543,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 7,
+   "commits": 12,
    "root": {
     "at": "2025-12-30T11:18:25Z",
     "author": "konard"
    }
   },
   "link-foundation/gh-upload-log": {
-   "diskUsage": 1872,
+   "diskUsage": 2302,
    "isEmpty": false,
    "fileCount": 25,
    "files": {
@@ -13059,30 +14179,30 @@
     ".prettierignore": 146,
     ".prettierrc": 173,
     ".secretlintrc.json": 92,
-    "bun.lock": 54238,
+    "bun.lock": 78090,
     "bunfig.toml": 136,
-    "CHANGELOG.md": 13380,
+    "CHANGELOG.md": 15085,
     "dev": null,
     "docs": null,
     "eslint.config.js": 2291,
     "examples": null,
     "experiments": null,
     "LICENSE": 1211,
-    "package-lock.json": 118714,
-    "package.json": 2253,
-    "README.md": 31130,
+    "package-lock.json": 158443,
+    "package.json": 2302,
+    "README.md": 32530,
     "scripts": null,
     "src": null,
     "test": null
    },
-   "commits": 251,
+   "commits": 281,
    "root": {
     "at": "2025-11-13T08:55:13Z",
     "author": "konard"
    }
   },
   "link-foundation/glab-pull-all": {
-   "diskUsage": 387,
+   "diskUsage": 423,
    "isEmpty": false,
    "fileCount": 16,
    "files": {
@@ -13092,7 +14212,7 @@
     "Cargo.lock": 50057,
     "Cargo.toml": 1452,
     "changelog.d": null,
-    "CHANGELOG.md": 28096,
+    "CHANGELOG.md": 36012,
     "CONTRIBUTING.md": 7201,
     "docs": null,
     "examples": null,
@@ -13103,7 +14223,7 @@
     "src": null,
     "tests": null
    },
-   "commits": 29,
+   "commits": 34,
    "root": {
     "at": "2026-03-24T07:40:06Z",
     "author": "konard"
@@ -13143,24 +14263,25 @@
    }
   },
   "link-foundation/go-ai-driven-development-pipeline-template": {
-   "diskUsage": 76,
+   "diskUsage": 209,
    "isEmpty": false,
-   "fileCount": 12,
+   "fileCount": 13,
    "files": {
     ".changeset": null,
     ".github": null,
     ".gitignore": 659,
     ".pre-commit-config.yaml": 941,
-    "CHANGELOG.md": 916,
-    "CONTRIBUTING.md": 6164,
+    "CHANGELOG.md": 3635,
+    "CONTRIBUTING.md": 7185,
     "examples": null,
+    "experiments": null,
     "go.mod": 86,
     "LICENSE": 1211,
     "pkg": null,
-    "README.md": 7615,
+    "README.md": 10014,
     "scripts": null
    },
-   "commits": 22,
+   "commits": 54,
    "root": {
     "at": "2025-12-27T20:59:02Z",
     "author": "konard"
@@ -13201,21 +14322,22 @@
    }
   },
   "link-foundation/grammar-expressions": {
-   "diskUsage": 63,
+   "diskUsage": 73,
    "isEmpty": false,
-   "fileCount": 9,
+   "fileCount": 10,
    "files": {
     ".github": null,
-    ".gitignore": 2181,
+    ".gitignore": 2226,
     "Cargo.lock": 163,
     "Cargo.toml": 107,
     "docs": null,
+    "experiments": null,
     "js": null,
     "LICENSE": 1211,
     "README.md": 4905,
     "rust": null
    },
-   "commits": 5,
+   "commits": 10,
    "root": {
     "at": "2025-12-11T12:46:37Z",
     "author": "konard"
@@ -13311,47 +14433,53 @@
    }
   },
   "link-foundation/java-ai-driven-development-pipeline-template": {
-   "diskUsage": 105,
+   "diskUsage": 523,
    "isEmpty": false,
-   "fileCount": 13,
+   "fileCount": 19,
    "files": {
     ".changeset": null,
+    ".gitattributes": 42,
     ".github": null,
-    ".gitignore": 1387,
-    ".pre-commit-config.yaml": 1412,
-    "CHANGELOG.md": 1974,
-    "CONTRIBUTING.md": 9095,
+    ".gitignore": 1514,
+    ".gitkeep": 207,
+    ".mvn": null,
+    ".pre-commit-config.yaml": 1458,
+    "CHANGELOG.md": 1973,
+    "CONTRIBUTING.md": 10668,
+    "dev": null,
     "examples": null,
     "experiments": null,
     "LICENSE": 1211,
-    "pom.xml": 11483,
-    "README.md": 8715,
+    "mvnw": 11790,
+    "mvnw.cmd": 8292,
+    "pom.xml": 89717,
+    "README.md": 11388,
     "scripts": null,
     "src": null
    },
-   "commits": 25,
+   "commits": 62,
    "root": {
     "at": "2025-12-27T21:04:21Z",
     "author": "konard"
    }
   },
   "link-foundation/javascript-to-rust-translator": {
-   "diskUsage": 2,
+   "diskUsage": 3,
    "isEmpty": false,
    "fileCount": 3,
    "files": {
     ".gitignore": 2152,
     "LICENSE": 1211,
-    "README.md": 94
+    "README.md": 194
    },
-   "commits": 1,
+   "commits": 2,
    "root": {
     "at": "2025-12-12T15:20:21Z",
     "author": "konard"
    }
   },
   "link-foundation/js-ai-driven-development-pipeline-template": {
-   "diskUsage": 3372,
+   "diskUsage": 4644,
    "isEmpty": false,
    "fileCount": 28,
    "files": {
@@ -13360,31 +14488,31 @@
     ".github": null,
     ".gitignore": 2195,
     ".husky": null,
-    ".jscpd.json": 460,
+    ".jscpd.json": 481,
     ".lycheeignore": 721,
-    ".prettierignore": 183,
+    ".prettierignore": 192,
     ".prettierrc": 173,
     ".secretlintrc.json": 92,
-    "AGENTS.md": 890,
+    "AGENTS.md": 1079,
     "bin": null,
-    "bunfig.toml": 136,
+    "bunfig.toml": 83,
     "CHANGELOG.md": 22252,
-    "deno.json": 121,
-    "deno.lock": 45617,
+    "deno.json": 181,
+    "deno.lock": 46035,
     "docs": null,
     "eslint-rules": null,
-    "eslint.config.js": 4115,
+    "eslint.config.js": 4135,
     "examples": null,
     "experiments": null,
     "LICENSE": 1211,
-    "package-lock.json": 101208,
-    "package.json": 2929,
-    "README.md": 17931,
+    "package-lock.json": 101656,
+    "package.json": 3156,
+    "README.md": 19191,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 479,
+   "commits": 556,
    "root": {
     "at": "2025-12-10T23:00:44Z",
     "author": "konard"
@@ -13435,6 +14563,44 @@
     "public": true
    }
   },
+  "link-foundation/kotlin-ai-driven-development-pipeline-template": {
+   "diskUsage": 242,
+   "isEmpty": false,
+   "fileCount": 26,
+   "files": {
+    ".changeset": null,
+    ".dockerignore": 60,
+    ".editorconfig": 165,
+    ".gitattributes": 112,
+    ".githooks": null,
+    ".github": null,
+    ".gitignore": 608,
+    "build.gradle.kts": 3984,
+    "CHANGELOG.md": 292,
+    "CONTRIBUTING.md": 1498,
+    "Dockerfile": 215,
+    "docs": null,
+    "examples": null,
+    "experiments": null,
+    "gradle": null,
+    "gradle.lockfile": 13760,
+    "gradle.properties": 238,
+    "gradlew": 8678,
+    "gradlew.bat": 2788,
+    "kotlin-js-store": null,
+    "LICENSE": 1211,
+    "README.md": 3611,
+    "scripts": null,
+    "settings.gradle.kts": 290,
+    "src": null,
+    "tests": null
+   },
+   "commits": 23,
+   "root": {
+    "at": "2026-11-20T07:08:26Z",
+    "author": "konard"
+   }
+  },
   "link-foundation/kotlin-docker-isolation-provider": {
    "diskUsage": 256,
    "isEmpty": false,
@@ -13470,19 +14636,20 @@
    }
   },
   "link-foundation/lfs": {
-   "diskUsage": 2331,
+   "diskUsage": 2473,
    "isEmpty": false,
-   "fileCount": 20,
+   "fileCount": 21,
    "files": {
     ".github": null,
-    ".gitignore": 1033,
+    ".gitignore": 1203,
     ".lycheeignore": 655,
     ".pre-commit-config.yaml": 1187,
     ".secretlintrc.json": 92,
-    "Cargo.lock": 27663,
-    "Cargo.toml": 3686,
+    "bindings": null,
+    "Cargo.lock": 27690,
+    "Cargo.toml": 3978,
     "changelog.d": null,
-    "CHANGELOG.md": 191424,
+    "CHANGELOG.md": 191627,
     "CONTRIBUTING.md": 11308,
     "dev": null,
     "docs": null,
@@ -13490,27 +14657,32 @@
     "experiments": null,
     "LICENSE": 1211,
     "lychee.toml": 219,
-    "README.md": 12380,
+    "README.md": 12509,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 50,
+   "commits": 58,
    "root": {
     "at": "2026-10-21T17:55:55Z",
     "author": "konard"
    }
   },
   "link-foundation/link-cli": {
-   "diskUsage": 12002,
+   "diskUsage": 80258,
    "isEmpty": false,
-   "fileCount": 14,
+   "fileCount": 20,
    "files": {
+    ".gitattributes": 569,
     ".github": null,
-    ".gitignore": 7374,
-    ".lycheeignore": 651,
-    ".pre-commit-config.yaml": 2102,
+    ".gitignore": 7515,
+    ".lycheeignore": 805,
+    ".package-registry-manager.json": 220,
+    ".pre-commit-config.yaml": 3104,
     ".secretlintrc.json": 92,
+    "AGENTS.md": 3120,
+    "CLAUDE.md": 82,
+    "CONTRIBUTING.md": 5854,
     "csharp": null,
     "dev": null,
     "docs": null,
@@ -13518,38 +14690,41 @@
     "experiments": null,
     "js": null,
     "LICENSE": 1211,
-    "README.md": 32930,
+    "parity": null,
+    "README.md": 59801,
     "rust": null
    },
-   "commits": 643,
+   "commits": 1558,
    "root": {
     "at": "2024-11-30T17:46:38Z",
     "author": "konard"
    }
   },
   "link-foundation/links-client": {
-   "diskUsage": 274,
+   "diskUsage": 852,
    "isEmpty": false,
-   "fileCount": 9,
+   "fileCount": 11,
    "files": {
     ".github": null,
-    ".gitignore": 80,
+    ".gitignore": 89,
+    "DATA_MODEL.md": 8219,
+    "experiments": null,
     "js": null,
     "LICENSE": 1211,
     "python": null,
-    "README.md": 2818,
+    "README.md": 5829,
     "rust": null,
     "scripts": null,
-    "UNIVERSAL_API.md": 8902
+    "UNIVERSAL_API.md": 14307
    },
-   "commits": 71,
+   "commits": 136,
    "root": {
     "at": "2025-11-08T06:55:47Z",
     "author": "unidel2035"
    }
   },
   "link-foundation/links-logs-vault": {
-   "diskUsage": 742,
+   "diskUsage": 772,
    "isEmpty": false,
    "fileCount": 19,
    "files": {
@@ -13561,7 +14736,7 @@
     "Cargo.lock": 16806,
     "Cargo.toml": 1813,
     "changelog.d": null,
-    "CHANGELOG.md": 173601,
+    "CHANGELOG.md": 173817,
     "CONTRIBUTING.md": 7466,
     "docs": null,
     "examples": null,
@@ -13573,35 +14748,37 @@
     "src": null,
     "tests": null
    },
-   "commits": 10,
+   "commits": 17,
    "root": {
     "at": "2026-06-15T08:55:12Z",
     "author": "konard"
    }
   },
   "link-foundation/links-notation": {
-   "diskUsage": 28903,
+   "diskUsage": 43202,
    "isEmpty": false,
-   "fileCount": 38,
+   "fileCount": 43,
    "files": {
     ".codacy.yml": 131,
     ".codacyignore": 58,
-    ".gitattributes": 254,
+    ".gitattributes": 305,
     ".githooks": null,
     ".github": null,
-    ".gitignore": 6824,
+    ".gitignore": 7014,
     ".gitpod.Dockerfile": 828,
     ".gitpod.yml": 556,
-    ".lycheeignore": 209,
+    ".lycheeignore": 481,
     ".markdownlint.json": 39,
-    ".pre-commit-config.yaml": 1646,
-    "AGENTS.md": 1712,
+    ".pre-commit-config.yaml": 1602,
+    ".swift-format": 233,
+    "AGENTS.md": 1710,
     "benchmarks": null,
     "changelog.d": null,
-    "CHANGELOG.md": 32813,
+    "CHANGELOG.md": 36260,
     "CLAUDE.md": 449,
     "composer.json": 888,
-    "CONTRIBUTING.md": 7281,
+    "composer.lock": 629,
+    "CONTRIBUTING.md": 7718,
     "cpp": null,
     "csharp": null,
     "dev": null,
@@ -13611,28 +14788,31 @@
     "go": null,
     "java": null,
     "js": null,
+    "kotlin": null,
     "LICENSE": 1209,
     "lychee.toml": 1621,
+    "Package.swift": 923,
     "parity": null,
     "php": null,
     "python": null,
-    "README.md": 14573,
-    "README.ru.md": 19710,
+    "README.md": 19860,
+    "README.ru.md": 26835,
     "rust": null,
     "scripts": null,
     "SECURITY.md": 1855,
-    "TEST_CASE_COMPARISON.md": 282309
+    "swift": null,
+    "TEST_CASE_COMPARISON.md": 487577
    },
-   "commits": 1254,
+   "commits": 1575,
    "root": {
     "at": "2019-11-03T17:39:57Z",
     "author": "konard"
    }
   },
   "link-foundation/links-queue": {
-   "diskUsage": 935,
+   "diskUsage": 1020,
    "isEmpty": false,
-   "fileCount": 17,
+   "fileCount": 18,
    "files": {
     ".github": null,
     ".gitignore": 576,
@@ -13646,20 +14826,21 @@
     "helm": null,
     "js": null,
     "LICENSE": 1211,
-    "README.md": 3448,
+    "README.md": 3522,
     "REQUIREMENTS.md": 11219,
     "ROADMAP.md": 10292,
     "rust": null,
-    "VISION.md": 6684
+    "VISION.md": 6684,
+    "WORK_PLAN.md": 2460
    },
-   "commits": 211,
+   "commits": 220,
    "root": {
     "at": "2025-12-22T13:38:38Z",
     "author": "konard"
    }
   },
   "link-foundation/linksql": {
-   "diskUsage": 1702,
+   "diskUsage": 1733,
    "isEmpty": false,
    "fileCount": 11,
    "files": {
@@ -13675,14 +14856,14 @@
     "README.md": 14829,
     "rust": null
    },
-   "commits": 25,
+   "commits": 39,
    "root": {
     "at": "2026-05-29T23:37:34Z",
     "author": "konard"
    }
   },
   "link-foundation/lino-arguments": {
-   "diskUsage": 1777,
+   "diskUsage": 1872,
    "isEmpty": false,
    "fileCount": 9,
    "files": {
@@ -13696,14 +14877,14 @@
     "rust": null,
     "scripts": null
    },
-   "commits": 173,
+   "commits": 183,
    "root": {
     "at": "2025-11-02T02:16:17Z",
     "author": "konard"
    }
   },
   "link-foundation/lino-cache": {
-   "diskUsage": 116,
+   "diskUsage": 174,
    "isEmpty": false,
    "fileCount": 21,
    "files": {
@@ -13715,21 +14896,21 @@
     ".prettierignore": 77,
     ".prettierrc": 173,
     "bunfig.toml": 136,
-    "CHANGELOG.md": 2948,
+    "CHANGELOG.md": 3126,
     "deno.json": 121,
     "docs": null,
     "eslint.config.js": 2706,
     "examples": null,
     "experiments": null,
     "LICENSE": 1211,
-    "package-lock.json": 145329,
-    "package.json": 1779,
-    "README.md": 8370,
+    "package-lock.json": 145363,
+    "package.json": 1895,
+    "README.md": 8496,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 13,
+   "commits": 18,
    "root": {
     "at": "2025-12-21T18:54:09Z",
     "author": "konard"
@@ -13772,7 +14953,7 @@
    }
   },
   "link-foundation/lino-env": {
-   "diskUsage": 249,
+   "diskUsage": 315,
    "isEmpty": false,
    "fileCount": 9,
    "files": {
@@ -13782,18 +14963,18 @@
     "experiments": null,
     "js": null,
     "LICENSE": 1211,
-    "README.md": 5109,
+    "README.md": 6531,
     "rust": null,
     "scripts": null
    },
-   "commits": 110,
+   "commits": 122,
    "root": {
     "at": "2025-10-05T23:30:29Z",
     "author": "konard"
    }
   },
   "link-foundation/lino-i18n": {
-   "diskUsage": 10282,
+   "diskUsage": 10875,
    "isEmpty": false,
    "fileCount": 12,
    "files": {
@@ -13806,20 +14987,20 @@
     "experiments": null,
     "js": null,
     "LICENSE": 1211,
-    "README.md": 14777,
+    "README.md": 14860,
     "rust": null,
     "scripts": null
    },
-   "commits": 133,
+   "commits": 158,
    "root": {
     "at": "2026-05-16T16:23:53Z",
     "author": "konard"
    }
   },
   "link-foundation/lino-objects-codec": {
-   "diskUsage": 2709,
+   "diskUsage": 5020,
    "isEmpty": false,
-   "fileCount": 16,
+   "fileCount": 19,
    "files": {
     ".gitattributes": 39,
     ".github": null,
@@ -13833,19 +15014,22 @@
     "fixtures": null,
     "js": null,
     "LICENSE": 1211,
+    "package-lock.json": 75421,
+    "package.json": 455,
     "python": null,
-    "README.md": 18616,
+    "README.md": 22499,
     "rust": null,
+    "rust-toolchain.toml": 87,
     "scripts": null
    },
-   "commits": 295,
+   "commits": 431,
    "root": {
     "at": "2025-11-16T10:43:07Z",
     "author": "konard"
    }
   },
   "link-foundation/lino-rest-api": {
-   "diskUsage": 1132,
+   "diskUsage": 1273,
    "isEmpty": false,
    "fileCount": 14,
    "files": {
@@ -13860,11 +15044,11 @@
     "package-lock.json": 58277,
     "package.json": 1195,
     "python": null,
-    "README.md": 6470,
+    "README.md": 7641,
     "rust": null,
     "scripts": null
    },
-   "commits": 44,
+   "commits": 56,
    "root": {
     "at": "2025-12-13T08:01:55Z",
     "author": "konard"
@@ -13905,13 +15089,13 @@
    }
   },
   "link-foundation/log-lazy": {
-   "diskUsage": 309,
+   "diskUsage": 323,
    "isEmpty": false,
    "fileCount": 12,
    "files": {
     ".github": null,
     ".gitignore": 2160,
-    "Cargo.lock": 8499,
+    "Cargo.lock": 3923,
     "Cargo.toml": 46,
     "CONTRIBUTING.md": 1318,
     "docs": null,
@@ -13922,7 +15106,7 @@
     "rust": null,
     "scripts": null
    },
-   "commits": 84,
+   "commits": 92,
    "root": {
     "at": "2025-09-20T03:51:13Z",
     "author": "konard"
@@ -14032,9 +15216,9 @@
    }
   },
   "link-foundation/meta-language": {
-   "diskUsage": 607334,
+   "diskUsage": 1331419,
    "isEmpty": false,
-   "fileCount": 19,
+   "fileCount": 20,
    "files": {
     ".gitattributes": 3576,
     ".githooks": null,
@@ -14042,11 +15226,12 @@
     ".gitignore": 2433,
     ".pre-commit-config.yaml": 2348,
     ".secretlintrc.json": 92,
-    "AGENTS.md": 4358,
+    "AGENTS.md": 4357,
     "CLAUDE.md": 63,
-    "CONTRIBUTING.md": 7892,
+    "CONTRIBUTING.md": 8065,
     "dev": null,
     "docs": null,
+    "examples": null,
     "experiments": null,
     "js": null,
     "lean-toolchain": 25,
@@ -14056,20 +15241,20 @@
     "rust": null,
     "scripts": null
    },
-   "commits": 2606,
+   "commits": 2912,
    "root": {
     "at": "2026-06-05T13:33:27Z",
     "author": "konard"
    }
   },
   "link-foundation/meta-notation": {
-   "diskUsage": 79,
+   "diskUsage": 89,
    "isEmpty": false,
    "fileCount": 9,
    "files": {
     ".changeset": null,
     ".github": null,
-    ".gitignore": 2388,
+    ".gitignore": 2401,
     "Cargo.toml": 46,
     "experiments": null,
     "js": null,
@@ -14077,83 +15262,94 @@
     "README.md": 11381,
     "rust": null
    },
-   "commits": 20,
+   "commits": 29,
    "root": {
     "at": "2025-11-15T09:03:42Z",
     "author": "konard"
    }
   },
   "link-foundation/meta-ontology": {
-   "diskUsage": 2489,
+   "diskUsage": 13705,
    "isEmpty": false,
-   "fileCount": 19,
+   "fileCount": 26,
    "files": {
+    ".dockerignore": 345,
+    ".gitattributes": 139,
     ".github": null,
-    ".gitignore": 859,
-    ".pre-commit-config.yaml": 836,
-    "Cargo.lock": 60431,
-    "Cargo.toml": 1798,
+    ".gitignore": 1080,
+    ".pre-commit-config.yaml": 1099,
+    "Cargo.lock": 70371,
+    "Cargo.toml": 3537,
     "changelog.d": null,
-    "CHANGELOG.md": 69247,
-    "CONTRIBUTING.md": 7201,
+    "CHANGELOG.md": 286904,
+    "compose.yaml": 198,
+    "CONTRIBUTING.md": 9826,
     "data": null,
+    "deploy": null,
+    "dev": null,
+    "Dockerfile": 2563,
     "docs": null,
     "examples": null,
     "experiments": null,
+    "js": null,
     "LICENSE": 1211,
-    "README.md": 5495,
-    "REQUIREMENTS.md": 5314,
-    "ROADMAP.md": 6668,
-    "scripts": null,
-    "src": null,
-    "tests": null
+    "networks": null,
+    "README.md": 12332,
+    "REQUIREMENTS.md": 23751,
+    "ROADMAP.md": 12263,
+    "rust": null,
+    "scripts": null
    },
-   "commits": 21,
+   "commits": 216,
    "root": {
     "at": "2026-04-27T06:26:27Z",
     "author": "konard"
    }
   },
   "link-foundation/meta-sovereign": {
-   "diskUsage": 63518,
+   "diskUsage": 1882836,
    "isEmpty": false,
-   "fileCount": 33,
+   "fileCount": 37,
    "files": {
     ".changeset": null,
     ".github": null,
-    ".gitignore": 2586,
-    ".gitkeep": 204,
+    ".gitignore": 4312,
     ".husky": null,
-    ".jscpd.json": 548,
-    ".lycheeignore": 1677,
-    ".prettierignore": 376,
+    ".jscpd.json": 569,
+    ".lycheeignore": 1773,
+    ".prettierignore": 445,
     ".prettierrc": 173,
+    ".secretlintignore": 75,
     ".secretlintrc.json": 92,
-    "AGENTS.md": 326,
-    "bunfig.toml": 136,
-    "capacitor.config.json": 232,
+    "AGENTS.md": 955,
+    "bunfig.toml": 181,
+    "capacitor.config.json": 236,
     "CHANGELOG.hi.md": 2805,
-    "CHANGELOG.md": 443389,
+    "CHANGELOG.md": 457697,
     "CHANGELOG.ru.md": 2804,
     "CHANGELOG.zh.md": 1959,
-    "deno.json": 335,
+    "deno.json": 447,
     "desktop": null,
+    "dev": null,
     "docker": null,
     "docs": null,
     "examples": null,
     "experiments": null,
     "js": null,
     "LICENSE": 1211,
+    "lychee.toml": 213,
     "mobile": null,
-    "package-lock.json": 130827,
-    "package.json": 32038,
-    "README.hi.md": 26592,
-    "README.md": 27627,
-    "README.ru.md": 25035,
-    "README.zh.md": 17180,
-    "rust": null
+    "package-lock.json": 288445,
+    "package.json": 55182,
+    "PLAN.md": 170396,
+    "README.hi.md": 28971,
+    "README.md": 29912,
+    "README.ru.md": 27469,
+    "README.zh.md": 18583,
+    "rust": null,
+    "vendor": null
    },
-   "commits": 685,
+   "commits": 2251,
    "root": {
     "at": "2026-05-01T07:24:00Z",
     "author": "konard"
@@ -14208,8 +15404,48 @@
     "author": "lukasbach"
    }
   },
+  "link-foundation/net-probe": {
+   "diskUsage": 2250,
+   "isEmpty": false,
+   "fileCount": 28,
+   "files": {
+    ".changeset": null,
+    ".gitattributes": 99,
+    ".github": null,
+    ".gitignore": 2195,
+    ".husky": null,
+    ".jscpd.json": 481,
+    ".lycheeignore": 721,
+    ".prettierignore": 192,
+    ".prettierrc": 173,
+    ".secretlintrc.json": 92,
+    "AGENTS.md": 1079,
+    "bin": null,
+    "bunfig.toml": 83,
+    "CHANGELOG.md": 22252,
+    "deno.json": 181,
+    "deno.lock": 46035,
+    "docs": null,
+    "eslint-rules": null,
+    "eslint.config.js": 4135,
+    "examples": null,
+    "experiments": null,
+    "LICENSE": 1211,
+    "package-lock.json": 101656,
+    "package.json": 3156,
+    "README.md": 19108,
+    "scripts": null,
+    "src": null,
+    "tests": null
+   },
+   "commits": 1,
+   "root": {
+    "at": "2026-12-19T16:33:55Z",
+    "author": "konard"
+   }
+  },
   "link-foundation/network-isomorphism-solver": {
-   "diskUsage": 1551,
+   "diskUsage": 1555,
    "isEmpty": false,
    "fileCount": 16,
    "files": {
@@ -14230,7 +15466,7 @@
     "src": null,
     "tests": null
    },
-   "commits": 9,
+   "commits": 13,
    "root": {
     "at": "2026-01-08T14:31:12Z",
     "author": "konard"
@@ -14402,29 +15638,29 @@
    }
   },
   "link-foundation/package-registry-manager": {
-   "diskUsage": 2276,
+   "diskUsage": 3165,
    "isEmpty": false,
    "fileCount": 17,
    "files": {
     ".github": null,
-    ".gitignore": 1099,
+    ".gitignore": 1167,
     ".lycheeignore": 377,
     ".package-registry-manager.json": 35,
     ".pre-commit-config.yaml": 836,
     ".secretlintrc.json": 92,
     "CHANGELOG.md": 279,
-    "CONTRIBUTING.md": 4637,
+    "CONTRIBUTING.md": 4921,
     "docs": null,
     "examples": null,
     "experiments": null,
     "js": null,
     "LICENSE": 1211,
-    "README.md": 40185,
+    "README.md": 61402,
     "rust": null,
     "scripts": null,
     "tests": null
    },
-   "commits": 200,
+   "commits": 354,
    "root": {
     "at": "2026-09-20T02:46:21Z",
     "author": "konard"
@@ -14655,30 +15891,33 @@
    }
   },
   "link-foundation/php-ai-driven-development-pipeline-template": {
-   "diskUsage": 406,
+   "diskUsage": 2705,
    "isEmpty": false,
-   "fileCount": 18,
+   "fileCount": 21,
    "files": {
     ".github": null,
-    ".gitignore": 1104,
+    ".gitignore": 1308,
     ".lycheeignore": 401,
-    ".php-cs-fixer.dist.php": 866,
+    ".php-cs-fixer.dist.php": 867,
     "changelog.d": null,
-    "CHANGELOG.md": 734,
-    "composer.json": 1637,
-    "CONTRIBUTING.md": 3835,
+    "CHANGELOG.md": 6396,
+    "composer.json": 1697,
+    "composer.lock": 174606,
+    "CONTRIBUTING.md": 4611,
+    "dev": null,
     "docs": null,
     "experiments": null,
+    "global.json": 75,
     "LICENSE": 1211,
     "lychee.toml": 221,
     "phpstan.neon.dist": 156,
-    "phpunit.xml.dist": 948,
-    "README.md": 8590,
+    "phpunit.xml.dist": 821,
+    "README.md": 8792,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 33,
+   "commits": 107,
    "root": {
     "at": "2026-06-08T22:32:28Z",
     "author": "konard"
@@ -14770,31 +16009,36 @@
    }
   },
   "link-foundation/python-ai-driven-development-pipeline-template": {
-   "diskUsage": 519,
+   "diskUsage": 3174,
    "isEmpty": false,
-   "fileCount": 19,
+   "fileCount": 24,
    "files": {
+    ".gitattributes": 125,
     ".github": null,
-    ".gitignore": 4714,
+    ".gitignore": 4801,
     ".lycheeignore": 162,
-    ".pre-commit-config.yaml": 786,
-    ".ruff.toml": 133,
+    ".nvmrc": 8,
+    ".pre-commit-config.yaml": 1241,
+    ".python-version": 7,
+    ".ruff.toml": 272,
     ".secretlintrc.json": 92,
     "changelog.d": null,
-    "CHANGELOG.md": 689,
-    "CONTRIBUTING.md": 6989,
+    "CHANGELOG.md": 1954,
+    "CONTRIBUTING.md": 8582,
+    "dev": null,
     "docs": null,
     "examples": null,
     "experiments": null,
     "LICENSE": 1211,
     "lychee.toml": 137,
-    "pyproject.toml": 4381,
-    "README.md": 17514,
+    "pyproject.toml": 4414,
+    "README.md": 18948,
     "scripts": null,
     "src": null,
-    "tests": null
+    "tests": null,
+    "uv.lock": 186200
    },
-   "commits": 173,
+   "commits": 263,
    "root": {
     "at": "2025-12-14T20:07:42Z",
     "author": "konard"
@@ -14826,15 +16070,15 @@
    }
   },
   "link-foundation/python-to-javascript-translator": {
-   "diskUsage": 2,
+   "diskUsage": 3,
    "isEmpty": false,
    "fileCount": 3,
    "files": {
     ".gitignore": 2152,
     "LICENSE": 1211,
-    "README.md": 79
+    "README.md": 180
    },
-   "commits": 1,
+   "commits": 2,
    "root": {
     "at": "2025-12-12T15:19:21Z",
     "author": "konard"
@@ -14945,7 +16189,7 @@
    }
   },
   "link-foundation/relative-meta-logic": {
-   "diskUsage": 74048,
+   "diskUsage": 104765,
    "isEmpty": false,
    "fileCount": 16,
    "files": {
@@ -14960,13 +16204,13 @@
     "js": null,
     "lib": null,
     "LICENSE": 1211,
-    "README.md": 46036,
+    "README.md": 46502,
     "rust": null,
     "scripts": null,
     "test-corpus": null,
     "vscode": null
    },
-   "commits": 459,
+   "commits": 480,
    "root": {
     "at": "2025-10-07T04:27:07Z",
     "author": "konard"
@@ -15099,32 +16343,37 @@
    }
   },
   "link-foundation/rust-ai-driven-development-pipeline-template": {
-   "diskUsage": 3080,
+   "diskUsage": 4443,
    "isEmpty": false,
-   "fileCount": 20,
+   "fileCount": 25,
    "files": {
     ".github": null,
-    ".gitignore": 991,
+    ".gitignore": 1051,
     ".lycheeignore": 377,
-    ".pre-commit-config.yaml": 947,
+    ".pre-commit-config.yaml": 1211,
+    ".python-version": 7,
     ".secretlintrc.json": 92,
-    "AGENTS.md": 885,
-    "Cargo.lock": 10211,
-    "Cargo.toml": 1674,
+    "AGENTS.md": 1077,
+    "Cargo.lock": 12265,
+    "Cargo.toml": 1960,
     "changelog.d": null,
-    "CHANGELOG.md": 188519,
-    "CONTRIBUTING.md": 10217,
+    "CHANGELOG.md": 196780,
+    "CONTRIBUTING.md": 11612,
+    "dev": null,
     "docs": null,
     "examples": null,
     "experiments": null,
     "LICENSE": 1211,
     "lychee.toml": 219,
-    "README.md": 20865,
+    "README.md": 20729,
+    "requirements-dev.in": 217,
+    "requirements-dev.txt": 45514,
+    "rust-toolchain.toml": 87,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 419,
+   "commits": 513,
    "root": {
     "at": "2025-12-26T15:04:18Z",
     "author": "konard"
@@ -15154,7 +16403,7 @@
    }
   },
   "link-foundation/rust-web-box": {
-   "diskUsage": 20713,
+   "diskUsage": 20794,
    "isEmpty": false,
    "fileCount": 18,
    "files": {
@@ -15162,22 +16411,22 @@
     ".gitignore": 2244,
     ".gitkeep": 211,
     ".pre-commit-config.yaml": 836,
-    "Cargo.lock": 8838,
-    "Cargo.toml": 1243,
+    "Cargo.lock": 8826,
+    "Cargo.toml": 1348,
     "changelog.d": null,
     "CHANGELOG.md": 514171,
-    "CONTRIBUTING.md": 7201,
+    "CONTRIBUTING.md": 7105,
     "docs": null,
     "examples": null,
     "experiments": null,
     "LICENSE": 1211,
-    "README.md": 11715,
+    "README.md": 3399,
     "scripts": null,
     "src": null,
     "tests": null,
     "web": null
    },
-   "commits": 165,
+   "commits": 172,
    "root": {
     "at": "2026-04-28T20:53:12Z",
     "author": "konard"
@@ -15239,46 +16488,52 @@
    }
   },
   "link-foundation/sensitive-data-sanitizer": {
-   "diskUsage": 2538,
+   "diskUsage": 87976,
    "isEmpty": false,
-   "fileCount": 27,
+   "fileCount": 33,
    "files": {
     ".changeset": null,
+    ".gitattributes": 38,
     ".github": null,
-    ".gitignore": 2204,
+    ".gitignore": 2230,
     ".husky": null,
-    ".jscpd.json": 466,
+    ".jscpd.json": 478,
     ".lycheeignore": 721,
-    ".prettierignore": 192,
+    ".nvmrc": 8,
+    ".pre-commit-hooks.yaml": 667,
+    ".prettierignore": 337,
     ".prettierrc": 173,
-    ".secretlintignore": 126,
+    ".python-version": 7,
+    ".secretlintignore": 163,
     ".secretlintrc.json": 92,
     "bin": null,
-    "bunfig.toml": 136,
-    "CHANGELOG.md": 27256,
-    "deno.json": 121,
-    "deno.lock": 53694,
+    "bunfig.toml": 83,
+    "CHANGELOG.md": 54118,
+    "deno.json": 210,
+    "deno.lock": 60725,
+    "dev": null,
     "docs": null,
     "eslint-rules": null,
-    "eslint.config.js": 4354,
+    "eslint.config.js": 4663,
     "examples": null,
     "experiments": null,
     "LICENSE": 1211,
-    "package-lock.json": 119007,
-    "package.json": 3755,
-    "README.md": 12542,
+    "package-lock.json": 130297,
+    "package.json": 5731,
+    "README.md": 24094,
+    "ruff.toml": 197,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 71,
+   "commits": 682,
    "root": {
     "at": "2026-10-07T08:23:03Z",
     "author": "konard"
    }
   },
   "link-foundation/set-process-name": {
-   "diskUsage": 237,
+   "diskUsage": 243,
    "isEmpty": false,
    "fileCount": 21,
    "files": {
@@ -15290,7 +16545,7 @@
     ".prettierignore": 166,
     ".prettierrc": 173,
     "bunfig.toml": 136,
-    "CHANGELOG.md": 6149,
+    "CHANGELOG.md": 6336,
     "deno.json": 144,
     "docs": null,
     "eslint.config.js": 2916,
@@ -15298,13 +16553,13 @@
     "experiments": null,
     "LICENSE": 1211,
     "package-lock.json": 144517,
-    "package.json": 2045,
+    "package.json": 2106,
     "README.md": 5922,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 8,
+   "commits": 13,
    "root": {
     "at": "2026-02-13T21:25:47Z",
     "author": "konard"
@@ -15327,7 +16582,7 @@
    }
   },
   "link-foundation/start": {
-   "diskUsage": 16389,
+   "diskUsage": 100752,
    "isEmpty": false,
    "fileCount": 25,
    "files": {
@@ -15338,26 +16593,26 @@
     ".prettierignore": 91,
     ".prettierrc": 173,
     ".secretlintrc.json": 92,
-    "AGENTS.md": 2374,
-    "ARCHITECTURE.md": 29169,
+    "AGENTS.md": 2469,
+    "ARCHITECTURE.md": 29318,
     "CHANGELOG.md": 9239,
     "ci-logs": null,
-    "CLAUDE.md": 1079,
-    "CONTRIBUTING.md": 4473,
+    "CLAUDE.md": 1136,
+    "CONTRIBUTING.md": 4556,
     "dev": null,
     "docs": null,
-    "eslint.config.mjs": 1000,
+    "eslint.config.mjs": 1038,
     "examples": null,
     "experiments": null,
     "js": null,
     "LICENSE": 1211,
     "parity": null,
-    "README.md": 52404,
-    "REQUIREMENTS.md": 14519,
+    "README.md": 69225,
+    "REQUIREMENTS.md": 14852,
     "rust": null,
     "scripts": null
    },
-   "commits": 979,
+   "commits": 1362,
    "root": {
     "at": "2025-10-06T02:06:10Z",
     "author": "konard"
@@ -15393,18 +16648,44 @@
     "public": true
    }
   },
+  "link-foundation/swift-ai-driven-development-pipeline-template": {
+   "diskUsage": 70,
+   "isEmpty": false,
+   "fileCount": 14,
+   "files": {
+    ".dockerignore": 77,
+    ".github": null,
+    ".gitignore": 1626,
+    ".swift-format": 74,
+    "CHANGELOG.md": 170,
+    "Dockerfile": 686,
+    "docs": null,
+    "experiments": null,
+    "LICENSE": 1211,
+    "Package.swift": 491,
+    "README.md": 5276,
+    "Sources": null,
+    "swift": null,
+    "Tests": null
+   },
+   "commits": 15,
+   "root": {
+    "at": "2026-11-20T07:07:40Z",
+    "author": "konard"
+   }
+  },
   "link-foundation/sync-auth": {
-   "diskUsage": 311,
+   "diskUsage": 319,
    "isEmpty": false,
    "fileCount": 16,
    "files": {
     ".github": null,
     ".gitignore": 850,
     ".pre-commit-config.yaml": 836,
-    "Cargo.lock": 36119,
-    "Cargo.toml": 1678,
+    "Cargo.lock": 36800,
+    "Cargo.toml": 1701,
     "changelog.d": null,
-    "CHANGELOG.md": 13630,
+    "CHANGELOG.md": 20895,
     "CONTRIBUTING.md": 7095,
     "docs": null,
     "examples": null,
@@ -15415,7 +16696,7 @@
     "src": null,
     "tests": null
    },
-   "commits": 11,
+   "commits": 17,
    "root": {
     "at": "2026-03-16T20:42:18Z",
     "author": "konard"
@@ -15502,7 +16783,7 @@
    }
   },
   "link-foundation/test-anywhere": {
-   "diskUsage": 4801,
+   "diskUsage": 4834,
    "isEmpty": false,
    "fileCount": 27,
    "files": {
@@ -15527,37 +16808,79 @@
     "NATIVE_TEST_FRAMEWORKS_COMPARISON.md": 31914,
     "package-lock.json": 99846,
     "package.json": 2382,
-    "README.md": 16940,
+    "README.md": 21202,
     "REQUIREMENTS.md": 8375,
     "script-argument-audit.md": 7599,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 511,
+   "commits": 519,
    "root": {
     "at": "2025-10-15T02:50:55Z",
     "author": "konard"
    }
   },
   "link-foundation/transformer": {
-   "diskUsage": 52,
+   "diskUsage": 59,
    "isEmpty": false,
-   "fileCount": 9,
+   "fileCount": 11,
    "files": {
+    ".github": null,
     ".gitignore": 2168,
     "Cargo.lock": 831,
     "Cargo.toml": 528,
     "docs": null,
     "examples": null,
+    "experiments": null,
     "LICENSE": 1211,
-    "README.md": 4144,
+    "README.md": 4275,
     "src": null,
     "tests": null
    },
-   "commits": 9,
+   "commits": 13,
    "root": {
     "at": "2025-12-11T12:41:33Z",
+    "author": "konard"
+   }
+  },
+  "link-foundation/tunnelink": {
+   "diskUsage": 2652,
+   "isEmpty": false,
+   "fileCount": 28,
+   "files": {
+    ".changeset": null,
+    ".gitattributes": 99,
+    ".github": null,
+    ".gitignore": 2195,
+    ".husky": null,
+    ".jscpd.json": 481,
+    ".lycheeignore": 721,
+    ".prettierignore": 192,
+    ".prettierrc": 173,
+    ".secretlintrc.json": 92,
+    "AGENTS.md": 1079,
+    "bin": null,
+    "bunfig.toml": 83,
+    "CHANGELOG.md": 22252,
+    "deno.json": 181,
+    "deno.lock": 46035,
+    "docs": null,
+    "eslint-rules": null,
+    "eslint.config.js": 4135,
+    "examples": null,
+    "experiments": null,
+    "LICENSE": 1211,
+    "package-lock.json": 101656,
+    "package.json": 3156,
+    "README.md": 19108,
+    "scripts": null,
+    "src": null,
+    "tests": null
+   },
+   "commits": 1,
+   "root": {
+    "at": "2026-12-14T20:07:44Z",
     "author": "konard"
    }
   },
@@ -15585,48 +16908,109 @@
     "public": true
    }
   },
-  "link-foundation/universal-translator": {
-   "diskUsage": 1850,
+  "link-foundation/ui": {
+   "diskUsage": 32994,
    "isEmpty": false,
-   "fileCount": 26,
+   "fileCount": 39,
    "files": {
     ".changeset": null,
+    ".gitattributes": 2917,
     ".github": null,
-    ".gitignore": 2195,
+    ".gitignore": 2474,
     ".husky": null,
-    ".jscpd.json": 460,
+    ".jscpd.json": 481,
+    ".lycheeignore": 913,
+    ".prettierignore": 1669,
+    ".prettierrc": 173,
+    ".secretlintrc.json": 92,
+    ".swift-format": 121,
+    "AGENTS.md": 2065,
+    "assets": null,
+    "bunfig.toml": 557,
+    "CHANGELOG.md": 290,
+    "CLAUDE.md": 28,
+    "deno.json": 162,
+    "deno.lock": 143193,
+    "dev": null,
+    "docs": null,
+    "eslint-rules": null,
+    "eslint.config.js": 8383,
+    "examples": null,
+    "experiments": null,
+    "kotlin": null,
+    "LICENSE": 1211,
+    "LICENSES": null,
+    "native": null,
+    "package-lock.json": 310348,
+    "package.json": 3857,
+    "Package.swift": 2338,
+    "packages": null,
+    "playwright.config.mjs": 2595,
+    "README.md": 29491,
+    "REUSE.toml": 6635,
+    "scripts": null,
+    "swift": null,
+    "tests": null,
+    "VERSION": 6
+   },
+   "commits": 1454,
+   "root": {
+    "at": "2026-11-01T10:56:38Z",
+    "author": "konard"
+   }
+  },
+  "link-foundation/universal-translator": {
+   "diskUsage": 216449,
+   "isEmpty": false,
+   "fileCount": 36,
+   "files": {
+    ".changeset": null,
+    ".dockerignore": 72,
+    ".gitattributes": 238,
+    ".github": null,
+    ".gitignore": 2379,
+    ".husky": null,
+    ".jscpd.json": 617,
     ".lycheeignore": 721,
-    ".prettierignore": 183,
+    ".prettierignore": 534,
     ".prettierrc": 173,
     ".secretlintrc.json": 92,
     "bin": null,
     "bunfig.toml": 136,
-    "CHANGELOG.md": 22252,
-    "deno.json": 121,
-    "deno.lock": 36897,
+    "Cargo.lock": 31865,
+    "Cargo.toml": 5426,
+    "CHANGELOG.md": 64820,
+    "common-library": null,
+    "data": null,
+    "deno.json": 184,
+    "deno.lock": 45571,
+    "dev": null,
+    "Dockerfile": 786,
     "docs": null,
     "eslint-rules": null,
-    "eslint.config.js": 4115,
+    "eslint.config.js": 4782,
     "examples": null,
     "experiments": null,
+    "js": null,
     "LICENSE": 1211,
-    "package-lock.json": 82915,
-    "package.json": 2673,
-    "README.md": 17931,
+    "package-lock.json": 100098,
+    "package.json": 3839,
+    "parity.json": 1301,
+    "README.md": 51987,
+    "rust": null,
     "scripts": null,
-    "src": null,
-    "tests": null
+    "vendor": null
    },
-   "commits": 1,
+   "commits": 838,
    "root": {
     "at": "2026-10-14T18:22:16Z",
     "author": "konard"
    }
   },
   "link-foundation/use-m": {
-   "diskUsage": 4508,
+   "diskUsage": 4454,
    "isEmpty": false,
-   "fileCount": 33,
+   "fileCount": 32,
    "files": {
     ".babelrc": 47,
     ".gitattributes": 19,
@@ -15636,33 +17020,32 @@
     ".gitpod.yml": 33,
     ".npmignore": 29,
     "bun-issues": null,
-    "bun.lock": 123112,
+    "bun.lock": 124756,
     "bunfig.toml": 20,
-    "CHANGELOG.md": 17601,
-    "CONTRIBUTING.md": 10999,
-    "deno.json": 180,
-    "deno.lock": 145710,
+    "CHANGELOG.md": 22933,
+    "CONTRIBUTING.md": 12037,
+    "deno.json": 226,
     "dev": null,
     "docs": null,
     "examples": null,
-    "EXAMPLES.md": 1716,
+    "EXAMPLES.md": 3949,
     "experiments": null,
     "fetch-polyfill.cjs": 67,
     "fetch-polyfill.js": 289,
     "jest.config.js": 444,
     "LICENSE": 1211,
-    "package-lock.json": 249646,
-    "package.json": 2598,
-    "README.md": 30055,
+    "package-lock.json": 250730,
+    "package.json": 2759,
+    "README.md": 41889,
     "scripts": null,
     "src": null,
     "tests": null,
-    "use.cjs": 79424,
-    "use.js": 79986,
-    "use.mjs": 79455,
-    "yarn.lock": 154136
+    "use.cjs": 158336,
+    "use.js": 158898,
+    "use.mjs": 158367,
+    "yarn.lock": 154343
    },
-   "commits": 645,
+   "commits": 709,
    "root": {
     "at": "2024-11-03T17:43:19Z",
     "author": "konard"
@@ -16000,21 +17383,42 @@
    }
   },
   "linksplatform/Collections.Methods": {
-   "diskUsage": 6991,
+   "diskUsage": 43924,
    "isEmpty": false,
-   "fileCount": 9,
+   "fileCount": 30,
    "files": {
+    ".codacy.yml": 401,
     ".github": null,
-    ".gitignore": 5991,
+    ".gitignore": 6257,
     ".gitmodules": 81,
     ".gitpod.yml": 30,
+    ".markdownlint-cli2.jsonc": 113,
+    ".markdownlint.json": 108,
+    ".nvmrc": 8,
+    ".pre-commit-config.yaml": 480,
+    ".python-version": 7,
+    ".secretlintrc.json": 92,
+    "benchmarks": null,
     "cpp": null,
     "csharp": null,
+    "dev": null,
+    "Directory.Build.props": 167,
+    "Directory.Packages.props": 5101,
+    "docs": null,
+    "Doxyfile": 1055,
+    "examples": null,
+    "experiments": null,
+    "global.json": 141,
     "LICENSE": 1209,
-    "README.md": 2036,
-    "rust": null
+    "package-lock.json": 60951,
+    "package.json": 955,
+    "PERFORMANCE_ANALYSIS.md": 7394,
+    "pyproject.toml": 377,
+    "README.md": 38262,
+    "rust": null,
+    "uv.lock": 102994
    },
-   "commits": 621,
+   "commits": 812,
    "root": {
     "at": "2019-07-21T18:25:45Z",
     "author": "konard"
@@ -16072,7 +17476,7 @@
    }
   },
   "linksplatform/Comparisons.Neo4jVSDoublets": {
-   "diskUsage": 1787,
+   "diskUsage": 1823,
    "isEmpty": false,
    "fileCount": 11,
    "files": {
@@ -16120,7 +17524,7 @@
    }
   },
   "linksplatform/Comparisons.RedisVSDoublets": {
-   "diskUsage": 659,
+   "diskUsage": 732,
    "isEmpty": false,
    "fileCount": 20,
    "files": {
@@ -16177,29 +17581,37 @@
    }
   },
   "linksplatform/Comparisons.SQLiteVSDoublets": {
-   "diskUsage": 40838,
+   "diskUsage": 44318,
    "isEmpty": false,
-   "fileCount": 17,
+   "fileCount": 25,
    "files": {
-    ".codacy.yml": 124,
+    ".codacy.yml": 299,
     ".github": null,
-    ".gitignore": 538,
+    ".gitignore": 581,
     ".markdownlint.json": 21,
-    ".pre-commit-config.yaml": 718,
+    ".node-version": 8,
+    ".pre-commit-config.yaml": 717,
+    ".python-version": 7,
     ".secretlintrc.json": 72,
-    "CONTRIBUTING.md": 3236,
+    "CONTRIBUTING.md": 3670,
     "csharp": null,
     "dev": null,
+    "Directory.Build.props": 245,
+    "Directory.Packages.props": 828,
     "docs": null,
     "experiments": null,
+    "global.json": 169,
     "LICENSE": 1209,
-    "pyproject.toml": 264,
-    "README.md": 53562,
-    "README.ru.md": 73224,
+    "package-lock.json": 54820,
+    "package.json": 386,
+    "pyproject.toml": 589,
+    "README.md": 53470,
+    "README.ru.md": 72968,
     "rust": null,
+    "rust-toolchain.toml": 87,
     "scripts": null
    },
-   "commits": 320,
+   "commits": 376,
    "root": {
     "at": "2019-07-31T12:51:53Z",
     "author": "konard"
@@ -16225,7 +17637,7 @@
    }
   },
   "linksplatform/CSharpToCppTranslator": {
-   "diskUsage": 186,
+   "diskUsage": 188,
    "isEmpty": false,
    "fileCount": 13,
    "files": {
@@ -16239,27 +17651,27 @@
     "CustomCSharpToCppTransformer.cs": 15906,
     "LICENSE": 1209,
     "Program.cs": 2389,
-    "README.md": 1522,
+    "README.md": 1623,
     "Settings": null,
     "translate.sh": 277
    },
-   "commits": 274,
+   "commits": 275,
    "root": {
     "at": "2019-11-25T16:43:06Z",
     "author": "konard"
    }
   },
   "linksplatform/CSharpToCppTranslatorTestSolution": {
-   "diskUsage": 65,
+   "diskUsage": 66,
    "isEmpty": false,
    "fileCount": 4,
    "files": {
     ".gitignore": 6002,
     "CSharpToCppTranslatorTestSolution": null,
     "LICENSE": 1209,
-    "README.md": 76
+    "README.md": 177
    },
-   "commits": 28,
+   "commits": 29,
    "root": {
     "at": "2020-03-07T03:00:50Z",
     "author": "konard"
@@ -16286,7 +17698,7 @@
    }
   },
   "linksplatform/data-rs": {
-   "diskUsage": 1820,
+   "diskUsage": 1945,
    "isEmpty": false,
    "fileCount": 16,
    "files": {
@@ -16296,7 +17708,7 @@
     "Cargo.lock": 13236,
     "Cargo.toml": 1030,
     "changelog.d": null,
-    "CHANGELOG.md": 8409,
+    "CHANGELOG.md": 12892,
     "CONTRIBUTING.md": 7373,
     "docs": null,
     "LICENSE": 1209,
@@ -16307,31 +17719,53 @@
     "src": null,
     "tests": null
    },
-   "commits": 86,
+   "commits": 90,
    "root": {
     "at": "2022-07-27T13:33:31Z",
     "author": "uselessgoddess"
    }
   },
   "linksplatform/Data.Doublets": {
-   "diskUsage": 194867,
+   "diskUsage": 310294,
    "isEmpty": false,
-   "fileCount": 12,
+   "fileCount": 34,
    "files": {
+    ".clang-format": 912,
+    ".clang-tidy": 444,
+    ".config": null,
+    ".editorconfig": 178,
+    ".gitattributes": 144,
     ".github": null,
-    ".gitignore": 5770,
+    ".gitignore": 5920,
+    ".gitleaksignore": 630,
     ".gitmodules": 84,
-    ".gitpod.yml": 141,
+    ".gitpod.yml": 237,
+    ".lycheeignore": 344,
+    ".pre-commit-config.yaml": 1270,
+    "assets": null,
     "c": null,
+    "CHANGELOG.md": 3196,
+    "CONTRIBUTING.md": 8295,
     "cpp": null,
     "csharp": null,
+    "dev": null,
+    "Directory.Build.props": 284,
+    "Directory.Packages.props": 5858,
+    "docfx.json": 1843,
+    "docs": null,
+    "examples": null,
+    "experiments": null,
+    "global.json": 79,
     "LICENSE": 1209,
-    "publish-bin.sh": 1437,
-    "README.md": 5125,
-    "README.ru.md": 5479,
-    "rust": null
+    "publish-bin.sh": 1479,
+    "pyproject.toml": 229,
+    "README.md": 6258,
+    "README.ru.md": 6923,
+    "rust": null,
+    "rust-toolchain.toml": 86,
+    "scripts": null
    },
-   "commits": 2749,
+   "commits": 2949,
    "root": {
     "at": "2019-07-29T18:41:31Z",
     "author": "konard"
@@ -16617,40 +18051,42 @@
    }
   },
   "linksplatform/doublets-rs": {
-   "diskUsage": 27660,
+   "diskUsage": 28655,
    "isEmpty": false,
-   "fileCount": 21,
+   "fileCount": 23,
    "files": {
     ".github": null,
     ".gitignore": 27,
     ".pre-commit-config.yaml": 836,
-    ".travis.yml": 310,
-    "Cargo.lock": 23002,
-    "Cargo.toml": 171,
+    ".travis.yml": 313,
+    "Cargo.lock": 26354,
+    "Cargo.toml": 166,
     "changelog.d": null,
-    "CHANGELOG.md": 30331,
+    "CHANGELOG.md": 157610,
     "ci": null,
-    "CONTRIBUTING.md": 7858,
+    "ci-logs": null,
+    "CONTRIBUTING.md": 9114,
     "docs": null,
     "doublets": null,
-    "doublets-decorators": null,
     "doublets-ffi": null,
     "experiments": null,
     "integration": null,
     "LICENSE": 1209,
-    "README.md": 14427,
+    "README.md": 18416,
+    "RUST_STABILITY_FIX.md": 1464,
     "rust-toolchain.toml": 31,
     "rustfmt.toml": 17,
-    "scripts": null
+    "scripts": null,
+    "STABLE_RUST.md": 7046
    },
-   "commits": 358,
+   "commits": 454,
    "root": {
     "at": "2021-10-08T15:06:50Z",
     "author": "uselessgoddess"
    }
   },
   "linksplatform/doublets-web": {
-   "diskUsage": 1453,
+   "diskUsage": 1473,
    "isEmpty": false,
    "fileCount": 13,
    "files": {
@@ -16662,13 +18098,13 @@
     "CHANGELOG.md": 453,
     "docs": null,
     "LICENSE": 1212,
-    "README.md": 2649,
+    "README.md": 4322,
     "site": null,
     "src": null,
     "testapp": null,
     "tests": null
    },
-   "commits": 28,
+   "commits": 38,
    "root": {
     "at": "2021-12-09T17:20:20Z",
     "author": "uselessgoddess"
@@ -16971,50 +18407,64 @@
    }
   },
   "linksplatform/mem-rs": {
-   "diskUsage": 2163,
+   "diskUsage": 3009,
    "isEmpty": false,
    "fileCount": 18,
    "files": {
     ".github": null,
     ".gitignore": 923,
     "benches": null,
-    "Cargo.lock": 26906,
-    "Cargo.toml": 2323,
+    "Cargo.lock": 27388,
+    "Cargo.toml": 3031,
     "changelog.d": null,
-    "CHANGELOG.md": 9811,
-    "CONTRIBUTING.md": 6858,
+    "CHANGELOG.md": 14243,
+    "CONTRIBUTING.md": 7460,
     "docs": null,
     "examples": null,
     "experiments": null,
     "LICENSE": 1209,
-    "README.md": 6892,
+    "README.md": 21063,
     "rust-toolchain.toml": 31,
     "rustfmt.toml": 46,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 276,
+   "commits": 366,
    "root": {
     "at": "2022-05-03T18:17:48Z",
     "author": "uselessgoddess"
    }
   },
   "linksplatform/Memory": {
-   "diskUsage": 2328,
+   "diskUsage": 10734,
    "isEmpty": false,
-   "fileCount": 8,
+   "fileCount": 22,
    "files": {
+    ".codacy.yml": 458,
+    ".config": null,
     ".github": null,
-    ".gitignore": 5682,
+    ".gitignore": 5691,
     ".gitmodules": 79,
+    ".python-version": 7,
+    "Cargo.lock": 27684,
+    "Cargo.toml": 152,
+    "changelog.d": null,
+    "CHANGELOG.md": 279,
     "cpp": null,
     "csharp": null,
+    "dev": null,
+    "docs": null,
+    "examples": null,
+    "experiments": null,
+    "global.json": 135,
     "LICENSE": 1209,
-    "README.md": 2752,
-    "rust": null
+    "README.md": 6492,
+    "rust": null,
+    "rust-toolchain.toml": 52,
+    "scripts": null
    },
-   "commits": 318,
+   "commits": 714,
    "root": {
     "at": "2019-07-20T17:48:00Z",
     "author": "konard"
@@ -17215,7 +18665,7 @@
    }
   },
   "linksplatform/RegularExpressions.Transformer": {
-   "diskUsage": 2897,
+   "diskUsage": 2901,
    "isEmpty": false,
    "fileCount": 8,
    "files": {
@@ -17225,17 +18675,17 @@
     "LICENSE": 1209,
     "nim": null,
     "python": null,
-    "README.md": 2551,
+    "README.md": 2652,
     "retranslator.nimble": 202
    },
-   "commits": 246,
+   "commits": 248,
    "root": {
     "at": "2019-10-06T21:10:39Z",
     "author": "konard"
    }
   },
   "linksplatform/RegularExpressions.Transformer.CppToJava": {
-   "diskUsage": 66,
+   "diskUsage": 65,
    "isEmpty": false,
    "fileCount": 8,
    "files": {
@@ -17244,18 +18694,18 @@
     "cpp": null,
     "LICENSE": 1209,
     "python": null,
-    "README.md": 123,
+    "README.md": 223,
     "RegularExpressions.Transformer.CppToJava": null,
     "RegularExpressions.Transformer.CppToJava.sln": 1200
    },
-   "commits": 28,
+   "commits": 29,
    "root": {
     "at": "2020-01-08T15:45:45Z",
     "author": "konard"
    }
   },
   "linksplatform/RegularExpressions.Transformer.CSharpToCpp": {
-   "diskUsage": 5940,
+   "diskUsage": 5942,
    "isEmpty": false,
    "fileCount": 6,
    "files": {
@@ -17264,16 +18714,16 @@
     "csharp": null,
     "LICENSE": 1209,
     "python": null,
-    "README.md": 2409
+    "README.md": 2510
    },
-   "commits": 470,
+   "commits": 471,
    "root": {
     "at": "2019-10-07T08:33:01Z",
     "author": "konard"
    }
   },
   "linksplatform/RegularExpressions.Transformer.CSharpToPython": {
-   "diskUsage": 74,
+   "diskUsage": 75,
    "isEmpty": false,
    "fileCount": 7,
    "files": {
@@ -17283,16 +18733,16 @@
     "csharp": null,
     "LICENSE": 1209,
     "python": null,
-    "README.md": 133
+    "README.md": 234
    },
-   "commits": 35,
+   "commits": 36,
    "root": {
     "at": "2020-01-09T09:59:00Z",
     "author": "konard"
    }
   },
   "linksplatform/RegularExpressions.Transformer.HasuraSQLSimplifier": {
-   "diskUsage": 732,
+   "diskUsage": 734,
    "isEmpty": false,
    "fileCount": 6,
    "files": {
@@ -17301,16 +18751,16 @@
     "cpp": null,
     "csharp": null,
     "LICENSE": 1209,
-    "README.md": 2266
+    "README.md": 2367
    },
-   "commits": 98,
+   "commits": 99,
    "root": {
     "at": "2020-09-23T10:03:05Z",
     "author": "konard"
    }
   },
   "linksplatform/RegularExpressions.Transformer.PythonToNim": {
-   "diskUsage": 21,
+   "diskUsage": 22,
    "isEmpty": false,
    "fileCount": 6,
    "files": {
@@ -17319,9 +18769,9 @@
     "cpp": null,
     "LICENSE": 1209,
     "python": null,
-    "README.md": 128
+    "README.md": 229
    },
-   "commits": 13,
+   "commits": 14,
    "root": {
     "at": "2020-01-27T08:24:28Z",
     "author": "konard"
@@ -17502,27 +18952,28 @@
    }
   },
   "linksplatform/trees-rs": {
-   "diskUsage": 1959,
+   "diskUsage": 16913,
    "isEmpty": false,
-   "fileCount": 15,
+   "fileCount": 16,
    "files": {
     ".github": null,
     ".gitignore": 101,
     ".gitkeep": 202,
     "Cargo.lock": 841,
-    "Cargo.toml": 988,
+    "Cargo.toml": 1041,
     "changelog.d": null,
     "ci-logs": null,
     "docs": null,
+    "examples": null,
     "experiments": null,
     "LICENSE": 1209,
-    "README.md": 5903,
+    "README.md": 12188,
     "rust-toolchain.toml": 31,
     "scripts": null,
     "src": null,
     "tests": null
    },
-   "commits": 99,
+   "commits": 111,
    "root": {
     "at": "2022-07-27T13:42:06Z",
     "author": "uselessgoddess"
@@ -18200,7 +19651,7 @@
    }
   },
   "Svetozar-Technologies/indian-law": {
-   "diskUsage": 117692,
+   "diskUsage": 117843,
    "isEmpty": false,
    "fileCount": 14,
    "files": {
@@ -18219,7 +19670,7 @@
     "src": null,
     "tests": null
    },
-   "commits": 123,
+   "commits": 130,
    "root": {
     "at": "2026-05-06T14:28:31Z",
     "author": "konard"

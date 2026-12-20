@@ -96,6 +96,13 @@ function buildRegistries(kindOf, { limit = 6 } = {}) {
       status: r.status,
       packages: packages.length,
       downloads: downloadsUnit ? packages.reduce((sum, p) => sum + downloads(p), 0) : null,
+      ...(r.id === 'nuget'
+        ? {
+            linksPlatformDownloads: packages
+              .filter((p) => p.owners.includes('LinksPlatform'))
+              .reduce((sum, p) => sum + downloads(p), 0),
+          }
+        : {}),
       downloadsUnit,
       top,
     });

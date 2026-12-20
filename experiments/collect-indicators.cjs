@@ -89,12 +89,6 @@ const calendar = gql(`query { user(login:"konard") { contributionsCollection {
     weeks { firstDay contributionDays { date weekday contributionCount contributionLevel color } } }
   restrictedContributionsCount
 } } }`).contributionsCollection;
-write('contributions.json', {
-  collectedAt,
-  years,
-  calendar: { ...calendar.contributionCalendar, restrictedContributionsCount: calendar.restrictedContributionsCount },
-});
-
 for (let year = 2012; year <= new Date().getUTCFullYear(); year++) {
   if (years.some((y) => y.year === year)) continue;
   const from = `${year}-01-01T00:00:00Z`;

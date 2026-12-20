@@ -12,7 +12,7 @@
 // Usage: node experiments/collect-other-registries.cjs [output-dir]
 // Requires Node 22+ (global fetch) and an authenticated `gh` CLI.
 'use strict';
-const { execFile } = require('child_process');
+const { ghRetry, manifestTree } = require('./registry-network.cjs');
 const fs = require('fs');
 const path = require('path');
 
@@ -22,19 +22,6 @@ const repos = JSON.parse(fs.readFileSync(path.join(OUT, 'repositories.json'), 'u
 const OWNERS = [...new Set(repos.map((r) => r.owner))];
 const log = (...args) => console.error(`[${new Date().toISOString().slice(11, 19)}]`, ...args);
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-
-function gh(args) {
-  return new Promise((resolve) => {
-    execFile('gh', args, { encoding: 'utf8', maxBuffer: 1 << 28 }, (error, stdout, stderr) => {
-      if (error) return resolve({ ok: false, error: (stderr || error.message || '').trim().split('\n')[0] });
-      try {
-        resolve({ ok: true, data: JSON.parse(stdout) });
-      } catch {
-        resolve({ ok: true, data: stdout });
-      }
-    });
-  });
-}
 
 async function request(url, { as = 'json', headers = {} } = {}) {
   for (let attempt = 1; ; attempt++) {
@@ -101,8 +88,8 @@ async function scan() {
   const found = Object.fromEntries(Object.keys(RULES).map((k) => [k, []]));
   const errors = [];
   let truncated = 0;
-  await pool(repos, 8, async (repo) => {
-    const res = await gh(['api', `repos/${repo.fullName}/git/trees/HEAD?recursive=1`]);
+  await pool(repos, 3, async (repo) => {
+    const res = await manifestTree(repo.fullName);
     if (!res.ok || !Array.isArray(res.data?.tree)) {
       if (!/409|empty/i.test(res.error || '')) errors.push({ repo: repo.fullName, error: res.error || 'no tree' });
       return;
@@ -221,7 +208,7 @@ async function main() {
   // repository README.
   const extensionRepos = [...new Set(found['chrome-web-store'].map((f) => f.split('/').slice(0, 2).join('/')))];
   await pool(extensionRepos, 4, async (repo) => {
-    const readme = await gh(['api', `repos/${repo}/readme`, '-H', 'Accept: application/vnd.github.raw']);
+    const readme = await ghRetry(['api', `repos/${repo}/readme`, '-H', 'Accept: application/vnd.github.raw']);
     const link = String(readme.data || '').match(
       /https?:\/\/(chromewebstore\.google\.com|chrome\.google\.com\/webstore|addons\.mozilla\.org)[^\s)"']*/,
     );
@@ -236,7 +223,7 @@ async function main() {
     ['cocoapods', 'CocoaPods/Specs', 'konard'],
   ]) {
     const scope = repo.includes('/') ? `repo:${repo}` : `org:${repo}`;
-    const res = await gh(['api', '-X', 'GET', 'search/code', '-f', `q=${q} ${scope}`, '--jq', '.total_count']);
+    const res = await ghRetry(['api', '-X', 'GET', 'search/code', '-f', `q=${q} ${scope}`, '--jq', '.total_count']);
     lookups.push({
       registry: kind,
       query: `GitHub code search "${q} ${scope}"`,

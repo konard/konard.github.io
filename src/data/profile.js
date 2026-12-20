@@ -7,7 +7,7 @@
 
 import { motto } from './motto';
 import { yearsText } from './experience';
-import { npmMonthly, ownRepositoriesText } from './figures';
+import { npmMonthly, ownRepositoriesText, linksNuget } from './figures';
 
 const YEARS = yearsText();
 const LINKS_NOTATION_NPM = npmMonthly('links-notation');
@@ -334,8 +334,8 @@ export const achievements = [
     ru: 'Топ-1% разработчиков мира на CodersRank; топ-5 в России по GraphQL, Node.js и Shell',
   },
   {
-    en: '~1.9M NuGet downloads of LinksPlatform .NET libraries',
-    ru: 'Около 1,9 млн загрузок .NET-библиотек LinksPlatform из NuGet',
+    en: `${linksNuget.en} NuGet downloads of LinksPlatform .NET libraries`,
+    ru: `${linksNuget.ru} загрузок .NET-библиотек LinksPlatform из NuGet`,
   },
   {
     en: 'Stack Overflow answers on questions with 1.5M+, 660K+ and 530K+ views',

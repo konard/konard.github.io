@@ -1,0 +1,7 @@
+firefox: verified webp download (24032 bytes)
+2026-12-20T11:34:43.129Z pw:api => page.setViewportSize started
+2026-12-20T11:34:43.233Z pw:api   navigated to "file:///tmp/network-exports-l7EZVl/links-network-22-13-31.webp"
+2026-12-20T11:34:43.236Z pw:api   navigated to "file:///tmp/network-exports-l7EZVl/links-network-22-13-31.webp"
+2026-12-20T11:34:43.289Z pw:api <= page.setViewportSize succeeded
+2026-12-20T11:34:54.657Z pw:api <= page.goto failed
+page.goto: Timeout 10000ms exceeded.
