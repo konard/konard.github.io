@@ -15,7 +15,7 @@
 // Sources: the hh.ru CV and LinkedIn as quoted in issue #11, Habr Career
 // (career.habr.com/drakonard), CodersRank, t.me/drakonard and GitHub
 // organization metadata (docs/case-studies/issue-1/data/web-research.md).
-import { npmMonthly } from './figures';
+import { npmMonthly, linksNuget } from './figures';
 
 // Package figures come from src/data/github.lino (issue #47).
 const LINKS_NOTATION_NPM = npmMonthly('links-notation');
@@ -191,13 +191,13 @@ export const experience = [
     },
     bullets: [
       {
-        en: 'Founded and led an international open-source team: roadmap, reviews, CI and releases of 80+ repositories.',
-        ru: 'Основал и возглавил международную open-source-команду: план развития, ревью, CI и выпуски более 80 репозиториев.',
+        en: 'Led an international open-source team: roadmap, reviews, CI and releases of 80+ repositories.',
+        ru: 'Руководил международной open-source-командой: план развития, ревью, CI и выпуски более 80 репозиториев.',
         topics: ['lead', 'devops'],
       },
       {
-        en: 'Designed the associative database engines Doublets, Triplets and Sequences in C#, C++ and Rust; ~1.9M NuGet downloads.',
-        ru: 'Спроектировал движки ассоциативных баз данных Doublets, Triplets и Sequences на C#, C++ и Rust; около 1,9 млн загрузок из NuGet.',
+        en: `Designed the associative database engines Doublets, Triplets and Sequences in C#, C++ and Rust; ${linksNuget.en} NuGet downloads.`,
+        ru: `Спроектировал движки ассоциативных баз данных Doublets, Triplets и Sequences на C#, C++ и Rust; ${linksNuget.ru} загрузок из NuGet.`,
         topics: ['data', 'architecture', 'rust', 'dotnet', 'research'],
       },
       {

@@ -1,0 +1,62 @@
+[09:37:42] manifest scan: npm=477 crates=286 pypi=44 rubygems=0 packagist=22 pub=2 hex=0 go=16 nuget=279 swift=3 maven=49 homebrew=1; tree errors 0; truncated 0
+[09:37:42] start npm
+[09:37:42] start crates
+[09:37:42] start nuget
+[09:37:42] start pypi
+[09:37:42] start dockerhub
+[09:37:42] start github-packages
+[09:37:42] start rubygems
+[09:37:42] start packagist
+[09:37:42] start go
+[09:37:42] start jsr
+[09:37:42] start vscode
+[09:37:42] start openvsx
+[09:37:42] start maven
+[09:37:42] start pub
+[09:37:42] start hex
+[09:37:42] start anaconda
+[09:37:42] start aur
+[09:37:42] start nimble
+[09:37:42] start swift
+[09:37:42] start homebrew
+[09:37:42] done  homebrew: ok, 1 packages
+[09:37:43] done  rubygems: none, 0 packages
+[09:37:43] done  pub: none, 0 packages
+[09:37:43] done  nimble: ok, 2 packages
+[09:37:43] done  aur: none, 0 packages
+[09:37:44] done  openvsx: none, 0 packages
+[09:37:44] done  hex: none, 0 packages
+[09:37:44] done  anaconda: none, 0 packages
+[09:37:44] done  jsr: none, 0 packages
+[09:37:44] done  vscode: none, 0 packages
+[09:37:45] done  go: ok, 3 packages
+[09:37:46] done  packagist: ok, 1 packages
+[09:37:47] done  swift: none, 0 packages
+[09:37:49] done  nuget: ok, 63 packages
+[09:37:49] done  dockerhub: ok, 63 packages
+[09:37:56] done  github-packages: partial, 109 packages
+[09:38:04] done  pypi: ok, 12 packages
+[09:40:10] done  crates: ok, 46 packages
+[09:40:32] done  maven: none, 0 packages
+[09:43:53] done  npm: ok, 266 packages
+[09:43:53] wrote docs/case-studies/issue-33/data/registries.json in 379s
+[09:43:53] npm              ok         266 pkgs       689076 dl
+[09:43:53] crates           ok          46 pkgs       873621 dl
+[09:43:53] nuget            ok          63 pkgs      2279965 dl
+[09:43:53] pypi             ok          12 pkgs         3747 dl
+[09:43:53] dockerhub        ok          63 pkgs       422703 dl
+[09:43:53] github-packages  partial    109 pkgs        61458 dl
+[09:43:53] rubygems         none         0 pkgs            0 dl
+[09:43:53] packagist        ok           1 pkgs           18 dl
+[09:43:53] go               ok           3 pkgs            0 dl
+[09:43:53] jsr              none         0 pkgs            0 dl
+[09:43:53] vscode           none         0 pkgs            0 dl
+[09:43:53] openvsx          none         0 pkgs            0 dl
+[09:43:53] maven            none         0 pkgs            0 dl
+[09:43:53] pub              none         0 pkgs            0 dl
+[09:43:53] hex              none         0 pkgs            0 dl
+[09:43:53] anaconda         none         0 pkgs            0 dl
+[09:43:53] aur              none         0 pkgs            0 dl
+[09:43:53] nimble           ok           2 pkgs            0 dl
+[09:43:53] swift            none         0 pkgs            0 dl
+[09:43:53] homebrew         ok           1 pkgs            0 dl

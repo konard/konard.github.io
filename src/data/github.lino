@@ -14,21 +14,21 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
     twitter "drakonard"
     hireable true
     followers 376
-    following 924
-    publicRepos 1461
-    publicGists 23568
+    following 944
+    publicRepos 1476
+    publicGists 25375
     createdAt "2012-02-13T00:19:39Z"
   )
   totals (
-    ownRepositories 436
-    personalRepositories 146
-    organizationRepositories 290
+    ownRepositories 452
+    personalRepositories 148
+    organizationRepositories 304
     organizations 8
-    forks 3
+    forks 4
     mirrors 88
-    stars 986
-    contributions 136956
-    languages 67
+    stars 1001
+    contributions 161006
+    languages 83
   )
   contributions (
     (
@@ -150,135 +150,135 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
     )
     (
       year 2025
-      total 29495
-      commits 18587
-      issues 2184
-      pullRequests 5557
+      total 29647
+      commits 18498
+      issues 2168
+      pullRequests 5477
       reviews 4
       repositories 101
     )
     (
       year 2026
-      total 88415
-      commits 67765
-      issues 6494
-      pullRequests 8991
-      reviews 0
+      total 112313
+      commits 88991
+      issues 8360
+      pullRequests 8971
+      reviews 1
       repositories 101
     )
   )
   languages (
     (
       name "JavaScript"
-      count 223
-      primary 129
-      bytes 171840227
+      count 243
+      primary 147
+      bytes 285274845
       color "#f1e05a"
     )
     (
       name "Shell"
-      count 158
-      primary 18
-      bytes 6355720
+      count 178
+      primary 17
+      bytes 8952439
       color "#89e051"
     )
     (
       name "TypeScript"
-      count 118
-      primary 81
-      bytes 40384911
+      count 121
+      primary 76
+      bytes 42082077
       color "#3178c6"
     )
     (
-      name "Rust"
-      count 80
-      primary 46
-      bytes 77073520
-      color "#dea584"
-    )
-    (
       name "Python"
-      count 78
-      primary 26
-      bytes 11351771
+      count 105
+      primary 28
+      bytes 22196821
       color "#3572A5"
     )
     (
+      name "Rust"
+      count 84
+      primary 47
+      bytes 94818156
+      color "#dea584"
+    )
+    (
       name "C#"
-      count 77
+      count 80
       primary 57
-      bytes 6860985
+      bytes 12646830
       color "#7355dd"
     )
     (
       name "HTML"
-      count 67
+      count 78
       primary 18
-      bytes 131834679
+      bytes 135453284
       color "#e34c26"
     )
     (
       name "Dockerfile"
-      count 51
+      count 60
       primary 1
-      bytes 155910
+      bytes 182545
       color "#384d54"
     )
     (
       name "CSS"
-      count 45
+      count 52
       primary 0
-      bytes 1001646
+      bytes 1386929
       color "#663399"
     )
     (
       name "C++"
-      count 34
+      count 35
       primary 7
-      bytes 6139686
+      bytes 7093268
       color "#f34b7d"
     )
     (
       name "C"
-      count 28
+      count 34
       primary 6
-      bytes 126215733
+      bytes 126324739
       color "#555555"
     )
     (
       name "CMake"
       count 21
       primary 0
-      bytes 57336
+      bytes 68988
       color "#DA3434"
     )
     (
       name "Java"
-      count 13
+      count 16
       primary 0
-      bytes 394210
+      bytes 627529
       color "#b07219"
     )
     (
-      name "PHP"
-      count 12
-      primary 5
-      bytes 3291174
-      color "#4F5D95"
-    )
-    (
       name "Ruby"
-      count 11
+      count 16
       primary 0
-      bytes 93274
+      bytes 153917
       color "#701516"
     )
     (
       name "Swift"
-      count 11
+      count 15
       primary 0
-      bytes 39045
+      bytes 566061
       color "#F05138"
+    )
+    (
+      name "PHP"
+      count 13
+      primary 5
+      bytes 3650308
+      color "#4F5D95"
     )
     (
       name "Batchfile"
@@ -289,31 +289,45 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
     )
     (
       name "Jinja"
-      count 8
+      count 10
       primary 0
-      bytes 22340
+      bytes 24396
       color "#a52a22"
     )
     (
       name "Lean"
-      count 6
-      primary 0
-      bytes 2543427
-      color null
-    )
-    (
-      name "Rocq Prover"
-      count 5
+      count 7
       primary 1
-      bytes 2613404
-      color "#d0b68c"
+      bytes 2636323
+      color "#3d6ac9"
     )
     (
       name "Go"
-      count 5
+      count 7
       primary 1
-      bytes 660307
+      bytes 721623
       color "#00ADD8"
+    )
+    (
+      name "Rocq Prover"
+      count 6
+      primary 1
+      bytes 2692256
+      color "#d0b68c"
+    )
+    (
+      name "PowerShell"
+      count 6
+      primary 1
+      bytes 27965
+      color "#012456"
+    )
+    (
+      name "Kotlin"
+      count 5
+      primary 0
+      bytes 392958
+      color "#A97BFF"
     )
     (
       name "Makefile"
@@ -323,25 +337,18 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       color "#427819"
     )
     (
+      name "Nim"
+      count 5
+      primary 0
+      bytes 17213
+      color "#ffc200"
+    )
+    (
       name "PEG.js"
       count 4
       primary 0
-      bytes 18198
+      bytes 19867
       color "#234d6b"
-    )
-    (
-      name "PowerShell"
-      count 4
-      primary 1
-      bytes 17278
-      color "#012456"
-    )
-    (
-      name "Nim"
-      count 4
-      primary 0
-      bytes 16973
-      color "#ffc200"
     )
     (
       name "Mustache"
@@ -358,11 +365,25 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       color "#DBCA00"
     )
     (
+      name "Perl"
+      count 3
+      primary 0
+      bytes 21492
+      color "#0298c3"
+    )
+    (
       name "Awk"
       count 3
       primary 0
       bytes 6570
       color "#c30e9b"
+    )
+    (
+      name "Go Template"
+      count 3
+      primary 0
+      bytes 4132
+      color "#00ADD8"
     )
     (
       name "M4"
@@ -400,13 +421,6 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       color "#ecdebe"
     )
     (
-      name "Perl"
-      count 2
-      primary 0
-      bytes 21208
-      color "#0298c3"
-    )
-    (
       name "DTrace"
       count 2
       primary 0
@@ -414,18 +428,67 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       color null
     )
     (
-      name "Go Template"
+      name "WebAssembly"
       count 2
       primary 0
-      bytes 3864
-      color "#00ADD8"
+      bytes 4402
+      color "#04133b"
+    )
+    (
+      name "Lua"
+      count 2
+      primary 0
+      bytes 3614
+      color "#000080"
+    )
+    (
+      name "Pascal"
+      count 2
+      primary 0
+      bytes 2863
+      color "#E3F171"
+    )
+    (
+      name "CodeQL"
+      count 2
+      primary 0
+      bytes 2676
+      color "#140f46"
+    )
+    (
+      name "OCaml"
+      count 2
+      primary 0
+      bytes 1264
+      color "#ef7a08"
+    )
+    (
+      name "Scala"
+      count 2
+      primary 0
+      bytes 435
+      color "#c22d40"
+    )
+    (
+      name "R"
+      count 2
+      primary 0
+      bytes 309
+      color "#198CE7"
     )
     (
       name "Elixir"
       count 2
       primary 0
       bytes 307
-      color "#6e4a7e"
+      color "#8847B9"
+    )
+    (
+      name "Julia"
+      count 2
+      primary 0
+      bytes 224
+      color "#a270ba"
     )
     (
       name "Isabelle"
@@ -473,7 +536,7 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       name "HCL"
       count 1
       primary 0
-      bytes 37311
+      bytes 37261
       color "#844FBA"
     )
     (
@@ -491,6 +554,13 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       color "#8f14e9"
     )
     (
+      name "Nix"
+      count 1
+      primary 0
+      bytes 20226
+      color "#7e7eff"
+    )
+    (
       name "PLpgSQL"
       count 1
       primary 0
@@ -505,11 +575,11 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       color "#2b2b2b"
     )
     (
-      name "Nix"
+      name "Vue"
       count 1
       primary 0
-      bytes 4791
-      color "#7e7eff"
+      bytes 4082
+      color "#41b883"
     )
     (
       name "Vim Snippet"
@@ -519,18 +589,18 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       color "#199f4b"
     )
     (
-      name "Lua"
+      name "IL Assembly"
       count 1
       primary 0
-      bytes 3180
-      color "#000080"
+      bytes 3264
+      color "#512BD4"
     )
     (
-      name "WebAssembly"
+      name "Jasmin"
       count 1
       primary 0
-      bytes 3121
-      color "#04133b"
+      bytes 2778
+      color "#d03600"
     )
     (
       name "Euphoria"
@@ -540,18 +610,95 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       color "#FF790B"
     )
     (
-      name "Pascal"
-      count 1
-      primary 0
-      bytes 2353
-      color "#E3F171"
-    )
-    (
       name "MDX"
       count 1
       primary 0
       bytes 895
       color "#fcb32c"
+    )
+    (
+      name "Fortran"
+      count 1
+      primary 0
+      bytes 889
+      color "#4d41b1"
+    )
+    (
+      name "Ada"
+      count 1
+      primary 0
+      bytes 877
+      color "#02f88c"
+    )
+    (
+      name "Zig"
+      count 1
+      primary 0
+      bytes 865
+      color "#ec915c"
+    )
+    (
+      name "Objective-C"
+      count 1
+      primary 0
+      bytes 788
+      color "#438eff"
+    )
+    (
+      name "Game Maker Language"
+      count 1
+      primary 0
+      bytes 591
+      color "#71b417"
+    )
+    (
+      name "Visual Basic .NET"
+      count 1
+      primary 0
+      bytes 585
+      color "#945db7"
+    )
+    (
+      name "Groovy"
+      count 1
+      primary 0
+      bytes 366
+      color "#4298b8"
+    )
+    (
+      name "MATLAB"
+      count 1
+      primary 0
+      bytes 357
+      color "#e16737"
+    )
+    (
+      name "OpenSCAD"
+      count 1
+      primary 0
+      bytes 356
+      color "#e5cd45"
+    )
+    (
+      name "Dart"
+      count 1
+      primary 0
+      bytes 286
+      color "#00B4AB"
+    )
+    (
+      name "D"
+      count 1
+      primary 0
+      bytes 279
+      color "#ba595e"
+    )
+    (
+      name "Mermaid"
+      count 1
+      primary 0
+      bytes 106
+      color "#ff3670"
     )
     (
       name "Erlang"
@@ -568,13 +715,6 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       color "#3B2F63"
     )
     (
-      name "Scala"
-      count 1
-      primary 0
-      bytes 51
-      color "#c22d40"
-    )
-    (
       name "Haskell"
       count 1
       primary 0
@@ -589,20 +729,6 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       color "#64b970"
     )
     (
-      name "Kotlin"
-      count 1
-      primary 0
-      bytes 44
-      color "#A97BFF"
-    )
-    (
-      name "OCaml"
-      count 1
-      primary 0
-      bytes 30
-      color "#ef7a08"
-    )
-    (
       name "Clojure"
       count 1
       primary 0
@@ -610,25 +736,11 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       color "#db5855"
     )
     (
-      name "Julia"
-      count 1
-      primary 0
-      bytes 25
-      color "#a270ba"
-    )
-    (
       name "F#"
       count 1
       primary 0
       bytes 24
       color "#b845fc"
-    )
-    (
-      name "R"
-      count 1
-      primary 0
-      bytes 24
-      color "#198CE7"
     )
     (
       name "RenderScript"
@@ -645,23 +757,23 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       description null
       url "https://github.com/konard"
       createdAt "2012-02-13T00:19:39Z"
-      repositories 146
-      stars 218
+      repositories 148
+      stars 226
       languages (
         (
           name "JavaScript"
-          count 50
+          count 53
         )
         (
           name "C#"
           count 20
         )
         (
-          name "Shell"
-          count 14
+          name "HTML"
+          count 13
         )
         (
-          name "HTML"
+          name "Shell"
           count 13
         )
         (
@@ -707,24 +819,24 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       description "The foundation of foundations. Our mission is linkness."
       url "https://github.com/link-foundation"
       createdAt "2024-07-20T19:06:38Z"
-      repositories 79
-      stars 46
+      repositories 89
+      stars 50
       languages (
         (
           name "JavaScript"
-          count 42
+          count 52
         )
         (
           name "Rust"
-          count 18
+          count 19
         )
         (
           name "TypeScript"
-          count 11
+          count 8
         )
         (
           name "Python"
-          count 3
+          count 5
         )
         (
           name "Go"
@@ -739,7 +851,7 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       url "https://github.com/linksplatform"
       createdAt "2015-10-14T01:12:20Z"
       repositories 76
-      stars 154
+      stars 155
       languages (
         (
           name "C#"
@@ -769,23 +881,23 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       description null
       url "https://github.com/link-assistant"
       createdAt "2025-11-21T09:35:14Z"
-      repositories 29
-      stars 115
+      repositories 33
+      stars 117
       languages (
         (
           name "JavaScript"
-          count 20
+          count 25
         )
         (
           name "Rust"
           count 4
         )
         (
-          name "TypeScript"
-          count 2
+          name "HTML"
+          count 1
         )
         (
-          name "HTML"
+          name "TypeScript"
           count 1
         )
       )
@@ -878,7 +990,7 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       owner "link-assistant"
       description "The AI that controls AIs to do the automation of automation."
       language "JavaScript"
-      stars 92
+      stars 93
       forks 16
       url "https://github.com/link-assistant/hive-mind"
       createdYear 2025
@@ -896,8 +1008,8 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       owner "konard"
       description """Twitter real-time data visualized as Matrix's "digital rain"/"green rain"/"green screen""""
       language "JavaScript"
-      stars 81
-      forks 42
+      stars 83
+      forks 40
       url "https://github.com/konard/twittermatrix"
       createdYear 2016
       topics ()
@@ -1201,7 +1313,7 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       fullName "link-assistant/agent"
       owner "link-assistant"
       description "Thin agent based on OpenCode CLI (without TUI)"
-      language "TypeScript"
+      language "JavaScript"
       stars 9
       forks 0
       url "https://github.com/link-assistant/agent"
@@ -1215,31 +1327,13 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       )
     )
     (
-      name "formal-ai"
-      fullName "link-assistant/formal-ai"
-      owner "link-assistant"
-      description "Don't know everything, know just enough to get to know anything"
-      language "Rust"
-      stars 9
-      forks 2
-      url "https://github.com/link-assistant/formal-ai"
-      createdYear 2026
-      topics ()
-      fields (
-        "associative"
-        "ai"
-        "ml"
-        "research"
-      )
-    )
-    (
       name "Data.Doublets.Gql"
       fullName "linksplatform/Data.Doublets.Gql"
       owner "linksplatform"
       description null
       language "Rust"
       stars 9
-      forks 4
+      forks 3
       url "https://github.com/linksplatform/Data.Doublets.Gql"
       createdYear 2021
       topics ()
@@ -1331,13 +1425,31 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       )
     )
     (
+      name "formal-ai"
+      fullName "link-assistant/formal-ai"
+      owner "link-assistant"
+      description "Don't know everything, know just enough to get to know anything"
+      language "Rust"
+      stars 8
+      forks 2
+      url "https://github.com/link-assistant/formal-ai"
+      createdYear 2026
+      topics ()
+      fields (
+        "associative"
+        "ai"
+        "ml"
+        "research"
+      )
+    )
+    (
       name "link-cli"
       fullName "link-foundation/link-cli"
       owner "link-foundation"
       description "A CLI tool to manipulate links."
       language "Rust"
       stars 8
-      forks 2
+      forks 4
       url "https://github.com/link-foundation/link-cli"
       createdYear 2024
       topics ()
@@ -1662,39 +1774,39 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       name "npm"
       url "https://www.npmjs.com/~konard"
       status "ok"
-      packages 224
-      downloads 316187
+      packages 264
+      downloads 688949
       downloadsUnit "downloads / month"
       top (
         (
           name "links-notation"
-          downloads 78703
+          downloads 166115
           url "https://www.npmjs.com/package/links-notation"
         )
         (
           name "command-stream"
-          downloads 33876
+          downloads 56618
           url "https://www.npmjs.com/package/command-stream"
         )
         (
-          name "lino-objects-codec"
-          downloads 24094
-          url "https://www.npmjs.com/package/lino-objects-codec"
-        )
-        (
-          name "test-anywhere"
-          downloads 21656
-          url "https://www.npmjs.com/package/test-anywhere"
-        )
-        (
           name "lino-arguments"
-          downloads 21430
+          downloads 46067
           url "https://www.npmjs.com/package/lino-arguments"
         )
         (
           name "lino-env"
-          downloads 20136
+          downloads 37390
           url "https://www.npmjs.com/package/lino-env"
+        )
+        (
+          name "lino-objects-codec"
+          downloads 34916
+          url "https://www.npmjs.com/package/lino-objects-codec"
+        )
+        (
+          name "meta-language"
+          downloads 32021
+          url "https://www.npmjs.com/package/meta-language"
         )
       )
     )
@@ -1703,39 +1815,39 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       name "crates.io"
       url "https://crates.io/users/konard"
       status "ok"
-      packages 36
-      downloads 637350
+      packages 46
+      downloads 873621
       downloadsUnit "downloads total"
       top (
         (
-          name "doublets"
-          downloads 78517
-          url "https://crates.io/crates/doublets"
-        )
-        (
           name "links-notation"
-          downloads 62569
+          downloads 99193
           url "https://crates.io/crates/links-notation"
         )
         (
+          name "doublets"
+          downloads 96614
+          url "https://crates.io/crates/doublets"
+        )
+        (
           name "platform-mem"
-          downloads 51249
+          downloads 69072
           url "https://crates.io/crates/platform-mem"
         )
         (
+          name "lino-arguments"
+          downloads 66380
+          url "https://crates.io/crates/lino-arguments"
+        )
+        (
           name "platform-num"
-          downloads 46081
+          downloads 63645
           url "https://crates.io/crates/platform-num"
         )
         (
           name "platform-data"
-          downloads 45006
+          downloads 62412
           url "https://crates.io/crates/platform-data"
-        )
-        (
-          name "lino-arguments"
-          downloads 44761
-          url "https://crates.io/crates/lino-arguments"
         )
       )
     )
@@ -1744,38 +1856,39 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       name "NuGet"
       url "https://www.nuget.org/profiles/konard"
       status "ok"
-      packages 62
-      downloads 2020822
+      packages 63
+      downloads 2279965
+      linksPlatformDownloads 2261261
       downloadsUnit "downloads total"
       top (
         (
           name "Platform.Exceptions"
-          downloads 139038
+          downloads 154536
           url "https://www.nuget.org/packages/Platform.Exceptions"
         )
         (
-          name "Platform.Interfaces"
-          downloads 136650
-          url "https://www.nuget.org/packages/Platform.Interfaces"
-        )
-        (
           name "Platform.Ranges"
-          downloads 135056
+          downloads 151061
           url "https://www.nuget.org/packages/Platform.Ranges"
         )
         (
-          name "clink"
-          downloads 128819
-          url "https://www.nuget.org/packages/clink"
+          name "Platform.Interfaces"
+          downloads 150475
+          url "https://www.nuget.org/packages/Platform.Interfaces"
         )
         (
           name "Platform.Collections"
-          downloads 126724
+          downloads 144630
           url "https://www.nuget.org/packages/Platform.Collections"
         )
         (
+          name "clink"
+          downloads 133406
+          url "https://www.nuget.org/packages/clink"
+        )
+        (
           name "Platform.Disposables"
-          downloads 119294
+          downloads 132795
           url "https://www.nuget.org/packages/Platform.Disposables"
         )
       )
@@ -1785,34 +1898,39 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       name "PyPI"
       url "https://pypi.org/user/konard/"
       status "ok"
-      packages 5
-      downloads 1046
+      packages 12
+      downloads 3747
       downloadsUnit "downloads / month"
       top (
         (
+          name "link-assistant-router"
+          downloads 1716
+          url "https://pypi.org/project/link-assistant-router/"
+        )
+        (
           name "links-notation"
-          downloads 944
+          downloads 1279
           url "https://pypi.org/project/links-notation/"
         )
         (
           name "retranslator"
-          downloads 38
+          downloads 250
           url "https://pypi.org/project/retranslator/"
         )
         (
-          name "cs2cpp"
-          downloads 26
-          url "https://pypi.org/project/cs2cpp/"
+          name "browser-commander"
+          downloads 71
+          url "https://pypi.org/project/browser-commander/"
         )
         (
-          name "deepclient"
-          downloads 25
-          url "https://pypi.org/project/deepclient/"
+          name "web-capture-python-examples"
+          downloads 68
+          url "https://pypi.org/project/web-capture-python-examples/"
         )
         (
-          name "py2nim"
-          downloads 13
-          url "https://pypi.org/project/py2nim/"
+          name "lino-objects-codec"
+          downloads 60
+          url "https://pypi.org/project/lino-objects-codec/"
         )
       )
     )
@@ -1822,37 +1940,37 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       url "https://hub.docker.com/u/konard"
       status "ok"
       packages 63
-      downloads 309331
+      downloads 422703
       downloadsUnit "pulls total"
       top (
         (
           name "konard/hive-mind"
-          downloads 56099
+          downloads 72556
           url "https://hub.docker.com/r/konard/hive-mind"
         )
         (
           name "konard/hive-mind-dind"
-          downloads 39312
+          downloads 55121
           url "https://hub.docker.com/r/konard/hive-mind-dind"
         )
         (
           name "konard/link-assistant-router"
-          downloads 17155
+          downloads 23978
           url "https://hub.docker.com/r/konard/link-assistant-router"
         )
         (
-          name "konard/box"
-          downloads 8838
-          url "https://hub.docker.com/r/konard/box"
-        )
-        (
           name "konard/sandbox"
-          downloads 8182
+          downloads 13478
           url "https://hub.docker.com/r/konard/sandbox"
         )
         (
+          name "konard/box"
+          downloads 13037
+          url "https://hub.docker.com/r/konard/box"
+        )
+        (
           name "konard/box-dind"
-          downloads 7711
+          downloads 10089
           url "https://hub.docker.com/r/konard/box-dind"
         )
       )
@@ -1862,39 +1980,55 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
       name "GitHub Packages"
       url "https://github.com/konard?tab=packages"
       status "partial"
-      packages 82
-      downloads 20865
+      packages 86
+      downloads 33427
       downloadsUnit "downloads total (rounded)"
       top (
         (
           name "link-assistant/router"
-          downloads 6540
+          downloads 9550
           url "https://github.com/orgs/link-assistant/packages/container/package/router"
         )
         (
-          name "link-foundation/box"
-          downloads 1460
-          url "https://github.com/orgs/link-foundation/packages/container/package/box"
-        )
-        (
           name "link-assistant/formal-ai"
-          downloads 1290
+          downloads 6270
           url "https://github.com/orgs/link-assistant/packages/container/package/formal-ai"
         )
         (
+          name "link-foundation/box"
+          downloads 2630
+          url "https://github.com/orgs/link-foundation/packages/container/package/box"
+        )
+        (
           name "link-foundation/box-dind"
-          downloads 1030
+          downloads 1760
           url "https://github.com/orgs/link-foundation/packages/container/package/box-dind"
         )
         (
           name "link-foundation/box-ruby"
-          downloads 687
+          downloads 881
           url "https://github.com/orgs/link-foundation/packages/container/package/box-ruby"
         )
         (
           name "link-foundation/box-swift"
-          downloads 576
+          downloads 768
           url "https://github.com/orgs/link-foundation/packages/container/package/box-swift"
+        )
+      )
+    )
+    (
+      id "packagist"
+      name "Packagist (PHP)"
+      url "https://packagist.org/users/konard/"
+      status "ok"
+      packages 1
+      downloads null
+      downloadsUnit null
+      top (
+        (
+          name "link-foundation/links-notation"
+          downloads 18
+          url "https://packagist.org/packages/link-foundation/links-notation"
         )
       )
     )
@@ -1947,11 +2081,10 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
     )
   )
   packageRegistries (
-    collectedAt "2026-10-28T15:58:41.599Z"
+    collectedAt "2026-12-20T09:43:53.772Z"
     checked 33
     empty (
       "RubyGems"
-      "Packagist (PHP)"
       "JSR"
       "Visual Studio Marketplace"
       "Open VSX"
@@ -1987,7 +2120,7 @@ I in 🥰 with Rust, JavaScript, C#, C++, Python.")
         note "download counts are rounded by github.com and cover public packages only"
       )
     )
-    droppedPackages 24
+    droppedPackages 26
   )
   stackOverflow (
     url "https://stackoverflow.com/users/710069/konard"

@@ -1,3 +1,5 @@
+import { linksNuget } from '../data/figures';
+
 // Reviewed descriptions of utility, keyed by employer. The first list follows
 // experience.js. The second follows the English HH descriptions (one-based
 // references reuse a benefit where both sources describe the same work).
@@ -59,8 +61,8 @@ export const benefits = {
       'Организовал работу международной команды и выпуск версий для более чем 80 репозиториев.',
     ],
     [
-      'Provided reusable associative database engines with about 1.9M NuGet downloads.',
-      'Создал переиспользуемые движки ассоциативных баз данных с примерно 1,9 млн загрузок в NuGet.',
+      `Provided reusable associative database engines with ${linksNuget.en} NuGet downloads.`,
+      `Создал переиспользуемые движки ассоциативных баз данных (${linksNuget.ru} загрузок из NuGet).`,
     ],
     [
       'Gave developers a common format for exchanging linked data with Links Notation.',

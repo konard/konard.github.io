@@ -1,4 +1,5 @@
 import github from './github.lino';
+import { benefits } from '../cv/benefits';
 import { experience } from './experience';
 import { about, atLeast, crateCount, crateDownloads, floorTwoDigits, npmMonthly, ownRepositoriesText } from './figures';
 import { products, positions } from './positions';
@@ -31,7 +32,7 @@ describe('figures quoted in texts (issue #47)', () => {
       new RegExp(`^${ownRepositories} original .* in ${organizations} organizations`),
     );
     expect(ownRepositoriesText.ru).toMatch(
-      new RegExp(`^${ownRepositories} собственных .* в ${organizations} организациях`),
+      new RegExp(`^${ownRepositories} собственн(ый|ых) .* в ${organizations} организациях`),
     );
   });
 
@@ -46,6 +47,24 @@ describe('figures quoted in texts (issue #47)', () => {
     expect(rust.strengths.flatMap((s) => s.items ?? [])).toContain(`crates.io (${crateCount.en})`);
     const bullets = experience.flatMap((job) => job.bullets ?? []);
     expect(texts(bullets).some((t) => t.includes(npmMonthly('links-notation').ru))).toBe(true);
+  });
+
+  it('uses the LinksPlatform share of NuGet downloads across direct and business descriptions', () => {
+    const nuget = github.registries.find((r) => r.id === 'nuget');
+    expect(nuget.linksPlatformDownloads).toBeGreaterThan(0);
+    expect(nuget.linksPlatformDownloads).toBeLessThan(nuget.downloads);
+    const count = about(nuget.linksPlatformDownloads);
+    for (const lang of ['en', 'ru']) {
+      for (const rows of [
+        achievements,
+        products.map((p) => p.summary),
+        positions.map((p) => p.profile),
+        experience.find((j) => j.id === 'linksplatform').bullets,
+      ]) {
+        expect(rows.some((row) => row[lang].includes(count[lang]))).toBe(true);
+      }
+      expect(benefits.linksplatform[1][lang === 'en' ? 0 : 1]).toContain(count[lang]);
+    }
   });
 
   it('leaves none of the stale figures behind', () => {

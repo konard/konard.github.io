@@ -308,6 +308,7 @@ export const STACK = [
       ru: 'Небольшие библиотеки, из которых собраны движки; каждую можно использовать отдельно.',
     },
     repos: [
+      ['link-foundation/ui', { en: 'An associative UI framework.', ru: 'Фреймворк для ассоциативных интерфейсов.' }],
       ['linksplatform/Interfaces', { en: 'The common interfaces of the platform.', ru: 'Общие интерфейсы платформы.' }],
       [
         'linksplatform/Delegates',
@@ -606,6 +607,26 @@ export const STACK = [
       ru: 'Контейнеры, команды, тесты, логи, документация и непрерывная интеграция, с помощью которых собраны остальные слои.',
     },
     repos: [
+      ['link-foundation/net-probe', { en: 'Network diagnostics.', ru: 'Диагностика сети.' }],
+      ['link-foundation/tunnelink', { en: 'Networking tools.', ru: 'Сетевые инструменты.' }],
+      ['link-foundation/any-api', { en: 'Access web resources as APIs.', ru: 'Доступ к веб-ресурсам через API.' }],
+      [
+        'link-foundation/code-evolution',
+        { en: 'Trace changes through version history.', ru: 'Отслеживание изменений кода по истории версий.' },
+      ],
+      ['link-foundation/code-quality', { en: 'Score code quality.', ru: 'Оценка качества кода.' }],
+      [
+        'link-foundation/file-converter',
+        { en: 'Convert files between formats.', ru: 'Преобразование форматов файлов.' },
+      ],
+      ['link-foundation/ci-cd', { en: 'A CI/CD tool and library.', ru: 'Инструмент и библиотека для CI/CD.' }],
+      [
+        'link-assistant/hive-runners',
+        {
+          en: 'Deploy and manage GitHub Actions and GitLab runners.',
+          ru: 'Развёртывание и управление исполнителями GitHub Actions и GitLab.',
+        },
+      ],
       [
         'link-foundation/box',
         {
@@ -803,10 +824,12 @@ export const STACK = [
     title: { en: 'AI-driven development', ru: 'Разработка с помощью ИИ' },
     glyph: '12 23 33',
     summary: {
-      en: 'Repository templates where AI writes the code and the pipeline checks it, in eight languages.',
-      ru: 'Шаблоны репозиториев, в которых код пишет ИИ, а конвейер его проверяет, на восьми языках.',
+      en: 'Repository templates where AI writes the code and the pipeline checks it.',
+      ru: 'Шаблоны репозиториев, в которых код пишет ИИ, а конвейер его проверяет.',
     },
     repos: [
+      ['link-foundation/swift-ai-driven-development-pipeline-template', { en: 'For Swift.', ru: 'Для Swift.' }],
+      ['link-foundation/kotlin-ai-driven-development-pipeline-template', { en: 'For Kotlin.', ru: 'Для Kotlin.' }],
       [
         'link-foundation/js-ai-driven-development-pipeline-template',
         { en: 'For JavaScript and TypeScript.', ru: 'Для JavaScript и TypeScript.' },
@@ -832,6 +855,15 @@ export const STACK = [
       ru: 'Агенты и логический вывод, использующие связи как память: автоматизация автоматизации.',
     },
     repos: [
+      ['link-assistant/any-ai-api', { en: 'Programmatic access to AI.', ru: 'Программный доступ к ИИ.' }],
+      [
+        'link-assistant/hive-agents',
+        { en: 'Background AI agents accessible via Telegram.', ru: 'Фоновые ИИ-агенты с доступом через Telegram.' },
+      ],
+      [
+        'link-assistant/hive-mind-control-center',
+        { en: 'Manage Hive Mind deployments.', ru: 'Управление развёртыванием Hive Mind.' },
+      ],
       [
         'link-assistant/hive-mind',
         {

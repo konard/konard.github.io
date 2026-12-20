@@ -1,0 +1,83 @@
+[09:31:28] manifest scan: npm=477 crates=286 pypi=44 rubygems=0 packagist=22 pub=2 hex=0 go=16 nuget=279 swift=3 maven=49 homebrew=1; tree errors 0; truncated 0
+[09:31:28] start npm
+[09:31:28] start crates
+[09:31:28] start nuget
+[09:31:28] start pypi
+[09:31:28] start dockerhub
+[09:31:28] start github-packages
+[09:31:28] start rubygems
+[09:31:28] start packagist
+[09:31:28] start go
+[09:31:28] start jsr
+[09:31:28] start vscode
+[09:31:28] start openvsx
+[09:31:28] start maven
+[09:31:28] start pub
+[09:31:28] start hex
+[09:31:28] start anaconda
+[09:31:28] start aur
+[09:31:28] start nimble
+[09:31:28] start swift
+[09:31:28] start homebrew
+[09:31:28] done  homebrew: ok, 1 packages
+[09:31:29] done  pub: none, 0 packages
+[09:31:29] done  nimble: ok, 2 packages
+[09:31:29] done  aur: none, 0 packages
+[09:31:29] done  openvsx: none, 0 packages
+[09:31:29] done  hex: none, 0 packages
+[09:31:30] done  anaconda: none, 0 packages
+[09:31:30] done  jsr: none, 0 packages
+[09:31:30] done  vscode: none, 0 packages
+[09:31:32] done  packagist: ok, 1 packages
+[09:31:32] done  swift: none, 0 packages
+[09:31:33] done  rubygems: none, 0 packages
+[09:31:34] done  nuget: ok, 63 packages
+[09:31:35] done  dockerhub: ok, 63 packages
+[09:31:41] done  github-packages: partial, 109 packages
+[09:31:55] done  pypi: ok, 12 packages
+[09:33:22] FAIL  go: TypeError: Cannot read properties of null (reading 'Version')
+    at collectGo (./experiments/collect-registries.cjs:805:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async guarded (./experiments/collect-registries.cjs:93:17)
+    at async Promise.all (index 8)
+    at async main (./experiments/collect-registries.cjs:1197:22)
+[09:33:29] done  maven: none, 0 packages
+[09:33:56] done  crates: ok, 46 packages
+[09:37:46] done  npm: ok, 266 packages
+[09:37:46] wrote docs/case-studies/issue-33/data/registries.json in 393s
+[09:37:46] npm              ok         266 pkgs       689076 dl
+[09:37:46] crates           ok          46 pkgs       873621 dl
+[09:37:46] nuget            ok          63 pkgs      2279965 dl
+[09:37:46] pypi             ok          12 pkgs         3747 dl
+[09:37:46] dockerhub        ok          63 pkgs       422703 dl
+[09:37:46] github-packages  partial    109 pkgs        61458 dl
+[09:37:46] rubygems         none         0 pkgs            0 dl
+[09:37:46] packagist        ok           1 pkgs           18 dl
+[09:37:46] go               blocked      0 pkgs            0 dl
+[09:37:46] jsr              none         0 pkgs            0 dl
+[09:37:46] vscode           none         0 pkgs            0 dl
+[09:37:46] openvsx          none         0 pkgs            0 dl
+[09:37:46] maven            none         0 pkgs            0 dl
+[09:37:46] pub              none         0 pkgs            0 dl
+[09:37:46] hex              none         0 pkgs            0 dl
+[09:37:46] anaconda         none         0 pkgs            0 dl
+[09:37:46] aur              none         0 pkgs            0 dl
+[09:37:46] nimble           ok           2 pkgs            0 dl
+[09:37:46] swift            none         0 pkgs            0 dl
+[09:37:46] homebrew         ok           1 pkgs            0 dl
+[09:37:46] scanning 774 repositories of 16 owners
+[09:37:55] hackage=0 opam=0 cpan=0 clojars=0 luarocks=0 lean=7 julia=0 cocoapods=0 snap=2 flathub=1 chocolatey=0 winget=0 chrome-web-store=805
+[09:43:12] hackage           manifests   0  lookups 17  hits 0
+[09:43:12] opam              manifests   0  lookups 0  hits 0
+[09:43:12] cpan              manifests   0  lookups 17  hits 0
+[09:43:12] clojars           manifests   0  lookups 17  hits 0
+[09:43:12] luarocks          manifests   0  lookups 17  hits 0
+[09:43:12] lean              manifests   7  lookups 24  hits 0
+[09:43:12] julia             manifests   0  lookups 0  hits 0
+[09:43:12] cocoapods         manifests   0  lookups 1  hits 0
+[09:43:12] snap              manifests   2  lookups 2  hits 0
+[09:43:12] flathub           manifests   1  lookups 1  hits 0
+[09:43:12] chocolatey        manifests   0  lookups 17  hits 0
+[09:43:12] winget            manifests   0  lookups 2  hits 0
+[09:43:12] chrome-web-store  manifests  15  lookups 13  hits 0
+[09:43:12] wrote docs/case-studies/issue-33/data/registries-other.json

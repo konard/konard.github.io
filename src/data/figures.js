@@ -28,6 +28,9 @@ export const atLeast = (value) => ({
 
 export const registry = (id) => github.registries.find((r) => r.id === id);
 
+// The NuGet account also publishes packages owned by Link.Foundation.
+export const linksNuget = about(registry('nuget').linksPlatformDownloads);
+
 /** Monthly npm downloads of a package, as the registries section shows them. */
 export function npmMonthly(name) {
   const pkg = registry('npm').top.find((p) => p.name === name);

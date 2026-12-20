@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-20T09:22:50.030Z",
+  "collectedAt": "2026-12-20T09:43:53.772Z",
   "generator": "experiments/collect-registries.cjs",
   "owners": [
     "correlation-center",
@@ -22,26 +22,21 @@
   "manifestScan": {
     "repositories": 774,
     "manifests": {
-      "npm": 454,
-      "crates": 275,
-      "pypi": 43,
+      "npm": 477,
+      "crates": 286,
+      "pypi": 44,
       "rubygems": 0,
-      "packagist": 21,
+      "packagist": 22,
       "pub": 2,
       "hex": 0,
-      "go": 15,
+      "go": 16,
       "nuget": 279,
       "swift": 3,
-      "maven": 48,
+      "maven": 49,
       "homebrew": 1
     },
-    "truncatedTrees": 2,
-    "treeErrors": [
-      {
-        "repo": "konard/VisageDvachevsky-NvMnd",
-        "error": "gh: Not Found (HTTP 404)"
-      }
-    ]
+    "truncatedTrees": 0,
+    "treeErrors": []
   },
   "summary": {
     "registriesChecked": 20,
@@ -92,7 +87,7 @@
       "dockerhub": {
         "status": "ok",
         "packages": 63,
-        "downloads": 422697,
+        "downloads": 422703,
         "downloadsPeriod": "all-time pulls"
       },
       "github-packages": {
@@ -3671,7 +3666,7 @@
       ],
       "discovery": [
         "user listing + 6 scope listings + maintainer search (257 hits)",
-        "265 package.json names in repos, 143 not in listings, 4 confirmed on npm"
+        "269 package.json names in repos, 146 not in listings, 4 confirmed on npm"
       ],
       "status": "ok",
       "note": "Downloads are npm \"last-month\" (2026-11-20..2026-12-19). Listings include every package konard or the related npm orgs can write to.",
@@ -4386,7 +4381,7 @@
         }
       ],
       "discovery": [
-        "user listing; 168 Cargo.toml package names in repos, 125 checked individually, 0 extra confirmed"
+        "user listing; 171 Cargo.toml package names in repos, 126 checked individually, 0 extra confirmed"
       ],
       "status": "ok",
       "note": "downloads = all-time; recentDownloads = last 90 days (crates.io definition).",
@@ -5785,7 +5780,7 @@
       ],
       "discovery": [
         "XML-RPC user_packages (the HTML user page is behind a JS challenge)",
-        "35 Python project names in repos, 3 extra confirmed on PyPI"
+        "36 Python project names in repos, 3 extra confirmed on PyPI"
       ],
       "status": "ok",
       "note": "Downloads from pypistats.org (last 30 days, excludes mirrors).",
@@ -6170,7 +6165,7 @@
           "version": null,
           "description": null,
           "url": "https://hub.docker.com/r/konard/box-go-dind",
-          "downloads": 5128,
+          "downloads": 5130,
           "downloadsPeriod": "all-time pulls",
           "stars": 0,
           "lastUpdated": "2026-12-03T04:19:37.907794Z"
@@ -6310,7 +6305,7 @@
           "version": null,
           "description": null,
           "url": "https://hub.docker.com/r/konard/sandbox-go",
-          "downloads": 3635,
+          "downloads": 3637,
           "downloadsPeriod": "all-time pulls",
           "stars": 0,
           "lastUpdated": "2026-03-31T00:38:45.372113Z"
@@ -6350,7 +6345,7 @@
           "version": null,
           "description": null,
           "url": "https://hub.docker.com/r/konard/sandbox-js",
-          "downloads": 3480,
+          "downloads": 3482,
           "downloadsPeriod": "all-time pulls",
           "stars": 0,
           "lastUpdated": "2026-03-31T00:23:45.22246Z"
@@ -6501,7 +6496,7 @@
       "note": "downloads = all-time pull_count.",
       "totals": {
         "packages": 63,
-        "downloads": 422697,
+        "downloads": 422703,
         "downloadsPeriod": "all-time pulls"
       }
     },
@@ -8145,7 +8140,7 @@
         }
       ],
       "discovery": [
-        "vendor listings; 12 composer.json names in repos checked"
+        "vendor listings; 13 composer.json names in repos checked"
       ],
       "status": "ok",
       "note": null,
@@ -8164,7 +8159,7 @@
           "account": "go.mod files in all repositories",
           "kind": "derived",
           "found": true,
-          "packages": 13
+          "packages": 14
         }
       ],
       "packages": [
@@ -8206,20 +8201,20 @@
         }
       ],
       "discovery": [
+        "skipped github.com/URALINNOVATSIYA/codec (foreign owner, in konard/codec)",
         "skipped chat-service (not a github.com path, in konard/MixaByk1996-groupbuy-bot)",
         "skipped gateway (not a github.com path, in konard/MixaByk1996-groupbuy-bot)",
+        "skipped payment-service (not a github.com path, in konard/MixaByk1996-groupbuy-bot)",
         "skipped search-service (not a github.com path, in konard/MixaByk1996-groupbuy-bot)",
         "skipped backend (not a github.com path, in konard/Payel-git-ol-Octra)",
-        "skipped payment-service (not a github.com path, in konard/MixaByk1996-groupbuy-bot)",
-        "skipped probe (not a github.com path, in link-foundation/links-notation)",
         "skipped issue282parity (not a github.com path, in link-foundation/links-notation)",
         "skipped issue288 (not a github.com path, in link-foundation/links-notation)",
+        "skipped probe (not a github.com path, in link-foundation/links-notation)",
         "skipped issue314probe (not a github.com path, in link-foundation/links-notation)",
-        "skipped github.com/URALINNOVATSIYA/codec (foreign owner, in konard/codec)",
-        "13 go.mod module paths found in repos"
+        "14 go.mod module paths found in repos"
       ],
       "status": "ok",
-      "note": "The Go proxy serves any public module on demand; pseudoVersionOnly=true means no semver tag was ever published. Go has no public download counts.",
+      "note": "The Go proxy serves any public module on demand; pseudoVersionOnly=true means the current version list has no semver tags. Go has no public download counts.",
       "totals": {
         "packages": 3,
         "downloads": 0,
@@ -8503,7 +8498,7 @@
       ],
       "packages": [],
       "discovery": [
-        "14 candidate groupIds queried; 48 pom.xml/build.gradle files exist in repos"
+        "14 candidate groupIds queried; 49 pom.xml/build.gradle files exist in repos"
       ],
       "status": "none",
       "note": "Maven Central publishes no per-artifact download counts.",

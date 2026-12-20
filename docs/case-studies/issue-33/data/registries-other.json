@@ -1,14 +1,9 @@
 {
-  "collectedAt": "2026-12-20T09:23:52.756Z",
+  "collectedAt": "2026-12-20T09:43:12.783Z",
   "generator": "experiments/collect-other-registries.cjs",
   "repositories": 774,
-  "truncatedTrees": 2,
-  "treeErrors": [
-    {
-      "repo": "konard/VisageDvachevsky-NvMnd",
-      "error": "gh: Not Found (HTTP 404)"
-    }
-  ],
+  "truncatedTrees": 0,
+  "treeErrors": [],
   "registries": {
     "hackage": {
       "manifests": [],
@@ -85,11 +80,11 @@
     },
     "chrome-web-store": {
       "manifests": [
-        "deep-foundation/perception-app/extension/manifest.json",
-        "deep-foundation/deepmemo-app/extension/manifest.json",
         "deep-foundation/browser-extension/extension/manifest.json",
-        "deep-foundation/sdk/extension/manifest.json",
+        "deep-foundation/deepmemo-app/extension/manifest.json",
         "deep-foundation/deep-memo-app/extension/manifest.json",
+        "deep-foundation/sdk/extension/manifest.json",
+        "deep-foundation/perception-app/extension/manifest.json",
         "link-foundation/browser-commander/js/extension/manifest.json",
         "link-foundation/browser-commander/rust/src/browser/extension_relay/extension_assets/manifest.json",
         "link-foundation/browser-commander/python/src/browser_commander/browser/extension_assets/manifest.json",
@@ -108,8 +103,8 @@
   "lookups": [
     {
       "registry": "hackage",
-      "query": "konard",
-      "url": "https://hackage.haskell.org/user/konard",
+      "query": "drakonard",
+      "url": "https://hackage.haskell.org/user/drakonard",
       "status": 404,
       "hit": false
     },
@@ -122,22 +117,22 @@
     },
     {
       "registry": "hackage",
+      "query": "konard",
+      "url": "https://hackage.haskell.org/user/konard",
+      "status": 404,
+      "hit": false
+    },
+    {
+      "registry": "hackage",
       "query": "deep-assistant",
       "url": "https://hackage.haskell.org/user/deep-assistant",
       "status": 404,
       "hit": false
     },
     {
-      "registry": "hackage",
-      "query": "drakonard",
-      "url": "https://hackage.haskell.org/user/drakonard",
-      "status": 404,
-      "hit": false
-    },
-    {
       "registry": "cpan",
-      "query": "konard",
-      "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:KONARD&size=1",
+      "query": "drakonard",
+      "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:DRAKONARD&size=1",
       "status": 200,
       "hit": false
     },
@@ -150,29 +145,29 @@
     },
     {
       "registry": "cpan",
-      "query": "drakonard",
-      "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:DRAKONARD&size=1",
-      "status": 200,
-      "hit": false
-    },
-    {
-      "registry": "cpan",
       "query": "correlation-center",
       "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:CORRELATIONCENTER&size=1",
       "status": 200,
       "hit": false
     },
     {
-      "registry": "luarocks",
+      "registry": "cpan",
       "query": "konard",
-      "url": "https://luarocks.org/modules/konard",
-      "status": 404,
+      "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:KONARD&size=1",
+      "status": 200,
       "hit": false
     },
     {
       "registry": "luarocks",
       "query": "drakonard",
       "url": "https://luarocks.org/modules/drakonard",
+      "status": 404,
+      "hit": false
+    },
+    {
+      "registry": "luarocks",
+      "query": "correlation-center",
+      "url": "https://luarocks.org/modules/correlation-center",
       "status": 404,
       "hit": false
     },
@@ -185,15 +180,15 @@
     },
     {
       "registry": "luarocks",
-      "query": "correlation-center",
-      "url": "https://luarocks.org/modules/correlation-center",
+      "query": "konard",
+      "url": "https://luarocks.org/modules/konard",
       "status": 404,
       "hit": false
     },
     {
       "registry": "clojars",
-      "query": "konard",
-      "url": "https://clojars.org/api/users/konard",
+      "query": "drakonard",
+      "url": "https://clojars.org/api/users/drakonard",
       "status": 404,
       "hit": false
     },
@@ -213,8 +208,15 @@
     },
     {
       "registry": "clojars",
+      "query": "konard",
+      "url": "https://clojars.org/api/users/konard",
+      "status": 404,
+      "hit": false
+    },
+    {
+      "registry": "chocolatey",
       "query": "drakonard",
-      "url": "https://clojars.org/api/users/drakonard",
+      "url": "https://community.chocolatey.org/profiles/drakonard",
       "status": 404,
       "hit": false
     },
@@ -227,13 +229,6 @@
     },
     {
       "registry": "chocolatey",
-      "query": "correlation-center",
-      "url": "https://community.chocolatey.org/profiles/correlation-center",
-      "status": 404,
-      "hit": false
-    },
-    {
-      "registry": "chocolatey",
       "query": "deep-assistant",
       "url": "https://community.chocolatey.org/profiles/deep-assistant",
       "status": 404,
@@ -241,8 +236,8 @@
     },
     {
       "registry": "chocolatey",
-      "query": "drakonard",
-      "url": "https://community.chocolatey.org/profiles/drakonard",
+      "query": "correlation-center",
+      "url": "https://community.chocolatey.org/profiles/correlation-center",
       "status": 404,
       "hit": false
     },
@@ -255,15 +250,15 @@
     },
     {
       "registry": "lean",
-      "query": "deep-assistant",
-      "url": "https://reservoir.lean-lang.org/@deep-assistant",
+      "query": "correlation-center",
+      "url": "https://reservoir.lean-lang.org/@correlation-center",
       "status": 404,
       "hit": false
     },
     {
       "registry": "lean",
-      "query": "correlation-center",
-      "url": "https://reservoir.lean-lang.org/@correlation-center",
+      "query": "deep-assistant",
+      "url": "https://reservoir.lean-lang.org/@deep-assistant",
       "status": 404,
       "hit": false
     },
@@ -276,16 +271,9 @@
     },
     {
       "registry": "hackage",
-      "query": "deep-foundation",
-      "url": "https://hackage.haskell.org/user/deep-foundation",
+      "query": "Gls-full",
+      "url": "https://hackage.haskell.org/user/Gls-full",
       "status": 404,
-      "hit": false
-    },
-    {
-      "registry": "cpan",
-      "query": "deep-foundation",
-      "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:DEEPFOUNDATION&size=1",
-      "status": 200,
       "hit": false
     },
     {
@@ -297,8 +285,8 @@
     },
     {
       "registry": "hackage",
-      "query": "Gls-full",
-      "url": "https://hackage.haskell.org/user/Gls-full",
+      "query": "link-assistant",
+      "url": "https://hackage.haskell.org/user/link-assistant",
       "status": 404,
       "hit": false
     },
@@ -310,13 +298,6 @@
       "hit": false
     },
     {
-      "registry": "luarocks",
-      "query": "deep-foundation",
-      "url": "https://luarocks.org/modules/deep-foundation",
-      "status": 404,
-      "hit": false
-    },
-    {
       "registry": "cpan",
       "query": "EfficiencyParadigm",
       "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:EFFICIENCYPARADIGM&size=1",
@@ -324,10 +305,10 @@
       "hit": false
     },
     {
-      "registry": "hackage",
+      "registry": "cpan",
       "query": "link-assistant",
-      "url": "https://hackage.haskell.org/user/link-assistant",
-      "status": 404,
+      "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:LINKASSISTANT&size=1",
+      "status": 200,
       "hit": false
     },
     {
@@ -345,16 +326,23 @@
       "hit": false
     },
     {
-      "registry": "clojars",
+      "registry": "hackage",
       "query": "deep-foundation",
-      "url": "https://clojars.org/api/users/deep-foundation",
+      "url": "https://hackage.haskell.org/user/deep-foundation",
+      "status": 404,
+      "hit": false
+    },
+    {
+      "registry": "luarocks",
+      "query": "link-assistant",
+      "url": "https://luarocks.org/modules/link-assistant",
       "status": 404,
       "hit": false
     },
     {
       "registry": "cpan",
-      "query": "link-assistant",
-      "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:LINKASSISTANT&size=1",
+      "query": "deep-foundation",
+      "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:DEEPFOUNDATION&size=1",
       "status": 200,
       "hit": false
     },
@@ -373,13 +361,6 @@
       "hit": false
     },
     {
-      "registry": "luarocks",
-      "query": "link-assistant",
-      "url": "https://luarocks.org/modules/link-assistant",
-      "status": 404,
-      "hit": false
-    },
-    {
       "registry": "clojars",
       "query": "link-assistant",
       "url": "https://clojars.org/api/users/link-assistant",
@@ -387,9 +368,9 @@
       "hit": false
     },
     {
-      "registry": "chocolatey",
+      "registry": "luarocks",
       "query": "deep-foundation",
-      "url": "https://community.chocolatey.org/profiles/deep-foundation",
+      "url": "https://luarocks.org/modules/deep-foundation",
       "status": 404,
       "hit": false
     },
@@ -408,16 +389,16 @@
       "hit": false
     },
     {
-      "registry": "chocolatey",
-      "query": "link-assistant",
-      "url": "https://community.chocolatey.org/profiles/link-assistant",
+      "registry": "clojars",
+      "query": "deep-foundation",
+      "url": "https://clojars.org/api/users/deep-foundation",
       "status": 404,
       "hit": false
     },
     {
-      "registry": "lean",
-      "query": "deep-foundation",
-      "url": "https://reservoir.lean-lang.org/@deep-foundation",
+      "registry": "chocolatey",
+      "query": "link-assistant",
+      "url": "https://community.chocolatey.org/profiles/link-assistant",
       "status": 404,
       "hit": false
     },
@@ -436,6 +417,13 @@
       "hit": false
     },
     {
+      "registry": "chocolatey",
+      "query": "deep-foundation",
+      "url": "https://community.chocolatey.org/profiles/deep-foundation",
+      "status": 404,
+      "hit": false
+    },
+    {
       "registry": "lean",
       "query": "link-assistant",
       "url": "https://reservoir.lean-lang.org/@link-assistant",
@@ -443,9 +431,9 @@
       "hit": false
     },
     {
-      "registry": "hackage",
-      "query": "linksplatform",
-      "url": "https://hackage.haskell.org/user/linksplatform",
+      "registry": "lean",
+      "query": "deep-foundation",
+      "url": "https://reservoir.lean-lang.org/@deep-foundation",
       "status": 404,
       "hit": false
     },
@@ -464,9 +452,16 @@
       "hit": false
     },
     {
-      "registry": "cpan",
+      "registry": "hackage",
       "query": "linksplatform",
-      "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:LINKSPLATFORM&size=1",
+      "url": "https://hackage.haskell.org/user/linksplatform",
+      "status": 404,
+      "hit": false
+    },
+    {
+      "registry": "cpan",
+      "query": "links-games",
+      "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:LINKSGAMES&size=1",
       "status": 200,
       "hit": false
     },
@@ -478,13 +473,6 @@
       "hit": false
     },
     {
-      "registry": "cpan",
-      "query": "links-games",
-      "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:LINKSGAMES&size=1",
-      "status": 200,
-      "hit": false
-    },
-    {
       "registry": "hackage",
       "query": "meteor-shuttler",
       "url": "https://hackage.haskell.org/user/meteor-shuttler",
@@ -492,9 +480,16 @@
       "hit": false
     },
     {
-      "registry": "luarocks",
+      "registry": "cpan",
       "query": "linksplatform",
-      "url": "https://luarocks.org/modules/linksplatform",
+      "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:LINKSPLATFORM&size=1",
+      "status": 200,
+      "hit": false
+    },
+    {
+      "registry": "luarocks",
+      "query": "links-games",
+      "url": "https://luarocks.org/modules/links-games",
       "status": 404,
       "hit": false
     },
@@ -506,13 +501,6 @@
       "hit": false
     },
     {
-      "registry": "luarocks",
-      "query": "links-games",
-      "url": "https://luarocks.org/modules/links-games",
-      "status": 404,
-      "hit": false
-    },
-    {
       "registry": "cpan",
       "query": "meteor-shuttler",
       "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:METEORSHUTTLER&size=1",
@@ -520,16 +508,9 @@
       "hit": false
     },
     {
-      "registry": "clojars",
-      "query": "linksplatform",
-      "url": "https://clojars.org/api/users/linksplatform",
-      "status": 404,
-      "hit": false
-    },
-    {
       "registry": "luarocks",
-      "query": "meteor-shuttler",
-      "url": "https://luarocks.org/modules/meteor-shuttler",
+      "query": "linksplatform",
+      "url": "https://luarocks.org/modules/linksplatform",
       "status": 404,
       "hit": false
     },
@@ -548,6 +529,20 @@
       "hit": false
     },
     {
+      "registry": "luarocks",
+      "query": "meteor-shuttler",
+      "url": "https://luarocks.org/modules/meteor-shuttler",
+      "status": 404,
+      "hit": false
+    },
+    {
+      "registry": "clojars",
+      "query": "linksplatform",
+      "url": "https://clojars.org/api/users/linksplatform",
+      "status": 404,
+      "hit": false
+    },
+    {
       "registry": "clojars",
       "query": "meteor-shuttler",
       "url": "https://clojars.org/api/users/meteor-shuttler",
@@ -556,8 +551,8 @@
     },
     {
       "registry": "chocolatey",
-      "query": "linksplatform",
-      "url": "https://community.chocolatey.org/profiles/linksplatform",
+      "query": "links-games",
+      "url": "https://community.chocolatey.org/profiles/links-games",
       "status": 404,
       "hit": false
     },
@@ -570,15 +565,15 @@
     },
     {
       "registry": "chocolatey",
-      "query": "links-games",
-      "url": "https://community.chocolatey.org/profiles/links-games",
+      "query": "linksplatform",
+      "url": "https://community.chocolatey.org/profiles/linksplatform",
       "status": 404,
       "hit": false
     },
     {
       "registry": "lean",
-      "query": "linksplatform",
-      "url": "https://reservoir.lean-lang.org/@linksplatform",
+      "query": "links-games",
+      "url": "https://reservoir.lean-lang.org/@links-games",
       "status": 404,
       "hit": false
     },
@@ -591,15 +586,22 @@
     },
     {
       "registry": "lean",
-      "query": "links-games",
-      "url": "https://reservoir.lean-lang.org/@links-games",
+      "query": "link-foundation",
+      "url": "https://reservoir.lean-lang.org/@link-foundation",
       "status": 404,
       "hit": false
     },
     {
       "registry": "lean",
-      "query": "link-foundation",
-      "url": "https://reservoir.lean-lang.org/@link-foundation",
+      "query": "linksplatform",
+      "url": "https://reservoir.lean-lang.org/@linksplatform",
+      "status": 404,
+      "hit": false
+    },
+    {
+      "registry": "hackage",
+      "query": "open-online-tools",
+      "url": "https://hackage.haskell.org/user/open-online-tools",
       "status": 404,
       "hit": false
     },
@@ -618,10 +620,10 @@
       "hit": false
     },
     {
-      "registry": "hackage",
+      "registry": "cpan",
       "query": "open-online-tools",
-      "url": "https://hackage.haskell.org/user/open-online-tools",
-      "status": 404,
+      "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:OPENONLINETOOLS&size=1",
+      "status": 200,
       "hit": false
     },
     {
@@ -632,17 +634,10 @@
       "hit": false
     },
     {
-      "registry": "cpan",
-      "query": "OSWS",
-      "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:OSWS&size=1",
-      "status": 200,
-      "hit": false
-    },
-    {
-      "registry": "cpan",
+      "registry": "luarocks",
       "query": "open-online-tools",
-      "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:OPENONLINETOOLS&size=1",
-      "status": 200,
+      "url": "https://luarocks.org/modules/open-online-tools",
+      "status": 404,
       "hit": false
     },
     {
@@ -660,23 +655,9 @@
       "hit": false
     },
     {
-      "registry": "luarocks",
-      "query": "OSWS",
-      "url": "https://luarocks.org/modules/OSWS",
-      "status": 404,
-      "hit": false
-    },
-    {
-      "registry": "luarocks",
+      "registry": "clojars",
       "query": "open-online-tools",
-      "url": "https://luarocks.org/modules/open-online-tools",
-      "status": 404,
-      "hit": false
-    },
-    {
-      "registry": "luarocks",
-      "query": "Qvinciy",
-      "url": "https://luarocks.org/modules/Qvinciy",
+      "url": "https://clojars.org/api/users/open-online-tools",
       "status": 404,
       "hit": false
     },
@@ -688,16 +669,9 @@
       "hit": false
     },
     {
-      "registry": "clojars",
-      "query": "OSWS",
-      "url": "https://clojars.org/api/users/OSWS",
-      "status": 404,
-      "hit": false
-    },
-    {
-      "registry": "clojars",
-      "query": "open-online-tools",
-      "url": "https://clojars.org/api/users/open-online-tools",
+      "registry": "luarocks",
+      "query": "Qvinciy",
+      "url": "https://luarocks.org/modules/Qvinciy",
       "status": 404,
       "hit": false
     },
@@ -717,9 +691,16 @@
     },
     {
       "registry": "chocolatey",
-      "query": "OSWS",
-      "url": "https://community.chocolatey.org/profiles/OSWS",
+      "query": "open-online-tools",
+      "url": "https://community.chocolatey.org/profiles/open-online-tools",
       "status": 404,
+      "hit": false
+    },
+    {
+      "registry": "cpan",
+      "query": "OSWS",
+      "url": "https://fastapi.metacpan.org/v1/release/_search?q=author:OSWS&size=1",
+      "status": 200,
       "hit": false
     },
     {
@@ -730,23 +711,9 @@
       "hit": false
     },
     {
-      "registry": "chocolatey",
-      "query": "open-online-tools",
-      "url": "https://community.chocolatey.org/profiles/open-online-tools",
-      "status": 404,
-      "hit": false
-    },
-    {
-      "registry": "chocolatey",
-      "query": "Qvinciy",
-      "url": "https://community.chocolatey.org/profiles/Qvinciy",
-      "status": 404,
-      "hit": false
-    },
-    {
-      "registry": "lean",
+      "registry": "luarocks",
       "query": "OSWS",
-      "url": "https://reservoir.lean-lang.org/@OSWS",
+      "url": "https://luarocks.org/modules/OSWS",
       "status": 404,
       "hit": false
     },
@@ -759,8 +726,29 @@
     },
     {
       "registry": "chocolatey",
+      "query": "Qvinciy",
+      "url": "https://community.chocolatey.org/profiles/Qvinciy",
+      "status": 404,
+      "hit": false
+    },
+    {
+      "registry": "chocolatey",
       "query": "styleschool",
       "url": "https://community.chocolatey.org/profiles/styleschool",
+      "status": 404,
+      "hit": false
+    },
+    {
+      "registry": "clojars",
+      "query": "OSWS",
+      "url": "https://clojars.org/api/users/OSWS",
+      "status": 404,
+      "hit": false
+    },
+    {
+      "registry": "lean",
+      "query": "Qvinciy",
+      "url": "https://reservoir.lean-lang.org/@Qvinciy",
       "status": 404,
       "hit": false
     },
@@ -773,15 +761,15 @@
     },
     {
       "registry": "lean",
-      "query": "Qvinciy",
-      "url": "https://reservoir.lean-lang.org/@Qvinciy",
+      "query": "styleschool",
+      "url": "https://reservoir.lean-lang.org/@styleschool",
       "status": 404,
       "hit": false
     },
     {
-      "registry": "lean",
-      "query": "styleschool",
-      "url": "https://reservoir.lean-lang.org/@styleschool",
+      "registry": "chocolatey",
+      "query": "OSWS",
+      "url": "https://community.chocolatey.org/profiles/OSWS",
       "status": 404,
       "hit": false
     },
@@ -796,6 +784,13 @@
       "registry": "luarocks",
       "query": "Svetozar-Technologies",
       "url": "https://luarocks.org/modules/Svetozar-Technologies",
+      "status": 404,
+      "hit": false
+    },
+    {
+      "registry": "lean",
+      "query": "OSWS",
+      "url": "https://reservoir.lean-lang.org/@OSWS",
       "status": 404,
       "hit": false
     },
@@ -822,36 +817,8 @@
     },
     {
       "registry": "lean",
-      "query": "LinksTheory (deep-foundation/deep-theory/associative_proofs/lean/lakefile.lean)",
-      "url": "https://reservoir.lean-lang.org/@deep-foundation/deep-theory",
-      "status": 404,
-      "hit": false
-    },
-    {
-      "registry": "lean",
       "query": "LinksTheory (link-foundation/deep-theory/associative_proofs/lean/lakefile.lean)",
       "url": "https://reservoir.lean-lang.org/@link-foundation/deep-theory",
-      "status": 404,
-      "hit": false
-    },
-    {
-      "registry": "lean",
-      "query": "subset-sum (konard/subset-sum/lakefile.lean)",
-      "url": "https://reservoir.lean-lang.org/@konard/subset-sum",
-      "status": 404,
-      "hit": false
-    },
-    {
-      "registry": "lean",
-      "query": "meta-theory (link-foundation/meta-theory/drafts/0.0.3/src/lean/lakefile.lean)",
-      "url": "https://reservoir.lean-lang.org/@link-foundation/meta-theory",
-      "status": 404,
-      "hit": false
-    },
-    {
-      "registry": "lean",
-      "query": "p-vs-np (konard/p-vs-np/lakefile.lean)",
-      "url": "https://reservoir.lean-lang.org/@konard/p-vs-np",
       "status": 404,
       "hit": false
     },
@@ -864,15 +831,36 @@
     },
     {
       "registry": "lean",
+      "query": "LinksTheory (deep-foundation/deep-theory/associative_proofs/lean/lakefile.lean)",
+      "url": "https://reservoir.lean-lang.org/@deep-foundation/deep-theory",
+      "status": 404,
+      "hit": false
+    },
+    {
+      "registry": "lean",
+      "query": "subset-sum (konard/subset-sum/lakefile.lean)",
+      "url": "https://reservoir.lean-lang.org/@konard/subset-sum",
+      "status": 404,
+      "hit": false
+    },
+    {
+      "registry": "lean",
+      "query": "p-vs-np (konard/p-vs-np/lakefile.lean)",
+      "url": "https://reservoir.lean-lang.org/@konard/p-vs-np",
+      "status": 404,
+      "hit": false
+    },
+    {
+      "registry": "lean",
       "query": "physical-unified-theory (konard/physical-unified-theory/lean/lakefile.lean)",
       "url": "https://reservoir.lean-lang.org/@konard/physical-unified-theory",
       "status": 404,
       "hit": false
     },
     {
-      "registry": "snap",
-      "query": "groupbuy-bot (konard/LPN1KoL-groupbuy-bot/snap/snapcraft.yaml)",
-      "url": "https://api.snapcraft.io/v2/snaps/info/groupbuy-bot",
+      "registry": "lean",
+      "query": "meta-theory (link-foundation/meta-theory/drafts/0.0.3/src/lean/lakefile.lean)",
+      "url": "https://reservoir.lean-lang.org/@link-foundation/meta-theory",
       "status": 404,
       "hit": false
     },
@@ -884,13 +872,20 @@
       "hit": false
     },
     {
+      "registry": "snap",
+      "query": "groupbuy-bot (konard/LPN1KoL-groupbuy-bot/snap/snapcraft.yaml)",
+      "url": "https://api.snapcraft.io/v2/snaps/info/groupbuy-bot",
+      "status": 404,
+      "hit": false
+    },
+    {
       "registry": "chrome-web-store",
       "query": "store link in deep-foundation/deepmemo-app README",
       "hit": false
     },
     {
       "registry": "chrome-web-store",
-      "query": "store link in deep-foundation/perception-app README",
+      "query": "store link in deep-foundation/deep-memo-app README",
       "hit": false
     },
     {
@@ -910,6 +905,11 @@
     },
     {
       "registry": "chrome-web-store",
+      "query": "store link in deep-foundation/perception-app README",
+      "hit": false
+    },
+    {
+      "registry": "chrome-web-store",
       "query": "store link in link-foundation/deep-memo-app README",
       "hit": false
     },
@@ -920,22 +920,17 @@
     },
     {
       "registry": "chrome-web-store",
-      "query": "store link in deep-foundation/deep-memo-app README",
-      "hit": false
-    },
-    {
-      "registry": "chrome-web-store",
-      "query": "store link in link-foundation/sdk README",
-      "hit": false
-    },
-    {
-      "registry": "chrome-web-store",
       "query": "store link in link-foundation/deepmemo-app README",
       "hit": false
     },
     {
       "registry": "chrome-web-store",
       "query": "store link in link-foundation/perception-app README",
+      "hit": false
+    },
+    {
+      "registry": "chrome-web-store",
+      "query": "store link in link-foundation/sdk README",
       "hit": false
     },
     {
@@ -951,8 +946,7 @@
     {
       "registry": "winget",
       "query": "GitHub code search \"konard repo:microsoft/winget-pkgs\"",
-      "hit": false,
-      "count": 0
+      "hit": false
     },
     {
       "registry": "winget",
