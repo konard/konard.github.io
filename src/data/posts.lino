@@ -1,5 +1,5 @@
 (
-  generatedAt "2026-12-20T08:38:38.319Z"
+  generatedAt "2026-12-20T09:58:58.872Z"
   sources (
     x "https://cdn.syndication.twimg.com/tweet-result (ids from post-urls.txt)"
     telegram "post-urls.txt only (no public channel configured)"
@@ -86,7 +86,7 @@
           type "photo"
           url "https://sun9-51.userapi.com/s/v1/ig2/hEewjiDoVMCA1_4SsDUnMNHcmZRDy-ZbBm3h1IvUt4lZ5jtMV82YvceV8WPmYiykUG8P3dy4MMdru3G46uI_RLqZ.jpg?quality=95&crop=0,0,1254,1254&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1254x1254&from=bu&u=JFV-BPiww7CcUjzHjmPJVQFRUPUmsVa0lQAZxwJA678&cs=640x0"
           alt ""
-          fileError "not downloadable on 2026-12-20 (the CDN returned no image)"
+          file "/archive/media/vk-3972090_31807-1.jpg"
         )
       )
       embed (
@@ -1480,17 +1480,42 @@ http://producthunt.com/products/links-notation"
         handle "drakonard"
         url "https://x.com/drakonard"
       )
-      publishedAt "2025-11-17T00:00:00.000Z"
+      publishedAt "2025-11-17T07:36:19.000Z"
       lang "en"
-      text "@AnthropicAI has banned our account, money refunded, appeal is sent. pic.twitter.com/TmxyfFuxP6"
-      html '<a href="https://x.com/AnthropicAI?ref_src=twsrc%5Etfw">@AnthropicAI</a> has banned our account, money refunded, appeal is sent. <a href="https://t.co/TmxyfFuxP6">pic.twitter.com/TmxyfFuxP6</a>'
-      media ()
+      text "@AnthropicAI has banned our account, money refunded, appeal is sent."
+      html '<a href="https://x.com/AnthropicAI">@AnthropicAI</a> has banned our account, money refunded, appeal is sent.'
+      media (
+        (
+          type "photo"
+          url "https://pbs.twimg.com/media/G58MOT7aEAAV6Wl.jpg"
+          alt ""
+          file "/archive/media/x-1990323098562994545-1.jpg"
+        )
+        (
+          type "photo"
+          url "https://pbs.twimg.com/media/G58MOT7bQAA_hpB.jpg"
+          alt ""
+          file "/archive/media/x-1990323098562994545-2.jpg"
+        )
+        (
+          type "photo"
+          url "https://pbs.twimg.com/media/G58MOTpaIAAm4qS.jpg"
+          alt ""
+          file "/archive/media/x-1990323098562994545-3.jpg"
+        )
+        (
+          type "photo"
+          url "https://pbs.twimg.com/media/G58MOT8bgAIre1I.jpg"
+          alt ""
+          file "/archive/media/x-1990323098562994545-4.jpg"
+        )
+      )
       embed (
         type "x"
         id "1990323098562994545"
       )
+      inReplyTo "https://x.com/AnthropicAI"
       archivedAt "2026-10-19T16:42:53.029Z"
-      updatedAt "2026-12-20T08:38:38.319Z"
     )
     (
       id "vk:3972090_31602"
@@ -1842,17 +1867,17 @@ tme/starbasepost/3371tme/starbasepost/3371"
         handle "drakonard"
         url "https://x.com/drakonard"
       )
-      publishedAt "2021-09-14T00:00:00.000Z"
+      publishedAt "2021-09-14T14:57:49.000Z"
       lang "en"
-      text "Hello, @stephen_blum :) Is your @twitter stream from https://t.co/MxXqQaTFYn is still online?"
-      html 'Hello, @stephen_blum :) Is your <a href="https://x.com/twitter?ref_src=twsrc%5Etfw">@twitter</a> stream from <a href="https://t.co/MxXqQaTFYn">https://t.co/MxXqQaTFYn</a> is still online?'
+      text "Hello, @stephen_blum :) Is your @twitter stream from https://www.pubnub.com/developers/realtime-data-streams/twitter-stream/ is still online?"
+      html 'Hello, @stephen_blum :) Is your <a href="https://x.com/twitter">@twitter</a> stream from <a href="https://www.pubnub.com/developers/realtime-data-streams/twitter-stream/">pubnub.com/developers/rea…</a> is still online?'
       media ()
       embed (
         type "x"
         id "1437792709566255106"
       )
       archivedAt "2026-10-19T16:42:53.029Z"
-      updatedAt "2026-12-20T08:38:38.319Z"
+      updatedAt "2026-10-19T16:47:51.173Z"
     )
     (
       id "x:1297535286906433538"
@@ -1863,17 +1888,16 @@ tme/starbasepost/3371tme/starbasepost/3371"
         handle "drakonard"
         url "https://x.com/drakonard"
       )
-      publishedAt "2020-08-23T00:00:00.000Z"
+      publishedAt "2020-08-23T14:04:54.000Z"
       lang "en"
-      text "StorJ: Graceful exit from https://t.co/zhzcolPqS1 satellite https://t.co/9TKKeZDJOF"
-      html 'StorJ: Graceful exit from <a href="https://t.co/zhzcolPqS1">https://t.co/zhzcolPqS1</a> satellite <a href="https://t.co/9TKKeZDJOF">https://t.co/9TKKeZDJOF</a>'
+      text "StorJ: Graceful exit from saltlake.tardigrade.io satellite youtu.be/0hSd3R4_aoQ"
+      html 'StorJ: Graceful exit from <a href="http://saltlake.tardigrade.io">saltlake.tardigrade.io</a> satellite <a href="https://youtu.be/0hSd3R4_aoQ">youtu.be/0hSd3R4_aoQ</a>'
       media ()
       embed (
         type "x"
         id "1297535286906433538"
       )
       archivedAt "2026-10-19T16:42:53.029Z"
-      updatedAt "2026-12-20T08:38:38.319Z"
     )
   )
 )

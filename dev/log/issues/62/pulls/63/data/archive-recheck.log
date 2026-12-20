@@ -1,0 +1,25 @@
+{
+  "out": "docs/case-studies/issue-33/data/posts.json",
+  "changed": true,
+  "counts": {
+    "vk": 71,
+    "x": 3
+  },
+  "report": {
+    "x": {
+      "ok": 3,
+      "gone": 0,
+      "failed": []
+    },
+    "telegram": {
+      "ok": 0,
+      "gone": 0,
+      "failed": []
+    },
+    "vk": {
+      "ok": 0,
+      "gone": 0,
+      "failed": []
+    }
+  }
+}

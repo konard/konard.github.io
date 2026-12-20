@@ -1,0 +1,66 @@
+
+ RUN  v5.1.2 .
+
+ ❯ src/pages/feed.test.js (16 tests | 2 failed) 33ms
+   ❯ dedupe and pick (6)
+     × merges the translations and cross-posts of the archive 8ms
+   ❯ archive (2)
+     × keeps exact time, links and pictures when X only returns a date-only embed 4ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/pages/feed.test.js > dedupe and pick > merges the translations and cross-posts of the archive
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ src/pages/feed.test.js:93:81
+     91|     const merged = dedupe(archive.posts);
+     92|     expect(merged.length).toBeLessThan(archive.posts.length);
+     93|     expect(merged.some((s) => new Set(s.posts.map((p) => p.network)).s…
+       |                                                                                 ^
+     94|     expect(merged.reduce((sum, s) => sum + s.posts.length, 0)).toBe(ar…
+     95|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/pages/feed.test.js > archive > keeps exact time, links and pictures when X only returns a date-only embed
+AssertionError: expected { id: 'x:1', network: 'x', …(8) } to match object { …(3) }
+(12 matching properties omitted from actual)
+
+- Expected
++ Received
+
+  {
+-   "media": [
+-     {
+-       "file": "/archive/media/example.jpg",
+-       "type": "photo",
+-     },
+-   ],
+-   "publishedAt": "2026-01-01T10:20:00Z",
+-   "text": "Links are all you need to describe any kind of data",
++   "media": [],
++   "publishedAt": "2026-01-01T00:00:00.000Z",
++   "text": "Short link",
+  }
+
+ ❯ src/pages/feed.test.js:121:18
+    119|         : { status: 503 };
+    120|     const { post } = await fetchTweet('1', previous, request);
+    121|     expect(post).toMatchObject({ publishedAt: enX.publishedAt, text: e…
+       |                  ^
+    122|     expect(post.unavailableAt).toBeUndefined();
+    123|     expect(isDuplicate(post, enVk)).toBe(true);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 14 passed (16)
+   Start at  09:58:42
+   Duration  501ms (environment 52%, setup 31%, tests 8%, transform 7%, import 2%)
