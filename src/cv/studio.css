@@ -401,6 +401,11 @@
   font-size: inherit;
   font-style: normal;
 }
+/* Keep each tools list together so the next page's floating dates do not
+   interrupt its text when a recruiter copies it out of the PDF. */
+.studio-paper[data-market='ru'] .sheet-stack {
+  break-inside: avoid;
+}
 .studio-paper[data-market='ru'] :is(.sheet-company, .sheet-role) {
   break-after: avoid;
 }
