@@ -122,6 +122,7 @@ function Synonyms({ rule, entries, update, lang }) {
 
 export default function TargetEditor({ lang, config, update }) {
   const { targets, entries } = config;
+  const [custom, setCustom] = useState('');
   const rules = catalog.filter((rule) => rule.language === lang);
   return (
     <div className="cv-targets">
@@ -140,6 +141,31 @@ export default function TargetEditor({ lang, config, update }) {
             ))}
         </Select>
       </label>
+      <form
+        className="cv-custom"
+        onSubmit={(event) => {
+          event.preventDefault();
+          const value = clean(custom);
+          if (!value || targets.some((t) => t.toLowerCase() === value.toLowerCase())) return;
+          update({ targets: [...targets, value] });
+          setCustom('');
+        }}
+      >
+        <label>
+          {localized('cvCustom')[lang]}{' '}
+          <input value={custom} list="cv-custom-list" onChange={(event) => setCustom(event.target.value)} />
+        </label>
+        <datalist id="cv-custom-list">
+          {rules
+            .flatMap((rule) => [rule.position, ...rule.synonyms])
+            .map((name, i) => (
+              <option key={i} value={name} />
+            ))}
+        </datalist>
+        <button className="button" disabled={!clean(custom)}>
+          {localized('cvAddPosition')[lang]}
+        </button>
+      </form>
       {targets.length > 0 && (
         <>
           <p>{localized('cvInstructions')[lang]}</p>
@@ -152,7 +178,7 @@ export default function TargetEditor({ lang, config, update }) {
                 {localized('cvRemove')[lang]} · {position}
               </button>
               <Synonyms
-                rule={rules.find((rule) => rule.position === position)}
+                rule={rules.find((rule) => rule.position === position) ?? { position, synonyms: [] }}
                 entries={entries}
                 update={update}
                 lang={lang}

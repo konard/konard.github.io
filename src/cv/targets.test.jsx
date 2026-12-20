@@ -1,17 +1,17 @@
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import { chooseSelect } from '../test/select';
 import CvPage from '../pages/CvPage';
-import { catalog, harvest, additions } from './targets';
+import { catalog, harvest, additions, suggestedPositions } from './targets';
 import { buildCv } from './buildCv';
 import CvDocument from './CvDocument';
 
 test('each dictionary rule has a reciprocal translation, seed provenance and an opt-in list', () => {
-  expect(catalog.length).toBeGreaterThanOrEqual(76);
+  expect(catalog.length).toBeGreaterThanOrEqual(240);
   for (const rule of catalog) {
     expect(
       catalog.find((other) => other.language !== rule.language && other.position === rule.synonyms[0])?.synonyms[0],
     ).toBe(rule.position);
-    expect(rule.source).toContain('#56');
+    expect(rule.source).toBe('konard/konard.github.io#' + (rule.version === 1 ? 56 : 58));
     expect(rule.date).toMatch(/^\d{4}-\d{2}-\d{2}$/);
   }
   expect(() => harvest("title 'Example'\nposition Wrong")).toThrow();
@@ -20,6 +20,18 @@ test('each dictionary rule has a reciprocal translation, seed provenance and an 
   ).toEqual([
     { position: 'DevOps Engineer', name: 'SRE', source: 'hh.ru', date: '2026-12-16', verified: false, included: false },
   ]);
+});
+
+test('vacancy suggestions use complete titles and reviewed local aliases', () => {
+  const entries = [
+    { position: 'Custom role', name: 'New Specialist', verified: true },
+    { position: 'Draft', name: 'New Specialist', verified: false },
+  ];
+  const result = suggestedPositions('New Specialist, Rust Engineer. JavaScript Developer', 'en', entries);
+  expect(result).toContain('Custom role');
+  expect(result).toContain('Rust Developer');
+  expect(result).not.toContain('Draft');
+  expect(result).not.toContain('Java Developer');
 });
 
 test.each([
@@ -74,5 +86,18 @@ test('review, verify and include separately, persist locally and isolate variant
   expect(profile()).toHaveTextContent('Platform Engineer');
   fireEvent.click(row().getByLabelText('Verified by me'));
   expect(profile()).not.toHaveTextContent('Platform Engineer');
+  localStorage.removeItem('cv.targets.v1.all.classic.en');
+});
+
+test('custom roles outside the catalog persist and retain review controls', () => {
+  const view = render(<CvPage />);
+  const title = 'Distributed Storage Specialist';
+  const field = screen.getByLabelText('Search or type any job title');
+  fireEvent.change(field, { target: { value: title } });
+  fireEvent.submit(field.closest('form'));
+  view.unmount();
+  render(<CvPage />);
+  expect(document.querySelector('.cv__title')).toHaveTextContent(title);
+  expect(screen.getByLabelText('New synonym')).toBeInTheDocument();
   localStorage.removeItem('cv.targets.v1.all.classic.en');
 });

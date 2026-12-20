@@ -1,0 +1,337 @@
+resume
+  language ru
+  name 'Дьяченко Константин Константинович'
+  title 'Программист/Разработчик/Руководитель'
+  skills
+    'SQL'
+    'PHP'
+    'Java'
+    'Pascal'
+    'C'
+    'C++'
+    'Rust'
+    'Go'
+    'Kotlin'
+    'BASIC'
+    'GraphQL'
+    'TypeScript'
+    'JavaScript'
+    'CSS'
+    'HTML'
+    'C#'
+    'Git'
+    'GitHub'
+    'MongoDB'
+    'PostgreSQL'
+    'Windows'
+    'Linux'
+    'Mac Os'
+    'iOS'
+    'Android'
+    'GitHub Actions'
+    'MS Office'
+    'Shell Scripting'
+    'Python'
+    'Docker'
+  about
+    'Я AI-инженер, программист, разработчик, руководитель. Программировать я начал в 10-ти летнем возрасте, то есть в 2000 году. За это время мне удалось испытать на практике широкий спектр языков и технологий. Могу выполнять роли технического директора и архитектора ПО. Предпочитаю общаться текстом, имею значительный опыт в коммуникации между людьми и разрешении конфликтов, могу координировать разработку внутри команды и между командами, обучаю программированию и эффективному использованию ИИ. Могу вести социальные сети и взаимодействовать с аудиторией. Пишу статьи по программированию и математике. Активно интересуюсь математикой, физикой, психологией и философией.'
+    ' '
+    'Особенно хочу участвовать в проектах по развитию технологий в области водоподготовки и очистки воды и всего другого связанного с водой, медицины, добычи полезных ископаемых и космоса.'
+    ' '
+    'Технические навыки'
+    'Платформы:'
+    'Android, iOS, Linux (Gentoo, Ubuntu), macOS, Windows'
+    'Языки:'
+    'Assembly, Basic, C, C# (csharp), C++, Go (Golang), GraphQL, Haskell, Java, JavaScript (JS), Kotlin, LaTeX, Lisp, Lua, Makefile, Nemerle, Nim, Pascal, PHP, PHP 8, Python, Rust, SQL, TypeScript (TS), Unix shell, VBA, Visual Basic, WebAssembly, Wolfram Language'
+    'Инструменты:'
+    '1С:Документооборот, ABBYY FineReader Engine, Active Directory, Adobe Flash, Adobe Reader, Android Studio, Ansible, Anthropic Claude Code CLI, Apache, Bing, Blender, calc, Cargo, CI/CD (CI CD), ClickUp, CLion, cmd, Conan, curl, Cursor, Cutter, Discord, DocFX, Docker, draw.io, Drupal, Elasticsearch (Elastic Search), Excel, Fiddler, Firefox, ftp, Gimp, Git, GitHub, GitHub Actions, GitHub Actions Runner, GitHub Copilot, GitLab, GitLab CI/CD, GitLab CI/CD Runner, Google, Google Chrome, GPT-4o, Grafana, Hashcat, Hive Mind, IDA, InfoPath, Inkscape, IntelliJ IDEA, Internet Explorer, jsdoc, Jupyter Notebook, Kibana, Kubernetes (k8s), Microsoft Access, Microsoft Azure, Microsoft Server Management Studio, Midjourney, nano, NetBeans, nginx, Nginx Proxy Manager (NPM), notepad, npm (JS/TS), NuGet, OBS-Studio, Okmeter, OpenAI Codex CLI, Opera, paint, phpMyAdmin, PHPStorm, ping, PostHog, PowerPoint, Project, Prometheus, PVS-Studio, PyCharm, PyPI, PyTorch, ReSharper, Rider, Safari, Saperion, Selectel Cloud, Selenium, Sentry, SourceSafe, SQL Profiler, ssh, Subversion, Telegram, TensorFlow, Terraform, TeX, TFS, Tinkoff Invest API, Total Commander, TradingView, Travis CI, Visual Studio, Visual Studio Code, VK, WebStorm, wget, Wolfram Mathematica, Word, WordPress, Xcode, Yandex Cloud'
+    'Методологии:'
+    'Agile, Extreme programming, Kanban, Scrum'
+    'Технологии:'
+    '.NET, .NET Core, .NET Framework, AJAX, Angular, Apache Cordova, ASP.NET MVC, ASP.NET WebForms, Aspose, Bootstrap, Capacitor, CSS, DevExpress, Electron, Express (Express.js), Firebase, Hasura, Hasura Storage, HTML, jQuery, Minio, MVC, Next.js, Node.js (NodeJS), OCR, RabbitMQ, React (React.js, ReactJS), Redux, RSS, S3-compatible storage, Silverlight, SQL SR, Stimulsoft, Symfony 7, Telerik, Vue.js (VueJS), WCF, WinForms, WPF'
+    'Базы данных:'
+    'ClickHouse, InfluxDB, Links Platform (Doublets, Triplets), MariaDB, Microsoft SQL Server (MS SQL, MSSQL), MongoDB, MS SQL CE, MySQL, PostgreSQL (Postgre SQL, Postgres), Redis, SQLite, VistaDB'
+    'Личные:'
+    'Слепая десятипальцевая печать на клавиатурах Английской и Русской раскладки от 335 зн/мин.'
+  jobs
+    job
+      company 'ООО "ЕВИРМА"'
+      position 'AI Tech Lead'
+      start 2026-05
+      end present
+      area 'Воронеж'
+      website 'evirma.ru'
+      industries
+        industry
+          id '11.459'
+          name 'Маркетинговые, рекламные, BTL, дизайнерские, Event-, PR-агентства, организация выставок'
+          parent 'СМИ, маркетинг, реклама, BTL, PR, дизайн, продюсирование'
+        industry
+          id '44.393'
+          name 'Консалтинговые услуги'
+          parent 'Услуги для бизнеса'
+      description
+        'Развитие системы с применением AI-first подхода. Использование Hive Mind собственной разработки для автоматизации разработки. Консультирование команды по эффективному использованию ИИ в работе.'
+        ' '
+        'Автоматизация программирования сервисов на PHP и GO c использованием ИИ через Claude Code, Codex, автоматизация CI/CD, разработка автоматизации развёрки/сброса тестового стенда для предоставления песочницы как для команды так и для ИИ агентов, автоматизация исправления ошибок в sentry через ИИ при помощи Hive Mind. Разработка блока управления расписанием рекламных компаний. Разработка сервиса по парсингу данных с Wildberries на Go. Разработка ИИ роутера для упрощения доступа к ИИ провайдерам для автономных агентов и сотрудников компании, а так же для улучшения качества мониторинга за использованием ИИ. Общая поддержка продукта, исправление ошибок и разработка новых фичей.'
+        ' '
+        'Используемые технологии:'
+        'Anthropic Claude Code CLI, ClickHouse, Docker, Elasticsearch (Elastic Search), GitHub Actions, GitHub Actions Runner, Go (Golang), Hive Mind, Kibana, Nginx, Nginx Proxy Manager (NPM), Okmeter, OpenAI Codex CLI, PHP 8, PostgreSQL (Postgre SQL, Postgres), PostHog, RabbitMQ, Redis, Sentry, Symfony 7'
+    job
+      company 'Capico LLC'
+      position 'AI Senior Engineer'
+      start 2025-11
+      end 2026-05
+      area 'Тбилиси'
+      website 'capico.app'
+      industries
+        industry
+          id '43.650'
+          name 'Финансово-кредитное посредничество (биржа, брокерская деятельность, выпуск и обслуживание карт, оценка рисков, обменные пункты, агентства по кредитованию, инкассация, ломбард, платежные системы)'
+          parent 'Финансовый сектор'
+      description
+        'Разработка и развитие продукта с применением AI-first подхода.'
+        ' '
+        'Разработка торгового Grid бота для бирж ByBit и BitGet. Поддержка и улучшения UI/UX для торгового терминала и других компонентов системы торгового агрегатора.'
+        ' '
+        'Используемые технологии:'
+        'Anthropic Claude Code CLI, Git, GitLab, GitLab CI/CD, GitLab CI/CD Runner, InfluxDB, Node.js (NodeJS), OpenAI Codex CLI, PostgreSQL (Postgre SQL, Postgres), Redis, Rust, TradingView, Vue.js (VueJS)'
+    job
+      company 'Kaiten'
+      position 'Руководитель команды разработки'
+      start 2024-07
+      end 2025-11
+      area 'Москва'
+      website 'kaiten.ru'
+      industries
+        industry
+          id '7.541'
+          name 'Интернет-компания (поисковики, платежные системы, соц.сети, информационно-познавательные и развлекательные ресурсы, продвижение сайтов и прочее)'
+          parent 'Информационные технологии, системная интеграция, интернет'
+      description
+        'Применение AI-first подхода к разработке. Разработка автоматизированного CI/CD-конвейера для подготовки черновиков исправлений по ошибкам из Sentry. Разработка инструментов для автоматического разрешения конфликтов при частых слияниях изменений от участников команды и ИИ-агентов.'
+        ' '
+        'Руководство командой из 5-ти старших разработчиков.'
+        ' '
+        'Разработка и поддержка системы управления бизнес процессами Kaiten.ru, добавление новых фичей, исправление ошибок, улучшение инструментария для разработчиков компании. Участие в разработке мобильных приложений Kaiten для iOS и Android.'
+        ' '
+        'Участие в разработке собственной биллинговой системы Kaiten: исправление ошибок, добавление новых фильтров, полей в выгрузках и других функций.'
+        ' '
+        'Участие в разработке подсистемы дополнений и разработка дополнения Яндекс.Диск.'
+        'Участие в разработке приложения Convertinator, в частности конвертация данных из ClickUp в формат для универсального импорта в Kaiten.'
+        ' '
+        'Используемые технологии:'
+        'Ansible, Anthropic Claude Code CLI, Capacitor, Cursor, Docker, Elasticsearch (Elastic Search), Electron, GitHub, GitHub Actions, GitHub Actions Runner, GitHub Copilot, Grafana, Kibana, Kubernetes (k8s), Node.js (NodeJS), OpenAI Codex CLI, PostgreSQL (Postgre SQL, Postgres), Prometheus, RabbitMQ, React (React.js, ReactJS), Redis, Redux, Selectel Cloud, Sentry, Terraform, Visual Studio Code, Yandex Cloud'
+    job
+      company 'Deep.Foundation'
+      position 'Сооснователь, технический директор'
+      start 2022-09
+      end 2024-06
+      area 'Москва'
+      website 'github.com/deep-foundation'
+      industries
+        industry
+          id '7.540'
+          name 'Разработка программного обеспечения'
+          parent 'Информационные технологии, системная интеграция, интернет'
+      description
+        'Управление командами программистов из множества стран мира, формирование задач, координация выполнения задач, проверка соответствия кода стандартам качества и соглашений о едином стиле, гарантирование покрытия кода документацией, примерами кода, тестами и бенчмарками, проверка работоспособности разрабатываемых программных решений, разработка непрерывной интеграции и доставки.'
+        'Ведение социальных сетей, взаимодействие с аудиторией.'
+        'Разработка дата-ориентированной ассоциативной операционной системы и приложения (super-app), среды разработки для кроссплатформенных мультиязычных мультипарадигменных облачных и локальных ассоциативных приложений.'
+        'Разработка архитектуры экосистемы Глубины.'
+        'Разработка адаптера пакетного менеджера npm для экосистемы ассоциативных пакетов (на данный момент насчитывается более 330+ пакетов).'
+        'Разработка схемы, миграций и GraphQL API для PostgreSQL c использованием Hasura с гибкими правовыми механиками.'
+        'Разработка интеграции с S3-совместимым файловым хранилищем (Hasura Storage / MinIO).'
+        'Разработка экосистемы изолированных исполнителей кода (обработчиков событий со связями на JS, PHP, Python, Rust, C/C++, Kotlin и др.).'
+        'Разработка ассоциативных пакетов для экосистемы Глубины (типов связей, наборов заготовленных связей и поведения в виде кода на различных языках, хранящегося в связях).'
+        'Разработка дополнительных библиотек для разработчиков.'
+        'Разработка ассоциативной теории.'
+        'Написание документации и статей для Habr, съёмка обучающих видеороликов.'
+        'Разработка различных способов визуализации сетей связей.'
+        'Проведение исследований и экспериментов.'
+        'Разработка демонстрационных проектов:'
+        '1. GPT-4o Discord бота;'
+        '2. Системы новостной аналитики с загрузкой RSS и визуализацией облака слов по частоте встречаемости;'
+        '3. Deep.Memo - приложения для записи данных со всех сенсоров телефона, планшета, компьютера в ассоциативное хранилище;'
+        '4. Deep.Me - личный представитель пользователя в интернете;'
+        '5. Deep.Chain - ассоциативный блокчейн с поддержкой смарт-контрактов для учёта внутри сообщества разработчиков;'
+        '6. Discord бота для исполнения исходного кода на JavaScript;'
+        '7. Telegram бота для умного поиска и ответов на вопросы по действующему законодательству РФ с использованием полнотекстового и векторного поиска и GPT-4o (подход применим и к законодательству других стран);'
+        '8. Deep.GPT - Telegram бот шлюз к GPT-4o;'
+        '9. Умного магазина — веб-приложения с витриной, доступной через голосовой и текстовый чат с ассистентом на основе GPT-4o.'
+        ' '
+        'Навыки, технологии и инструменты:'
+        'Android, Android Studio, Apache Cordova, C/C++, Capacitor, CSS, Docker, Elasticsearch (Elastic Search), Electron, Express (Express.js), Git, GitHub, GitHub Actions, GraphQL, Hasura, Hasura Storage, HTML, iOS, JavaScript (JS), jsdoc, Kotlin, Kubernetes (k8s), LaTeX, Linux, macOS, minio, Next.js, npm (JS/TS), OBS-Studio, PHP, PostgreSQL (Postgre SQL, Postgres), PyPI, Python, React (React.js, ReactJS), Rust, Selectel Cloud, SQL, TeX, TypeScript (TS), Unix shell, Visual Studio Code, Windows, Xcode'
+    job
+      company 'ООО «Абракар»'
+      position 'Программист'
+      start 2020-07
+      end 2022-08
+      area 'Москва'
+      website 'web.archive.org/web/20230201032219/shakeapp.ru'
+      industries
+        industry
+          id '49.404'
+          name 'Аренда автомобилей'
+          parent 'Услуги для населения'
+        industry
+          id '7.541'
+          name 'Интернет-компания (поисковики, платежные системы, соц.сети, информационно-познавательные и развлекательные ресурсы, продвижение сайтов и прочее)'
+          parent 'Информационные технологии, системная интеграция, интернет'
+      description
+        'Разработка и поддержка ShakeApp — C2C-маркетплейса для аренды автомобилей и квартир. Платформа связывала частных владельцев автомобилей с людьми, которым нужно было арендовать машину у другого пользователя.'
+        ' '
+        'Использовавшиеся навыки:'
+        'Android, Android Studio, Apache Cordova, Capacitor, CSS, Docker, draw.io, Git, GitLab, GitLab CI/CD, Grafana, GraphQL, Hasura, Hasura Storage, HTML, iOS, JavaScript (JS), Kubernetes (k8s), minio, Next.js, PostgreSQL (Postgre SQL, Postgres), Prometheus, React (React.js, ReactJS), Selectel Cloud, SQL, TypeScript (TS), Visual Studio Code, Xcode'
+    job
+      company 'LinksPlatform'
+      position 'Основатель, технический директор'
+      start 2015-01
+      end 2020-06
+      area 'Москва'
+      website 'github.com/linksplatform'
+      industries
+        industry
+          id '7.540'
+          name 'Разработка программного обеспечения'
+          parent 'Информационные технологии, системная интеграция, интернет'
+      description
+        'Управление командой программистов из множества стран мира, формирование и декомпозиция задач, координация выполнения задач, проверка соответствия кода стандартам качества, соглашениям о едином стиле, рекомендациям и лучшим практикам, гарантирование покрытия кода документацией, примерами кода, тестами и бенчмарками, проверка работоспособности разрабатываемых программных решений, разработка непрерывной интеграции и доставки.'
+        'Ведение социальных сетей, взаимодействие с аудиторией.'
+        'Разработка ассоциативных конструкторов движков ассоциативных баз данных (Дуплеты, Триплеты, Последовательности).'
+        'Разработка трансляторов исходного кода между языками на основе правил (C# -> C++, C# -> Python, C++ -> Java, Python -> Nim, Java -> C++).'
+        'Разработка ботов: VK бот организации взаимодействия внутри сообщества программистов, Discord бот для автоматической регистрации пользователей в GitHub, GitHub бот для генерации репозиториев с исходным кодом и выполнения рутинных задач, торговый бот скальпер торгующий через Tinkoff Invest API.'
+        'Разработка поискового робота (паука), который загружает веб-страницы в ассоциативное хранилище.'
+        'Разработка дополнительных библиотек для разработчиков.'
+        'Разработка ассоциативной теории.'
+        'Разработка нотации связей — формата и протокола обмена данными.'
+        'Разработка различных способов визуализации сетей связей.'
+        'Проведение исследований и экспериментов.'
+        'Разработка демонстрационных проектов.'
+        ' '
+        'Навыки, технологии и инструменты:'
+        'ASP.NET MVC, C/C++, C# (.NET Core, .NET Framework), CSS, DocFX, Git, GitHub, GitHub Actions, HTML, JavaScript (JS), jQuery, NuGet, OBS-Studio, PVS-Studio, Python, Rider, Rust, SQLite, TeX, Travis CI, Unix shell, Visual Studio, Visual Studio Code'
+    job
+      company 'АО «ЭЛАР»'
+      position 'Программист'
+      start 2014-05
+      end 2014-12
+      area 'Москва'
+      website 'elar.ru'
+      industries
+        industry
+          id '52.651'
+          name 'Архив, библиотека, искусствоведение'
+          parent 'Искусство, культура'
+        industry
+          id '7.540'
+          name 'Разработка программного обеспечения'
+          parent 'Информационные технологии, системная интеграция, интернет'
+      description
+        'Разработка и поддержка адаптера между интеграционной платформой ОАО «Газпромбанк» — Системой управления взаимодействием (СУВ) — и системой АО «ЭЛАР» Saperion.'
+        'Разработка компонента для импорта распознанных документов (счёт-фактуры и т.п.).'
+        'Разработка и поддержка системы АИС Архив, используемой государственными архивами.'
+        'Разработка компонента для сжатия PDF документов.'
+        'Разработка и поддержка системы для ФИПС (автоматизация распознавания перечня видов деятельности для регистрации патента).'
+        ' '
+        'Использовавшиеся навыки:'
+        'ABBYY FineReader Engine, ASP.NET WebForms, Aspose, C# (csharp), CSS, HTML, Java, JavaScript (JS), jQuery, Microsoft Access, Microsoft SQL Server (MS SQL, MSSQL), NetBeans, TFS, Visual Studio, WinForms'
+    job
+      company 'ЗАО «Термика», ЗАО «Термика-плюс»'
+      position 'Программист .net'
+      start 2013-04
+      end 2014-04
+      area 'Москва'
+      website 'termika.ru'
+      industries
+        industry
+          id '7.539'
+          name 'Системная интеграция, автоматизация технологических и бизнес-процессов предприятия, ИТ-консалтинг'
+          parent 'Информационные технологии, системная интеграция, интернет'
+        industry
+          id '44.393'
+          name 'Консалтинговые услуги'
+          parent 'Услуги для бизнеса'
+      description
+        'Разработка системы Производственный Контроль для ОАО «НК «Роснефть».'
+        ' '
+        'Использовавшиеся навыки:'
+        'C# (csharp), InfoPath, Microsoft SQL Server (MS SQL, MSSQL), MS SQL CE, SQLite, Stimulsoft, Subversion, Telerik, VistaDB, Visual Studio, WPF'
+    job
+      company 'ООО «Пегас»'
+      position 'Программист-разработчик'
+      start 2009-09
+      end 2011-03
+      area 'Израиль'
+      website 'pegast.ru'
+      industries
+        industry
+          id '49.412'
+          name 'Туристические компании'
+          parent 'Услуги для населения'
+      description
+        'Разработка и поддержка единой системы управления туроператором:'
+        '1. Разработка единой системы управления туроператором для всех сотрудников компании, с возможностью доступа из любой точки мира с разграничением прав, мультиязычностью данных и интерфейса и валидацией форм с подсказками пользователю.'
+        '2. Разработка подсистемы расчёта цен туров, проживания в отелях, авиаперелётов и др.'
+        '3. Разработка подсистемы поиска и бронирования туров для физических и юридических лиц.'
+        ' '
+        'Использовавшиеся навыки:'
+        'ASP.NET MVC, C# (csharp), CSS, DevExpress, HTML, JavaScript (JS), jQuery, Microsoft SQL Server (MS SQL, MSSQL), Silverlight, Subversion, Visual Studio, WCF, WinForms'
+    job
+      company 'ООО «АльпОнлайн»'
+      position 'Программист-разработчик'
+      start 2008-05
+      end 2009-08
+      area 'Москва'
+      website 'web.archive.org/web/20211206042937/alprussia.com'
+      industries
+        industry
+          id '49.412'
+          name 'Туристические компании'
+          parent 'Услуги для населения'
+      description
+        'Разработка системы поиска и бронирования туров для турагентств.'
+        'Автоматизированный сбор предложений туроператоров в единую базу данных для унификации и нормализации данных.'
+        'Разработка поискового движка, позволяющего искать подходящие клиенту туры менее чем за 0.1 секунды по сотням млн. туров (каждый тур состоит из списка перелётов, мест проживания, и дополнительных услуг).'
+        'Разработка системы управления базой данных туров для ввода качественных и унифицированных описаний компонентов тура и синхронизации данных с системами десятков крупнейших туроператоров России.'
+        ' '
+        'Использовавшиеся навыки:'
+        'AJAX, ASP.NET WebForms, C# (csharp), CSS, Excel, HTML, JavaScript (JS), Microsoft SQL Server (MS SQL, MSSQL), SourceSafe, Subversion, Visual Studio, WinForms'
+    job
+      company 'Игровой сервер Ragnarok Online «AsgardRo»'
+      position 'Ведущий разработчик'
+      start 2007-09
+      end 2008-04
+      area 'Москва'
+      website 'web.archive.org/web/20190626105802/asgardro.com'
+      industries
+        industry
+          id '7.541'
+          name 'Интернет-компания (поисковики, платежные системы, соц.сети, информационно-познавательные и развлекательные ресурсы, продвижение сайтов и прочее)'
+          parent 'Информационные технологии, системная интеграция, интернет'
+        industry
+          id '7.540'
+          name 'Разработка программного обеспечения'
+          parent 'Информационные технологии, системная интеграция, интернет'
+      description
+        'Организация совместной разработки, разработка дополнений и расширений ядра игрового сервера, разработка расширений для защиты системы от злоумышленников, помощь в разработке новой версии сайта, разработка скриптов квестов для игроков.'
+        ' '
+        'Использовавшиеся навыки:'
+        'C/C++, CSS, HTML, IDA, JavaScript (JS), Lua, MVC, MySQL, PHP, Subversion, Visual Studio'
+    job
+      company 'Интернет магазин подарков «ArtBridge»'
+      position 'Веб-программист'
+      start 2006-11
+      end 2007-08
+      area 'Москва'
+      website 'web.archive.org/web/20220330051729/artbridge.ru'
+      industries
+        industry
+          id '41.511'
+          name 'Розничная сеть (книги, игрушки, подарки, часы и прочее)'
+          parent 'Розничная торговля'
+      description
+        'Поддержка и разработка дополнений и расширений для сайта магазина, автоматизированный импорт данных через Excel в базу данных.'
+        ' '
+        'Использовавшиеся навыки:'
+        'CSS, Excel, HTML, JavaScript (JS), Lua, MySQL, PHP'

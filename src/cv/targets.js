@@ -1,4 +1,5 @@
 import { Parser } from 'links-notation';
+import market from '../data/market-titles.lino?raw';
 import dictionary from '../data/position-synonyms.lino?raw';
 
 export const clean = (text) => text.normalize('NFC').trim().replace(/\s+/gu, ' ');
@@ -28,6 +29,40 @@ export const catalog = groups(dictionary).map((group) => {
     : [];
   return { ...seed, position, language, title, synonyms, seniority };
 });
+
+// The compact extension is one bilingual group per line. Adjacent market
+// titles are suggestions only. Seniority is never asserted automatically.
+for (const group of groups(market)) {
+  const [en, ru, ...names] = fields(group);
+  for (const language of ['en', 'ru']) {
+    const position = language === 'en' ? en : ru;
+    catalog.push({
+      version: 2,
+      source: 'konard/konard.github.io#58',
+      date: '2026-12-20',
+      position,
+      language,
+      title: { en, ru },
+      synonyms: [language === 'en' ? ru : en, ...names],
+    });
+  }
+}
+
+export function suggestedPositions(text, lang, entries = []) {
+  const normalize = (value) =>
+    ' ' +
+    key(value)
+      .replace(/[^\p{L}\p{N}+#.]+/gu, ' ')
+      .replace(/\.(?= |$)/g, '') +
+    ' ';
+  const vacancy = normalize(text);
+  const matches = (name) => name.length >= 3 && vacancy.includes(normalize(name));
+  const positions = catalog
+    .filter((rule) => rule.language === lang && [rule.position, ...rule.synonyms].some(matches))
+    .map((rule) => rule.position);
+  for (const entry of entries) if (entry.verified && matches(entry.name)) positions.push(entry.position);
+  return [...new Set(positions)];
+}
 
 export function harvest(text) {
   const names = groups(text).map((group) => {
