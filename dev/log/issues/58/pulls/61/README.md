@@ -50,9 +50,13 @@ An evidenced technology counts three points and another matched concept counts o
 
 ## Reproduce
 
-1. Run `npx vitest run src/cv src/ui/framework.test.js --maxWorkers=1`. The focused run passed 155 tests.
+1. Run `npx vitest run src/cv src/ui/framework.test.js --maxWorkers=1`. The focused run passed 157 tests. It includes a regression for deleting the only source of a technology while retaining terms supported by other work. It also checks that verified local synonyms participate in title suggestions.
 2. Run `npm run build` then `npm run preview -- --host 127.0.0.1`. With Playwright Chromium installed run `node experiments/cv-editor.mjs`. Set CHROMIUM_PATH to an installed executable if needed. The test exercises all five formats, the lazy worker and WASM, unsupported terms, edits, reload, print and 390-pixel English and Russian layouts. Its PDF is under experiments/out/cv-editor. The sample with the employer filter printed as two 612 by 792 point pages with selectable text and no editor chrome.
 3. At `/cv/?role=backend&lang=en` choose Edit CV, US, Vacancy. Set Example Markets and Rust Engineer. Import or paste `Rust Engineer — Postgres, Rust, TradingView and COBOL`. Choose Tailor CV and the matching employers filter. Check the first employer, the supported terms, the missing term and the printed document. Under Facts change the wording globally and on one statement. Save a copy and reset. Restore it and check Preview.
 4. To refresh the data, follow [sources.md](sources.md). Recheck statement IDs and the order mapping whenever a published source changes. Keep raw PDFs, vacancy text and personal contact details out of the repository.
 
 Files are limited to 10 MiB, 100 PDF pages and 60,000 extracted characters. Scans require selectable text or pasted content. The local browser stores edits, copies and supported matches. Original files, pasted text and unmatched terms stay in memory. Clearing browser storage removes local copies. Custom documents can change length. Review print preview with the chosen page size and printer settings.
+
+## Review checks
+
+In the [first implementation run](https://github.com/konard/konard.github.io/actions/runs/50576616429/job/156060392552), the JavaScript job log at lines 3427–3429 identifies [a CodeQL finding at experiments/cv-editor.mjs line 20](https://github.com/konard/konard.github.io/pull/61#discussion_r4991222858). The test had converted just the first newline into a paragraph boundary. The fixture now sets textContent on a preformatted element. The browser test checks all three lines in each format, including the last unsupported term.
