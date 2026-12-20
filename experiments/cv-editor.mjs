@@ -16,8 +16,11 @@ try {
   page.on('request', (req) => {
     if (req.url().startsWith('http') && !req.url().startsWith(base)) errors.push(req.url());
   });
-  const text = 'Rust Engineer\nRust, TradingView, Postgres and COBOL';
-  await page.setContent('<p>' + text.replace('\n', '</p><p>') + '</p>');
+  const text = 'Rust Engineer\nRust, TradingView, Postgres\nand COBOL';
+  await page.setContent('<pre></pre>');
+  await page.locator('pre').evaluate((node, value) => {
+    node.textContent = value;
+  }, text);
   const pdf = await page.pdf();
   const docx = Buffer.from(
     zipSync({
@@ -46,7 +49,8 @@ try {
       .locator('.studio-upload')
       .filter({ hasText: 'Position.' + suffix })
       .waitFor();
-    assert.match(await page.getByPlaceholder('Paste requirements here').inputValue(), /TradingView/);
+    const extracted = await page.getByPlaceholder('Paste requirements here').inputValue();
+    assert.equal(extracted.replace(/^# /, '').replaceAll(/\s+/g, ' '), text.replaceAll('\n', ' '));
     console.log(suffix, 'read');
   }
   await click('Tailor CV');
