@@ -101,6 +101,9 @@
     .field-card,
     .stack__layer,
     .symbols__grid li,
+    .studio-bar,
+    .studio-panel,
+    .cv-aliases,
     .settings__group
   ) {
   border: 1px solid rgb(var(--lq-edge-rgb) / var(--liquid-edge, 0.22));
@@ -149,6 +152,9 @@
     .field-card,
     .stack__layer,
     .symbols__grid li,
+    .studio-bar,
+    .studio-panel,
+    .cv-aliases,
     .settings__group
   ):hover {
   --lq-sheen-pos: -60% 0;

@@ -52,6 +52,9 @@
       .field-card,
       .stack__layer,
       .symbols__grid li,
+      .studio-bar,
+      .studio-panel,
+      .cv-aliases,
       .settings__group
     ) {
     border-radius: var(--radius);
@@ -92,6 +95,9 @@
       .field-card,
       .stack__layer,
       .symbols__grid li,
+      .studio-bar,
+      .studio-panel,
+      .cv-aliases,
       .settings__group
     ) {
     box-shadow: var(--gl-light), var(--gl-shadow);
