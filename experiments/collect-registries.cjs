@@ -142,7 +142,7 @@ async function discoverManifests() {
   };
   const treeErrors = [];
   let truncated = 0;
-  await pool(repos, 8, async (repo) => {
+  await pool(repos, 3, async (repo) => {
     const res = await ghRetry(['api', `repos/${repo.fullName}/git/trees/HEAD?recursive=1`]);
     if (!res.ok || !res.data || !Array.isArray(res.data.tree)) {
       if (!/409|empty/i.test(res.error || '')) treeErrors.push({ repo: repo.fullName, error: res.error || 'no tree' });
