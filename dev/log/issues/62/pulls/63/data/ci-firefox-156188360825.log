@@ -1,0 +1,13 @@
+810 2026-12-20T11:14:25.7620972Z Downloading Firefox 162.0.1 (playwright firefox v1589) from https://cdn.playwright.dev/dbazure/download/playwright/builds/firefox/1589/firefox-ubuntu-24.04.zip
+860 2026-12-20T11:14:35.4975204Z firefox: gallery hover, focus and navigation passed
+861 2026-12-20T11:14:37.7081746Z firefox: notation editing and invalid input passed
+862 2026-12-20T11:14:45.9972417Z firefox: live preview and SVG styling passed
+863 2026-12-20T11:14:48.3193148Z firefox: overlap reduction and applied turns/gaps passed
+864 2026-12-20T11:14:51.1375567Z firefox: shared URL renders the same SVG in a fresh browser
+865 2026-12-20T11:14:52.2594528Z firefox: verified svg download (1294 bytes)
+866 2026-12-20T11:14:52.5275210Z firefox: verified png download (43778 bytes)
+867 2026-12-20T11:14:52.9005632Z firefox: verified jpg download (61414 bytes)
+868 2026-12-20T11:14:53.1159610Z firefox: verified lino download (27 bytes)
+869 2026-12-20T11:14:53.6042213Z firefox: verified webp download (24032 bytes)
+870 2026-12-20T11:28:42.9744389Z ##[error]The operation was canceled.
+896 2026-12-20T11:28:43.2717444Z Terminate orphan process: pid (4248) (file:// Content)

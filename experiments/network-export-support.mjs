@@ -1,8 +1,7 @@
 import assert from 'node:assert/strict';
-import { mkdtemp, readFile, readdir, rm } from 'node:fs/promises';
+import { mkdtemp, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { setTimeout as delay } from 'node:timers/promises';
 import { chromium, firefox, webkit } from 'playwright';
 // Safari can decode WebP without a canvas WebP encoder. Verify the application's
 // existing explicit PNG alternative instead of expecting an impossible download.
@@ -24,42 +23,25 @@ export async function verifyWebpFallback(page) {
   return true;
 }
 
-// Firefox 162 on Linux can save WebP directly, bypassing Playwright's
-// download event. Give each run an empty native directory and verify the
-// actual file in either path, including the complete RIFF length.
 export async function exportBrowser(engine) {
   const dir = await mkdtemp(join(tmpdir(), 'network-exports-'));
   const browser = await { chromium, firefox, webkit }[engine].launch({
     executablePath: process.env.BROWSER_PATH,
     downloadsPath: dir,
+    // Firefox 162 opens the downloaded WebP in a viewer, bypassing the
+    // download event and racing the next resize (microsoft/playwright#44917).
+    // Leave the other default internal viewers enabled.
+    firefoxUserPrefs:
+      engine === 'firefox' ? { 'browser.download.viewableInternally.enabledTypes': 'xml,svg,avif,jxl' } : undefined,
   });
   const download = async (page, label, name) => {
     const button = page.getByRole('button', { name: label, exact: true });
-    let event;
-    const capture = (file) => {
-      event = file;
-    };
-    page.on('download', capture);
-    try {
-      await button.click();
-      for (let attempt = 0; attempt < 100; attempt++) {
-        if (event) {
-          assert.equal(await event.failure(), null);
-          assert.equal(event.suggestedFilename(), name);
-          return await readFile(await event.path());
-        }
-        if (engine === 'firefox' && label === 'WebP') {
-          const bytes = await readFile(join(dir, name)).catch((error) => {
-            if (error.code !== 'ENOENT') throw error;
-          });
-          if (bytes?.length >= 12 && bytes.readUInt32LE(4) + 8 === bytes.length) return bytes;
-        }
-        await delay(100);
-      }
-      throw new Error(`Missing download ${name} (native files: ${await readdir(dir)})`);
-    } finally {
-      page.off('download', capture);
-    }
+    const [file] = await Promise.all([page.waitForEvent('download'), button.click()]);
+    assert.equal(await file.failure(), null);
+    assert.equal(file.suggestedFilename(), name);
+    const bytes = await readFile(await file.path());
+    if (label === 'WebP') assert.equal(bytes.readUInt32LE(4) + 8, bytes.length, 'complete RIFF file');
+    return bytes;
   };
   return {
     browser,

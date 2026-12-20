@@ -159,7 +159,6 @@ try {
     ['PNG', 'png'],
     ['JPEG', 'jpg'],
     ['.lino', 'lino'],
-    // Firefox may keep a native download navigation pending until the next goto.
     ['WebP', 'webp'],
   ]) {
     if (ext === 'webp' && (await verifyWebpFallback(page))) {
