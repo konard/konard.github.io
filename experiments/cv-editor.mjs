@@ -32,7 +32,21 @@ try {
   );
   for (const lang of ['en', 'ru']) {
     await page.goto(base + '/cv/?lang=' + lang);
-    assert.equal(await page.locator('select,datalist').count(), 0);
+    await page.getByRole('tree').waitFor();
+    assert.equal(await page.locator('select,datalist,input[type=color]').count(), 0);
+    if (lang === 'en') {
+      const nav = page.locator('.pages');
+      assert.equal(await nav.getByText('Overview').getAttribute('href'), '/');
+      assert.equal(await nav.getByText('CV', { exact: true }).getAttribute('href'), '/cv/');
+      await page.getByRole('button', { name: 'Standard CV', exact: true }).click();
+      await page.locator('.cv-paper').waitFor();
+      assert.equal(new URL(page.url()).searchParams.get('standard'), '1');
+      await page.reload();
+      await page.getByRole('button', { name: 'Back to editor' }).click();
+      await page.getByRole('tree').waitFor();
+      assert.equal(new URL(page.url()).searchParams.has('standard'), false);
+      console.log('Standard preview reload and return passed');
+    }
     for (const market of ['ru', 'usResume']) {
       await page.getByRole('combobox', { name: /Market preset|Формат резюме/ }).click();
       await page.locator(`[role=option][data-value="${market}"]:visible`).click();

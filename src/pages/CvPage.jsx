@@ -70,7 +70,7 @@ export default function CvPage() {
           </label>
           {!config.targets.length && (
             <a className="button button--primary" href={pdfPath({ role, style, lang })} download>
-              {config.studio && standard !== '1' ? t(localized('cvDownloadStandard')) : t(TEXT.pdf)}
+              {standard !== '1' ? t(localized('cvDownloadStandard')) : t(TEXT.pdf)}
             </a>
           )}
           <button type="button" className="button" onClick={() => setStandard(standard === '1' ? '0' : '1')}>

@@ -73,7 +73,7 @@ test('visual edits persist, undo, redo, save a copy and return to the original d
   const view = render(<CvPage />);
   const paper = () => document.querySelector('.studio-paper');
   await screen.findByText('Vacancy');
-  expect(screen.getByText('Download PDF')).toBeInTheDocument();
+  expect(screen.getByText('Download standard PDF')).toBeInTheDocument();
   const heading = paper().querySelector('h2');
   fireEvent.focus(heading);
   heading.textContent = 'Expertise';
