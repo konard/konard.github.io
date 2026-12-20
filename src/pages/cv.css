@@ -11,20 +11,12 @@
 }
 
 .cv-toolbar label {
+  min-width: 0;
+  max-width: 100%;
   display: grid;
   gap: 0.25rem;
   font-size: 0.85rem;
   color: var(--muted);
-}
-
-.cv-toolbar select {
-  min-width: 12rem;
-  padding: 0.45rem 0.6rem;
-  border: 1px solid var(--border-strong);
-  border-radius: 0.5rem;
-  background: var(--surface);
-  color: var(--text);
-  font: inherit;
 }
 
 .cv-paper {
@@ -317,4 +309,29 @@
 .cv-targets .ui-select {
   max-width: 100%;
   white-space: normal;
+}
+
+@media screen {
+  .cv-hero.page-hero {
+    padding-block: 1.45rem 0;
+  }
+  .cv-hero .page-hero__title {
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+    margin-block: 0.45rem;
+  }
+  .cv-hero .page-hero__lead {
+    max-width: 75ch;
+    margin-block: 0;
+  }
+  .cv-hero .cv-toolbar {
+    margin-top: 0.8rem;
+  }
+  .cv-targets {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  @media (min-width: 860px) {
+    .cv-targets:not(:has(> p)) {
+      grid-template-columns: max-content minmax(0, 1fr);
+    }
+  }
 }

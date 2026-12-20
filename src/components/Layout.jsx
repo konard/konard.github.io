@@ -25,6 +25,7 @@ import { watchEdges } from './edges';
 import { PAGES } from '../pages/pages';
 import { useLang } from '../i18n/prefs';
 import { useNotation } from '../links/notation';
+import PageOutline from './PageOutline';
 import Cosmos from './Cosmos';
 import DataSources from './DataSources';
 import LiquidRefraction from './LiquidRefraction';
@@ -79,6 +80,12 @@ export default function Layout({ page, sections = null, children, footer = null 
         </div>
         {sections && (
           <nav className="nav" aria-label={t(localized('navSections'))}>
+            {sections.length > 1 && (
+              <PageOutline
+                sections={sections}
+                page={t(PAGES.find((p) => p.id === page)?.label ?? localized('navSections'))}
+              />
+            )}
             <a className="nav__top mono" href="#top" aria-label={t(localized('mb77305b09310'))}>
               <ArrowUp {...iconProps} />
             </a>

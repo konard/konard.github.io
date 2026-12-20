@@ -28,6 +28,7 @@ function readResume(text) {
         id: record.id,
         industries: industries.children.map(attributes),
         descriptions: entries.slice(0, -2),
+        toolsLabel: entries.at(-2),
         tools: entries.at(-1),
       };
     }),

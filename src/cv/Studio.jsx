@@ -3,6 +3,7 @@ import { Undo2, Redo2, Printer, SlidersHorizontal, BookOpen, BriefcaseBusiness, 
 import { localized } from '../i18n/localizer';
 import { documentTree } from './document';
 import { factsFor } from './facts';
+import Outline from './Outline';
 import Inspector from './Inspector';
 import Evidence from './Evidence';
 import Offer from './Offer';
@@ -39,7 +40,23 @@ export default function Studio({ cv, config, update }) {
     setTab('design');
   }
   function write(id, patch, target = 'blocks') {
-    change({ [target]: { ...studio[target], [id]: { ...studio[target]?.[id], ...patch } } });
+    const updates = { [target]: { ...studio[target], [id]: { ...studio[target]?.[id], ...patch } } };
+    // An explicit edit to all blocks replaces just that property on existing
+    // instances. Subsequent local changes still take precedence.
+    if (target === 'templates') {
+      updates.blocks = { ...studio.blocks };
+      for (const item of nodes.filter((n) => n.kind === id)) {
+        const local = updates.blocks[item.id];
+        if (!local) continue;
+        const next = { ...local };
+        for (const property of Object.keys(patch)) {
+          delete next[property];
+          if (property === 'slots') delete next.order;
+        }
+        updates.blocks[item.id] = next;
+      }
+    }
+    change(updates);
   }
   const editor = { editing, select, write, t, selected: node.id };
   const common = { studio, t, lang, change, facts, nodes };
@@ -84,7 +101,8 @@ export default function Studio({ cv, config, update }) {
           ))}
         </div>
         <div className="studio-fields" hidden={tab !== 'design'}>
-          <Inspector {...common} node={node} select={select} write={write} />
+          <Outline root={tree} node={node} select={select} t={t} />
+          <Inspector key={node.id} {...common} node={node} select={select} write={write} />
         </div>
         <div className="studio-fields" hidden={tab !== 'offer'}>
           <Offer key={session} {...common} entries={config.entries} />

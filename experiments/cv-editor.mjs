@@ -31,8 +31,8 @@ try {
   );
   await page.goto(base + '/cv/?role=backend&lang=en');
   const click = (name) => page.getByText(name, { exact: true }).click();
-  await click('Edit CV');
-  await page.getByLabel('Market preset').selectOption('us');
+  await page.getByRole('combobox', { name: 'Market preset' }).click();
+  await page.locator('[role=option][data-value=us]').click();
   await click('Vacancy');
   await page.getByLabel('Hiring company').fill('Example Markets');
   await page.getByLabel('Desired title').fill('Rust Engineer');
@@ -76,7 +76,6 @@ try {
   for (const lang of ['en', 'ru']) {
     if (lang === 'ru') {
       await page.goto(base + '/cv/?lang=ru');
-      await click('Редактировать резюме');
     }
     await paper.waitFor();
     for (const selector of ['.studio-panel', '.studio-paper', '.cv-targets']) {

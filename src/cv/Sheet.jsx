@@ -1,3 +1,5 @@
+import portrait from './portrait.jpg';
+
 const elements = {
   document: 'article',
   section: 'section',
@@ -49,11 +51,33 @@ function Piece({ node, editor }) {
   const { id, kind, style, children } = node;
   if (style.hidden) return null;
   const { editing, selected, select, write } = editor;
-  const tag = elements[kind] || (node.url ? 'a' : 'div');
+  const tag = node.url ? 'a' : elements[kind] || 'div';
   const Tag = tag;
-  const value = style.text ?? node.text;
+  const original = style.text ?? node.text;
+  const value = style.pattern == null ? original : style.pattern.replaceAll('{text}', () => original);
   const link = style.url ?? node.url;
-  const editable = editing && !children;
+  const editable = editing && !children && kind !== 'portrait';
+  if (kind === 'portrait') {
+    const uploaded = /^data:image\/(png|jpeg|webp);base64,/.test(style.photo);
+    return (
+      <img
+        className="sheet-portrait"
+        data-piece={id}
+        style={display(style)}
+        alt={value}
+        src={uploaded ? style.photo : portrait}
+        data-selected={(editing && id === selected) || undefined}
+        onClick={
+          editing
+            ? (event) => {
+                event.stopPropagation();
+                select(id);
+              }
+            : undefined
+        }
+      />
+    );
+  }
   return (
     <Tag
       className={'sheet-' + kind}
@@ -71,7 +95,7 @@ function Piece({ node, editor }) {
             onFocus: () => select(id),
             onBlur: (event) => {
               const text = event.currentTarget.innerText ?? event.currentTarget.textContent;
-              if (text !== value) write(id, { text });
+              if (text !== value) write(id, style.pattern == null ? { text } : { text, pattern: '{text}' });
             },
           }
         : {})}
@@ -96,9 +120,11 @@ export default function Sheet({ tree, editor, lang }) {
   return (
     <div
       className="studio-paper"
+      data-market={tree.market}
       lang={lang}
       style={{
         '--sheet-width': width,
+        '--sheet-column': tree.style.column + 'mm',
         '--sheet-margin': margin + 'mm',
         '--sheet-accent': accent,
         '--sheet-gap': gap + 'pt',

@@ -16,7 +16,7 @@ test('market presets set print dimensions and order and preserve destinations in
   for (const market of Object.keys(markets)) {
     for (const lang of ['en', 'ru']) {
       const doc = tree({ market }, lang, 'technical');
-      expect(doc.style.paper).toBe(['us', 'ca'].includes(market) ? 'Letter' : 'A4');
+      expect(doc.style.paper).toBe(['us', 'ca', 'usResume'].includes(market) ? 'Letter' : 'A4');
       const nodes = flatten(doc);
       expect(new Set(nodes.map((n) => n.id)).size).toBe(nodes.length);
       expect(nodes.filter((n) => n.url).length).toBeGreaterThan(3);

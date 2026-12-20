@@ -1,3 +1,5 @@
+import Select from '../components/Select';
+import ColorInput from '../components/ColorInput';
 import { useState } from 'react';
 import { ArrowDown, ArrowUp, RotateCcw } from 'lucide-react';
 import { markets } from './markets';
@@ -6,13 +8,13 @@ function Choice({ label, value, options, change }) {
   return (
     <label>
       {label}
-      <select value={value ?? ''} onChange={(event) => change(event.target.value)}>
+      <Select value={value ?? ''} onChange={(event) => change(event.target.value)}>
         {Object.entries(options).map(([id, name]) => (
           <option key={id} value={id}>
             {name}
           </option>
         ))}
-      </select>
+      </Select>
     </label>
   );
 }
@@ -42,7 +44,7 @@ function Formatting({ style, set, root, node, t }) {
   const color = (key, fallback) => (
     <label>
       {t(key)}
-      <input type="color" value={style[key] || fallback} onChange={(e) => set({ [key]: e.target.value })} />
+      <ColorInput aria-label={t(key)} value={style[key] || fallback} onChange={(e) => set({ [key]: e.target.value })} />
     </label>
   );
   return (
@@ -55,6 +57,7 @@ function Formatting({ style, set, root, node, t }) {
           change={(paper) => set({ paper })}
         />
       )}
+      {root && style.column != null && range('column', 20, 52, 1, 30)}
       {root && range('margin', 6, 32, 1, 14)}
       {field(
         'fontFamily',
@@ -85,6 +88,7 @@ function Formatting({ style, set, root, node, t }) {
 }
 
 export default function Inspector({ nodes, node, studio, change, select, write, t, lang }) {
+  const [imageError, setImageError] = useState(false);
   const [scope, setScope] = useState('block');
   const root = node.id === 'document';
   const shared = !root && scope === 'template';
@@ -118,20 +122,6 @@ export default function Inspector({ nodes, node, studio, change, select, write, 
   }
   return (
     <>
-      <p>{t('directEdit')}</p>
-      <Choice
-        label={t('selection')}
-        value={node.id}
-        change={select}
-        options={Object.fromEntries(
-          nodes.map((n) => [
-            n.id,
-            (n.style.hidden ? t('hidden') + ' · ' : '') +
-              t(n.kind) +
-              (n.parent ? ' · ' + (n.style.text ?? n.text ?? n.children[0]?.text ?? '').slice(0, 40) : ''),
-          ]),
-        )}
-      />
       {root ? (
         <Choice
           label={t('market')}
@@ -152,7 +142,7 @@ export default function Inspector({ nodes, node, studio, change, select, write, 
               {t('one')}
             </button>
             <button aria-pressed={shared} onClick={() => setScope('template')}>
-              {t('template')} · {t(node.kind)}
+              {t('template')} · {t(node.kind)} ({nodes.filter((n) => n.kind === node.kind).length})
             </button>
           </div>
           <div className="studio-actions">
@@ -162,18 +152,57 @@ export default function Inspector({ nodes, node, studio, change, select, write, 
             <button disabled={index >= order.length - 1} onClick={() => move(1)} aria-label={t('down')}>
               <ArrowDown size={16} />
             </button>
-            <button onClick={() => apply({ hidden: !node.style.hidden })}>
-              {node.style.hidden ? t('show') : t('hide')}
+            <button onClick={() => apply({ hidden: !(shared ? local : node.style).hidden })}>
+              {(shared ? local : node.style).hidden ? t('show') : t('hide')}
             </button>
             <label>
               <input
                 type="checkbox"
-                checked={!!node.style.breakBefore}
+                checked={!!(shared ? local : node.style).breakBefore}
                 onChange={(e) => apply({ breakBefore: e.target.checked })}
               />
               {t('newPage')}
             </label>
           </div>
+          {node.kind === 'portrait' && (
+            <label className="studio-upload">
+              {t('photo')}
+              <input
+                type="file"
+                accept="image/png,image/jpeg,image/webp"
+                onChange={async (event) => {
+                  const file = event.target.files?.[0];
+                  if (!file) return;
+                  const invalid =
+                    file.size > 200 * 1024 || !['image/png', 'image/jpeg', 'image/webp'].includes(file.type);
+                  setImageError(invalid);
+                  if (invalid) return;
+                  const reader = new FileReader();
+                  reader.onload = () => apply({ photo: reader.result });
+                  reader.onerror = () => setImageError(true);
+                  reader.readAsDataURL(file);
+                }}
+              />
+              {imageError && <strong role="alert">{t('photoError')}</strong>}
+            </label>
+          )}
+          {!node.children &&
+            (shared ? (
+              <label>
+                {t('pattern')}
+                <input
+                  aria-label={t('pattern')}
+                  value={local.pattern ?? '{text}'}
+                  onChange={(event) => apply({ pattern: event.target.value })}
+                />
+                <small>{t('patternHelp')}</small>
+              </label>
+            ) : (
+              <label>
+                {t('content')}
+                <textarea value={local.text ?? node.text} onChange={(event) => apply({ text: event.target.value })} />
+              </label>
+            ))}
           {!shared && node.url && (
             <label>
               HTTPS
@@ -182,7 +211,14 @@ export default function Inspector({ nodes, node, studio, change, select, write, 
           )}
         </>
       )}
-      <Formatting root={root} style={shared ? local : node.style} node={node} set={apply} t={t} />
+      {root && <p>{t('directEdit')}</p>}
+      <Formatting
+        root={root}
+        style={shared ? { ...node.defaults, ...local } : node.style}
+        node={node}
+        set={apply}
+        t={t}
+      />
       <div className="studio-actions">
         <button onClick={() => change({ [target]: { ...studio[target], [key]: {} } })}>
           <RotateCcw size={14} /> {t('resetStyle')}

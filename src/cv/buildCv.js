@@ -8,7 +8,7 @@ import { targetGroups } from './targets';
 // phone, birth date, salary or email, contacts are GitHub, Telegram and the
 // website.
 import github from '../data/github.lino';
-import { experience, yearsText } from '../data/experience';
+import { experience, experienceMonths, yearsText } from '../data/experience';
 import { positionById, positions, practices, products } from '../data/positions';
 import { achievements, education, languages, profile, publications } from '../data/profile';
 import { plural } from '../i18n/plural';
@@ -150,12 +150,17 @@ export function buildCv({ role = 'all', style = 'classic', lang = 'en', config, 
   const strengths = position.strengths.map((s) => ({ label: t(s.label), items: s.items }));
   if (targets.length && config.promptDesign)
     strengths.push({
+      id: 'promptDesign',
       label: t({ en: 'Additional skill', ru: 'Дополнительный навык' }),
       items: [t({ en: 'Prompt design', ru: 'Промпт-дизайн' })],
     });
   const names = targets.flatMap((target) => target.names);
   if (names.length)
-    strengths.push({ label: t({ en: 'Position keywords', ru: 'Ключевые слова должности' }), items: names });
+    strengths.push({
+      id: 'keywords',
+      label: t({ en: 'Position keywords', ru: 'Ключевые слова должности' }),
+      items: names,
+    });
   const kind = STYLES.includes(style) ? style : 'classic';
   const ids = new Set(position.jobs);
   const jobs = experience
@@ -198,6 +203,8 @@ export function buildCv({ role = 'all', style = 'classic', lang = 'en', config, 
     targets,
     location: t(profile.cvLocation),
     contacts: cvContacts(lang),
+    asOf,
+    months: experienceMonths(experience, asOf),
     years: yearsText(asOf)[lang],
     labels: Object.fromEntries(Object.entries(LABELS).map(([key, text]) => [key, t(text)])),
     profile: t(position.profile),
