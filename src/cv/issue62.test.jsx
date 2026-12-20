@@ -117,3 +117,14 @@ test('reference layouts keep target aliases, optional skills and manually pinned
     expect(nodes.some((n) => n.id === 'evirma.hh0' || n.kind === 'stack')).toBe(false);
   }
 });
+
+test('stored portrait values cannot load remote images or invalid base64', async () => {
+  for (const photo of ['https://example.invalid/photo.png', 'data:image/png;base64,abcde']) {
+    const studio = { market: 'ru', blocks: { portrait: { photo } } };
+    localStorage.setItem('cv.targets.v1.all.classic.en', toNested({ targets: [], entries: [], studio }));
+    const view = render(<CvPage />);
+    const image = await screen.findByAltText('Konstantin Diachenko');
+    expect(image.getAttribute('src')).toContain('portrait.jpg');
+    view.unmount();
+  }
+});

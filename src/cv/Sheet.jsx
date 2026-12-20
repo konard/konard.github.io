@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import portrait from './portrait.jpg';
 
 const elements = {
@@ -47,6 +48,37 @@ function display(style) {
   };
 }
 
+// A saved copy may have been modified outside the editor. Only display
+// bounded local image data, never a URL supplied by storage.
+function Portrait({ photo, ...props }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    const image = ref.current;
+    image.src = portrait;
+    if (typeof photo !== 'string' || photo.length > 280000) return;
+    const match = /^data:(image\/(?:png|jpeg|webp));base64,([A-Za-z0-9+/]+=*)$/.exec(photo);
+    if (!match) return;
+    let bytes;
+    try {
+      bytes = Uint8Array.from(atob(match[2]), (ch) => ch.charCodeAt(0));
+    } catch {
+      return;
+    }
+    if (bytes.length > 200 * 1024) return;
+    const url = URL.createObjectURL(new Blob([bytes], { type: match[1] }));
+    image.onerror = () => {
+      image.onerror = null;
+      image.src = portrait;
+    };
+    image.src = url;
+    return () => {
+      image.onerror = null;
+      URL.revokeObjectURL(url);
+    };
+  }, [photo]);
+  return <img ref={ref} {...props} />;
+}
+
 function Piece({ node, editor }) {
   const { id, kind, style, children } = node;
   if (style.hidden) return null;
@@ -58,14 +90,13 @@ function Piece({ node, editor }) {
   const link = style.url ?? node.url;
   const editable = editing && !children && kind !== 'portrait';
   if (kind === 'portrait') {
-    const uploaded = /^data:image\/(png|jpeg|webp);base64,/.test(style.photo);
     return (
-      <img
+      <Portrait
         className="sheet-portrait"
         data-piece={id}
         style={display(style)}
         alt={value}
-        src={uploaded ? style.photo : portrait}
+        photo={style.photo}
         data-selected={(editing && id === selected) || undefined}
         onClick={
           editing

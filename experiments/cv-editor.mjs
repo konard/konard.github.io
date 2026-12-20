@@ -49,6 +49,14 @@ try {
       console.log(name, countPages(printed), 'pages');
       assert.equal(countPages(printed), market === 'ru' ? 8 : 2, name);
       assert.ok(hasTextLayer(printed), name);
+      if (market === 'ru' && lang === 'en') {
+        const portrait = sheet.locator('.sheet-portrait');
+        await portrait.click();
+        await page.getByLabel('Change photo').setInputFiles('src/cv/portrait.jpg');
+        await page.locator('.sheet-portrait[src^="blob:"]').waitFor();
+        await page.reload();
+        await page.locator('.sheet-portrait[src^="blob:"]').evaluate((image) => image.decode());
+      }
     }
     await page.evaluate(() => localStorage.clear());
   }
