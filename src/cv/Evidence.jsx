@@ -15,6 +15,25 @@ export default function Evidence({ studio, change, lang, facts, t, nodes }) {
   );
   const resume = resumes[lang];
   const saved = resume.jobs.find((entry) => entry.id === job);
+  function remove(id) {
+    const without = (map) => {
+      const copy = { ...map };
+      delete copy[id];
+      return copy;
+    };
+    const support = without(studio.support);
+    const remaining = new Set(Object.values(support).flat());
+    change({
+      added: added.filter((item) => item.id !== id),
+      blocks: without(studio.blocks),
+      choices: without(choices),
+      tones: without(tones),
+      scores: without(scores),
+      support,
+      matched: (studio.matched || []).filter((term) => remaining.has(term)),
+      focus: (studio.focus || []).filter((term) => remaining.has(term)),
+    });
+  }
   function add() {
     const id = 'local-' + crypto.randomUUID();
     change({
@@ -129,11 +148,7 @@ export default function Evidence({ studio, change, lang, facts, t, nodes }) {
                 <option value="direct">{t('direct')}</option>
                 <option value="business">{t('business')}</option>
               </select>
-              {fact.source === 'local' && (
-                <button onClick={() => change({ added: added.filter((item) => item.id !== fact.id) })}>
-                  {t('delete')}
-                </button>
-              )}
+              {fact.source === 'local' && <button onClick={() => remove(fact.id)}>{t('delete')}</button>}
             </div>
           );
         })}

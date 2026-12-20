@@ -22,11 +22,13 @@ export default function Studio({ cv, config, update }) {
   const [future, setFuture] = useState([]);
   const [name, setName] = useState('');
   const [editing, setEditing] = useState(true);
+  const [session, setSession] = useState(0);
   const facts = factsFor(lang, studio.added);
   const tree = documentTree(cv, studio, facts);
   const nodes = flatten(tree);
   const node = nodes.find((item) => item.id === selected) || tree;
   function change(patch, replace = false) {
+    if (replace) setSession(session + 1);
     setPast([...past.slice(-39), studio]);
     setFuture([]);
     update({ studio: replace ? patch : { ...studio, ...patch } });
@@ -84,10 +86,10 @@ export default function Studio({ cv, config, update }) {
           <Inspector {...common} node={node} select={select} write={write} />
         </div>
         <div className="studio-fields" hidden={tab !== 'offer'}>
-          <Offer {...common} />
+          <Offer key={session} {...common} entries={config.entries} />
         </div>
         <div className="studio-fields" hidden={tab !== 'facts'}>
-          <Evidence {...common} />
+          <Evidence key={session} {...common} />
         </div>
         <div className="studio-fields" hidden={tab !== 'versions'}>
           <p>{t('versionsHelp')}</p>
@@ -129,6 +131,7 @@ export default function Studio({ cv, config, update }) {
                   });
                   setPast([]);
                   setFuture([]);
+                  setSession(session + 1);
                   select('document');
                 }}
               >

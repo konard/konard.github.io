@@ -48,6 +48,22 @@ for (const group of groups(market)) {
   }
 }
 
+export function suggestedPositions(text, lang, entries = []) {
+  const normalize = (value) =>
+    ' ' +
+    key(value)
+      .replace(/[^\p{L}\p{N}+#.]+/gu, ' ')
+      .replace(/\.(?= |$)/g, '') +
+    ' ';
+  const vacancy = normalize(text);
+  const matches = (name) => name.length >= 3 && vacancy.includes(normalize(name));
+  const positions = catalog
+    .filter((rule) => rule.language === lang && [rule.position, ...rule.synonyms].some(matches))
+    .map((rule) => rule.position);
+  for (const entry of entries) if (entry.verified && matches(entry.name)) positions.push(entry.position);
+  return [...new Set(positions)];
+}
+
 export function harvest(text) {
   const names = groups(text).map((group) => {
     const [tag, title, ...extra] = fields(group);

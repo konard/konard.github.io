@@ -1,23 +1,23 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 import { FileUp } from 'lucide-react';
-import { catalog } from './targets';
+import { suggestedPositions } from './targets';
 import { maxText, readOffer } from './importOffer';
 import { matchRequirements } from './match';
 
-export default function Offer({ studio, change, facts, t, lang }) {
+export default function Offer({ studio, change, facts, t, lang, entries }) {
   const [text, setText] = useState('');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
-  const [missing, setMissing] = useState([]);
-  const [suggestions, setSuggestions] = useState([]);
+  const [review, setReview] = useState({});
+  const { missing = [], suggestions = [] } = review.scores === studio.scores ? review : {};
   const [label, setLabel] = useState('');
-  const latest = useRef(change);
+  const latest = useRef(null);
   useLayoutEffect(() => {
-    latest.current = change;
+    latest.current = { change, added: studio.added };
     return () => {
       latest.current = null;
     };
-  }, [change]);
+  }, [change, studio.added]);
   function headline(value) {
     change({ blocks: { ...studio.blocks, title: { ...studio.blocks?.title, text: value || null } } });
   }
@@ -43,15 +43,9 @@ export default function Offer({ studio, change, facts, t, lang }) {
     setError('');
     try {
       const { matched, scores, support = {}, missing, skills = [] } = await matchRequirements(text, facts);
-      const lower = text.toLowerCase();
-      const names = catalog.filter(
-        (rule) =>
-          rule.language === lang &&
-          [rule.position, ...rule.synonyms].some((name) => name.length >= 3 && lower.includes(name.toLowerCase())),
-      );
-      setSuggestions(names.map((rule) => rule.position));
-      setMissing(missing);
-      latest.current?.({ matched, scores, support, focus: skills, relevant: true });
+      if (!latest.current || latest.current.added !== studio.added) return;
+      setReview({ scores, missing, suggestions: suggestedPositions(text, lang, entries) });
+      latest.current.change({ matched, scores, support, focus: skills, relevant: true });
     } catch {
       setError(t('matchFailed'));
     } finally {
@@ -101,8 +95,7 @@ export default function Offer({ studio, change, facts, t, lang }) {
           onClick={() => {
             setText('');
             setError('');
-            setMissing([]);
-            setSuggestions([]);
+            setReview({});
             setLabel('');
             change({ matched: [], scores: {}, support: {}, focus: [], relevant: false, matchOnly: false });
           }}

@@ -1,7 +1,7 @@
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import { chooseSelect } from '../test/select';
 import CvPage from '../pages/CvPage';
-import { catalog, harvest, additions } from './targets';
+import { catalog, harvest, additions, suggestedPositions } from './targets';
 import { buildCv } from './buildCv';
 import CvDocument from './CvDocument';
 
@@ -20,6 +20,18 @@ test('each dictionary rule has a reciprocal translation, seed provenance and an 
   ).toEqual([
     { position: 'DevOps Engineer', name: 'SRE', source: 'hh.ru', date: '2026-12-16', verified: false, included: false },
   ]);
+});
+
+test('vacancy suggestions use complete titles and reviewed local aliases', () => {
+  const entries = [
+    { position: 'Custom role', name: 'New Specialist', verified: true },
+    { position: 'Draft', name: 'New Specialist', verified: false },
+  ];
+  const result = suggestedPositions('New Specialist, Rust Engineer. JavaScript Developer', 'en', entries);
+  expect(result).toContain('Custom role');
+  expect(result).toContain('Rust Developer');
+  expect(result).not.toContain('Draft');
+  expect(result).not.toContain('Java Developer');
 });
 
 test.each([

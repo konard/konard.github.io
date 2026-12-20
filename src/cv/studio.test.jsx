@@ -133,3 +133,27 @@ test('overlapping sources add one line per distinct match unless pinned', () => 
   expect(bullets(tree({ ...draft, choices: { 'evirma.hh1': true } }))).toEqual(['evirma.site0', 'evirma.hh1']);
   expect(flatten(tree({ matchOnly: true })).filter((n) => n.kind === 'job')).not.toHaveLength(0);
 });
+
+test('deleting local evidence drops only the terms it alone supported and reset forgets the vacancy', async () => {
+  localStorage.clear();
+  render(<CvPage />);
+  fireEvent.click(screen.getByText('Edit CV'));
+  fireEvent.click(await screen.findByText('Facts'));
+  fireEvent.change(screen.getByLabelText('What I did'), { target: { value: 'Used Svelte and Rust' } });
+  fireEvent.click(screen.getByText('Add to CV'));
+  fireEvent.click(screen.getByText('Vacancy'));
+  const input = screen.getByPlaceholderText('Paste requirements here');
+  fireEvent.change(input, { target: { value: 'Rust, Svelte, COBOL' } });
+  fireEvent.click(screen.getByText('Tailor CV'));
+  await screen.findByText(/Found in sources/);
+  const paper = document.querySelector('.studio-paper');
+  expect(paper).toHaveTextContent('Rust, Svelte');
+  fireEvent.click(screen.getByText('Facts'));
+  fireEvent.click(screen.getByText('Delete'));
+  expect(paper.textContent.includes('Svelte')).toBe(false);
+  expect(paper).toHaveTextContent('Relevant technologies: Rust');
+  fireEvent.click(screen.getByText('Copies'));
+  fireEvent.click(screen.getByText('Reset editor'));
+  expect(screen.getByPlaceholderText('Paste requirements here')).toHaveValue('');
+  localStorage.clear();
+});
