@@ -97,7 +97,7 @@ async function main() {
     for (const lang of LANGS) {
       for (const role of POSITION_IDS.filter((id) => !ONLY.length || ONLY.includes(id))) {
         for (const style of STYLES) {
-          const url = `${base}${cvPagePath({ role, style, lang })}`;
+          const url = `${base}${cvPagePath({ role, style, lang })}&standard=1`;
           await page.goto(url, { waitUntil: 'networkidle' });
           await page.waitForSelector(`.cv[data-cv-role="${role}"][data-cv-style="${style}"][lang="${lang}"]`);
           await page.emulateMedia({ media: 'print', colorScheme: 'light' });

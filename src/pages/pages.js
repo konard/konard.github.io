@@ -6,10 +6,18 @@ export const PAGES = [
   {
     id: 'home',
     href: '/',
-    label: localized('m4d522dda41b0'),
+    label: localized('navOverview'),
     title: localized('md318497ecc56'),
     glyph: '11',
     summary: localized('m5951a88db037'),
+  },
+  {
+    id: 'cv',
+    href: '/cv/',
+    label: localized('m4d522dda41b0'),
+    title: localized('editor_workspace'),
+    glyph: '11 22',
+    summary: localized('cvSummary'),
   },
   {
     id: 'experience',

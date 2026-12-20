@@ -71,15 +71,15 @@ test('individual overrides win over template settings and follow stable IDs afte
 
 test('visual edits persist, undo, redo, save a copy and return to the original download', async () => {
   const view = render(<CvPage />);
-  fireEvent.click(screen.getByText('Edit CV'));
   const paper = () => document.querySelector('.studio-paper');
-  await screen.findByText('CV editor');
-  expect(screen.queryByText('Download PDF')).toBeNull();
+  await screen.findByText('Vacancy');
+  expect(screen.getByText('Download PDF')).toBeInTheDocument();
   const heading = paper().querySelector('h2');
   fireEvent.focus(heading);
   heading.textContent = 'Expertise';
   fireEvent.blur(heading);
   expect(paper().querySelector('h2')).toHaveTextContent('Expertise');
+  expect(screen.getByText('Download standard PDF')).toBeInTheDocument();
   fireEvent.click(screen.getByLabelText('Undo'));
   expect(paper().querySelector('h2')).toHaveTextContent('Profile');
   fireEvent.click(screen.getByLabelText('Redo'));
@@ -108,7 +108,6 @@ test('a live Russian variant exposes business wording and academic content', () 
 
 test('a suggested position replaces manual wording everywhere, without changing past job titles', async () => {
   render(<CvPage />);
-  fireEvent.click(screen.getByText('Edit CV'));
   fireEvent.click(await screen.findByText('Vacancy'));
   const paper = document.querySelector('.studio-paper');
   const role = paper.querySelector('.sheet-role').textContent;
@@ -137,7 +136,6 @@ test('overlapping sources add one line per distinct match unless pinned', () => 
 test('deleting local evidence drops only the terms it alone supported and reset forgets the vacancy', async () => {
   localStorage.clear();
   render(<CvPage />);
-  fireEvent.click(screen.getByText('Edit CV'));
   fireEvent.click(await screen.findByText('Facts'));
   fireEvent.change(screen.getByLabelText('What I did'), { target: { value: 'Used Svelte and Rust' } });
   fireEvent.click(screen.getByText('Add to CV'));

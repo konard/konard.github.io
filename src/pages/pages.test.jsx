@@ -357,9 +357,10 @@ describe('BlogPage', () => {
 });
 
 describe('page entries', () => {
-  it('every page has a title, a summary and a symbol of links, in the order CV, Experience, Repositories…', () => {
+  it('every page has a title, a summary and a symbol of links, in the order Overview, CV, Experience, Repositories…', () => {
     expect(PAGES.map((p) => p.id)).toEqual([
       'home',
+      'cv',
       'experience',
       'repositories',
       'research',

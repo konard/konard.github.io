@@ -18,7 +18,7 @@ for (const role of roles.length ? roles : POSITION_IDS) {
   const row = [];
   for (const lang of ['en', 'ru']) {
     for (const style of STYLES) {
-      await page.goto(`${base}${cvPagePath({ role, style, lang })}`);
+      await page.goto(`${base}${cvPagePath({ role, style, lang })}&standard=1`);
       const height = await page.locator('.cv').evaluate((el) => el.getBoundingClientRect().height);
       row.push(`${style[0]}${lang}:${(height / pageHeight).toFixed(2)}`);
     }

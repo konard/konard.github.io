@@ -55,8 +55,9 @@ test.each([
   }
 });
 
-test('review, verify and include separately, persist locally and isolate variants', () => {
+test('review, verify and include separately, persist locally and isolate variants', async () => {
   const view = render(<CvPage />);
+  await screen.findByText('Vacancy');
   chooseSelect(screen.getByLabelText('Target position'), 'DevOps Engineer');
   fireEvent.change(screen.getByLabelText('New synonym'), { target: { value: 'DevOps Specialist' } });
   fireEvent.click(screen.getByText('Add'));
@@ -71,7 +72,7 @@ test('review, verify and include separately, persist locally and isolate variant
   fireEvent.click(screen.getByText(/Accept suggestion/));
   const row = () =>
     within(within(document.querySelector('.cv-aliases')).getByText('Platform Engineer').closest('.cv-alias'));
-  const profile = () => document.querySelector('.cv__section--profile');
+  const profile = () => document.querySelector('[data-piece="profile"]');
   expect(row().getByText(/hh.ru/)).toBeInTheDocument();
   expect(row().getByLabelText('Include')).toBeDisabled();
   fireEvent.click(row().getByLabelText('Suggested'));
@@ -89,15 +90,16 @@ test('review, verify and include separately, persist locally and isolate variant
   localStorage.removeItem('cv.targets.v1.all.classic.en');
 });
 
-test('custom roles outside the catalog persist and retain review controls', () => {
+test('custom roles outside the catalog persist and retain review controls', async () => {
   const view = render(<CvPage />);
+  await screen.findByText('Vacancy');
   const title = 'Distributed Storage Specialist';
   const field = screen.getByLabelText('Search or type any job title');
   fireEvent.change(field, { target: { value: title } });
   fireEvent.submit(field.closest('form'));
   view.unmount();
   render(<CvPage />);
-  expect(document.querySelector('.cv__title')).toHaveTextContent(title);
+  expect(document.querySelector('.sheet-title')).toHaveTextContent(title);
   expect(screen.getByLabelText('New synonym')).toBeInTheDocument();
   localStorage.removeItem('cv.targets.v1.all.classic.en');
 });

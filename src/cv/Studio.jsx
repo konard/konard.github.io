@@ -15,7 +15,8 @@ const tabs = { design: SlidersHorizontal, offer: BriefcaseBusiness, facts: BookO
 export default function Studio({ cv, config, update }) {
   const { lang } = cv;
   const t = (key) => localized('editor_' + key)[lang];
-  const { studio, versions = [] } = config;
+  const { versions = [] } = config;
+  const studio = config.studio ?? {};
   const [selected, setSelected] = useState('document');
   const [tab, setTab] = useState('design');
   const [past, setPast] = useState([]);
@@ -45,7 +46,7 @@ export default function Studio({ cv, config, update }) {
   return (
     <div className={'cv-studio' + (editing ? '' : ' cv-studio--preview')}>
       <div className="studio-bar studio-actions">
-        <strong>{editing ? t('workspace') : t('preview')}</strong>
+        <strong>{editing ? t('designTitle') : t('preview')}</strong>
         <button
           disabled={!past.length}
           aria-label={t('undo')}
@@ -68,7 +69,7 @@ export default function Studio({ cv, config, update }) {
         >
           <Redo2 size={17} />
         </button>
-        <button onClick={() => setEditing(!editing)}>{editing ? t('preview') : localized('cvOpen')[lang]}</button>
+        <button onClick={() => setEditing(!editing)}>{editing ? t('preview') : localized('cvBack')[lang]}</button>
         <button className="studio-primary" onClick={() => window.print()}>
           <Printer size={16} /> {t('print')}
         </button>
@@ -143,7 +144,17 @@ export default function Studio({ cv, config, update }) {
             </div>
           ))}
           <button onClick={() => change({}, true)}>{t('reset')}</button>
-          <button onClick={() => update({ studio: null })}>{t('standard')}</button>
+          <button
+            onClick={() => {
+              update({ studio: null });
+              setPast([]);
+              setFuture([]);
+              setSession(session + 1);
+              select('document');
+            }}
+          >
+            {t('standard')}
+          </button>
         </div>
       </aside>
       <Sheet tree={tree} editor={editor} lang={lang} />
