@@ -1,0 +1,14 @@
+419 measure	Count public repositories and verify attribution	2026-12-20T09:29:12.2704939Z Retrying konard/VisageDvachevsky-temprepoo CalledProcessError 128
+420 measure	Count public repositories and verify attribution	2026-12-20T09:29:14.2369574Z Retrying konard/VisageDvachevsky-temprepoo CalledProcessError 128
+421 measure	Count public repositories and verify attribution	2026-12-20T09:29:17.2379669Z Retrying konard/VisageDvachevsky-temprepoo CalledProcessError 128
+433 measure	Count public repositories and verify attribution	2026-12-20T09:29:21.2400615Z 207/1755 konard/VisageDvachevsky-temprepoo pending
+1982 measure	Count public repositories and verify attribution	2026-12-20T11:05:43.7251127Z 207/1755 konard/VisageDvachevsky-temprepoo
+1983 measure	Count public repositories and verify attribution	2026-12-20T11:05:44.2208491Z ERROR konard/VisageDvachevsky-temprepoo: Command '['git', '-c', 'pack.threads=1', 'clone', '--config', 'pack.threads=1', '--config', 'core.packedGitWindowSize=16m', '--config', 'core.packedGitLimit=64m', '--config', 'core.preloadIndex=false', '--config', 'index.threads=1', '--config', 'gc.auto=0', '--config', 'maintenance.auto=false', '--single-branch', '--no-tags', 'https://github.com/konard/VisageDvachevsky-temprepoo.git', '/tmp/issue33-source-p4t7f26x/repo']' returned non-zero exit status 128.
+1984 measure	Count public repositories and verify attribution	2026-12-20T11:05:44.3000390Z Complete: 1754 repositories, 1 errors
+1985 measure	Count public repositories and verify attribution	2026-12-20T11:05:44.5041950Z Traceback (most recent call last):
+1986 measure	Count public repositories and verify attribution	2026-12-20T11:05:44.5043231Z   File "/home/runner/work/konard.github.io/konard.github.io/experiments/verify-source-checkpoint.py", line 59, in <module>
+1987 measure	Count public repositories and verify attribution	2026-12-20T11:05:44.5044493Z     main()
+1988 measure	Count public repositories and verify attribution	2026-12-20T11:05:44.5045546Z   File "/home/runner/work/konard.github.io/konard.github.io/experiments/verify-source-checkpoint.py", line 24, in main
+1989 measure	Count public repositories and verify attribution	2026-12-20T11:05:44.5046923Z     raise ValueError('The public census is not complete')
+1990 measure	Count public repositories and verify attribution	2026-12-20T11:05:44.5047715Z ValueError: The public census is not complete
+1991 measure	Count public repositories and verify attribution	2026-12-20T11:05:44.5243905Z ##[error]Process completed with exit code 1.
