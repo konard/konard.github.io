@@ -215,6 +215,22 @@ class SourceLinesTests(unittest.TestCase):
             self.assertEqual(files['./data.jsonl'], {'language': 'JSON', 'code': 2, 'comment': 0, 'blank': 0})
             self.assertEqual(files['./data.json'], {'language': 'JSON', 'code': 2, 'comment': 0, 'blank': 2})
             self.assertEqual(files['./code.py'], {'language': 'Python', 'code': 1, 'comment': 1, 'blank': 1})
+            self.assertEqual(collector.count_files(repo, os.environ['CLOC_PATH'], trace=True), files)
+
+    def test_verbose_cloc_keeps_diagnostics_separate_from_counts(self):
+        def fake_cloc(args, **kwargs):
+            self.assertIn('--show-errors', args)
+            report = next(arg.split('=', 1)[1] for arg in args if arg.startswith('--report-file='))
+            Path(report).write_text('{"SUM": {}}')
+            return subprocess.CompletedProcess(args, 0, 'Try rerunning', 'Line count, exceeded timeout:  example.js')
+
+        with (
+            patch.object(collector, 'run', return_value=''),
+            patch.object(subprocess, 'run', side_effect=fake_cloc),
+            patch('builtins.print') as output,
+        ):
+            self.assertEqual(collector.count_files(Path('.'), 'cloc', trace=True), {})
+            self.assertIn('exceeded timeout:  example.js', str(output.call_args))
 
     def test_large_json_uses_bounded_physical_line_count_without_dropping_data(self):
         with tempfile.TemporaryDirectory() as directory:

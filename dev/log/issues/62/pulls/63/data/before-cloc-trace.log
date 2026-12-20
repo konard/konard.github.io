@@ -1,0 +1,15 @@
+test_verbose_cloc_keeps_diagnostics_separate_from_counts (__main__.SourceLinesTests.test_verbose_cloc_keeps_diagnostics_separate_from_counts) ... ERROR
+
+======================================================================
+ERROR: test_verbose_cloc_keeps_diagnostics_separate_from_counts (__main__.SourceLinesTests.test_verbose_cloc_keeps_diagnostics_separate_from_counts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "./experiments/test_source_lines.py", line 232, in test_verbose_cloc_keeps_diagnostics_separate_from_counts
+    self.assertEqual(collector.count_files(Path('.'), 'cloc', trace=True), {})
+                     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: count_files() got an unexpected keyword argument 'trace'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (errors=1)
