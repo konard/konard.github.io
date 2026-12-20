@@ -12,7 +12,7 @@ import { STACK_ORGANIZATIONS } from '../data/stack';
 import { NetworkExample } from '../components/MetaTheory';
 import ArtPage, { ART } from './ArtPage';
 import AssociativePage, { STACK } from './AssociativePage';
-import BlogPage from './BlogPage';
+import BlogPage, { Story } from './BlogPage';
 import ExperiencePage from './ExperiencePage';
 import { dedupe, pick } from './feed';
 import { PAGES } from './pages';
@@ -339,8 +339,9 @@ describe('BlogPage', () => {
   });
 
   it('replaces a picture the CDN no longer serves with a note, not a broken image', () => {
-    const { container } = render(<BlogPage initialLanguage="ru" />);
-    const url = archive.posts.flatMap((p) => p.media).find((m) => m.fileError).url;
+    const url = 'https://example.invalid/expired.jpg';
+    const post = { ...archive.posts[0], embed: null, media: [{ url, type: 'photo' }] };
+    const { container } = render(<Story story={{ posts: [post] }} lang="en" />);
     const img = [...container.querySelectorAll('.post__media img')].find((i) => i.getAttribute('src') === url);
     fireEvent.error(img);
     expect(container.querySelector(`.post__media img[src="${url}"]`)).toBeNull();

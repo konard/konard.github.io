@@ -1,5 +1,5 @@
 (
-  generatedAt "2026-10-28T15:51:36.196Z"
+  generatedAt "2026-12-20T08:38:38.319Z"
   sources (
     x "https://cdn.syndication.twimg.com/tweet-result (ids from post-urls.txt)"
     telegram "post-urls.txt only (no public channel configured)"
@@ -8,10 +8,195 @@
     )
   )
   counts (
-    vk 64
+    vk 71
     x 3
   )
   posts (
+    (
+      id "vk:3972090_31809"
+      network "vk"
+      url "https://vk.com/wall3972090_31809"
+      author (
+        name "Константин Дьяченко"
+        handle "konard"
+        url "https://vk.com/konard"
+      )
+      publishedAt "2026-12-15T19:05:20.000Z"
+      lang "ru"
+      text "Если смотреть по доле рынка, то лидер это DeepSeek, он занимает 34% рынка на текущий момент.
+Источник: http://openrouter.ai/rankings#market-share"
+      html 'Если смотреть по доле рынка, то лидер это DeepSeek, он занимает 34% рынка на текущий момент.<br>Источник: <a href="http://openrouter.ai/rankings#market-share">openrouter.ai/rankings#m...</a>'
+      media (
+        (
+          type "photo"
+          url "https://sun9-85.userapi.com/s/v1/ig2/ZWwQW6pfVyXGbY3fBlt15ba5HG2MseJMywolmpDzJG2dS5djYHFcSPn-AVUXPuxQT2rWxqlmG8tsUdrq3BBixG1S.jpg?quality=95&crop=0,0,2560,1576&as=32x20,48x30,72x44,108x66,160x98,240x148,360x222,480x295,540x332,640x394,720x443,1080x665,1280x788,1440x886,2560x1576&from=bu&u=E96NmDQN95MWqY6qJNLPrNAXMGr3WDWzvY-J-SULm5o&cs=640x0"
+          alt ""
+          file "/archive/media/vk-3972090_31809-1.jpg"
+        )
+      )
+      embed (
+        type "vk"
+        id "3972090_31809"
+      )
+      archivedAt "2026-12-20T08:38:38.319Z"
+    )
+    (
+      id "vk:3972090_31808"
+      network "vk"
+      url "https://vk.com/wall3972090_31808"
+      author (
+        name "Константин Дьяченко"
+        handle "konard"
+        url "https://vk.com/konard"
+      )
+      publishedAt "2026-12-15T19:04:53.000Z"
+      lang "ru"
+      text "Жёлтое это DeepSeek, такими темпами скоро DeepSeek начнут дистилировать, а не наоборот.
+Источник: http://openrouter.ai/rankings#top-models"
+      html 'Жёлтое это DeepSeek, такими темпами скоро DeepSeek начнут дистилировать, а не наоборот.<br>Источник: <a href="http://openrouter.ai/rankings#top-models">openrouter.ai/rankings#t...</a>'
+      media (
+        (
+          type "photo"
+          url "https://sun9-39.userapi.com/s/v1/ig2/6BvIz-okWpr-i70xxpw-cJIxY2aIsDm9_uFEuXmP69-bf7TfEBUoPQZOklifdbd_r-tVUKF0KxZbBs1Qrva46LJN.jpg?quality=95&crop=0,0,2560,1576&as=32x20,48x30,72x44,108x66,160x98,240x148,360x222,480x295,540x332,640x394,720x443,1080x665,1280x788,1440x886,2560x1576&from=bu&u=VjCNjhLCy1ddnk5V7Sy1Qs4-P8coiWImnhdq4Z_R5jc&cs=640x0"
+          alt ""
+          file "/archive/media/vk-3972090_31808-1.jpg"
+        )
+      )
+      embed (
+        type "vk"
+        id "3972090_31808"
+      )
+      archivedAt "2026-12-20T08:38:38.319Z"
+    )
+    (
+      id "vk:3972090_31807"
+      network "vk"
+      url "https://vk.com/wall3972090_31807"
+      author (
+        name "Константин Дьяченко"
+        handle "konard"
+        url "https://vk.com/konard"
+      )
+      publishedAt "2026-12-15T13:42:26.000Z"
+      lang "en"
+      text "Pill Man"
+      html "Pill Man"
+      media (
+        (
+          type "photo"
+          url "https://sun9-51.userapi.com/s/v1/ig2/hEewjiDoVMCA1_4SsDUnMNHcmZRDy-ZbBm3h1IvUt4lZ5jtMV82YvceV8WPmYiykUG8P3dy4MMdru3G46uI_RLqZ.jpg?quality=95&crop=0,0,1254,1254&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1254x1254&from=bu&u=JFV-BPiww7CcUjzHjmPJVQFRUPUmsVa0lQAZxwJA678&cs=640x0"
+          alt ""
+          fileError "not downloadable on 2026-12-20 (the CDN returned no image)"
+        )
+      )
+      embed (
+        type "vk"
+        id "3972090_31807"
+      )
+      archivedAt "2026-12-20T08:38:38.319Z"
+    )
+    (
+      id "vk:3972090_31806"
+      network "vk"
+      url "https://vk.com/wall3972090_31806"
+      author (
+        name "Константин Дьяченко"
+        handle "konard"
+        url "https://vk.com/konard"
+      )
+      publishedAt "2026-12-15T12:50:59.000Z"
+      lang "ru"
+      text "Человек-таблетка"
+      html "Человек-таблетка"
+      media (
+        (
+          type "photo"
+          url "https://sun9-51.userapi.com/s/v1/ig2/ddx2Bpk1thtWl7guCnUsKUoYOFL8dbDJJbGmSKu7OZYicbRugg_m8Ob6XTNhhb6Z4ZPePA95hzpB8ZI6tkcNGSet.jpg?quality=95&crop=0,0,1254,1254&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1254x1254&from=bu&u=q1_2MGdyeEYtmSA8yWtoVhmRkeRmh9vdrL4BY3dZpXk&cs=640x0"
+          alt ""
+          file "/archive/media/vk-3972090_31806-1.jpg"
+        )
+      )
+      embed (
+        type "vk"
+        id "3972090_31806"
+      )
+      archivedAt "2026-12-20T08:38:38.319Z"
+    )
+    (
+      id "vk:3972090_31800"
+      network "vk"
+      url "https://vk.com/wall3972090_31800"
+      author (
+        name "Константин Дьяченко"
+        handle "konard"
+        url "https://vk.com/konard"
+      )
+      publishedAt "2026-12-05T17:53:58.000Z"
+      lang "ru"
+      text "Готовый Pull Request вместо рутины: протестируй моего автономного ИИ-программиста бесплатно!
+Устал от мелких багов, рефакторинга и задач, до которых вечно не доходят руки? Я разработал Hive Mind — автономного ИИ-оркестратора на базе топовых моделей (Claude Opus, Codex), который сам разбирается в кодовой базе, пишет код, запускает тесты и приносит готовый результат.
+Как это работает:
+1) Ты кидаешь мне ссылку на любую открытую задачу (Issue) в твоем GitHub-репозитории.
+2) Мой бот берет её в работу, форкает репу, всё настраивает и пилит решение в изолированном облаке.
+3) Через 20–60 минут ты получаешь готовый Pull Request, который остается только проверить и смержить.
+Никакой настройки с твоей стороны, без подписки и абсолютно бесплатно — мне важен твой фидбек и стресс-тест системы на реальных проектах.
+Хочешь проверить, справится ли он с твоим кодом?
+Пиши в личку: t.me/drakonard — присылай ссылку на Issue, и погнали!"
+      html 'Готовый Pull Request вместо рутины: протестируй моего автономного ИИ-программиста бесплатно!<br>Устал от мелких багов, рефакторинга и задач, до которых вечно не доходят руки? Я разработал Hive Mind — автономного ИИ-оркестратора на базе топовых моделей (Claude Opus, Codex), который сам разбирается в кодовой базе, пишет код, запускает тесты и приносит готовый результат.<br>Как это работает:<br>1) Ты кидаешь мне ссылку на любую открытую задачу (Issue) в твоем GitHub-репозитории.<br>2) Мой бот берет её в работу, форкает репу, всё настраивает и пилит решение в изолированном облаке.<br>3) Через 20–60 минут ты получаешь готовый Pull Request, который остается только проверить и смержить.<br>Никакой настройки с твоей стороны, без подписки и абсолютно бесплатно — мне важен твой фидбек и стресс-тест системы на реальных проектах.<br>Хочешь проверить, справится ли он с твоим кодом?<br>Пиши в личку: <a href="http://t.me/drakonard">t.me/drakonard</a> — присылай ссылку на Issue, и погнали!'
+      media ()
+      embed (
+        type "vk"
+        id "3972090_31800"
+      )
+      archivedAt "2026-12-20T08:38:38.319Z"
+    )
+    (
+      id "vk:3972090_31796"
+      network "vk"
+      url "https://vk.com/wall3972090_31796"
+      author (
+        name "Константин Дьяченко"
+        handle "konard"
+        url "https://vk.com/konard"
+      )
+      publishedAt "2026-11-28T12:07:07.000Z"
+      lang "ru"
+      text ""
+      html ""
+      media (
+        (
+          type "photo"
+          url "https://sun9-4.userapi.com/s/v1/ig2/hnY8oQNatMX7k8Iom4wEQ_IvC9YqnmiVDFYXPE-G_Gfo7Kffh73BFsUnSk5t_HODj2kSPrqDaY2yYCgCOOPDEWYj.jpg?quality=95&crop=23,0,512,288&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,512x288&from=bu&u=gAjSjgkYgVRblS2_ZPfl58W-BiBXRxWBQja5wFP0uhU&cs=512x0"
+          alt ""
+          file "/archive/media/vk-3972090_31796-1.jpg"
+        )
+      )
+      embed (
+        type "vk"
+        id "3972090_31796"
+      )
+      archivedAt "2026-12-20T08:38:38.319Z"
+    )
+    (
+      id "vk:3972090_31795"
+      network "vk"
+      url "https://vk.com/wall3972090_31795"
+      author (
+        name "Константин Дьяченко"
+        handle "konard"
+        url "https://vk.com/konard"
+      )
+      publishedAt "2026-11-28T11:52:13.000Z"
+      lang "ru"
+      text "1 / ϕ = ϕ - 1"
+      html "1 / ϕ = ϕ - 1"
+      media ()
+      embed (
+        type "vk"
+        id "3972090_31795"
+      )
+      archivedAt "2026-12-20T08:38:38.319Z"
+    )
     (
       id "vk:3972090_31787"
       network "vk"
@@ -55,7 +240,7 @@
       media (
         (
           type "photo"
-          url "https://sun9-80.userapi.com/s/v1/ig2/Kxz8WEKEd13MOPo_nID3F0tZWm0UGUEjlk_7pn4V-J0bw5tWEc2NSyU5YqUHl-BcLfN_PnL17y1rBQnXv_5JNDeO.jpg?quality=95&crop=0,0,1280,1280&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280&from=bu&u=HqUvlXvTRHsCkKMUH33m5LrKR_M0tGhGfewRPC4Yuws&cs=640x0"
+          url "https://sun9-77.userapi.com/s/v1/ig2/qxY28p0TF0JymLFI3wL70vXTB4idiJWlsdB6GHRzS9soFjqiUnS08BxovkWSa8MM7M_8jKWX5dYm6rShf0ZpUrUMD2wByg.jpg?quality=95&crop=0,0,1280,1280&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280&from=bu&u=tpvh2M5cSaK2DsY1H9N0SnGSxk3wchN3MpFJwpQRWOg&cs=640x0"
           alt ""
           file "/archive/media/vk-3972090_31785-1.jpg"
         )
@@ -65,6 +250,7 @@
         id "3972090_31785"
       )
       archivedAt "2026-10-28T15:51:36.196Z"
+      updatedAt "2026-12-20T08:38:38.319Z"
     )
     (
       id "vk:3972090_31783"
@@ -109,7 +295,7 @@
       media (
         (
           type "photo"
-          url "https://sun9-37.userapi.com/s/v1/ig2/KLMCk41Xx7Swjois1zQizhRqeL9sJ2RnpAFbiPuGYj6-3sNO9yczPT1GXsT6g0TY9QbXZtwCVPG4j-zM3ozmieyW.jpg?quality=95&crop=0,0,2048,2048&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2048x2048&from=bu&u=DD6aTPDWHLB0prL7TRgYCi78XL3cKzuVOyHYI-WHZf8&cs=640x0"
+          url "https://sun9-37.userapi.com/s/v1/ig2/lmZ2jghw1CPvWpsWPE8tiAbBpuHY6tI29MKgCgH99or31uhfcMe_ur48ejoyv_ZCgpIfGtrUHXa7J8Ppoay10IXmBYh-MA.jpg?quality=95&crop=0,0,2048,2048&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2048x2048&from=bu&u=ooqcBdVr6H1WW4HRJxte158A9W886xN8Z2rf-pE5LyM&cs=640x0"
           alt ""
           file "/archive/media/vk-3972090_31781-1.jpg"
         )
@@ -119,6 +305,7 @@
         id "3972090_31781"
       )
       archivedAt "2026-10-28T15:51:36.196Z"
+      updatedAt "2026-12-20T08:38:38.319Z"
     )
     (
       id "vk:3972090_31776"
@@ -324,7 +511,7 @@ http://konard.github.io/links-visuals/animated-blueprint.html"
       media (
         (
           type "photo"
-          url "https://sun9-15.userapi.com/s/v1/ig2/33iJbRekW-p_SQ_CXO_2OW4XWbB-_YH-vxFax0_xb9HBmztU3z5mGmjLdFqI9tCoxKnQ41_d0O9pi46_R4IzW6F6.jpg?quality=95&as=32x24,48x35,72x53,108x79,160x118,240x177,360x265,480x353,540x397,640x471,720x530,1080x794,1280x941,1440x1059,2072x1524&from=bu&u=vwORVyxIZGLiL3dKZwenzrYK16HyEv4gsZXXj6x7Vvo&cs=640x0"
+          url "https://sun9-15.userapi.com/s/v1/ig2/AkULXjfuFdEYYtg55Ae9lElRRnD73Ci11-6XD8yR4XxzRY3O-OzUGBaaxW-VrhaL_mR5p6YnvWJxcFtVbYckywaBhpUrEg.jpg?quality=95&as=32x24,48x35,72x53,108x79,160x118,240x177,360x265,480x353,540x397,640x471,720x530,1080x794,1280x941,1440x1059,2072x1524&from=bu&u=Em9kvaA_QfBw9lTOyh7ns-Aw12gBWaJaE30iqj05wiA&cs=640x0"
           alt ""
           file "/archive/media/vk-3972090_31753-1.jpg"
         )
@@ -334,7 +521,7 @@ http://konard.github.io/links-visuals/animated-blueprint.html"
         id "3972090_31753"
       )
       archivedAt "2026-10-19T16:42:53.029Z"
-      updatedAt "2026-10-28T15:51:36.196Z"
+      updatedAt "2026-12-20T08:38:38.319Z"
     )
     (
       id "vk:3972090_31734"
@@ -418,7 +605,7 @@ http://habr.com/ru/articles/984026/comments/#comment_29367254"
       media (
         (
           type "photo"
-          url "https://sun9-64.userapi.com/s/v1/ig2/IhmDFvLsSo8UFnPfEaOwnlVW6w0OKCCifnQNUDWAortOBfUXygVWvPQhh8anv8RYKijeHYLNxgquEE_GYfPpi0HI.jpg?quality=95&as=32x23,48x34,72x51,108x77,160x114,240x170,360x256,480x341,540x383,640x454,720x511,1080x767,1280x909,1440x1022,1586x1126&from=bu&u=nU_EGO3n1wrJhBUyHCkFkgZQI74ztbej493fiwkN9to&cs=640x0"
+          url "https://sun9-64.userapi.com/s/v1/ig2/Ndxf1C3N4JIx-ufELYx_6fqKNlyuLHcuboqgJHJneVBmnln2gN7NSRADFIs9PizRLUey1aV6Y5S9Sgw6Hb6H3UmQJ4ILRA.jpg?quality=95&as=32x23,48x34,72x51,108x77,160x114,240x170,360x256,480x341,540x383,640x454,720x511,1080x767,1280x909,1440x1022,1586x1126&from=bu&u=HXGt_aJY_cNQi_Eu1jhP0TKyilQnxdfu0ehp2-j6d6s&cs=640x0"
           alt ""
           file "/archive/media/vk-3972090_31704-1.jpg"
         )
@@ -428,7 +615,7 @@ http://habr.com/ru/articles/984026/comments/#comment_29367254"
         id "3972090_31704"
       )
       archivedAt "2026-10-19T16:42:53.029Z"
-      updatedAt "2026-10-19T16:45:35.156Z"
+      updatedAt "2026-12-20T08:38:38.319Z"
     )
     (
       id "vk:3972090_31703"
@@ -448,7 +635,7 @@ bun install -g start-command"
       media (
         (
           type "photo"
-          url "https://sun9-9.userapi.com/s/v1/ig2/LrqKt5o205apGvYIxPSJRZ7026lwcUBvNUu2IiBco4Zjx41j3QDn_Zwoyi24ZAlLoFXMIphI9i1Y5pxYT2oiRUO-.jpg?quality=95&as=32x39,48x59,72x88,108x132,160x196,240x294,360x441,480x588,540x661,640x784,720x881,1080x1322,1280x1567,1440x1763,1730x2118&from=bu&u=1wmMA2gv0_eIUXEtlFZ7eD775t86PflDFheD1IxNZpw&cs=1080x0"
+          url "https://sun9-9.userapi.com/s/v1/ig2/638LagJWWlIY-KcrLP5SmFsJQHbYDvcIaCiMP-kwjhiOeQWiJTsHKGVYDjGP-ABs6kzwLYWHatEOEZ-en6-smDoCMJnV7w.jpg?quality=95&as=32x39,48x59,72x88,108x132,160x196,240x294,360x441,480x588,540x661,640x784,720x881,1080x1322,1280x1567,1440x1763,1730x2118&from=bu&u=rlIsc6d-9-VtbQjM7gXg8m9kFvaJFZPHHiadAz2EIyo&cs=1080x0"
           alt ""
           file "/archive/media/vk-3972090_31703-1.jpg"
         )
@@ -458,7 +645,7 @@ bun install -g start-command"
         id "3972090_31703"
       )
       archivedAt "2026-10-19T16:42:53.029Z"
-      updatedAt "2026-10-28T15:51:36.196Z"
+      updatedAt "2026-12-20T08:38:38.319Z"
     )
     (
       id "vk:3972090_31702"
@@ -503,7 +690,7 @@ bun install -g start-command"
       media (
         (
           type "photo"
-          url "https://sun9-51.userapi.com/s/v1/ig2/EM0M7IPR4klA98S9KDjU0Lw0pdZS2tl1Z9ye7EqETeYzg8LnuwxvlNUXs_NvSnymHHvVlqQojlHDm68osKOuqz9F.jpg?quality=95&as=32x48,48x72,72x107,108x161,160x238,240x358,360x536,480x715,540x804,640x953,720x1073,784x1168&from=bu&u=tFPQFsV57nbD8rwRSPGp5lVCieVMWhorgoyTveaPnRg&cs=784x0"
+          url "https://sun9-51.userapi.com/s/v1/ig2/4Hn9VquERs18Z0W94-8REkv0cpSdyd8GkZV5w04BxMhK_oXWGB7RMfrZGAFUE0qcW84r4WDMV8KLR5UqY6bKhvx2D6_HJw.jpg?quality=95&as=32x48,48x72,72x107,108x161,160x238,240x358,360x536,480x715,540x804,640x953,720x1073,784x1168&from=bu&u=CVz7rBHcPNj-UCtX-XHdXuPUHJ0ixxXznzawkrg1JCE&cs=784x0"
           alt ""
           file "/archive/media/vk-3972090_31701-1.jpg"
         )
@@ -513,6 +700,7 @@ bun install -g start-command"
         id "3972090_31701"
       )
       archivedAt "2026-10-19T16:42:53.029Z"
+      updatedAt "2026-12-20T08:38:38.319Z"
     )
     (
       id "vk:3972090_31699"
@@ -1292,42 +1480,17 @@ http://producthunt.com/products/links-notation"
         handle "drakonard"
         url "https://x.com/drakonard"
       )
-      publishedAt "2025-11-17T07:36:19.000Z"
+      publishedAt "2025-11-17T00:00:00.000Z"
       lang "en"
-      text "@AnthropicAI has banned our account, money refunded, appeal is sent."
-      html '<a href="https://x.com/AnthropicAI">@AnthropicAI</a> has banned our account, money refunded, appeal is sent.'
-      media (
-        (
-          type "photo"
-          url "https://pbs.twimg.com/media/G58MOT7aEAAV6Wl.jpg"
-          alt ""
-          file "/archive/media/x-1990323098562994545-1.jpg"
-        )
-        (
-          type "photo"
-          url "https://pbs.twimg.com/media/G58MOT7bQAA_hpB.jpg"
-          alt ""
-          file "/archive/media/x-1990323098562994545-2.jpg"
-        )
-        (
-          type "photo"
-          url "https://pbs.twimg.com/media/G58MOTpaIAAm4qS.jpg"
-          alt ""
-          file "/archive/media/x-1990323098562994545-3.jpg"
-        )
-        (
-          type "photo"
-          url "https://pbs.twimg.com/media/G58MOT8bgAIre1I.jpg"
-          alt ""
-          file "/archive/media/x-1990323098562994545-4.jpg"
-        )
-      )
+      text "@AnthropicAI has banned our account, money refunded, appeal is sent. pic.twitter.com/TmxyfFuxP6"
+      html '<a href="https://x.com/AnthropicAI?ref_src=twsrc%5Etfw">@AnthropicAI</a> has banned our account, money refunded, appeal is sent. <a href="https://t.co/TmxyfFuxP6">pic.twitter.com/TmxyfFuxP6</a>'
+      media ()
       embed (
         type "x"
         id "1990323098562994545"
       )
-      inReplyTo "https://x.com/AnthropicAI"
       archivedAt "2026-10-19T16:42:53.029Z"
+      updatedAt "2026-12-20T08:38:38.319Z"
     )
     (
       id "vk:3972090_31602"
@@ -1432,7 +1595,7 @@ GitHub это хостинг платформа, которая позволяе
           type "photo"
           url "https://sun9-63.userapi.com/s/v1/ig2/8BKCRG4ReplKDmis9oj2Plyb7QQ871hSHWsDhTG9V_pj2PbAnfFAcrb-SVn0LTCVhMvz2IUQKiUX_ZuD0qPqlogj.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x854,720x960,1080x1441,1280x1708,1440x1921,1919x2560&from=bu&u=1zOJLFdidsPHRoTPwnbww9Ky_iL5THyHix7l7zj7rQY&cs=1080x0"
           alt ""
-          fileError "not downloadable on 2026-10-28 (the CDN returned no image)"
+          file "/archive/media/vk-3972090_31590-1.jpg"
         )
       )
       embed (
@@ -1613,7 +1776,7 @@ Get fresh version of links-notation here: http://github.com/link-foundation/link
           type "photo"
           url "https://sun9-56.userapi.com/s/v1/ig2/YWPH8TS3a-2v2F4VW-nVV5MvR0MSaMR7S8RWVEccKU2xUsy5wdW7Y0kSJdGCJDJ74WABsgrXSUn82soX7olWFp3M.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x959,1440x1079,2560x1919&from=bu&u=6Aq0vwwGPEwyS-722bOYbBsEd-llrmm6JKk2B945Lrc&cs=640x0"
           alt ""
-          fileError "not downloadable on 2026-10-28 (the CDN returned no image)"
+          fileError "not downloadable on 2026-12-20 (the CDN returned no image)"
         )
       )
       embed (
@@ -1679,17 +1842,17 @@ tme/starbasepost/3371tme/starbasepost/3371"
         handle "drakonard"
         url "https://x.com/drakonard"
       )
-      publishedAt "2021-09-14T14:57:49.000Z"
+      publishedAt "2021-09-14T00:00:00.000Z"
       lang "en"
-      text "Hello, @stephen_blum :) Is your @twitter stream from https://www.pubnub.com/developers/realtime-data-streams/twitter-stream/ is still online?"
-      html 'Hello, @stephen_blum :) Is your <a href="https://x.com/twitter">@twitter</a> stream from <a href="https://www.pubnub.com/developers/realtime-data-streams/twitter-stream/">pubnub.com/developers/rea…</a> is still online?'
+      text "Hello, @stephen_blum :) Is your @twitter stream from https://t.co/MxXqQaTFYn is still online?"
+      html 'Hello, @stephen_blum :) Is your <a href="https://x.com/twitter?ref_src=twsrc%5Etfw">@twitter</a> stream from <a href="https://t.co/MxXqQaTFYn">https://t.co/MxXqQaTFYn</a> is still online?'
       media ()
       embed (
         type "x"
         id "1437792709566255106"
       )
       archivedAt "2026-10-19T16:42:53.029Z"
-      updatedAt "2026-10-19T16:47:51.173Z"
+      updatedAt "2026-12-20T08:38:38.319Z"
     )
     (
       id "x:1297535286906433538"
@@ -1700,16 +1863,17 @@ tme/starbasepost/3371tme/starbasepost/3371"
         handle "drakonard"
         url "https://x.com/drakonard"
       )
-      publishedAt "2020-08-23T14:04:54.000Z"
+      publishedAt "2020-08-23T00:00:00.000Z"
       lang "en"
-      text "StorJ: Graceful exit from saltlake.tardigrade.io satellite youtu.be/0hSd3R4_aoQ"
-      html 'StorJ: Graceful exit from <a href="http://saltlake.tardigrade.io">saltlake.tardigrade.io</a> satellite <a href="https://youtu.be/0hSd3R4_aoQ">youtu.be/0hSd3R4_aoQ</a>'
+      text "StorJ: Graceful exit from https://t.co/zhzcolPqS1 satellite https://t.co/9TKKeZDJOF"
+      html 'StorJ: Graceful exit from <a href="https://t.co/zhzcolPqS1">https://t.co/zhzcolPqS1</a> satellite <a href="https://t.co/9TKKeZDJOF">https://t.co/9TKKeZDJOF</a>'
       media ()
       embed (
         type "x"
         id "1297535286906433538"
       )
       archivedAt "2026-10-19T16:42:53.029Z"
+      updatedAt "2026-12-20T08:38:38.319Z"
     )
   )
 )
