@@ -19,7 +19,10 @@ test('market presets set print dimensions and order and preserve destinations in
       expect(doc.style.paper).toBe(['us', 'ca', 'usResume'].includes(market) ? 'Letter' : 'A4');
       const nodes = flatten(doc);
       const ids = nodes.map((n) => n.id);
-      expect(ids.filter((id, i) => ids.indexOf(id) !== i), market + ' ' + lang).toEqual([]);
+      expect(
+        ids.filter((id, i) => ids.indexOf(id) !== i),
+        market + ' ' + lang,
+      ).toEqual([]);
       expect(nodes.filter((n) => n.url).length).toBeGreaterThan(3);
       expect(nodes.filter((n) => !n.children).every((n) => !!n.text)).toBe(true);
       expect(doc.children[2].id).toBe(markets[market].order[2]);
