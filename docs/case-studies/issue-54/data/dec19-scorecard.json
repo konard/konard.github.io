@@ -1,0 +1,190 @@
+{
+  "@codemirror/lang-javascript": {
+    "path": [
+      "@link-foundation/ui-components",
+      "@codemirror/lang-javascript"
+    ],
+    "scope": "production",
+    "score": 2.1,
+    "version": "6.2.5"
+  },
+  "@codemirror/lang-json": {
+    "path": [
+      "@link-foundation/ui-components",
+      "@codemirror/lang-json"
+    ],
+    "scope": "production",
+    "score": 2.0,
+    "version": "6.0.2"
+  },
+  "@jridgewell/resolve-uri": {
+    "path": [
+      "vitest",
+      "@vitest/mocker",
+      "@jridgewell/trace-mapping",
+      "@jridgewell/resolve-uri"
+    ],
+    "scope": "development",
+    "score": 2.8,
+    "version": "3.1.3"
+  },
+  "@lezer/json": {
+    "path": [
+      "@link-foundation/ui-components",
+      "@codemirror/lang-json",
+      "@lezer/json"
+    ],
+    "scope": "production",
+    "score": 2.0,
+    "version": "1.0.3"
+  },
+  "character-entities": {
+    "path": [
+      "jsdom",
+      "character-entities"
+    ],
+    "scope": "development",
+    "score": 2.5,
+    "version": "2.0.2"
+  },
+  "d3-color": {
+    "path": [
+      "@link-foundation/ui-components",
+      "d3-scale",
+      "d3-interpolate",
+      "d3-color"
+    ],
+    "scope": "production",
+    "score": 2.8,
+    "version": "3.1.1"
+  },
+  "d3-dispatch": {
+    "path": [
+      "d3-force",
+      "d3-dispatch"
+    ],
+    "scope": "production",
+    "score": 2.6,
+    "version": "3.0.2"
+  },
+  "d3-interpolate": {
+    "path": [
+      "@link-foundation/ui-components",
+      "d3-scale",
+      "d3-interpolate"
+    ],
+    "scope": "production",
+    "score": 2.9,
+    "version": "3.0.2"
+  },
+  "d3-path": {
+    "path": [
+      "@link-foundation/ui-components",
+      "d3-shape",
+      "d3-path"
+    ],
+    "scope": "production",
+    "score": 2.8,
+    "version": "3.1.1"
+  },
+  "d3-quadtree": {
+    "path": [
+      "d3-force",
+      "d3-quadtree"
+    ],
+    "scope": "production",
+    "score": 2.8,
+    "version": "3.0.2"
+  },
+  "d3-time": {
+    "path": [
+      "@link-foundation/ui-components",
+      "d3-scale",
+      "d3-time"
+    ],
+    "scope": "production",
+    "score": 2.7,
+    "version": "3.1.1"
+  },
+  "d3-timer": {
+    "path": [
+      "d3-force",
+      "d3-timer"
+    ],
+    "scope": "production",
+    "score": 2.7,
+    "version": "3.0.2"
+  },
+  "estree-walker": {
+    "path": [
+      "@link-foundation/ui-devmode",
+      "@link-foundation/ui-convert",
+      "@vue/compiler-dom",
+      "@vue/compiler-core",
+      "estree-walker"
+    ],
+    "scope": "production",
+    "score": 2.1,
+    "version": "2.0.2"
+  },
+  "internmap": {
+    "path": [
+      "@link-foundation/ui-components",
+      "d3-scale",
+      "d3-array",
+      "internmap"
+    ],
+    "scope": "production",
+    "score": 2.8,
+    "version": "2.0.3"
+  },
+  "is-alphabetical": {
+    "path": [
+      "jsdom",
+      "bcp-47",
+      "is-alphabetical"
+    ],
+    "scope": "development",
+    "score": 2.5,
+    "version": "2.0.1"
+  },
+  "is-alphanumerical": {
+    "path": [
+      "jsdom",
+      "bcp-47",
+      "is-alphanumerical"
+    ],
+    "scope": "development",
+    "score": 2.5,
+    "version": "2.0.1"
+  },
+  "is-decimal": {
+    "path": [
+      "jsdom",
+      "bcp-47",
+      "is-decimal"
+    ],
+    "scope": "development",
+    "score": 2.5,
+    "version": "2.0.1"
+  },
+  "unzip-stream": {
+    "path": [
+      "@actions/artifact",
+      "unzip-stream"
+    ],
+    "scope": "development",
+    "score": 2.3,
+    "version": "0.3.5"
+  },
+  "w3c-keyname": {
+    "path": [
+      "@link-foundation/ui-components",
+      "@codemirror/view",
+      "w3c-keyname"
+    ],
+    "scope": "production",
+    "score": 2.0,
+    "version": "2.2.8"
+  }
+}

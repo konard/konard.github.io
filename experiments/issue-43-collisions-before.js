@@ -21,9 +21,9 @@ import {
   curveMarkers,
 } from '../src/links/glyph';
 import { trimCurve } from '../src/links/curve-tools';
-import { paintedPairCost, selfCost } from '../src/links/painted-collisions';
-import { adjustCollisionGaps } from '../src/links/collision-gaps';
-import { symmetricReferences } from '../src/links/collision-symmetry';
+import { paintedPairCost, selfCost } from './issue-43-baseline/painted-collisions';
+import { adjustCollisionGaps } from './issue-43-baseline/collision-gaps';
+import { symmetricReferences } from './issue-43-baseline/collision-symmetry';
 
 const SAMPLES = 16; // points per Bézier segment
 const NEAR = 0.09; // lines closer than this overlap (a stroke is about 0.04)

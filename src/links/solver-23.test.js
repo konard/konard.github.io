@@ -1,6 +1,7 @@
+import { pairCost } from '../../experiments/issue-43-collisions-before';
 import { expect, it } from 'vitest';
 import { decode } from './configurations';
-import { overlapCost, pairCost, solveCollisions } from './collisions';
+import { overlapCost, solveCollisions } from './collisions';
 import { bezier, glyphCurves } from './glyph';
 import { networkSvg } from './render';
 import { STYLE_DEFAULTS, normalizeStyle, shapeOfStyle, withSpacing, styleFromParams, styleToParams } from './style';

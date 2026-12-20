@@ -3,6 +3,7 @@ import { act, fireEvent, render, screen, within } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import NetworkGallery, { networkHref } from '../components/NetworkGallery';
 import { NetworkExample } from '../components/MetaTheory';
+import { setTheme } from '../i18n/prefs';
 import { decode } from '../links/configurations';
 import { STYLE_DEFAULTS, normalizeStyle } from '../links/style';
 import { setSettings } from '../settings/store';
@@ -26,6 +27,9 @@ const field = (name) => screen.getByLabelText(name);
 const preview = () => document.querySelector('.network__preview');
 
 describe('gallery cards open the page of their network (issue #17)', () => {
+  // The light theme intentionally adds palette=print (covered by network-21).
+  beforeEach(() => setTheme('dark', { save: false }));
+
   it('links each card to /network/ with one navigation target', () => {
     render(<NetworkGallery initial={1} />);
     const list = screen.getByRole('list', { name: 'Networks of 1 link' });

@@ -479,6 +479,8 @@ export function shapeOfStyle(style, linksOrCount, extraTurns = null, extraGaps =
     ['linkGaps', extraGaps || linkGaps(style, n)],
     ['strokeWidth', style.strokeWidth],
     ['linecap', style.linecap],
+    ['linejoin', style.linejoin],
+    ['dash', style.dash],
   ]);
 }
 

@@ -4,13 +4,13 @@ import { writeFile } from 'node:fs/promises';
 import { randomNetworks } from './issue-37-networks.mjs';
 const server = await createServer({ server: { middlewareMode: true } });
 try {
-  const { solveCollisions, turningCost, visiblePolyline, pairCost } =
-    await server.ssrLoadModule('/src/links/collisions.js');
+  const { solveCollisions, turningCost } = await server.ssrLoadModule('/src/links/collisions.js');
+  const { visiblePolyline, pairCost } = await server.ssrLoadModule('/experiments/issue-43-collisions-before.js');
   const { decode } = await server.ssrLoadModule('/src/links/configurations.js');
   const { normalizeStyle, shapeOfStyle } = await server.ssrLoadModule('/src/links/style.js');
   const { glyphCurves, paintedCurve, curveMarkers, layoutCurves, curveTransform } =
     await server.ssrLoadModule('/src/links/glyph.js');
-  const { paintedPairCost } = await server.ssrLoadModule('/src/links/painted-collisions.js');
+  const { paintedPairCost } = await server.ssrLoadModule('/experiments/issue-43-baseline/painted-collisions.js');
   const records = [];
   for (const code of ['34442132', '2222', ...randomNetworks()]) {
     const links = decode(code.match(/../g).join(' '));

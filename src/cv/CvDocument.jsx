@@ -1,3 +1,4 @@
+import { localized } from '../i18n/localizer.js';
 // A CV built by buildCv, as one column of plain HTML: headings, paragraphs and
 // lists in reading order, so the printed PDF is readable by ATS parsers.
 const bare = (url) => url.replace(/^https:\/\/(www\.)?/, '').replace(/\/$/, '');
@@ -29,7 +30,7 @@ function Header({ cv }) {
       <p className="cv__title">{cv.title}</p>
       {cv.targets.length > 1 && (
         <p>
-          {cv.lang === 'ru' ? 'Другие целевые должности' : 'Other target positions'}:{' '}
+          {localized('cvOtherPositions')[cv.lang]}:{' '}
           {cv.targets
             .slice(1)
             .map((target) => target.position)
@@ -163,10 +164,7 @@ export default function CvDocument({ cv }) {
   return (
     <article className={`cv cv--${style}`} lang={cv.lang} data-cv-style={style} data-cv-role={cv.role}>
       <Header cv={cv} />
-      <CvSection
-        id="profile"
-        title={cv.targets.length ? (cv.lang === 'ru' ? 'О себе' : 'About me') : cv.labels.profile}
-      >
+      <CvSection id="profile" title={cv.targets.length ? localized('cvAbout')[cv.lang] : cv.labels.profile}>
         <p>{cv.profile}</p>
         {cv.targets.some((target) => target.names.length > 0) && (
           <>
@@ -175,14 +173,10 @@ export default function CvDocument({ cv }) {
               .map((target) => (
                 <p key={target.position}>
                   {cv.targets.length > 1 && <strong>{target.position} · </strong>}
-                  {cv.lang === 'ru' ? 'Также известна как' : 'Also known as'}: {target.names.join(', ')}.
+                  {localized('cvAliases')[cv.lang]}: {target.names.join(', ')}.
                 </p>
               ))}
-            <p>
-              {cv.lang === 'ru'
-                ? 'Для удобства поиска я намеренно перечисляю альтернативные названия одной и той же должности.'
-                : 'I deliberately list alternative names for the same position to make this CV easier to find in searches.'}
-            </p>
+            <p>{localized('cvDisclosure')[cv.lang]}</p>
           </>
         )}
       </CvSection>

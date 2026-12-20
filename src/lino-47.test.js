@@ -59,6 +59,8 @@ describe('Links Notation instead of JSON (issue #47)', () => {
       g: '',
       h: 'null',
       i: '#ff00aa',
+      j: '~1{}',
+      k: '~2{literal}',
     };
     const repeated = { a: 'liquid', b: 'liquid', c: 'settings', d: "it's \"x\" ''", e: 'a`b' };
     for (const look of [...looks, strings, repeated, { n: -3.5, m: 1e21, t: true, z: null }]) {
@@ -71,6 +73,7 @@ describe('Links Notation instead of JSON (issue #47)', () => {
       expect(readStored(text)).toEqual(look);
     }
     expect(readStored(null)).toEqual({});
+    expect(readStored("settings:\n  a ''\n  b #ff00aa")).toEqual({ a: '', b: '#ff00aa' });
     expect(readStored('{"a":1}')).toEqual({ a: 1 });
     expect(() => readStored('colors:\n  red 1')).toThrow();
     expect(() => readStored("settings:\n  a 'x\ny'")).toThrow();
@@ -107,6 +110,10 @@ describe('the data of the site in Links Notation (issue #47)', () => {
     expect(exports.default).toEqual({ sources: [1, 'two'], 'not-a-name': true, default: 3, items: { a: null } });
     expect(Object.keys(exports).sort()).toEqual(['default', 'items', 'sources']);
     expect(linoData().transform('{}', '/x/data.json')).toBeNull();
+    expect(linoData().transform('export default "data:text/plain,..."', '/x/theme.lino?url')).toBeNull();
+    expect(linoData().transform('token: color red', '/x/theme.lino?raw')).toBeNull();
+    expect(linoData().transform('token: color red', '/x/theme.lino?import&url&v=1')).toBeNull();
+    expect(linoData().transform('token: color red', '/x/node_modules/ui/theme.lino')).toBeNull();
   });
 
   it('gives the pages the same objects as the files hold', async () => {

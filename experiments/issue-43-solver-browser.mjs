@@ -22,7 +22,7 @@ const result = { engine, phase, date: new Date().toISOString(), networks: [], er
 const server = await preview({ ...(dist && { build: { outDir: dist } }), preview: { port: 4144, strictPort: true } });
 let browser;
 try {
-  browser = await { chromium, firefox, webkit }[engine].launch();
+  browser = await { chromium, firefox, webkit }[engine].launch({ executablePath: process.env.BROWSER_PATH });
   result.version = browser.version();
   const page = await browser.newPage({ viewport: { width: 1440, height: 1000 }, reducedMotion: 'reduce' });
   page.setDefaultTimeout(30000);

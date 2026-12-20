@@ -4,8 +4,7 @@
 // the centre of the screen. A star is a sprite drawn once per layer and colour
 // (with its glow) and then only copied, scaled, turned and stretched, so even
 // thousands of stars cost little. The code is loaded only when a layer is on.
-import { governor } from './governor';
-import { pixelRatio, watchSize } from './size';
+import { mountGroup } from '@link-foundation/ui-animation/backgrounds/starfield';
 
 /** A layer as in the settings (src/settings/schema.layers.js); every option can be changed later. */
 export const LAYER = {
@@ -34,7 +33,6 @@ export const LAYER = {
 export const MAX_STARS = 6000;
 const FULL_HD = 1920 * 1080;
 const VARIANTS = 6;
-const BLENDS = { normal: 'source-over', add: 'lighter', screen: 'screen' };
 
 /** A repeatable random sequence, so a layer keeps its stars when its options change. */
 export function seeded(seed) {
@@ -245,196 +243,130 @@ const defaultCanvas = (side) => {
   return canvas;
 };
 
-/**
- * Starts the star layers on `canvas`; `options.layers` is a list of layers like
- * LAYER. Returns a stop function whose `update(options)` changes anything but
- * `animate` on the fly; `animate(on)` stops or starts the motion. Does nothing where Canvas 2D is not available.
- */
-export function startStars(canvas, options = {}) {
-  const o = { animate: true, fps: 30, layers: [], makeCanvas: defaultCanvas, ...options };
-  const noop = () => {};
-  noop.update = noop;
+// The host supplies the seeded artwork and its perspective projection.
+// The framework owns the shared clock, canvas, blending and sprite drawing.
+function project(layer, s, { width, height, time, dt: seconds }) {
+  const side = layer.sprites[0].width;
+  const largest = 1 + layer.sizeSpread;
+  const angle = (layer.direction * Math.PI) / 180;
+  const cx = width / 2;
+  const cy = height / 2;
+  const diagonal = Math.hypot(width, height);
+  const turn = layer.motion === 'orbit' ? (time * layer.speed) / 900 : 0;
+  // Bigger stars are nearer, so they move faster (parallax).
+  const near = 0.4 + 0.6 * s.size;
+  let x;
+  let y;
+  let scale = (1 - layer.sizeSpread * (1 - s.size)) / largest;
+  let heading = angle;
+  let stretch = 0;
+  let fade = 1;
+  if (layer.motion === 'drift') {
+    if (seconds) {
+      s.x = (((s.x + (Math.cos(angle) * layer.speed * near * seconds) / width) % 1) + 1) % 1;
+      s.y = (((s.y + (Math.sin(angle) * layer.speed * near * seconds) / height) % 1) + 1) % 1;
+    }
+    x = s.x * width;
+    y = s.y * height;
+    stretch = layer.streak * near * Math.min(1, layer.speed / 60);
+  } else if (layer.motion === 'warp') {
+    // Stars fly out of the centre: the depth goes from 1 (far) to 0 (here).
+    if (seconds) s.z -= (layer.speed / 400) * seconds;
+    if (s.z <= 0.02) Object.assign(s, { z: 1, x: Math.random(), y: Math.random() });
+    const depth = Math.max(0.02, s.z);
+    x = cx + ((s.x - 0.5) * width) / depth / 4;
+    y = cy + ((s.y - 0.5) * height) / depth / 4;
+    if (x < -side || x > width + side || y < -side || y > height + side) {
+      if (seconds) Object.assign(s, { z: 1, x: Math.random(), y: Math.random() });
+      return { opacity: 0 };
+    }
+    scale *= Math.min(2, 0.15 / depth);
+    heading = Math.atan2(y - cy, x - cx);
+    stretch = layer.streak * (1 - depth) * Math.min(1, layer.speed / 60);
+    fade = Math.min(1, (1 - s.z) * 4);
+  } else if (layer.motion === 'orbit') {
+    x = cx + (s.x - 0.5) * diagonal;
+    y = cy + (s.y - 0.5) * diagonal;
+    if (turn) {
+      const [dx, dy] = [x - cx, y - cy];
+      x = cx + dx * Math.cos(turn) - dy * Math.sin(turn);
+      y = cy + dx * Math.sin(turn) + dy * Math.cos(turn);
+      heading = Math.atan2(y - cy, x - cx) + Math.PI / 2;
+      stretch = layer.streak * Math.min(1, layer.speed / 60) * (Math.hypot(dx, dy) / diagonal);
+    }
+  } else {
+    x = s.x * width;
+    y = s.y * height;
+  }
+  if (x < -side || x > width + side || y < -side || y > height + side) return { opacity: 0 };
+  const twinkle = layer.twinkleDepth * (0.5 + 0.5 * Math.sin(time * layer.twinkle * 2 + s.phase));
+
+  return {
+    x: x / width,
+    y: y / height,
+    scale,
+    stretch: 1 + stretch,
+    centerStretch: true,
+    sprite: Math.floor(s.variant * layer.sprites.length),
+    rotation: stretch ? (heading * 180) / Math.PI : layer.rotation + layer.spin * time * (0.5 + s.spin),
+    opacity: layer.brightness * (1 - twinkle) * fade,
+  };
+}
+
+function starLayer(index, makeCanvas) {
+  const layer = { stars: [], sprites: [] };
+  const layout = ({ width, height }) => {
+    const area = layer.motion === 'orbit' ? width ** 2 + height ** 2 : width * height;
+    const count = layer.on ? starsFor(layer.count, area) : 0;
+    if (layer.stars.length !== count) layer.stars = starsOf(index, count);
+    return layer.stars.map((star) => ({ x: star.x, y: star.y, star }));
+  };
+  const createSprites = ({ dpr }) => {
+    layer.sprites = layer.on ? spritesFor(layer, dpr, makeCanvas) : [];
+    return layer.sprites.map((image) => ({ image, size: image.width / dpr }));
+  };
+  function options(next) {
+    const relayout = !layer.layout || layer.on !== next.on || layer.motion !== next.motion;
+    const toggle = !layer.createSprites || layer.on !== next.on;
+    Object.assign(layer, LAYER, next);
+    // Keep sprite creation stable so brightness and speed edits reuse sprites.
+    // Refresh the transform even for edits to host-only motion parameters.
+    if (relayout) layer.layout = (area) => layout(area);
+    if (toggle) layer.createSprites = (area) => createSprites(area);
+    return {
+      ...layer,
+      motion: 'still',
+      transform: ({ star }, frame) => project(layer, star, frame),
+      spin: 0,
+      streak: 0,
+    };
+  }
+  return { layer, options };
+}
+
+export function startStars(canvas, { layers = [], animate = true, fps = 30, makeCanvas = defaultCanvas } = {}) {
   const ctx = canvas.getContext('2d');
-  if (!ctx) return noop;
-  let width = 0;
-  let height = 0;
-  let ratio = 1;
-  let layers = [];
-  let time = 0;
-
-  // Sprites and stars are made again only for the layers whose look changed.
-  const build = () => {
-    layers = o.layers.map((options, index) => {
-      const layer = { ...LAYER, ...options };
-      const old = layers[index];
-      const look = [
-        layer.shape,
-        layer.size,
-        layer.sizeSpread,
-        layer.color,
-        layer.hueSpread,
-        layer.glow,
-        layer.glowColor,
-      ];
-      const sameLook = old && old.ratio === ratio && old.look.join() === look.join();
-      // Turning stars cover the corners too, so they are spread over the diagonal of the screen.
-      const area = layer.motion === 'orbit' ? width ** 2 + height ** 2 : width * height;
-      const count = layer.on ? starsFor(layer.count, area) : 0;
-      return {
-        ...layer,
-        ratio,
-        look,
-        sprites: sameLook ? old.sprites : layer.on ? spritesFor(layer, ratio, o.makeCanvas) : [],
-        stars: old && old.stars.length === count ? old.stars : starsOf(index, count),
-      };
-    });
-  };
-
-  const resize = () => {
-    ratio = pixelRatio();
-    width = canvas.clientWidth || window.innerWidth;
-    height = canvas.clientHeight || window.innerHeight;
-    canvas.width = Math.round(width * ratio);
-    canvas.height = Math.round(height * ratio);
-    build();
-  };
-
-  const drawLayer = (layer, seconds) => {
-    if (!layer.on || !layer.stars.length || !layer.sprites.length) return;
-    const side = layer.sprites[0].width;
-    const half = side / 2;
-    const largest = 1 + layer.sizeSpread;
-    const angle = (layer.direction * Math.PI) / 180;
-    const cx = width / 2;
-    const cy = height / 2;
-    const diagonal = Math.hypot(width, height);
-    const turn = layer.motion === 'orbit' ? (time * layer.speed) / 900 : 0;
-    ctx.globalCompositeOperation = BLENDS[layer.blend] || 'lighter';
-    layer.stars.forEach((s) => {
-      // Bigger stars are nearer, so they move faster (parallax).
-      const near = 0.4 + 0.6 * s.size;
-      let x;
-      let y;
-      let scale = (1 - layer.sizeSpread * (1 - s.size)) / largest;
-      let heading = angle;
-      let stretch = 0;
-      let fade = 1;
-      if (layer.motion === 'drift') {
-        if (seconds) {
-          s.x = (((s.x + (Math.cos(angle) * layer.speed * near * seconds) / width) % 1) + 1) % 1;
-          s.y = (((s.y + (Math.sin(angle) * layer.speed * near * seconds) / height) % 1) + 1) % 1;
-        }
-        x = s.x * width;
-        y = s.y * height;
-        stretch = layer.streak * near * Math.min(1, layer.speed / 60);
-      } else if (layer.motion === 'warp') {
-        // Stars fly out of the centre: the depth goes from 1 (far) to 0 (here).
-        if (seconds) s.z -= (layer.speed / 400) * seconds;
-        if (s.z <= 0.02) Object.assign(s, { z: 1, x: Math.random(), y: Math.random() });
-        const depth = Math.max(0.02, s.z);
-        x = cx + ((s.x - 0.5) * width) / depth / 4;
-        y = cy + ((s.y - 0.5) * height) / depth / 4;
-        if (x < -side || x > width + side || y < -side || y > height + side) {
-          if (seconds) Object.assign(s, { z: 1, x: Math.random(), y: Math.random() });
-          return;
-        }
-        scale *= Math.min(2, 0.15 / depth);
-        heading = Math.atan2(y - cy, x - cx);
-        stretch = layer.streak * (1 - depth) * Math.min(1, layer.speed / 60);
-        fade = Math.min(1, (1 - s.z) * 4);
-      } else if (layer.motion === 'orbit') {
-        x = cx + (s.x - 0.5) * diagonal;
-        y = cy + (s.y - 0.5) * diagonal;
-        if (turn) {
-          const [dx, dy] = [x - cx, y - cy];
-          x = cx + dx * Math.cos(turn) - dy * Math.sin(turn);
-          y = cy + dx * Math.sin(turn) + dy * Math.cos(turn);
-          heading = Math.atan2(y - cy, x - cx) + Math.PI / 2;
-          stretch = layer.streak * Math.min(1, layer.speed / 60) * (Math.hypot(dx, dy) / diagonal);
-        }
-      } else {
-        x = s.x * width;
-        y = s.y * height;
-      }
-      if (x < -side || x > width + side || y < -side || y > height + side) return;
-      const twinkle = layer.twinkleDepth * (0.5 + 0.5 * Math.sin(time * layer.twinkle * 2 + s.phase));
-      ctx.globalAlpha = Math.max(0, Math.min(1, layer.brightness * (1 - twinkle) * fade));
-      const sprite = layer.sprites[Math.floor(s.variant * layer.sprites.length)];
-      const spin = ((layer.rotation + layer.spin * time * (0.5 + s.spin)) * Math.PI) / 180;
-      const px = x * ratio;
-      const py = y * ratio;
-      if (!stretch && !spin) {
-        const size = side * scale;
-        ctx.setTransform(1, 0, 0, 1, 0, 0);
-        ctx.drawImage(sprite, px - size / 2, py - size / 2, size, size);
-        return;
-      }
-      // A trail stretches the star along its motion; otherwise the star is turned.
-      const theta = stretch ? heading : spin;
-      const along = scale * (1 + stretch);
-      const cos = Math.cos(theta);
-      const sin = Math.sin(theta);
-      ctx.setTransform(cos * along, sin * along, -sin * scale, cos * scale, px, py);
-      ctx.drawImage(sprite, -half, -half, side, side);
-    });
-  };
-
-  const render = (seconds) => {
-    ctx.setTransform(1, 0, 0, 1, 0, 0);
-    ctx.globalAlpha = 1;
-    ctx.globalCompositeOperation = 'source-over';
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    layers.forEach((layer) => drawLayer(layer, seconds));
-    ctx.setTransform(1, 0, 0, 1, 0, 0);
-    ctx.globalAlpha = 1;
-    ctx.globalCompositeOperation = 'source-over';
-  };
-
-  let frame = 0;
-  let last = 0;
-  // Fewer frames per second on a device that cannot keep up (issue #15).
-  const watch = governor({ resolution: false });
-  let previous = 0;
-  const loop = (now) => {
-    frame = requestAnimationFrame(loop);
-    watch(now - previous);
-    previous = now;
-    if (document.hidden || now - last < 1000 / (o.fps * watch.state.fps)) return;
-    // A long pause (a hidden tab) does not make the stars jump.
-    const seconds = last ? Math.min(0.25, (now - last) / 1000) : 0;
-    last = now;
-    time += seconds;
-    render(seconds);
-  };
-  const onResize = () => {
-    resize();
-    render(0);
-  };
-  resize();
-  render(0);
-  const unwatch = watchSize(canvas, onResize);
-  if (o.animate) frame = requestAnimationFrame(loop);
-  const stop = () => {
-    cancelAnimationFrame(frame);
-    unwatch();
-  };
+  if (!ctx) return Object.assign(() => {}, { update: () => {} });
+  const rows = layers.map((_, i) => starLayer(i, makeCanvas));
+  const group = mountGroup(
+    canvas,
+    rows.map((row, i) => row.options(layers[i])),
+    {
+      fps,
+      animate,
+      // Cosmos already resolves the user's explicit override of reduced motion.
+      reducedMotion: false,
+    },
+  );
+  const stop = () => group.dispose();
+  stop.animate = group.animate;
   stop.update = (next) => {
-    Object.assign(o, next, { animate: o.animate });
-    build();
-    render(0);
+    if (next.fps !== undefined) group.update({ fps: next.fps });
+    next.layers?.forEach((values, i) => {
+      const row = rows[i];
+      if (Object.keys(LAYER).some((key) => row.layer[key] !== values[key])) group.updateLayer(i, row.options(values));
+    });
   };
-  /** Stops or starts the motion on the next frame, keeping the picture (issue #49). */
-  stop.animate = (on) => {
-    if (o.animate === Boolean(on)) return;
-    o.animate = Boolean(on);
-    cancelAnimationFrame(frame);
-    frame = 0;
-    last = 0;
-    // The pause is not a slow frame for the governor.
-    previous = 0;
-    if (o.animate) frame = requestAnimationFrame(loop);
-  };
-  /** The layers as they are drawn now, for tests. */
-  stop.layers = () => layers;
+  stop.layers = () => rows.map(({ layer }) => ({ ...layer }));
   return stop;
 }

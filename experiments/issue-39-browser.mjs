@@ -20,7 +20,7 @@ const server = await createServer({ server: { port: 4199, strictPort: true } });
 await server.listen();
 let browser;
 try {
-  browser = await { chromium, firefox, webkit }[engine].launch();
+  browser = await { chromium, firefox, webkit }[engine].launch({ executablePath: process.env.BROWSER_PATH });
   const page = await browser.newPage({ viewport: { width: 1440, height: 1050 }, reducedMotion: 'reduce' });
   page.setDefaultTimeout(15000);
   const errors = [];
@@ -221,7 +221,7 @@ try {
       assert.equal(style.backgroundImage, 'none');
       assert.equal(style.backgroundColor, 'rgba(0, 0, 0, 0)');
       assert.equal(style.backdropFilter, 'none');
-      assert.equal(await page.locator('#liquid-refraction').count(), 0);
+      assert.equal(await page.locator('#ui-material-refraction').count(), 0);
     }
     for (const material of ['Frosted', 'Glossy', 'Liquid']) {
       await page.getByRole('button', { name: material, exact: true }).last().click();
@@ -239,7 +239,7 @@ try {
     assert.equal(opaque.backdropFilter, 'none');
     assert.equal(opaque.backgroundImage, 'none');
     assert.notEqual(opaque.backgroundColor, 'rgba(0, 0, 0, 0)');
-    assert.equal(await page.locator('#liquid-refraction').count(), 0);
+    assert.equal(await page.locator('#ui-material-refraction').count(), 0);
     await patch({ 'ui.transparency': 'auto', 'skin.name': 'glass', 'glass.level': 0.4 });
     await chooseSelect(skin, 'futuristic');
     await patch({ 'future.frame': 'corners', 'future.surface': 'gradient', 'future.opacity': 0.82 });
@@ -258,7 +258,7 @@ try {
     await go('/blog/?lang=en&network=x');
     const first = page.locator('.post').first();
     await first.scrollIntoViewIfNeeded();
-    await first.locator('[data-loaded="true"]').waitFor();
+    await first.locator('[data-loaded]').waitFor();
     const box = await first.locator('iframe').boundingBox();
     assert.ok(box.height < 300 && box.width <= 550);
     await screenshot('after-blog-widget');

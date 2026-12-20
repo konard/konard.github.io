@@ -4,19 +4,19 @@ import { chooseSelect } from './support/select.mjs';
 import assert from 'node:assert/strict';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { chromium, firefox, webkit } from 'playwright';
 import { preview } from 'vite';
 import { networkExampleUrls } from './network-example-urls.mjs';
-import { verifyWebpFallback } from './network-export-support.mjs';
+import { exportBrowser, verifyWebpFallback } from './network-export-support.mjs';
 
 const engine = process.env.ENGINE || 'chromium';
+const slowHistory = process.env.SLOW_HISTORY === '1';
 const output = process.env.CAPTURE_DIR || 'docs/case-studies/issue-19/screenshots';
 const resultDir = process.env.RESULT_DIR || 'docs/case-studies/issue-19/data';
 await mkdir(output, { recursive: true });
 await mkdir(resultDir, { recursive: true });
 const server = process.env.BASE ? null : await preview({ preview: { port: 4177, strictPort: true } });
 const base = process.env.BASE || 'http://localhost:4177';
-let browser;
+let session;
 const errors = [];
 const results = { engine, date: new Date().toISOString(), checks: [] };
 const passed = (name) => {
@@ -45,7 +45,8 @@ const change = async (page, key, value) => {
   }, value);
 };
 try {
-  browser = await { chromium, firefox, webkit }[engine].launch();
+  session = await exportBrowser(engine);
+  const { browser } = session;
   const context = await browser.newContext({
     viewport: { width: 1440, height: 1000 },
     reducedMotion: 'reduce',
@@ -55,6 +56,23 @@ try {
   const page = await context.newPage();
   page.setDefaultTimeout(15000);
   page.on('pageerror', (error) => errors.push(error.message));
+  // Reproduce a late setup write between clearing the counter and pressing
+  // the slider. Leave the actual gesture and all later debounces unchanged.
+  if (slowHistory) {
+    await page.addInitScript(() => {
+      if (window.location.search !== '?code=1122') return;
+      const timer = window.setTimeout.bind(window);
+      let setup = true;
+      window.setTimeout = (fn, delay, ...args) => timer(fn, setup && delay === 400 ? 750 : delay, ...args);
+      window.addEventListener(
+        'pointerdown',
+        () => {
+          setup = false;
+        },
+        { capture: true, once: true },
+      );
+    });
+  }
   await page.goto(`${base}/network/?code=1122`);
   await page.locator('.network__preview svg').waitFor();
   await shot(page, 'after-loops');
@@ -70,17 +88,21 @@ try {
   }
   passed('self-loop leaving/entering angles, curvature and bend');
 
-  await page.waitForTimeout(500);
+  // Wait for the final self-loop edit to commit before measuring the drag.
+  // A busy browser can run its debounce after a fixed wait, just before
+  // Playwright dispatches pointerdown, counting a write from the wrong edit.
+  await page.waitForURL((url) => url.searchParams.get('bulge') === '65');
   await page.evaluate(() => {
     window.__historyWrites = [];
   });
   const slider = page.locator('#style-targetAngle');
+  if (slowHistory) await page.waitForTimeout(420); // Simulate a delayed Playwright command.
   await slider.dispatchEvent('pointerdown');
   for (let i = 1; i <= 120; i++) {
     await change(page, 'targetAngle', i % 80);
   }
   await page.waitForTimeout(600);
-  assert.equal(await page.evaluate(() => window.__historyWrites.length), 0, 'no URL writes during a held slider');
+  assert.deepEqual(await page.evaluate(() => window.__historyWrites), [], 'no URL writes during a held slider');
   await slider.dispatchEvent('pointerup');
   await page.waitForTimeout(100);
   await slider.dispatchEvent('pointerdown');
@@ -92,7 +114,8 @@ try {
     window.__rejectHistory = true;
   });
   await change(page, 'targetAngle', 68);
-  await page.waitForTimeout(500);
+  // Confirm the injected SecurityError occurred before allowing the retry.
+  await page.waitForFunction(() => window.__historyWrites.length > 1);
   assert.equal(await page.locator('.network__preview svg').count(), 1, 'history failure must leave editor alive');
   await shot(page, 'after-history-error');
   await page.evaluate(() => {
@@ -162,10 +185,10 @@ try {
       passed('unsupported WebP encoder exposes PNG fallback');
       continue;
     }
-    const pending = page.waitForEvent('download');
-    await page.getByRole('button', { name: format, exact: true }).click();
-    const downloaded = await pending;
-    assert.equal(await downloaded.failure(), null);
+    const ext = format === 'JPEG' ? 'jpg' : format.toLowerCase();
+    const bytes = await session.download(page, format, `links-network-11.${ext}`);
+    assert(bytes.length > 0);
+    if (ext === 'webp') assert.equal(bytes.subarray(8, 12).toString(), 'WEBP');
   }
   passed('PNG/JPEG downloads and WebP download or explicit PNG fallback');
   await context.close();
@@ -183,11 +206,18 @@ try {
   touch.setDefaultTimeout(15000);
   touch.on('pageerror', (error) => errors.push(error.message));
   await touch.goto(`${base}/network/?code=112212`);
-  await touch.locator('#style-targetAngle').dispatchEvent('touchstart');
+  // A real touch has an identifier shared by its start and end events.
+  const touchSlider = (type) =>
+    touch.locator('#style-targetAngle').evaluate((input, name) => {
+      const event = new Event(name, { bubbles: true });
+      Object.defineProperty(event, 'changedTouches', { value: [{ identifier: 1 }] });
+      input.dispatchEvent(event);
+    }, type);
+  await touchSlider('touchstart');
   await change(touch, 'targetAngle', 66);
   await touch.waitForTimeout(600);
-  assert.equal(await touch.evaluate(() => window.__historyWrites.length), 0);
-  await touch.locator('#style-targetAngle').dispatchEvent('touchend');
+  assert.deepEqual(await touch.evaluate(() => window.__historyWrites), [], 'no URL writes during a held touch');
+  await touchSlider('touchend');
   await touch.waitForURL((url) => url.searchParams.get('targetAngle') === '66');
   await touch
     .getByLabel('Links notation', { exact: true })
@@ -208,6 +238,6 @@ try {
   results.errors = errors;
 } finally {
   await writeFile(join(resultDir, `${engine}-browser.json`), JSON.stringify(results, null, 2) + '\n');
-  await browser?.close();
+  await session?.close();
   if (server) await new Promise((resolve) => server.httpServer.close(resolve));
 }

@@ -1,0 +1,5 @@
+{"settings":{"placement":"circle","order":"2 1 4 3 6 5","angles":"mirror","bendMode":"rotate"},"n":6,"count":120,"bad":5,"example":"023002556206"}
+{"settings":{"placement":"circle","order":"2 1 4 3 6 5","angles":"mirror","bendMode":"rotate"},"n":8,"count":120,"bad":1,"example":"6882868828688287"}
+{"settings":{"bulge":42,"rotation":77,"bendMode":"rotate","angles":"mirror"},"n":4,"count":120,"bad":4,"example":"21442431"}
+{"compared":24885,"differences":10}
+{"compared":24885,"differences":0}

@@ -1,0 +1,255 @@
+{
+  "settings": [
+    [
+      {
+        "id": "a",
+        "height": 212,
+        "siteHeight": 176
+      },
+      {
+        "id": "c",
+        "height": 152,
+        "siteHeight": 116
+      }
+    ],
+    [
+      {
+        "id": "b",
+        "height": 240,
+        "siteHeight": 162
+      }
+    ]
+  ],
+  "notation": [
+    {
+      "parse": "parseLinks",
+      "input": "((1: 0 1))",
+      "expected": "error",
+      "actual": {
+        "error": "configurations.syntax"
+      }
+    },
+    {
+      "parse": "parseLinks",
+      "input": "(1: 0, 1) (2: 2, 0)",
+      "expected": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actual": {
+        "links": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "parse": "parseLinks",
+      "input": "1:\n  0\n  1\n2:\n  2\n  0\n",
+      "expected": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actual": {
+        "links": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "parse": "parseNumber",
+      "input": "0120",
+      "expected": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actual": {
+        "links": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "parse": "parseNumber",
+      "input": "[0, 1, 2, 0]_3",
+      "expected": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actual": {
+        "links": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "parse": "parseTheory",
+      "input": "N² = {1 ↦ (0, 1), 2 ↦ (2, 0)}",
+      "expected": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actual": {
+        "links": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "parse": "parseTheory",
+      "input": "1 -> (0 1), 2 -> (2 0)",
+      "expected": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actual": {
+        "links": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "parse": "parseTheory",
+      "input": "{(0, 1), (2, 0)}",
+      "expected": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actual": {
+        "links": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "providerMethods": {
+    "doublet": [
+      "geometry",
+      "solve",
+      "svg"
+    ],
+    "editor": [
+      "geometry",
+      "solve",
+      "svg"
+    ]
+  },
+  "unsupported": [],
+  "share": {
+    "X": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.test%2Fnetwork%2F&text=Example",
+    "Telegram": "https://t.me/share/url?url=https%3A%2F%2Fexample.test%2Fnetwork%2F&text=Example",
+    "VK": "https://vk.com/share.php?url=https%3A%2F%2Fexample.test%2Fnetwork%2F&title=Example",
+    "Facebook": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.test%2Fnetwork%2F",
+    "LinkedIn": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fexample.test%2Fnetwork%2F",
+    "Reddit": "https://www.reddit.com/submit?url=https%3A%2F%2Fexample.test%2Fnetwork%2F&title=Example",
+    "Bluesky": "https://bsky.app/intent/compose?text=Example%20https%3A%2F%2Fexample.test%2Fnetwork%2F",
+    "Mastodon": "https://mastodon.social/share?text=Example%20https%3A%2F%2Fexample.test%2Fnetwork%2F",
+    "WhatsApp": "https://wa.me/?text=Example%20https%3A%2F%2Fexample.test%2Fnetwork%2F",
+    "e-mail": "mailto:?subject=Example&body=Example%0A%0Ahttps%3A%2F%2Fexample.test%2Fnetwork%2F"
+  },
+  "telegram": {
+    "height": "214px",
+    "ready": 1,
+    "unavailable": 0
+  },
+  "bundledBrands": [
+    "discord",
+    "github",
+    "habr",
+    "stackoverflow",
+    "telegram",
+    "vk",
+    "x",
+    "youtube"
+  ]
+}

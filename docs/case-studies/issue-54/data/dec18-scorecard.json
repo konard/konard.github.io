@@ -1,0 +1,391 @@
+{
+  "@codemirror/lang-javascript": {
+    "path": [
+      "@link-foundation/ui-components",
+      "@codemirror/lang-javascript"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.1,
+    "version": "6.2.5"
+  },
+  "@codemirror/lang-json": {
+    "path": [
+      "@link-foundation/ui-components",
+      "@codemirror/lang-json"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.0,
+    "version": "6.0.2"
+  },
+  "@jridgewell/resolve-uri": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "@babel/generator",
+      "@jridgewell/trace-mapping",
+      "@jridgewell/resolve-uri"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.8,
+    "version": "3.1.2"
+  },
+  "@lezer/html": {
+    "path": [
+      "@link-foundation/ui-components",
+      "@codemirror/lang-markdown",
+      "@codemirror/lang-html",
+      "@lezer/html"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.0,
+    "version": "1.3.13"
+  },
+  "@lezer/json": {
+    "path": [
+      "@link-foundation/ui-components",
+      "@codemirror/lang-json",
+      "@lezer/json"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.0,
+    "version": "1.0.3"
+  },
+  "acorn-jsx": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "eslint",
+      "espree",
+      "acorn-jsx"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.6,
+    "version": "5.3.2"
+  },
+  "character-entities": {
+    "path": [
+      "jsdom",
+      "character-entities"
+    ],
+    "scope": "dev only",
+    "score": 2.5,
+    "version": "2.0.2"
+  },
+  "color-name": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "lino-arguments",
+      "yargs",
+      "cliui",
+      "wrap-ansi",
+      "ansi-styles",
+      "color-convert",
+      "color-name"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.1,
+    "version": "1.1.4"
+  },
+  "d3-color": {
+    "path": [
+      "@link-foundation/ui-components",
+      "d3-scale",
+      "d3-interpolate",
+      "d3-color"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.8,
+    "version": "3.1.1"
+  },
+  "d3-interpolate": {
+    "path": [
+      "@link-foundation/ui-components",
+      "d3-scale",
+      "d3-interpolate"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.9,
+    "version": "3.0.2"
+  },
+  "d3-path": {
+    "path": [
+      "@link-foundation/ui-components",
+      "d3-shape",
+      "d3-path"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.8,
+    "version": "3.1.1"
+  },
+  "d3-time": {
+    "path": [
+      "@link-foundation/ui-components",
+      "d3-scale",
+      "d3-time"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.7,
+    "version": "3.1.1"
+  },
+  "debug": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "eslint",
+      "debug"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.8,
+    "version": "4.4.3"
+  },
+  "deep-is": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "eslint",
+      "optionator",
+      "deep-is"
+    ],
+    "scope": "production dependency tree",
+    "score": 1.9,
+    "version": "0.1.4"
+  },
+  "escalade": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "lino-arguments",
+      "yargs",
+      "escalade"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.9,
+    "version": "3.2.0"
+  },
+  "estraverse": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "eslint",
+      "eslint-scope",
+      "estraverse"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.8,
+    "version": "5.3.0"
+  },
+  "estree-walker": {
+    "path": [
+      "@link-foundation/ui-devmode",
+      "@link-foundation/ui-convert",
+      "@vue/compiler-dom",
+      "@vue/compiler-core",
+      "estree-walker"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.1,
+    "version": "2.0.2"
+  },
+  "esutils": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "eslint",
+      "esutils"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.3,
+    "version": "2.0.3"
+  },
+  "fast-deep-equal": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "eslint",
+      "fast-deep-equal"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.3,
+    "version": "3.1.3"
+  },
+  "fast-json-stable-stringify": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "eslint",
+      "ajv",
+      "fast-json-stable-stringify"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.2,
+    "version": "2.1.0"
+  },
+  "get-caller-file": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "lino-arguments",
+      "yargs",
+      "get-caller-file"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.1,
+    "version": "2.0.5"
+  },
+  "imurmurhash": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "eslint",
+      "imurmurhash"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.0,
+    "version": "0.1.4"
+  },
+  "internmap": {
+    "path": [
+      "@link-foundation/ui-components",
+      "d3-scale",
+      "d3-array",
+      "internmap"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.8,
+    "version": "2.0.3"
+  },
+  "is-alphabetical": {
+    "path": [
+      "jsdom",
+      "bcp-47",
+      "is-alphabetical"
+    ],
+    "scope": "dev only",
+    "score": 2.5,
+    "version": "2.0.1"
+  },
+  "is-alphanumerical": {
+    "path": [
+      "jsdom",
+      "bcp-47",
+      "is-alphanumerical"
+    ],
+    "scope": "dev only",
+    "score": 2.5,
+    "version": "2.0.1"
+  },
+  "is-decimal": {
+    "path": [
+      "jsdom",
+      "bcp-47",
+      "is-decimal"
+    ],
+    "scope": "dev only",
+    "score": 2.5,
+    "version": "2.0.1"
+  },
+  "jsesc": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "@babel/generator",
+      "jsesc"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.1,
+    "version": "3.1.0"
+  },
+  "json-stable-stringify-without-jsonify": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "eslint",
+      "json-stable-stringify-without-jsonify"
+    ],
+    "scope": "production dependency tree",
+    "score": 1.9,
+    "version": "1.0.1"
+  },
+  "levn": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "eslint",
+      "@eslint/plugin-kit",
+      "levn"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.0,
+    "version": "0.4.1"
+  },
+  "optionator": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "eslint",
+      "optionator"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.1,
+    "version": "0.9.4"
+  },
+  "prelude-ls": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "eslint",
+      "optionator",
+      "prelude-ls"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.1,
+    "version": "1.2.1"
+  },
+  "require-directory": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "lino-arguments",
+      "yargs",
+      "require-directory"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.3,
+    "version": "2.1.1"
+  },
+  "type-check": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "eslint",
+      "optionator",
+      "type-check"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.3,
+    "version": "0.4.0"
+  },
+  "uri-js": {
+    "path": [
+      "@link-foundation/ui-i18n",
+      "lino-i18n",
+      "eslint",
+      "ajv",
+      "uri-js"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.4,
+    "version": "4.4.1"
+  },
+  "w3c-keyname": {
+    "path": [
+      "@link-foundation/ui-components",
+      "@codemirror/view",
+      "w3c-keyname"
+    ],
+    "scope": "production dependency tree",
+    "score": 2.0,
+    "version": "2.2.8"
+  }
+}

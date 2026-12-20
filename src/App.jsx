@@ -1,3 +1,4 @@
+import { localized } from './i18n/localizer.js';
 import github from './data/github.lino';
 import habr from './data/habr.lino';
 import { contributions, sourceLines } from './data/indicators.lino';
@@ -43,18 +44,18 @@ import { useLang } from './i18n/prefs';
 import { StarMark } from './components/icons';
 
 const NAV = [
-  ['experience', { en: 'Experience', ru: 'Опыт' }],
-  ['theory', { en: 'Theory', ru: 'Теория' }],
-  ['method', { en: 'Method', ru: 'Метод' }],
-  ['ecosystem', { en: 'Ecosystem', ru: 'Экосистема' }],
-  ['activity', { en: 'Activity', ru: 'Активность' }],
-  ['skills', { en: 'Skills', ru: 'Навыки' }],
-  ['projects', { en: 'Projects', ru: 'Проекты' }],
-  ['packages', { en: 'Packages', ru: 'Пакеты' }],
-  ['habr', { en: 'Articles', ru: 'Статьи' }],
-  ['community', { en: 'Community', ru: 'Сообщество' }],
-  ['explore', { en: 'Pages', ru: 'Страницы' }],
-  ['contacts', { en: 'Contacts', ru: 'Контакты' }],
+  ['experience', localized('m59ce29a188ea')],
+  ['theory', localized('ma354c4ba1661')],
+  ['method', localized('m2fde7b12b848')],
+  ['ecosystem', localized('m3e3abf39594f')],
+  ['activity', localized('m54eaf154ac96')],
+  ['skills', localized('m76cd1ef8816d')],
+  ['projects', localized('mf40f8e75446a')],
+  ['packages', localized('m48960516b8a7')],
+  ['habr', localized('mc3d039a438d1')],
+  ['community', localized('mf3f2ae994151')],
+  ['explore', localized('navPages')],
+  ['contacts', localized('mae38ea9fdb32')],
 ];
 
 const languageSkills = skillGroups.find((g) => g.id === 'languages').items;
@@ -70,17 +71,10 @@ function App() {
       <Hero profile={profile} github={github.profile} />
       <StatTiles github={github} codingSince={profile.codingSince} habr={habr} />
 
-      <Section
-        id="experience"
-        kicker={{ en: '01 · Career', ru: '01 · Карьера' }}
-        title={{ en: 'Companies & ventures', ru: 'Компании и проекты' }}
-      >
+      <Section id="experience" kicker={localized('m122001a1c79c')} title={localized('m10401887ca26')}>
         <Timeline items={experience} endYear={lastYear} />
         <p className="section__more">
-          {t({
-            en: 'Only one kind of experience is relevant? See it, and download its CV, by position:',
-            ru: 'Нужен только один вид опыта? Смотрите его и скачивайте резюме по должности:',
-          })}{' '}
+          {t(localized('m7b33acd7bc5b'))}{' '}
           {CHOICES.map((p, i) => (
             <span key={p.id}>
               {i > 0 && ' · '}
@@ -91,44 +85,26 @@ function App() {
         </p>
       </Section>
 
-      <Section
-        id="theory"
-        kicker={{ en: '02 · Theory', ru: '02 · Теория' }}
-        title={{ en: 'Links meta-theory', ru: 'Метатеория связей' }}
-      >
+      <Section id="theory" kicker={localized('m0ccb5c5631db')} title={localized('m644cd13f797a')}>
         <MetaTheory theory={metaTheory} />
         <p className="section__more">
-          <a href="/research/">{t({ en: 'Research page', ru: 'Страница исследований' })}</a>
-          {t({
-            en: ': the theory in detail, formal proofs and other research repositories.',
-            ru: ': теория подробно, формальные доказательства и другие исследовательские репозитории.',
-          })}
+          <a href="/research/">{t(localized('m25b8de466aab'))}</a>
+          {t(localized('m0aad02f25aa8'))}
         </p>
       </Section>
 
-      <Section
-        id="method"
-        kicker={{ en: '03 · Method', ru: '03 · Метод' }}
-        title={{ en: 'Universal problem solving algorithm', ru: 'Универсальный алгоритм решения задач' }}
-      >
+      <Section id="method" kicker={localized('mfd3043ff5e92')} title={localized('mcdc1470065ca')}>
         <div className="method">
           <ProblemSolvingDiagram />
           <ProblemSolving steps={problemSolving} />
         </div>
         <p className="section__more">
-          <a href="/research/#method">{t({ en: 'Research page', ru: 'Страница исследований' })}</a>
-          {t({
-            en: ': why the algorithm is recursive, applies to itself and improves its own requirements, and where it runs in code.',
-            ru: ': почему алгоритм рекурсивен, применим к самому себе и улучшает собственные требования, и где он работает в коде.',
-          })}
+          <a href="/research/#method">{t(localized('m25b8de466aab'))}</a>
+          {t(localized('m89a5009dc2c1'))}
         </p>
       </Section>
 
-      <Section
-        id="ecosystem"
-        kicker={{ en: '04 · Organizations', ru: '04 · Организации' }}
-        title={{ en: 'Open-source ecosystem', ru: 'Экосистема open-source' }}
-      >
+      <Section id="ecosystem" kicker={localized('m6bada1951778')} title={localized('mfcbfef08bd9c')}>
         <div className="split">
           <EcosystemMap owners={github.owners} avatarUrl={github.profile.avatarUrl} />
           <ul className="orgs">
@@ -158,16 +134,11 @@ function App() {
               })}`,
             })}
           </a>
-          {t({ en: ', grouped by field and by IT profession.', ru: ', сгруппированные по областям и IT-профессиям.' })}{' '}
-          <DataMark />
+          {t(localized('md4af9d482f46'))} <DataMark />
         </p>
       </Section>
 
-      <Section
-        id="activity"
-        kicker={{ en: '05 · Activity', ru: '05 · Активность' }}
-        title={{ en: 'Contributions & languages', ru: 'Вклад и языки' }}
-      >
+      <Section id="activity" kicker={localized('m07f29b14c49b')} title={localized('m172bff132e4f')}>
         <ContributionCalendar snapshot={contributions} />
         <div className="split split--wide">
           <ContributionsChart data={github.contributions} />
@@ -177,43 +148,23 @@ function App() {
         <SourceLines data={sourceLines} />
       </Section>
 
-      <Section
-        id="skills"
-        kicker={{ en: '06 · Stack', ru: '06 · Стек' }}
-        title={{ en: 'Technologies', ru: 'Технологии' }}
-      >
+      <Section id="skills" kicker={localized('mc1888bd04298')} title={localized('m7622035d0674')}>
         <Skills groups={skillGroups} favorites={favoriteLanguages} />
       </Section>
 
-      <Section
-        id="projects"
-        kicker={{ en: '07 · Work', ru: '07 · Работы' }}
-        title={{ en: 'Featured projects', ru: 'Избранные проекты' }}
-      >
+      <Section id="projects" kicker={localized('m24ffea5d5175')} title={localized('m7e70349af131')}>
         <Projects featured={featuredProjects} projects={github.projects} />
       </Section>
 
-      <Section
-        id="packages"
-        kicker={{ en: '08 · Distribution', ru: '08 · Распространение' }}
-        title={{ en: 'Published packages', ru: 'Опубликованные пакеты' }}
-      >
+      <Section id="packages" kicker={localized('mbadaed92acd3')} title={localized('me86c6a041832')}>
         <Registries registries={github.registries} summary={github.packageRegistries} />
       </Section>
 
-      <Section
-        id="habr"
-        kicker={{ en: '09 · Writing', ru: '09 · Статьи' }}
-        title={{ en: 'Articles on Habr', ru: 'Статьи на Хабре' }}
-      >
+      <Section id="habr" kicker={localized('m3dcfcaa141d8')} title={localized('m2a268bee9788')}>
         <HabrCards snapshot={habr} />
       </Section>
 
-      <Section
-        id="community"
-        kicker={{ en: '10 · Knowledge', ru: '10 · Знания' }}
-        title={{ en: 'Community, writing & education', ru: 'Сообщество, публикации и образование' }}
-      >
+      <Section id="community" kicker={localized('m9fedd4af7e53')} title={localized('me8e4423bf698')}>
         <div className="cards">
           <StackOverflowCard so={github.stackOverflow} />
           <Publications items={publications} />
@@ -221,19 +172,11 @@ function App() {
         </div>
       </Section>
 
-      <Section
-        id="explore"
-        kicker={{ en: '11 · Explore', ru: '11 · Обзор' }}
-        title={{ en: 'More pages', ru: 'Другие страницы' }}
-      >
+      <Section id="explore" kicker={localized('m8202a4da37ee')} title={localized('mded65ccd532d')}>
         <PageCards />
       </Section>
 
-      <Section
-        id="contacts"
-        kicker={{ en: '12 · Links', ru: '12 · Ссылки' }}
-        title={{ en: 'Contacts & social media', ru: 'Контакты и соцсети' }}
-      >
+      <Section id="contacts" kicker={localized('m25aa6a095530')} title={localized('m128a4ff67626')}>
         <Contacts socials={socials} />
       </Section>
     </Layout>

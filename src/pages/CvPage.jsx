@@ -1,3 +1,4 @@
+import { localized } from '../i18n/localizer.js';
 import Select from '../components/Select';
 import TargetEditor from '../cv/TargetEditor';
 import { useTargets } from '../cv/useTargets';
@@ -11,17 +12,14 @@ import { useQueryParam } from './query';
 import './cv.css';
 
 const TEXT = {
-  kicker: { en: 'CV', ru: 'Резюме' },
-  title: { en: 'Download CV', ru: 'Скачать резюме' },
-  lead: {
-    en: 'Choose an experience profile or keep the full record. Standard position PDFs fit two pages, or one in compact style. Adding target titles and synonyms can change the page count.',
-    ru: 'Выберите профиль опыта или оставьте весь опыт. Стандартное резюме для должности занимает до двух страниц, компактное — одну. Добавление целевых должностей и синонимов может изменить число страниц.',
-  },
-  position: { en: 'Position', ru: 'Должность' },
-  style: { en: 'Style', ru: 'Стиль' },
-  pdf: { en: 'Download PDF', ru: 'Скачать PDF' },
-  print: { en: 'Print / save as PDF', ru: 'Печать / сохранить в PDF' },
-  experience: { en: 'Experience page', ru: 'Страница опыта' },
+  kicker: localized('m4d522dda41b0'),
+  title: localized('m4fba0d94ec05'),
+  lead: localized('mff6b58c555d8'),
+  position: localized('m47f68dc3bac4'),
+  style: localized('mc2e42c394377'),
+  pdf: localized('m63158e068cce'),
+  print: localized('m52c14ff6c040'),
+  experience: localized('m88c4a1b91fbe'),
 };
 
 /** /cv/?role=<position>&style=<style>&lang=<en|ru>: a CV preview with its PDF. */
@@ -79,7 +77,7 @@ export default function CvPage() {
           </a>
         </form>
         <TargetEditor key={role + style + lang} lang={lang} config={config} update={update} />
-        {failed && <p role="alert">{lang === 'ru' ? 'Не удалось сохранить настройки' : 'Could not save settings'}</p>}
+        {failed && <p role="alert">{localized('cvSaveError')[lang]}</p>}
       </header>
       <div className="cv-paper">
         <CvDocument cv={cv} />

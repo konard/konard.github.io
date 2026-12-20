@@ -1,6 +1,6 @@
 import { act, render } from '@testing-library/react';
 import { readFileSync } from 'node:fs';
-import { afterEach, describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import LiquidRefraction from './components/LiquidRefraction';
 import { FIELDS, PALETTES } from './settings/schema';
 import { setSettings } from './settings/store';
@@ -79,12 +79,14 @@ describe('futuristic palettes (issue #13)', () => {
 describe('liquid refraction (issue #13)', () => {
   const root = document.documentElement;
   afterEach(() => {
-    delete navigator.userAgentData;
+    vi.restoreAllMocks();
+    vi.unstubAllGlobals();
     act(() => setSettings({ 'skin.name': 'glass', 'liquid.refraction': false }));
   });
 
   it('renders the SVG filter with the chosen strength and marks <html> in Chromium', () => {
-    navigator.userAgentData = { brands: [] };
+    vi.spyOn(navigator, 'userAgent', 'get').mockReturnValue('Chrome/140.0');
+    vi.stubGlobal('CSS', { supports: () => true });
     act(() =>
       setSettings({
         'skin.name': 'liquid',
@@ -93,29 +95,31 @@ describe('liquid refraction (issue #13)', () => {
         'liquid.refractionDetail': 20,
       }),
     );
-    const { container, unmount } = render(<LiquidRefraction />);
-    expect(container.querySelector('filter#liquid-refraction')).toBeInTheDocument();
-    expect(container.querySelector('feDisplacementMap')).toHaveAttribute('scale', '60');
-    expect(container.querySelector('feTurbulence')).toHaveAttribute('baseFrequency', '0.02');
+    const { unmount } = render(<LiquidRefraction />);
+    expect(document.querySelector('filter#ui-material-refraction')).toBeInTheDocument();
+    expect(document.querySelector('feDisplacementMap')).toHaveAttribute('scale', '60');
+    expect(document.querySelector('feTurbulence')).toHaveAttribute('baseFrequency', '0.02');
     expect(root.dataset.refracts).toBe('');
+    expect(root.style.getPropertyValue('--lq-refraction')).toContain('#ui-material-refraction');
     act(() => setSettings({ 'liquid.refraction': false }));
-    expect(container.querySelector('filter')).toBeNull();
+    expect(document.querySelector('filter')).toBeNull();
     expect(root.dataset.refracts).toBeUndefined();
     unmount();
   });
 
   it('renders nothing where backdrop filters cannot use SVG (Safari, Firefox)', () => {
     act(() => setSettings({ 'skin.name': 'liquid', 'liquid.refraction': true }));
-    const { container } = render(<LiquidRefraction />);
-    expect(container.querySelector('filter')).toBeNull();
+    render(<LiquidRefraction />);
+    expect(document.querySelector('filter')).toBeNull();
     expect(root.dataset.refracts).toBeUndefined();
   });
 
   it('renders nothing with another skin', () => {
-    navigator.userAgentData = { brands: [] };
+    vi.spyOn(navigator, 'userAgent', 'get').mockReturnValue('Chrome/140.0');
+    vi.stubGlobal('CSS', { supports: () => true });
     act(() => setSettings({ 'skin.name': 'futuristic', 'liquid.refraction': true }));
-    const { container } = render(<LiquidRefraction />);
-    expect(container.querySelector('filter')).toBeNull();
+    render(<LiquidRefraction />);
+    expect(document.querySelector('filter')).toBeNull();
   });
 });
 

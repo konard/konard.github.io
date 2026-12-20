@@ -6,8 +6,8 @@
 //       grid.size 96
 //       avatar.text '45'
 // one `key value` per line; a string that could be read as something else is
-// quoted with ' or " (the same quote doubled inside), a bare value is a number,
-// true, false, null or a word.
+// quoted with ' or " (the same quote doubled inside). The empty string is
+// ~1{}. A bare value is a number, true, false, null or a word.
 //
 // Every page reads and writes these settings, and lino-objects-codec brings
 // the whole Links Notation parser (≈55 kB, 14.5 kB gzipped, see
@@ -40,6 +40,8 @@ export function readStored(text) {
         .slice(1, -1)
         .split(quote + quote)
         .join(quote);
+    } else if (value === '~1{}') {
+      value = '';
     } else if (value === 'true' || value === 'false') {
       value = value === 'true';
     } else if (value === 'null') {
@@ -56,6 +58,7 @@ export function readStored(text) {
 
 /** A string in quotes, as lino-objects-codec quotes it. */
 const quoted = (text) => {
+  if (!text) return '~1{}';
   if (text.includes("'") && !text.includes('"')) return `"${text}"`;
   if (text.includes('"') && text.includes("'")) {
     const singles = text.split("'").length;
@@ -66,7 +69,7 @@ const quoted = (text) => {
 };
 
 /** A reference, bare when Links Notation allows it. */
-const reference = (text) => (text !== '' && !/[\s()'":`]/.test(text) ? text : quoted(text));
+const reference = (text) => (!text || /^#|^~\d+\{|[\s()'":`]/.test(text) ? quoted(text) : text);
 
 /** Whether a bare string would be read back as a number, true, false or null. */
 const ambiguous = (text) =>
